@@ -1,0 +1,2149 @@
+{
+  "chapterNumber": 22,
+  "title": "The Road to a Forbidden Curse",
+  "summary": "Balak hires Balaam to curse Israel, but God declares them blessed, confronts the prophet on the road, and governs the words he may speak.",
+  "historicalContext": "Israel has defeated Sihon and Og and now camps east of the Jordan opposite Jericho, near the end of its wilderness journey. The land taken from the Amorites lay beside Moab, whose territory Israel had been commanded to leave undisturbed. Balak does not appear to know that instruction. He sees a large nation that has overcome rulers stronger than he and seeks help from Midianite elders. Balaam, summoned from Pethor near the Euphrates, has a reputation for potent pronouncements and receives envoys carrying the rewards of divination. His long journey toward Moab places him within a world where rulers hired religious specialists to seek an advantage in war. The Lord addresses him beyond Israel’s camp and preserves the people from an attack they do not see. The story unfolds on the approaches to Canaan while the promised inheritance is near but still uncrossed.",
+  "literaryContext": "Chapter 22 begins the Balaam narrative that runs through chapter 24. The camera moves away from Israel’s camp after the victories of chapter 21 and follows Balak’s attempt to turn Israel’s blessing into a curse. Two embassies bring the royal request; the first receives a decisive refusal, and the second wins only conditional permission to travel. On the road, three encounters with the angel progressively restrict the donkey’s movement until she speaks and Balaam’s eyes are opened. The journey ends with Balak’s welcome and a view of the camp from the high places of Baal. The oracles themselves follow in chapters 23 and 24, where God turns the intended curse into blessing. Chapter 25 then shows that the danger Israel faces is not a hired word from outside but seduction into disobedience, linked to Balaam later in the book.",
+  "themes": [
+    "God’s blessing beyond a hired curse",
+    "Fear that seeks control through divination",
+    "The danger of reward in sacred service",
+    "Divine restraint on a crooked road",
+    "Sight and speech granted by the Lord",
+    "Covenant protection before Israel knows its peril"
+  ],
+  "outline": [
+    {
+      "range": "22:1-6",
+      "title": "Balak Fears Israel and Summons Balaam",
+      "summary": "Israel camps opposite Jericho; Moab and Midian fear the Amorite victories, and Balak seeks a curse before attempting battle."
+    },
+    {
+      "range": "22:7-14",
+      "title": "The First Embassy Refused",
+      "summary": "The envoys bring divination rewards, but God forbids Balaam to go or curse His blessed people; the reason is lost in the reports to Balak."
+    },
+    {
+      "range": "22:15-21",
+      "title": "Greater Honor and Conditional Permission",
+      "summary": "A more distinguished embassy promises reward, Balaam asks again, and God permits travel only under His command."
+    },
+    {
+      "range": "22:22-35",
+      "title": "The Angel, the Donkey, and Opened Eyes",
+      "summary": "The Lord opposes Balaam on the road; the donkey sees the danger and speaks, and Balaam receives a renewed limit on his words."
+    },
+    {
+      "range": "22:36-41",
+      "title": "Balak Welcomes Balaam and Shows the Camp",
+      "summary": "Balak meets the prophet at the Arnon, honors him with a feast, and brings him to Baal’s heights to view Israel."
+    }
+  ],
+  "verses": [
+    {
+      "verse": "Numbers 22:1",
+      "bibleText": "And the children of Israel set forward, and pitched in the plains of Moab on this side Jordan by Jericho.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 21:21-35",
+        "Numbers 33:48-49",
+        "Deuteronomy 2:9",
+        "Joshua 3:1"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Israel’s journey reaches the broad eastern bank of the Jordan opposite Jericho. The camp is now in the plains of Moab, the staging ground for the crossing into Canaan. The name describes the region from which the Israelites approach the river; it does not imply that they have invaded Moab’s remaining territory. The previous chapter has narrated victories over Sihon and Og, rulers whose lands lay east of the river. This verse gathers the travelers into one place after a long wilderness passage and fixes the setting for the remaining chapters of Numbers.\n\nThe narrator will now leave the camp and show events of which Israel appears unaware. While the people pitch their tents, a neighboring king is preparing an unseen assault through a hired curse. The shift matters: Israel’s safety is being defended by the Lord before the camp knows it needs defense. Joshua will later lead the crossing from this region, but the first struggle here concerns God’s promise of blessing. The approach to the land rests upon His faithfulness, not simply upon Israel’s military position.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "עַרְבוֹת מוֹאָב (arvot Moav — plains of Moab)",
+          "explanation": "The expression names the lowlands east of the Jordan where Israel camped before entering Canaan. “Moab” identifies the traditional region, while the precise territory recently taken from the Amorites must be distinguished from the land God forbade Israel to seize from Moab.",
+          "scriptureReferences": [
+            "Numbers 33:48",
+            "Deuteronomy 2:9"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 22:2",
+      "bibleText": "And Balak the son of Zippor saw all that Israel had done to the Amorites.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 21:24",
+        "Numbers 21:33-35",
+        "Deuteronomy 2:9",
+        "Joshua 24:8-9"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Balak’s attention falls on Israel’s defeat of the Amorites. Sihon had controlled territory formerly held by Moab, and Og had ruled farther north; their defeat made Israel’s presence seem formidable to a king nearby. Balak therefore reads the news through the lens of political danger. His sight reaches only what Israel “had done,” although the narrative of those battles gives the Lord the decisive place. Fear begins when the visible result is detached from the purpose of the God who governs it.\n\nThis brief report starts the contrast that controls the whole episode. Balak sees Israel’s strength, summons a specialist, and plans a curse; the Lord sees His covenant people and has already determined to bless them. Deuteronomy explains that Israel had been told to leave Moab’s land alone. Balak does not know that command, so his inference is understandable from his limited view, yet it leads him to attack people whom God protects. The reader is asked to look beyond the king’s perspective without denying the real pressure that the Amorite defeats created.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיַּרְא (vayyar — and he saw)",
+          "explanation": "The verb marks Balak’s observation of Israel’s victories. It does not say that he understood the Lord’s command concerning Moab. The narrative will soon contrast his limited sight with the donkey’s perception of the angel and Balaam’s later opened eyes.",
+          "scriptureReferences": [
+            "Numbers 22:23",
+            "Numbers 22:31"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 22:3",
+      "bibleText": "And Moab was sore afraid of the people, because they were many: and Moab was distressed because of the children of Israel.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 15:15",
+        "Numbers 21:28-30",
+        "Deuteronomy 2:9",
+        "Joshua 2:9-11"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moab’s reaction is stated twice: the people were greatly afraid and distressed. The size of Israel’s camp and the fate of the Amorite kingdoms make that alarm comprehensible. Yet the Lord had expressly forbidden Israel to dispossess Moab, descendants of Lot. What the Moabites feared was therefore not the mission God had actually given Israel. The repeated language lets the reader feel how a whole population, not only its king, lived under the imagined prospect of ruin.\n\nThis fear also recalls the song sung after the Red Sea, where Moab’s leaders were expected to tremble as the Lord brought His people toward the promised land. Such dread could have become an occasion to acknowledge His power and seek peace. Here it prepares the hiring of a curse. The chapter exposes a recurring human response to threat: anxiety can magnify the danger until manipulation seems wiser than truth. Israel has known fear too, often while forgetting the Lord’s promise. God’s covenant faithfulness remains steadier than the frightened calculations of either nation.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיָּגָר (vayagar — was distressed)",
+          "explanation": "The verb conveys Moab’s troubled reaction to Israel’s presence. Together with “sore afraid,” it intensifies the picture of national alarm. The text reports their perception; it does not establish that Israel intended to take Moabite land.",
+          "scriptureReferences": [
+            "Numbers 22:3",
+            "Deuteronomy 2:9"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 22:4",
+      "bibleText": "And Moab said unto the elders of Midian, Now shall this company lick up all that are round about us, as the ox licketh up the grass of the field. And Balak the son of Zippor was king of the Moabites at that time.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 25:1-4",
+        "Numbers 25:1-3",
+        "Numbers 31:8",
+        "Joshua 13:21"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moab appeals to Midian’s elders and pictures Israel as an ox stripping a field bare. The image is vivid because a large camp required food, water, and pasture; it expresses fear of being consumed by sheer numbers. Balak’s kingship is introduced after the alarm, placing the proposed response in the hands of a ruler responsible for his people. Midian’s leaders become partners in the approach to Balaam, and their involvement anticipates the later alliance that draws Israel into sin.\n\nMidian’s scattered clans had connections with the wider region and with Israel’s own history. Moses had found refuge among Midianites, while later Midianite leaders would oppose the camp. The present alliance arises from a common fear rather than shared covenant understanding. The ox comparison shows how Balak reduces Israel to a threat to resources. He does not yet reckon with the Lord’s promise to Abraham, which will determine the outcome of every attempted curse. Political cooperation can organize impressive action, but it cannot overturn a blessing God has chosen to give.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "זִקְנֵי מִדְיָן (ziqne Midyan — elders of Midian)",
+          "explanation": "These are the recognized leaders addressed by Moab. Their presence makes the mission to Balaam a joint regional response. “Elders” denotes leadership here; the text does not require every Midianite group to have acted together.",
+          "scriptureReferences": [
+            "Numbers 22:7",
+            "Numbers 31:8"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 22:5",
+      "bibleText": "He sent messengers therefore unto Balaam the son of Beor to Pethor, which is by the river of the land of the children of his people, to call him, saying, Behold, there is a people come out from Egypt: behold, they cover the face of the earth, and they abide over against me:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 23:7",
+        "Deuteronomy 23:4-5",
+        "Joshua 13:22",
+        "2 Peter 2:15"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Balak sends for Balaam son of Beor at Pethor, by “the river,” ordinarily understood as the Euphrates. The distance of the summons shows the seriousness of the king’s fear and Balaam’s reputation beyond his home region. Balak’s message does not name Israel. Instead he identifies a people from Egypt, so numerous that they seem to cover the land and so near that they appear to confront him. His account repeats the Exodus but treats it chiefly as a political menace.\n\nThe narrator knows who these people are, and so does the Lord whom Balaam will consult. The omission of their name cannot conceal their covenant identity from God. Balaam’s foreign location is important: the God of Israel can address a man far beyond the camp and prevent his speech from serving a king’s designs. Later biblical texts judge Balaam for loving reward and for leading Israel into a snare. The opening summons therefore introduces a gifted man whose knowledge of divine speech will be tested by the use he makes of it.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "פְּתוֹרָה (Petorah — to Pethor)",
+          "explanation": "The place name points to Balaam’s home region near the Euphrates. The KJV wording around “his people” is difficult, but Balaam later says that Balak brought him from Aram. The location underlines the reach of the summons.",
+          "scriptureReferences": [
+            "Numbers 23:7",
+            "Deuteronomy 23:4"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 22:6",
+      "bibleText": "Come now therefore, I pray thee, curse me this people; for they are too mighty for me: peradventure I shall prevail, that we may smite them, and that I may drive them out of the land: for I wot that he whom thou blessest is blessed, and he whom thou cursest is cursed.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 12:3",
+        "Numbers 22:12",
+        "Numbers 23:8",
+        "Galatians 3:13-14"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Balak now reveals his purpose: Balaam must curse the people so that Moab may defeat and expel them. The king seeks spiritual injury as preparation for military action. His appeal rests on Balaam’s reputation: those he blesses or curses appear to receive the corresponding result. In the world Balak inhabits, a skilled pronouncement seems capable of changing a nation’s prospects. The repeated “peradventure” admits uncertainty, yet Balak is willing to place his hope in the attempt.\n\nThe irony is that God had already promised Abraham to bless his seed and to judge those who cursed them. Balaam will soon hear the direct answer: Israel is blessed. No hired utterance can cancel that divine decision. The passage does not invite confidence in the supposed power of formulas; it shows the Lord ruling over speech that a king wants to purchase. The New Testament later presents Christ as the one who bears the curse due to sinners so that Abraham’s blessing may reach believers. That fulfillment rests on God’s act, not on human control of sacred words.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אָרָה (arah — curse)",
+          "explanation": "Balak asks Balaam to call down harm upon Israel. In this setting the word belongs to a proposed act of hostile speech with political aims. Its effectiveness is precisely what the Lord’s prior blessing will deny.",
+          "scriptureReferences": [
+            "Genesis 12:3",
+            "Numbers 22:12"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 22:7",
+      "bibleText": "And the elders of Moab and the elders of Midian departed with the rewards of divination in their hand; and they came unto Balaam, and spake unto him the words of Balak.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 18:10-12",
+        "Joshua 13:22",
+        "Acts 8:18-20",
+        "2 Peter 2:15"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The elders of Moab and Midian carry “the rewards of divination” when they deliver Balak’s request. The phrase may point to a fee or to the means associated with divining; in either case the mission approaches Balaam as a professional service to be secured. The money in their hands makes the transaction visible before Balaam speaks a word. Their two peoples act together, showing that the plan is more than one king’s private fear.\n\nThe wording about what the elders held in their hands is compact, and their exact objects are not specified. That uncertainty should not obscure the plain scene: a paid mission has come to secure an utterance against Israel. A fee can be lawful for ordinary labor, yet here payment is attached to an act God has forbidden. This distinction matters when interpreting Balaam’s later claim that a whole house of precious metal could not buy his disobedience. His claim has to be tested against his willingness to keep the embassy near him. Scripture’s later judgment on his love of gain is grounded in the trajectory of this story, rather than in a blanket condemnation of every gift.\n\nThe question is whether a man who can hear the Lord will let payment determine his message. Scripture later describes Balaam as one who loved the wages of wrongdoing, and his own repeated attention to gifts supports that judgment. God’s word cannot be bought, although men can try to buy its messenger. Simon’s attempt to purchase spiritual power in Acts exposes the same confusion. The delegation’s arrival places Balaam at a moral crossroads: he can refuse a commission against God’s blessed people, or he can begin negotiating with a command already at odds with God’s purpose.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "קְסָמִים (qesamim — divination)",
+          "explanation": "The plural names practices used to seek hidden knowledge or secure an oracle. Here the word describes what the envoys carry in connection with their request. Later Scripture calls Balaam a diviner, while the Lord’s answer will come by His own initiative.",
+          "scriptureReferences": [
+            "Numbers 22:7",
+            "Joshua 13:22"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 22:8",
+      "bibleText": "And he said unto them, Lodge here this night, and I will bring you word again, as the LORD shall speak unto me: and the princes of Moab abode with Balaam.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 22:12-13",
+        "Numbers 22:19",
+        "Numbers 23:12",
+        "1 Kings 22:14"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Balaam lodges the envoys for the night and promises to report whatever the Lord says. He knows the covenant name of Israel’s God and expects an answer. The statement sounds reverent, and the narrative grants that the Lord truly speaks to him. Yet the proposed task is to curse the people God has led from Egypt. The overnight stay keeps a forbidden proposal open while Balaam awaits a word that should settle the matter.\n\nThe princes remain under Balaam’s roof while the matter is pending. Their physical presence can sustain the attractiveness of Balak’s offer through the night, even while Balaam speaks as though the Lord’s answer alone will govern him. The Lord will indeed answer, and His reply will leave no room for the requested curse.\n\nThe text has not yet displayed the full depth of Balaam’s desire for reward, so his words should be read with the later scene in view. When the first refusal comes, he will omit the decisive reason that Israel is blessed; when a richer embassy appears, he will ask again. These developments show why the posture of consultation cannot itself prove obedience. The Lord’s name may be spoken accurately by someone whose will is divided. Faithful hearing includes readiness to accept an unwelcome answer, especially when obedience costs influence or income.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "יְהוָה (YHWH — the LORD)",
+          "explanation": "Balaam uses the personal covenant name of Israel’s God. His use of it shows familiarity with the One he claims to consult; his later decisions reveal that knowing the name and submitting to the divine will are distinct matters.",
+          "scriptureReferences": [
+            "Numbers 22:8",
+            "Numbers 22:18"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 22:9",
+      "bibleText": "And God came unto Balaam, and said, What men are these with thee?",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 3:9",
+        "Numbers 22:10-12",
+        "1 Kings 19:9",
+        "Psalm 139:1-4"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "God comes to Balaam and asks, “What men are these with thee?” The question does not seek information God lacks. It brings the visitors and their mission into the open before Balaam, requiring him to account for the company he has received. God’s initiative is decisive. The renowned diviner does not summon or control the Lord; the Lord confronts him with the moral meaning of his guests.\n\nThe question is personal because the request has entered Balaam’s house. Balak’s embassy is no longer a distant political proposal; Balaam has welcomed its representatives and promised them an answer. God begins where Balaam stands rather than opening with an abstract lesson about prophecy. The men are identified first so that their business can be named and judged. This also prevents any impression that divine revelation is a technique Balaam deploys at will. The Lord arrives as the free speaker and examiner. Balaam must account for the request he is considering, and the subsequent prohibition will show that no prestige or gift carried by his guests can modify God’s favor toward Israel. The answer will also establish that the blessing of Israel remains God’s own concern even when the threat is planned far from the tents of His people.\n\nQuestions from God elsewhere draw people to acknowledge where they stand. Adam is asked where he is after hiding; Elijah is asked what he does at Horeb. Here Balaam must say why emissaries seeking Israel’s destruction are in his house. This encounter begins a sequence in which God repeatedly narrows the prophet’s freedom to speak. The Lord may communicate outside Israel’s camp, yet His concern remains with the people He has blessed. The question is an opportunity for truthfulness and repentance before the road to Moab becomes more dangerous.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מִי הָאֲנָשִׁים (mi haanashim — who are the men)",
+          "explanation": "The question identifies Balaam’s guests as the subject of divine scrutiny. The Lord already knows their commission; asking brings Balaam’s involvement into the open and prepares the explicit prohibition that follows.",
+          "scriptureReferences": [
+            "Genesis 3:9",
+            "Numbers 22:12"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 22:10",
+      "bibleText": "And Balaam said unto God, Balak the son of Zippor, king of Moab, hath sent unto me, saying,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 22:5",
+        "Numbers 22:9",
+        "Numbers 22:11-12",
+        "Proverbs 29:25"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Balaam answers by naming Balak, the son of Zippor and king of Moab. He identifies the sender before repeating the request, acknowledging that this is an official royal approach. A king’s title can add pressure to a prophet’s decision: the caller can honor him, reward him, and perhaps punish refusal. Yet Balaam speaks before the God whose authority exceeds the king’s.\n\nBalak is named with his father and royal office, the very credentials that make his summons weighty in ordinary politics. The story repeatedly places those credentials beside a higher authority: the Lord who brought Israel out of Egypt. Balaam’s answer does not yet challenge the king’s premise that Israel may be cursed. He simply introduces its source. That restraint may sound neutral, but neutrality is difficult when a divine prohibition is at stake. The true issue is whether royal pressure will shape Balaam’s response after God has made His purpose plain. His answer in the next verse will show the substance of what he has been asked to do. A royal name can secure an audience with a diviner, yet it cannot alter the identity of the nation the Lord Himself has brought near to Canaan.\n\nThe verse is a hinge between God’s searching question and Balaam’s report of Balak’s message. Its restrained wording slows the conversation. Balaam could have named the intended victims as Israel, people delivered by the Lord; instead he begins with the status of the man who sent him. The reader cannot infer every motive from that order, but the contrast is telling in the larger account. Balak’s commission will fill Balaam’s speech until God answers with the decisive fact of blessing. Every human command, however dignified its bearer, must be weighed by what God has already said.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "שָׁלַח (shalach — sent)",
+          "explanation": "The verb names Balak’s dispatch of an official request. Balaam’s response places the king’s initiative before God, who will answer that the messengers’ purpose conflicts with His blessing of Israel.",
+          "scriptureReferences": [
+            "Numbers 22:5",
+            "Numbers 22:12"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 22:11",
+      "bibleText": "Behold, there is a people come out of Egypt, which covereth the face of the earth: come now, curse me them; peradventure I shall be able to overcome them, and drive them out.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 12:40-42",
+        "Numbers 22:5-6",
+        "Numbers 22:12",
+        "Joshua 24:9-10"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Balaam repeats the heart of Balak’s summons: a numerous people from Egypt should be cursed so they can be overcome and driven away. The report leaves out Balak’s flattering assertion that Balaam’s blessing and curse determine outcomes. It also leaves the people unnamed. The omission cannot change the meaning of the request. The nation in view is the one the Lord brought out of Egypt and promised to lead into the land.\n\nThe repeated reference to Egypt is especially revealing. For Balak it identifies a population whose size and proximity cause alarm. For Israel it recalls deliverance by the Lord’s outstretched arm and the beginning of a covenant journey. The same historical fact can be interpreted by fear or by faith. Balaam’s retelling carries the king’s vocabulary into God’s presence without correcting it. The Lord’s answer will supply what the report lacks: these people have a status determined by His blessing. Their numbers are neither the source nor the measure of that blessing. The episode therefore reaches beneath military calculation to the question of whose word establishes a people’s future. No change of vocabulary can make that people anonymous to the God who heard their cry in Egypt and carried them through the wilderness.\n\nThe proposal joins spiritual speech to armed aggression. Balak hopes a curse will weaken Israel enough for battle, and Balaam is being asked to place his vocation in service of that plan. God’s reply will refuse both the journey and the curse. The Exodus, presented by Balak as a reason for alarm, is in fact evidence of the Lord’s continuing commitment to His people. Israel’s own failures will remain serious, as chapter 25 shows; nevertheless, an outsider cannot reverse God’s blessing by naming it a threat.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "קָבַב (qavav — curse)",
+          "explanation": "In Balaam’s report the requested curse is hostile speech intended to make military success possible. The verb expresses Balak’s desired action; the Lord immediately denies Balaam authority to perform it against His blessed people.",
+          "scriptureReferences": [
+            "Numbers 22:11",
+            "Numbers 23:8"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 22:12",
+      "bibleText": "And God said unto Balaam, Thou shalt not go with them; thou shalt not curse the people: for they are blessed.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 12:2-3",
+        "Numbers 23:20",
+        "Deuteronomy 23:5",
+        "Galatians 3:14"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "God’s answer is direct and complete: Balaam must neither accompany the envoys nor curse the people, “for they are blessed.” The reason is more important than Balaam’s personal travel plans. The Lord has already placed His favor on Israel, and that reality precedes any decision a diviner might make. Balak’s imagined power over destiny ends at the boundary of God’s word.\n\nThe three clauses form a tight response to Balak’s whole plan. Balaam cannot go as the king’s instrument, cannot utter the requested harm, and cannot dispute the divine ground for the refusal. The order moves from action to speech to the covenant reality that governs both. That final clause will shape the rest of the narrative even when Balak changes messengers, rewards, altars, and lookout points.\n\nThe sentence also recalls the promise to Abraham. God would bless his descendants and deal with those who sought their harm. Israel’s camp has deserved correction during its wilderness years, yet the Lord has not abandoned His covenant. Later Balaam will pronounce blessings he cannot revoke, and Israel will remember that God turned the intended curse into a blessing. In Christ, the promised blessing reaches the nations through faith. The same divine faithfulness that protects Israel from this hired curse undergirds the gospel, though it never excuses the disobedience that follows in the next chapter.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "בָּרוּךְ (barukh — blessed)",
+          "explanation": "The form describes Israel’s present state under God’s favor. It is the ground for the two prohibitions, not a prediction that Balaam’s conduct will create blessing. Later oracles must conform to this already given divine verdict.",
+          "scriptureReferences": [
+            "Numbers 22:12",
+            "Numbers 23:20"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 22:13",
+      "bibleText": "And Balaam rose up in the morning, and said unto the princes of Balak, Get you into your land: for the LORD refuseth to give me leave to go with you.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 22:12",
+        "Numbers 22:14-15",
+        "Numbers 23:20",
+        "Acts 20:27"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "In the morning Balaam sends the envoys away and says that the Lord refuses to let him go. His statement is true as far as it goes. Yet he does not tell them that God has forbidden the curse because Israel is blessed. The withheld reason matters. A refusal framed only as denied permission can sound temporary, personal, or negotiable; a declaration of God’s blessing would have challenged Balak’s whole plan.\n\nThe morning departure gives the answer public force. Balaam does not secretly accept the fee or leave with the first party. Still, the form of his refusal has consequences. The envoys cannot report a reason they have not heard, and Balak will assume that the prophet’s reluctance can be met by stronger incentives. The omission highlights the burden of truthful witness.\n\nBalaam’s wording leaves the king free to imagine that a better offer might change the outcome. The narrative will show exactly that response. It would be too much to claim that this single omission proves every later motive, but it is the first public gap between what Balaam heard and what he chose to relay. A servant of God must not make divine truth smaller to preserve a profitable relationship. The costly part of the message is often the part most needed by those who hear it.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מֵאֵן (meen — refused)",
+          "explanation": "Balaam reports the Lord’s refusal as a restriction on his travel. The Hebrew verb expresses denial, but his summary omits the reason God supplied: the people are blessed. That omission shapes the next embassy.",
+          "scriptureReferences": [
+            "Numbers 22:12",
+            "Numbers 22:13"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 22:14",
+      "bibleText": "And the princes of Moab rose up, and they went unto Balak, and said, Balaam refuseth to come with us.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 22:12-13",
+        "Numbers 22:15-17",
+        "Joshua 24:9-10",
+        "Proverbs 25:13"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The princes return to Balak with a still shorter report: “Balaam refuseth to come with us.” God’s blessing has disappeared entirely from the message. The king hears only a man’s refusal, which he can try to overcome with more distinguished messengers and greater honor. The progression from God’s full word, to Balaam’s partial report, to the envoys’ bare conclusion shows how truth can be lost without an explicit falsehood.\n\nThis is the first of several moments when Balaam’s words become smaller as they pass through human channels. The princes do not say that God refused; they say Balaam refused. The transition shifts the obstacle from the Lord’s purpose to a negotiable human decision. Balak’s escalation in verse 15 follows naturally from that understanding. The reader, who heard the original speech from God, can measure the loss. The scene thus prepares a wider contrast between the word people want to hear and the word God actually gives.\n\nBalak’s next action is therefore understandable within the limited information he receives. The narrator, however, lets the reader know that his strategy cannot work. This scene presses a practical responsibility upon anyone entrusted with a message: preserving its essential reason matters as much as reporting its outward result. Balaam’s silence about blessing leaves room for a second attempt, and that attempt will expose whether the first divine refusal was accepted in his heart.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיָּשׁוּבוּ (vayyashuvu — they returned)",
+          "explanation": "The envoys carry an account back to their king, but their report contains only Balaam’s refusal. Their return closes the first mission while opening the possibility of a revised approach.",
+          "scriptureReferences": [
+            "Numbers 22:7",
+            "Numbers 22:15"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 22:15",
+      "bibleText": "And Balak sent yet again princes, more, and more honourable than they.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 22:12",
+        "Numbers 22:17",
+        "Proverbs 29:25",
+        "James 2:1-4"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Balak responds to the first refusal by sending more princes, and men of higher standing. The new embassy treats the problem as one of insufficient prestige. Because Balaam’s message omitted the fact that Israel was blessed, Balak can imagine that rank and reward will secure a different answer. His political method is familiar: raise the social cost of saying no and the apparent benefit of saying yes.\n\nThe second delegation may have carried greater political authority as well as greater ceremonial weight. Balak is doing what a king can do: he controls appointments, honors, and rewards. The Lord’s prior word lies outside that control. The narrative lets the new party arrive without a new threat to Moab, because nothing has changed in the underlying situation. Israel remains blessed, and Balak remains afraid. Only the offer has improved. Repeated pressure can make an old prohibition feel newly debatable; that is the spiritual danger of this verse. Its importance comes from showing how temptation often returns with a more impressive face while asking for the very same disobedience. Honor may be given by kings, but its value becomes dangerous when receiving it requires a messenger to treat the Lord’s settled answer as provisional.\n\nThe verse also tests Balaam. A clear word from God has already settled the requested curse, so the importance of the visitors should make no difference. Yet distinctions of honor can press upon a person who would resist a simple payment. The subsequent conversation reveals that Balaam is attentive to both recognition and wealth. Scripture later calls believers to receive people without partiality; a messenger’s standing must never govern the truth delivered to him. God’s verdict concerning Israel remains fixed while Balak upgrades the outward ceremony around his request.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "נִכְבָּדִים (nikhbadim — honourable)",
+          "explanation": "The term describes the higher standing of the second group of princes. Their rank forms part of Balak’s renewed persuasion; it adds no authority to overturn the Lord’s earlier prohibition.",
+          "scriptureReferences": [
+            "Numbers 22:15",
+            "Numbers 22:17"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 22:16",
+      "bibleText": "And they came to Balaam, and said to him, Thus saith Balak the son of Zippor, Let nothing, I pray thee, hinder thee from coming unto me:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 22:12",
+        "Numbers 22:15",
+        "Numbers 22:17",
+        "Acts 5:29"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The envoys convey Balak’s urgent request that nothing hinder Balaam from coming. The phrasing presses against the obstacle Balaam had named: the Lord would not permit the journey. Balak does not address God’s will; he tries to make Balaam’s reluctance the thing to be overcome. The king’s command therefore begins to compete openly with the divine answer.\n\nBalak’s speech also avoids mentioning the people he intends to curse. He begins by insisting on Balaam’s presence. Once the prophet is at court, the king expects the request to follow with greater force. The tactic separates the first step from its known purpose. Balaam could tell himself he is only considering travel, although the message that brought the envoys has always been about harming Israel. The chapter resists that division by placing the king’s demand and God’s answer in continuous sequence. A faithful response must judge the journey by the work for which it is requested. The Lord will later allow the journey while binding its outcome to His own word. The command to come therefore carries the earlier curse request inside it, even before the envoys repeat that request openly in the next sentence.\n\nThe verse is deliberately preparatory. It gives the polite pressure before the promised honor of verse 17, allowing the reader to hear the whole appeal as an attempt to move Balaam. A ruler may ask for a service and offer good terms, but here the service is an assault on people whom God has blessed. “Let nothing” is too broad a command for any human being to obey. The Lord’s word is precisely the boundary that must hinder Balaam. Faithfulness often becomes clearest when a powerful request treats obedience as an inconvenient delay.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אַל־נָא תִמָּנַע (al na timmana — let nothing hinder)",
+          "explanation": "Balak urges Balaam to remove every obstacle to travel. In context the obstacle is the Lord’s refusal. The appeal is therefore more than a request for speed; it pressures Balaam to set aside a known divine limit.",
+          "scriptureReferences": [
+            "Numbers 22:13",
+            "Numbers 22:16"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 22:17",
+      "bibleText": "For I will promote thee unto very great honour, and I will do whatsoever thou sayest unto me: come therefore, I pray thee, curse me this people.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 22:6",
+        "Numbers 22:12",
+        "Numbers 22:18-19",
+        "Matthew 6:24"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Balak joins generous promises to the unchanged demand: curse Israel. He offers very great honor and says he will do whatever Balaam asks. The breadth of the offer shows the depth of Moab’s fear. It also turns sacred speech into something the king hopes to purchase. The action he wants remains the same as in the first summons, so the higher price cannot make it righteous.\n\nThe king’s sweeping promise, “whatsoever thou sayest,” is itself ironic. He offers to obey Balaam’s requests while asking Balaam to speak against a word already spoken by God. The human patron proposes open terms; the divine command fixes an unalterable boundary. Balak’s generosity is therefore powerless at the point that matters most. This tension carries forward into the oracles. Balak can build altars at Balaam’s direction and move to different heights, yet he will hear blessing. The chapter’s account of reward is not a warning against wealth in abstraction.\n\nBalaam will answer by speaking of a house filled with silver and gold, an image that shows he understands the material side of “honour.” His later desire to go gives this exchange its moral weight. A person can reject payment in speech while still rehearsing its possibilities inwardly. The Lord’s blessing of Israel is not a commodity and cannot be reversed by royal patronage. Christ would later warn that one cannot serve God and wealth as rival masters; Balaam’s predicament makes that conflict visible in a prophetic calling.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "כַּבֵּד (kabbed — promote to honour)",
+          "explanation": "Balak promises status and reward to secure Balaam’s cooperation. The word may include public esteem and material benefit. Its repetition in the exchange highlights the pressure exerted by royal recognition.",
+          "scriptureReferences": [
+            "Numbers 22:17",
+            "Numbers 24:11"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 22:18",
+      "bibleText": "And Balaam answered and said unto the servants of Balak, If Balak would give me his house full of silver and gold, I cannot go beyond the word of the LORD my God, to do less or more.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 22:12",
+        "Numbers 22:19",
+        "2 Peter 2:15",
+        "Jude 1:11"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Balaam replies that even a house full of silver and gold could not make him go beyond the word of “the LORD my God.” The claim correctly locates authority. The highest offer from Balak cannot create a right to curse those whom God blesses. Yet the extravagant image brings the reward he disavows sharply into view, and the next verse will show that his refusal has not settled his desire.\n\nThe expression “less or more” rules out exceptions at either end of the scale. Balaam professes inability to alter even a small part of what God commands. That is the correct account of prophetic dependence, and his later oracles will demonstrate it publicly. The moral contradiction appears in what he does after making the claim. He invites the envoys to remain and asks whether the Lord will say something further. His words are orthodox; his continued negotiation shows a divided will. The New Testament’s references to Balaam insist that spiritual speech and spiritual integrity cannot be treated as identical. God may make a message true while judging the speaker who desired an evil result.\n\nThe distinction between a true declaration and a faithful heart runs through this story. Balaam speaks soundly about the limits of a prophet, and later he will indeed pronounce what God gives him. Still, the New Testament condemns his love of unrighteous gain. A correct sentence about obedience cannot substitute for obedience itself. The prophet’s own lips testify against any attempt to trade God’s command for money. His case calls for honest attention to what we continue to pursue after saying that the Lord’s word is final.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "פִּי יְהוָה (pi YHWH — word of the LORD)",
+          "explanation": "Literally the expression refers to the Lord’s mouth, the source of the command Balaam says he cannot exceed. The following request for another answer tests whether he means to submit to that command.",
+          "scriptureReferences": [
+            "Numbers 22:18",
+            "Numbers 23:12"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 22:19",
+      "bibleText": "Now therefore, I pray you, tarry ye also here this night, that I may know what the LORD will say unto me more.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 22:12",
+        "Numbers 22:20",
+        "Psalm 81:11-12",
+        "James 1:6-8"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Balaam invites the second delegation to stay overnight so that he may learn what the Lord will say “more.” God had already spoken plainly: do not go and do not curse, because Israel is blessed. A new consultation cannot turn that reason into its opposite. Balaam’s request reveals the attraction of the improved offer more clearly than his pious words in the preceding verse.\n\nBalaam’s phrase “also here this night” deliberately repeats the first consultation. The changed circumstances are the new embassy and the expanded offer, not a changed promise from God. This makes the second night a test of desire. Balaam can remain verbally deferential while placing himself again where a different answer would be welcome. The narrative does not record him asking whether Israel is still blessed. That fact has not become doubtful. He is asking what further permission might be granted.\n\nThe danger lies in seeking a revised answer when the command is unwelcome. Prayer is ordinarily an act of dependence, and Scripture encourages repeated asking when the matter is open. Here the matter has been decided by the Lord’s explicit word. Balaam’s delay keeps the royal commission alive, and the next divine reply will permit a journey under strict conditions rather than authorize the curse. The story warns against mistaking permission to proceed with approval of the desire that made us press onward.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "עוֹד (od — more)",
+          "explanation": "Balaam asks what the Lord may say in addition to His earlier answer. The small word exposes the pressure point: he seeks another word after receiving a decisive refusal concerning the curse.",
+          "scriptureReferences": [
+            "Numbers 22:12",
+            "Numbers 22:19"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 22:20",
+      "bibleText": "And God came unto Balaam at night, and said unto him, If the men come to call thee, rise up, and go with them; but yet the word which I shall say unto thee, that shalt thou do.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 22:12",
+        "Numbers 22:35",
+        "Psalm 81:11-12",
+        "Romans 1:24"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "God comes at night and allows Balaam to go if the men call him, while binding him to do only what God says. This is a conditional permission, not a repeal of the declaration that Israel is blessed. The Lord can permit a stubborn man to travel and still forbid the evil purpose that makes the journey attractive. Balaam gains movement, but no freedom to curse.\n\nThe conditional “if” deserves careful attention. The Lord does not hand Balaam a blank commission to serve Balak; He addresses the possibility of the men coming to call and then imposes an exact limit on action. The text does not record every detail of the following morning, so it should not be made to turn on an imagined conversation with the envoys. The narrator gives the decisive interpretation himself when he says that God’s anger burned as Balaam went. The permission and the anger can stand together because they concern different aspects of the event: a permitted movement under restraint, and a will still attracted to the forbidden purpose. He will discover on the road that the Lord’s ability to permit an action never surrenders His right to judge the intention behind it.\n\nThe next morning will expose the difference between God’s allowance and Balaam’s intention. Scripture sometimes depicts the Lord giving people over to a course they insist upon, allowing its consequences to uncover their hearts. Even then He remains able to direct the outcome toward His own purpose. Here His repeated limitation over Balaam’s words anticipates the oracles that will bless Israel. The passage calls for care in reading providence: an open road cannot by itself prove that the traveler’s motives are right. God’s explicit word must interpret the opportunity.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "רַק (raq — only)",
+          "explanation": "The restricting word governs Balaam’s conduct. Permission to travel is enclosed within obedience to what God will say. It cannot be treated as permission to carry out Balak’s original demand.",
+          "scriptureReferences": [
+            "Numbers 22:20",
+            "Numbers 22:35"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 22:21",
+      "bibleText": "And Balaam rose up in the morning, and saddled his ass, and went with the princes of Moab.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 22:20",
+        "Numbers 22:22",
+        "Numbers 22:35",
+        "2 Peter 2:15"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Balaam rises, saddles his donkey, and leaves with the princes of Moab. The rapid sequence turns a night word into action. The narrator gives no fresh speech from the envoys in the morning, although the previous permission was framed around their coming to call him. More important than reconstructing that detail is the verdict in the next verse: God is angry as Balaam goes. The journey expresses a will still drawn toward Balak’s reward.\n\nAbraham also rose early and saddled an animal when God called him, yet the similarity of outward action does not establish likeness of obedience. Balaam is going toward a king who promises wealth for a curse; the road will reveal his heart. The two servants mentioned next add ordinary detail but do not explain the unseen encounter for him. The Lord will confront Balaam through the animal he prepared for travel. That reversal underscores how little his public title can accomplish without humility.\n\nA donkey is an ordinary means of travel, and the scene begins without spectacle. Its ordinary character makes the coming reversal more forceful: the beast carrying the celebrated seer will perceive what he cannot. Balaam has chosen a path on which God’s restriction must accompany every step. Human readiness to act is not the same as readiness to obey. The Lord will interrupt him before his words can become the weapon Balak requested.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיַּחֲבֹשׁ (vayyachavosh — he saddled)",
+          "explanation": "The verb gives a concrete detail of Balaam’s prompt departure. It marks his own initiative in preparing the animal that will soon preserve his life and expose his blindness.",
+          "scriptureReferences": [
+            "Numbers 22:21",
+            "Genesis 22:3"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 22:22",
+      "bibleText": "And God's anger was kindled because he went: and the angel of the LORD stood in the way for an adversary against him. Now he was riding upon his ass, and his two servants were with him.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 22:20",
+        "Numbers 22:32",
+        "Deuteronomy 23:5",
+        "2 Peter 2:15"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "God’s anger burns as Balaam travels, and the angel of the Lord stands in the road as an adversary. The verse is meant to be read beside the conditional permission of verse 20. God had allowed a journey under His word; Balaam’s purpose still leaned toward the king’s request and its reward. The encounter therefore judges the way he is going, rather than proving that God cannot keep His own command straight.\n\nThe angel’s presence is initially hidden from Balaam, so the divine opposition reaches him through events he will misread. The donkey’s turns appear to him as delays, injuries, and embarrassment. Only after the Lord opens his eyes will he learn that those interruptions were saving his life. This delayed disclosure is central to the narrative’s force. The reader is allowed to see what Balaam cannot, and therefore to judge his growing anger. God’s protection of Israel and His warning to Balaam operate together: the messenger bars a destructive path while giving the prophet repeated chances to stop. The angel bears the Lord’s authority; the text need not settle every question about the angel’s precise identity to make that clear.\n\nThe Hebrew term behind “adversary” describes opposition here; the opponent is the Lord’s messenger, not Satan. Balaam rides with two servants, yet neither his standing as a seer nor his company gives him sight of the danger. The Lord’s resistance is severe mercy: it stops a course leading toward harm before Balaam reaches Balak. Later passages name his love of gain and his destructive counsel, confirming that the issue is deeper than travel. God protects His people even through a confrontation they never witness.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "לְשָׂטָן (lesatan — as an adversary)",
+          "explanation": "The phrase describes the angel’s role in opposing Balaam on the road. It is a common noun for an opponent in this context, not a name for the devil. The Lord’s messenger blocks a journey whose purpose has become perverse.",
+          "scriptureReferences": [
+            "Numbers 22:22",
+            "Numbers 22:32"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 22:23",
+      "bibleText": "And the ass saw the angel of the LORD standing in the way, and his sword drawn in his hand: and the ass turned aside out of the way, and went into the field: and Balaam smote the ass, to turn her into the way.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 22:31",
+        "Numbers 22:33",
+        "Joshua 5:13",
+        "2 Peter 2:16"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The donkey sees the angel holding a drawn sword and turns into a field. Balaam sees only a deviation from his chosen route and beats her to force her back. The contrast is deliberately humiliating: the animal perceives the heavenly threat while the professional seer is blind. Her movement is protective, although her master interprets it as disobedience.\n\nThe first escape takes the donkey into a field, where the space is wide enough to turn away from the sword. Balaam’s beating tries to restore the straight road, the very line the angel blocks. What looks to him like efficient correction is movement toward death. The story’s irony depends on the reader recognizing that the creature is acting faithfully within the knowledge given her. She cannot explain herself yet.\n\nThe drawn sword establishes that Balaam faces real judgment, not a minor inconvenience on the road. His first response to an obstruction is violence against the creature preserving him. The narrative has already shown his failure to accept God’s first refusal; now a bodily detour receives the same pressure to proceed. When we assume every obstacle is an enemy, we may strike at the very means by which God is restraining us. The text does not make every delay a divine sign, but it does expose the danger of an angry will that cannot stop to examine itself.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "חֶרֶב שְׁלוּפָה (cherev shelufah — drawn sword)",
+          "explanation": "The weapon in the angel’s hand signals the seriousness of the encounter. Balaam cannot see it until the Lord opens his eyes, while the donkey acts on the danger already before them.",
+          "scriptureReferences": [
+            "Numbers 22:23",
+            "Numbers 22:31"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 22:24",
+      "bibleText": "But the angel of the LORD stood in a path of the vineyards, a wall being on this side, and a wall on that side.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 22:23",
+        "Numbers 22:25-26",
+        "Proverbs 16:9",
+        "Hosea 2:6"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The angel moves from open road to a path enclosed by vineyard walls. This change in setting reduces the donkey’s options. In the field she could turn aside; between the walls she must pass close to the angel or press against stone. The repeated positioning of the messenger makes the warning harder to escape. Balaam experiences the narrowing way without yet understanding who stands in it.\n\nThe narrowing route gives each episode a distinct physical consequence. The first turn brought Balaam into a field; the second will scrape his foot against a wall; the third will stop the journey altogether. These are not three interchangeable repetitions. Each adds pressure as the angel keeps his position before the traveler. The setting also shows why the donkey’s responses change. She does not become more rebellious as she goes; her options steadily disappear. Balaam’s judgment fails because he notices the inconvenience without asking what new circumstances have produced it. A good reader of the scene knows more than Balaam does and is invited to wait for the explanation before judging the animal.\n\nThe vineyard walls may have marked cultivated plots along a highland road. Their ordinary purpose makes the incident credible as travel narrative rather than a free-floating moral fable. God’s messenger stands within that ordinary landscape. The Lord’s intervention does not require Balaam to leave the world of roads, fields, stone, and pain.\n\nVineyards belong to cultivated land, and their boundary walls give the scene a concrete geography. The text does not need an allegory for each wall to make its point. God is physically obstructing a man determined to keep moving toward Moab’s king. The progressively tighter spaces prepare for the final place where no turning is possible. In mercy the Lord can make a chosen path increasingly difficult, pressing a person to attend to what ordinary success and public honor have obscured. Balaam’s spiritual danger is revealed through an ordinary road.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מִשְׁעוֹל (mishol — path)",
+          "explanation": "The word refers here to the track between vineyard walls. Its physical narrowness matters to the sequence: the donkey has less room to avoid the armed messenger than she had in the open field.",
+          "scriptureReferences": [
+            "Numbers 22:24",
+            "Numbers 22:26"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 22:25",
+      "bibleText": "And when the ass saw the angel of the LORD, she thrust herself unto the wall, and crushed Balaam's foot against the wall: and he smote her again.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 22:23-24",
+        "Numbers 22:27-30",
+        "Proverbs 12:10",
+        "James 1:19-20"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Seeing the angel again, the donkey crowds against the wall and crushes Balaam’s foot. He strikes her a second time. The injury helps explain his anger, but the reader knows that her action has a better cause than stubbornness. She is avoiding a sword Balaam cannot see. His pain, real as it is, does not give him full knowledge of what has happened.\n\nThe crushed foot sharpens Balaam’s sense of personal injury. He might reasonably know that something has gone wrong, but he does not know enough to identify the donkey as its cause. The narrator has given the reader the missing fact first: the angel is in the path. This gap between experience and explanation is the scene’s moral test. Balaam answers hurt with a second blow, increasing the injustice toward an animal that continues to save him. His anger is also a picture of the way ambition can make correction feel like persecution.\n\nThis second encounter deepens the irony. Balaam intends to speak over a whole nation’s future, yet he cannot interpret the behavior of the animal beneath him. His blows reveal a readiness to punish what resists him before asking why it resists. The approaching conversation with the donkey will challenge this assumption directly. The Lord’s patience is visible in the delay of judgment: the angel remains in the road, and the animal still has room to spare her master. A chastened response to frustration would have served Balaam better than force.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַתִּלָּחֵץ (vatillachets — she pressed)",
+          "explanation": "The verb describes the donkey’s movement against the wall while avoiding the angel. It gives a physical cause for Balaam’s crushed foot without endorsing his judgment that the animal is at fault.",
+          "scriptureReferences": [
+            "Numbers 22:25",
+            "Numbers 22:33"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 22:26",
+      "bibleText": "And the angel of the LORD went further, and stood in a narrow place, where was no way to turn either to the right hand or to the left.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 22:23-25",
+        "Numbers 22:31-32",
+        "Proverbs 21:30",
+        "Isaiah 30:21"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The angel goes farther and stands where there is no room to turn right or left. The three encounters form a tightening sequence: open field, walled vineyard path, and finally a place with no escape to either side. The donkey’s next action will be to stop altogether. The road itself now displays the futility of Balaam’s determination to push through the Lord’s opposition.\n\nThe language about right and left makes the final position absolute. At the first encounter, a field offered escape; at the second, a wall allowed painful avoidance; now no side path remains. This progression is crafted to make the donkey’s collapse the only possible response to a threat Balaam cannot see. The stop he will punish is therefore an act of preservation under constraint. The Lord has not merely repeated a warning at the same intensity. He has brought Balaam to a point where his own will can no longer carry him forward. The subsequent miracle of speech and opened sight will interpret what the tightening road has already made visible to the reader.\n\nThe text gives no sign that Balaam perceives the pattern. His focus remains on reaching Balak, while God is making that progress impossible without a reckoning. A narrowing path can reveal the limits of human control more effectively than a direct rebuke alone. Here the Lord will add a rebuke, but first He allows the material setting to expose Balaam’s blindness. The scene also prepares the later divine restriction on Balaam’s speech: he may reach Moab, yet he will have no space to turn God’s blessing into a curse.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אֵין דֶּרֶךְ (ein derekh — no way)",
+          "explanation": "The phrase states the donkey’s lack of space to turn in the third encounter. It is a literal feature of the road, building the narrative toward her collapse and Balaam’s confrontation with the angel.",
+          "scriptureReferences": [
+            "Numbers 22:27",
+            "Numbers 22:31"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 22:27",
+      "bibleText": "And when the ass saw the angel of the LORD, she fell down under Balaam: and Balaam's anger was kindled, and he smote the ass with a staff.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 22:22-23",
+        "Numbers 22:28",
+        "Numbers 22:32-33",
+        "James 1:20"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "At the third sight of the angel, the donkey lies down under Balaam. She can neither pass the armed figure nor turn aside, so she stops. Balaam’s anger burns and he beats her with a staff. The wording deliberately recalls God’s anger at Balaam in verse 22. The two angers have different objects: the Lord opposes a crooked journey, while Balaam attacks the animal that has spared him.\n\nThe staff makes the third beating more severe in the telling. Balaam’s response escalates while the donkey’s room to maneuver has vanished. The narrator has positioned us to recognize a profound injustice: what appears to the rider as refusal is the animal’s only remaining means of keeping him from the sword. God’s anger has a stated moral object; Balaam’s anger proceeds from wounded control and ignorance. The paired descriptions of anger invite comparison without making them equivalent. One is a holy restraint against a destructive purpose, the other a lash against an innocent servant.\n\nThis incident is also a judgment on claims to spiritual superiority. Balaam has spoken of divine limits with careful precision, yet he fails in a basic obligation to treat a dependent creature with justice. The test of his piety is present in his hands before it will be present in his oracles. His cruelty does not become harmless because he is able to utter true words later.\n\nThe repeated blows prepare for the donkey’s question in the next verse. Her conduct, which Balaam treats as rebellion, has been the only wise response to danger. The story overturns the expected hierarchy of insight and power. The famous speaker cannot see; the speechless beast recognizes the threat. Balaam’s rage at being hindered shows how desire can distort judgment even when a person claims to be guided by God. The Lord is about to use the most unlikely voice in the scene to call that distortion to account.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיִּחַר אַף (vayyichar af — anger was kindled)",
+          "explanation": "The expression describes Balaam’s rising anger, echoing the Lord’s anger earlier in the journey. The parallel sharpens the contrast between divine opposition to Balaam’s course and Balaam’s violence toward his protector.",
+          "scriptureReferences": [
+            "Numbers 22:22",
+            "Numbers 22:27"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 22:28",
+      "bibleText": "And the LORD opened the mouth of the ass, and she said unto Balaam, What have I done unto thee, that thou hast smitten me these three times?",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 22:23-27",
+        "Numbers 22:32-33",
+        "Numbers 23:5",
+        "2 Peter 2:16"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The Lord opens the donkey’s mouth, and she asks why Balaam has beaten her three times. The initiative belongs to God. The narrative presents the speech as a divine act, and the question goes straight to the moral issue Balaam has avoided: what has this faithful animal done to deserve violence? Her words make him answerable for each blow.\n\nThe donkey’s question is carefully limited. She does not announce the angel’s presence or explain God’s covenant with Israel. She asks Balaam to account for his own conduct toward her. That restraint keeps the rebuke close to what he can already know: he has beaten a long-serving animal three times for behavior he has not understood. The Lord could have made the angel visible at once; instead He first allows a lower creature to challenge a famous speaker. The reversal strips Balaam of the assumption that status secures insight.\n\nPeter’s later reference to this moment names the prophet’s madness and the beast’s rebuke. The event is extraordinary, but its moral demand is plain. Balaam must listen where he expected only obedience. When the Lord opens a mouth, the hearer has no right to dismiss its message on account of the speaker’s low place. The miracle prepares for another: God will soon open the prophet’s eyes so that the rebuke can be understood fully.\n\nThe miracle is also a lesson about prophetic speech. Balaam is celebrated for his words, but the Lord can make a donkey speak and can place His own word in any mouth He chooses. The later blessings will therefore owe nothing to Balaam’s skill in manipulating divine power. Peter recalls the speaking animal as a rebuke to the prophet’s wrongdoing. The scene invites humility before the God who gives sight and speech, and compassion toward a creature Balaam judged without understanding. The most astonishing feature is not merely that the donkey speaks, but that she speaks truth her master needed to hear.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיִּפְתַּח יְהוָה (vayyiftach YHWH — the LORD opened)",
+          "explanation": "The Lord is the subject of the donkey’s sudden ability to speak. This action anticipates His opening of Balaam’s eyes; both faculties depend upon divine initiative in a scene about who truly perceives and speaks.",
+          "scriptureReferences": [
+            "Numbers 22:28",
+            "Numbers 22:31"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 22:29",
+      "bibleText": "And Balaam said unto the ass, Because thou hast mocked me: I would there were a sword in mine hand, for now would I kill thee.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 22:23",
+        "Numbers 22:28",
+        "Numbers 22:31-33",
+        "Proverbs 12:10"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Balaam answers the donkey as though the conversation itself needs no explanation. Anger has narrowed his attention to the humiliation he feels. He says she has mocked him and wishes for a sword to kill her. The reader sees the bitter irony: a real sword already stands before him, and the animal he threatens has kept him from it. His imagined power over a defenseless creature contrasts with his helplessness before the Lord’s messenger.\n\nBalaam’s wish for a sword does more than express anger. It exposes how ready he is to exercise power where he can, while he remains powerless before the danger that truly threatens him. The angel carries the real sword; Balaam only imagines one. His threat cannot compel the donkey to explain herself or alter the angel’s position. The scene gives a disturbing portrait of authority detached from understanding. Because the animal is dependent on him, his words and blows have immediate force against her. The Lord’s intervention is therefore a defense of the innocent as well as a warning to the prophet. His future reputation as an oracle bearer cannot justify the way he has treated his mount.\n\nThe verse also exposes the violence underneath Balaam’s respectable words about obeying God. He had declared that no amount of silver and gold could carry him beyond the divine command; now frustration draws out a willingness to destroy the one who blocked his progress. The story does not treat cruelty as a small comic detail. It reveals a heart resistant to correction and unable to distinguish faithful service from opposition. Balaam needs opened eyes more urgently than he needs a weapon.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "חֶרֶב (cherev — sword)",
+          "explanation": "Balaam wishes for a sword against the donkey, unaware that the angel already holds one against him. The repeated object turns his threat back upon him and reveals how poorly he understands his danger.",
+          "scriptureReferences": [
+            "Numbers 22:23",
+            "Numbers 22:29"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 22:30",
+      "bibleText": "And the ass said unto Balaam, Am not I thine ass, upon which thou hast ridden ever since I was thine unto this day? was I ever wont to do so unto thee? And he said, Nay.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 22:23-29",
+        "Numbers 22:31-33",
+        "Proverbs 18:13",
+        "Proverbs 12:10"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The donkey appeals to a long history of service. Balaam has ridden her throughout their shared life, and she asks whether she has ever behaved this way before. His answer, “Nay,” concedes the point. An unusual action from a trustworthy animal should have raised a question before it provoked three beatings. The donkey’s reasoning is simple, yet it surpasses her master’s response.\n\nBalaam’s “Nay” is a short but important admission. He knows the donkey’s normal character and cannot claim that her unusual resistance proves a habitual fault. The animal’s appeal to a shared past introduces evidence his anger had excluded. A sudden change in a reliable companion should create curiosity, not instant condemnation. This principle is not the whole meaning of the miracle, but it is one of its immediate ethical effects. The Lord has made Balaam answer a creature he had only struck. That change in posture begins to loosen the certainty with which he has judged the journey. The angel’s appearance will then disclose the deeper reason for her behavior.\n\nThe exchange offers Balaam a moment of self-examination before the angel is revealed. It does not explain the unseen figure directly; it asks him to reconsider what he thinks he knows from experience. Faithfulness over time deserves patient attention when a companion suddenly acts out of character. Balaam’s concession strips away his excuse that the donkey is habitually perverse. The narrative then moves from this moral correction to restored sight, so that he can understand what her repeated turning has accomplished. God uses a creature’s loyalty to uncover the prophet’s rashness.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הַהַסְכֵּן הִסְכַּנְתִּי (hahasken hiskanti — was I ever wont)",
+          "explanation": "The donkey asks whether such conduct belongs to her established habit. Balaam’s negative answer acknowledges that her actions were extraordinary and should have prompted inquiry instead of punishment.",
+          "scriptureReferences": [
+            "Numbers 22:30",
+            "Numbers 22:33"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 22:31",
+      "bibleText": "Then the LORD opened the eyes of Balaam, and he saw the angel of the LORD standing in the way, and his sword drawn in his hand: and he bowed down his head, and fell flat on his face.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 22:23",
+        "Numbers 22:28",
+        "2 Kings 6:17",
+        "Numbers 24:4"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The Lord opens Balaam’s eyes, and he finally sees the angel with sword drawn in the road. The change is described as God’s act, just as the donkey’s speech was. Balaam’s professional reputation as a seer could not give him sight of this encounter. He bows and falls on his face before the danger that had been present throughout the journey.\n\nBalaam’s prostration answers the sight of the sword, but the story has not yet said that he has renounced Balak’s reward. Fear can make a person bow without changing what he loves. The angel will question the beatings and name the crooked way, moving beyond the moment of surprise to the moral issue beneath it. This distinction keeps the account from ending with spectacle. A vision may reveal danger, but obedient response is still required. Balaam has been given sight so that he may hear the rebuke rightly.\n\nThe paired openings of mouth and eyes establish a theological order. God grants the donkey speech; God grants Balaam sight. Neither faculty arises from the prophet’s renown or a divining procedure. When Balaam later stands on a height to see Israel, his ability to describe their future will be equally dependent on divine disclosure. The Lord who can open perception can also restrict a mouth.\n\nThe scene is humbling without yet showing full repentance. His posture acknowledges the messenger’s authority and his own exposure, but the following dialogue must reveal what he understands about his way. The donkey had seen and responded rightly before Balaam could see at all. Later Balaam will speak of his opened eyes in prophetic oracles; here the opening first uncovers personal peril. True perception begins when the Lord shows us the truth of our own path. He may also reveal that the frustrations we resented were means by which He preserved us.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיְגַל יְהוָה (vaygal YHWH — the LORD opened)",
+          "explanation": "The verb describes the Lord uncovering Balaam’s sight. The angel was already present; the change occurs in Balaam’s ability to perceive him. The account pairs this act with the Lord’s opening of the donkey’s mouth.",
+          "scriptureReferences": [
+            "Numbers 22:28",
+            "Numbers 22:31"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 22:32",
+      "bibleText": "And the angel of the LORD said unto him, Wherefore hast thou smitten thine ass these three times? behold, I went out to withstand thee, because thy way is perverse before me:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 22:12",
+        "Numbers 22:20",
+        "Numbers 22:22",
+        "2 Peter 2:15-16"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The angel begins by asking why Balaam struck his donkey three times. Only then does he explain his own presence: he came to withstand Balaam because the prophet’s way is perverse before him. The blows are not incidental to the rebuke. They display how Balaam responds when his chosen course is obstructed. The angel’s repeated opposition turns the physical road into an exposure of the traveler’s moral direction.\n\nThe question about the donkey’s treatment comes before the explanation of the angel’s opposition. Balaam is held accountable for cruelty even while he has been ignorant of the unseen sword. He knew enough to notice her unusual conduct, and he had no warrant to beat her repeatedly. The larger charge then names his “way,” encompassing the direction he chose in response to Balak’s offer. The narrative thus refuses to isolate personal violence from spiritual ambition. Both arise in a man who resents whatever delays the reward he seeks.\n\nThe angel does not announce a new rule for interpreting every obstacle in life. Balaam’s situation has already been interpreted by a specific divine word: the people are blessed. His road is perverse because he presses toward an assignment that conflicts with that word. Scripture supplies the standard against which the surprising encounter must be measured. A claimed spiritual experience cannot be used to erase what God has plainly said.\n\nThe precise Hebrew description of the way is rare, but the surrounding account is clear: Balaam’s purpose has drawn divine resistance. He had received a blessing to respect, a curse to refuse, and a conditional allowance to travel. His eagerness for Balak’s honor has made the trip dangerous. The Lord does not condemn every journey toward Moab; He condemns this man’s crooked movement toward a commission against His people. God’s correction is searching because it concerns desire and conduct together. A public claim to obey the divine word cannot shelter a path bent toward gain.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "דֶּרֶךְ (derekh — way)",
+          "explanation": "Here the road Balaam travels also carries the sense of his course of conduct. The angel’s charge concerns the direction of Balaam’s will, shown by his response to repeated obstruction and the reward awaiting him.",
+          "scriptureReferences": [
+            "Numbers 22:32",
+            "2 Peter 2:15"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 22:33",
+      "bibleText": "And the ass saw me, and turned from me these three times: unless she had turned from me, surely now also I had slain thee, and saved her alive.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 22:23-27",
+        "Numbers 22:29-30",
+        "Numbers 22:32",
+        "Psalm 103:10"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The angel explains the three turns that Balaam had punished. The donkey saw him and moved away each time; without her avoidance Balaam would have died while she lived. The creature’s supposed disobedience was the means of his preservation. This reversal answers both her question and Balaam’s threat to kill her. He owed his life to the animal he had beaten.\n\nThe angel’s explanation also corrects Balaam’s picture of strength. He threatened the donkey because she appeared vulnerable, but she possessed the perception needed for their survival. Balaam appeared to direct the journey, yet he was dependent on her three evasions. The Lord has arranged the confrontation so that the man who sought to curse a nation must receive help from one he despised. This reversal is more than comic humiliation. It teaches that God can preserve life through lowly means and can expose unjust power by showing what that power owes to its supposed inferior. The spared animal becomes evidence of divine justice in a moment when the prophet’s own life hangs in the balance.\n\nThe statement makes divine judgment unmistakable, yet the fact that Balaam is alive also shows mercy. God has interrupted him repeatedly before allowing the sword to fall. The spared donkey is a witness against the prophet’s harshness and blindness. The narrative asks him, and the reader, to reconsider the meaning of resistance encountered on a wrongful course. The Lord’s protection of Israel is active even at a distance from their camp, and His warning to Balaam leaves room for obedience before he meets Balak.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וְאוֹתָהּ הֶחֱיֵיתִי (veotah hecheyiti — saved her alive)",
+          "explanation": "The angel contrasts Balaam’s threatened death with the donkey’s preservation. Her repeated turning saved his life, while her own life would have been spared even if judgment had fallen on him.",
+          "scriptureReferences": [
+            "Numbers 22:29",
+            "Numbers 22:33"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 22:34",
+      "bibleText": "And Balaam said unto the angel of the LORD, I have sinned; for I knew not that thou stoodest in the way against me: now therefore, if it displease thee, I will get me back again.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 22:12",
+        "Numbers 22:32-33",
+        "Numbers 31:16",
+        "1 John 1:9"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Balaam says, “I have sinned,” and admits that he did not know the angel stood against him. He offers to return if the journey displeases the messenger. The confession recognizes a real wrong, yet its wording leaves the deeper issue unresolved. The angel has already said that Balaam’s way is perverse; Balaam speaks chiefly of his failure to see the obstruction. His conditional “if” sounds hesitant after such a grave warning.\n\nThe admission “I knew not” explains Balaam’s failure to recognize the angel but cannot account for the earlier decision to seek another answer after God forbade the curse. Nor does it excuse his treatment of the donkey. His offer to turn back is therefore welcome as far as it goes, yet it comes with a condition that leaves the Lord’s displeasure oddly uncertain. The reader has heard a much stronger verdict from the angel. The scene holds together a real confession and its limitations, leaving room for the command that follows to test Balaam further.\n\nBalaam’s later actions give the confession its tragic setting. He will speak blessings under divine restraint, yet he will remain associated with counsel that caused Israel to stumble. The chapter therefore should not be used to deny the value of repentance; it shows how important it is that repentance reach the desire beneath the exposed act. God has spared him and spoken plainly enough for such a turn.\n\nThe text does not invite the reader to pronounce on every movement of Balaam’s heart, but the continuation gives no evidence that he has abandoned hope of reward. He will still go to Balak, and later Scripture will remember his destructive counsel. Confession is most truthful when it names the desired evil as well as the act exposed by circumstances. The Lord has preserved Balaam for another chance to speak only what He gives. Whether the prophet will yield his ambition remains the question hanging over the road.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "חָטָאתִי (chatati — I have sinned)",
+          "explanation": "Balaam’s admission acknowledges fault after the angelic rebuke. Its content focuses on his lack of sight; the narrative’s wider concern includes his pursuit of Balak’s commission against a blessed people.",
+          "scriptureReferences": [
+            "Numbers 22:32",
+            "Numbers 22:33"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 22:35",
+      "bibleText": "And the angel of the LORD said unto Balaam, Go with the men: but only the word that I shall speak unto thee, that thou shalt speak. So Balaam went with the princes of Balak.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 22:20",
+        "Numbers 23:5",
+        "Deuteronomy 23:5",
+        "2 Peter 2:15-16"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The angel permits Balaam to continue with the men, repeating the decisive limit: he must speak only the word the angel gives him. The journey may proceed, but the intended curse remains barred. This command restates the condition God gave at night and brings Balaam’s prophetic mouth under direct divine authority after the donkey has spoken by the Lord’s power.\n\nThe angel’s words answer Balaam’s conditional proposal with a clear directive. Returning is not required; speaking only what God supplies is required. This does not erase the judgment of the road. The confrontation has taught Balaam that the Lord can stop him, open an animal’s mouth, and uncover his own eyes. If he goes on, he goes as a warned man. Balak may see a hired specialist arrive, but the reader sees a messenger whose speech has been claimed in advance by the Lord.\n\nThis condition is crucial for the literary movement into the oracles. The issue will no longer be whether Balaam can reach Moab; he has reached the edge of Balak’s world. The issue is whose word will be heard there. God’s blessing will become public through the very mouth the king hoped to hire against Israel. The paradox magnifies the Lord’s faithfulness without making Balaam a moral example.\n\nBalaam goes on with Balak’s princes, so the narrative does not end with a return home or a simple refusal. God will meet the king’s scheme at its chosen place and turn the expected curse into blessing. The permission also leaves Balaam responsible for his motives and later acts. Divine control over the message does not make the messenger’s greed innocent. The Lord can preserve His covenant promise through an unreliable human agent, a truth that both comforts His people and warns everyone who handles His word for personal gain.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אֶת־הַדָּבָר (et haddavar — the word)",
+          "explanation": "The phrase identifies the specific message Balaam must speak. His travel is permitted only within this verbal boundary, which God will enforce when the oracles begin.",
+          "scriptureReferences": [
+            "Numbers 22:35",
+            "Numbers 23:5"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 22:36",
+      "bibleText": "And when Balak heard that Balaam was come, he went out to meet him unto a city of Moab, which is in the border of Arnon, which is in the utmost coast.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 21:26",
+        "Numbers 22:5",
+        "Numbers 22:37",
+        "Deuteronomy 2:36"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Balak hears that Balaam is approaching and goes to meet him at a Moabite city near the Arnon, at the edge of his territory. The king’s movement is a public gesture of honor and a sign of how much he has invested in this visitor. The Arnon marked a significant frontier after the Amorite conquest of land once held by Moab, so the meeting takes place near the political fear that began the story.\n\nThe Arnon is tied to the history that frightened Moab. Sihon had taken territory north of it from a former Moabite ruler, and Israel had now defeated Sihon. Balak’s border reception therefore stands near the memory of a lost northern region and the new presence of Israel beyond it. The king’s eagerness to meet Balaam is understandable in that setting, even though his chosen remedy opposes God. He has summoned help from afar and now comes out to honor it personally. The narrator does not linger over the city’s name, allowing the frontier itself to carry the scene. It is a meeting at the edge of Moab’s power, where Balak hopes speech will succeed where arms seem inadequate.\n\nFor Balak, the long awaited specialist has arrived; for the reader, Balaam has come under a sword and a strict word from God. The two men therefore meet with very different understandings of what is possible. The Israelite camp remains in the background, unaware of the negotiations directed against it. God’s protective work has preceded this royal welcome. The geographical detail anchors the story in disputed territory without making the precise city’s identity essential to its meaning.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אַרְנוֹן (Arnon — Arnon)",
+          "explanation": "The river and its gorge marked a frontier of Moabite territory in this account. Balak’s journey to meet Balaam there gives the reception both political setting and public weight.",
+          "scriptureReferences": [
+            "Numbers 21:26",
+            "Numbers 22:36"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 22:37",
+      "bibleText": "And Balak said unto Balaam, Did I not earnestly send unto thee to call thee? wherefore camest thou not unto me? am I not able indeed to promote thee to honour?",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 22:13-17",
+        "Numbers 22:38",
+        "Numbers 24:11",
+        "Proverbs 11:28"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Balak greets Balaam with reproach: he had sent urgently, so why was Balaam slow to come? The king immediately asks whether he lacks power to honor him. This question shows that Balak still interprets the first refusal as a matter of reward or prestige. God’s declaration that Israel is blessed has never reached him, and his own desire remains fixed on buying a curse.\n\nBalak’s complaint is also a glimpse of how he understands religion. If Balaam’s earlier reluctance was a matter of honor, the king believes he has removed the difficulty by raising the offer. Such reasoning makes divine speech subject to patronage. He asks whether he is able to reward the prophet, not whether Israel’s God has spoken in blessing. That missing question explains the tragic mismatch between his expectations and what he will receive. Balaam’s reply will remind him that the message is not available for purchase, yet the king will continue searching for a favorable setting. The scene shows a ruler able to command many arrangements while unable to command the one word he wants.\n\nThe encounter reveals the weakness of Balaam’s earlier partial report. He had told the first embassy only that the Lord would not let him go, allowing a negotiable explanation to survive. Balak now speaks as a patron whose generous offer should have commanded prompt service. Balaam must answer a ruler who expects results, though the angel has forbidden any speech beyond God’s word. Pressure that once arrived by messenger is now face to face. The king’s confidence in money stands in sharp tension with the Lord’s authority over the prophet’s mouth.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "כַּבֵּד (kabbed — promote to honour)",
+          "explanation": "Balak repeats the promise of honor to explain why Balaam should have come sooner. The word exposes his assumption that reward can resolve the obstacle, though the true obstacle is God’s blessing of Israel.",
+          "scriptureReferences": [
+            "Numbers 22:17",
+            "Numbers 22:37"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 22:38",
+      "bibleText": "And Balaam said unto Balak, Lo, I am come unto thee: have I now any power at all to say any thing? the word that God putteth in my mouth, that shall I speak.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 22:20",
+        "Numbers 22:28",
+        "Numbers 22:35",
+        "Numbers 23:5"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Balaam answers that he has come but possesses no independent power to say whatever he wishes. He must speak what God puts in his mouth. The statement echoes the warning given twice during his journey and prepares the first oracle in the next chapter. Balak may command an appearance, arrange a ceremony, and promise gifts; he cannot dictate the content of a word from the Lord.\n\nBalaam’s admission must be heard against both prior divine commands and the donkey episode. God required him to do only what was given, the angel required him to speak only what was given, and God had demonstrated His authority over speech through the animal. Balaam cannot plausibly present his words as an independent professional product. The restraint is a mercy to Israel, whose future is not placed in the hands of a paid expert. It is also a judgment on Balaam’s wish to profit from a curse.\n\nThe coming oracles will give substance to this claim. Balaam will ask how he can curse those whom God has not cursed, then repeat the blessing in different settings. His words will be reliable because the Lord governs them, not because the speaker has become free from divided desire. God’s faithfulness may shine through a compromised instrument, while the instrument remains accountable for every choice made around the message.\n\nBalaam’s confession is true, though truth on his lips does not erase the love of gain that has brought him here. The Lord will use even this compromised messenger to make His blessing public before a hostile king. The phrase about God placing words in a mouth also recalls the donkey, whose unexpected speech rebuked Balaam. Divine revelation depends on the Giver rather than on the speaker’s social rank or skill. Balak has hired a man he cannot control, because God’s promise to Israel governs the message.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "בְּפִי (befi — in my mouth)",
+          "explanation": "Balaam describes the mouth as the place where God gives the message. The wording anticipates the Lord placing an oracle there and recalls His power to make the donkey speak.",
+          "scriptureReferences": [
+            "Numbers 22:28",
+            "Numbers 23:5"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 22:39",
+      "bibleText": "And Balaam went with Balak, and they came unto Kirjath-huzoth.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 22:36-38",
+        "Numbers 22:40-41",
+        "Numbers 23:1",
+        "Joshua 24:9-10"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Balaam accompanies Balak to Kirjath-huzoth, a place whose precise location is uncertain. The brief travel notice joins the border meeting to the sacrificial welcome that follows. Balaam is now within Balak’s sphere of hospitality, where honor, food, and ritual will all support the king’s expectation of a curse. The story’s pace slows before the ascent to the first lookout point.\n\nKirjath-huzoth provides a transition from a charged conversation to royal hospitality. The narrative moves without recording another negotiation over the fee, perhaps because Balak’s promises and Balaam’s restrictions have already been stated. Both men proceed with their expectations intact. The king believes arrival opens the way to a curse; Balaam has just acknowledged that the Lord controls his mouth. The unresolved tension will not be settled by a town or a feast. It will be settled by the word God gives from the heights. The brevity of this verse helps preserve the narrative’s forward pull, carrying the reader from the frontier reception to the first attempted oracle.\n\nThe place name does not carry the main theological burden. What matters is that Balaam continues alongside Balak after announcing that his speech belongs to God. The two men can share a road and a feast while aiming at different outcomes: Balak seeks Israel’s defeat, and the Lord has commanded blessing. Balaam’s own desire for reward keeps him dangerously close to Balak’s purpose. The next morning will expose the conflict when the king positions him within sight of the camp.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "קִרְיַת חֻצוֹת (qiryat chutsot — Kirjath-huzoth)",
+          "explanation": "The name can be understood as a town of streets or open places. Its exact site is unknown. In the narrative it marks the place where Balak hosts Balaam before taking him to a height overlooking Israel.",
+          "scriptureReferences": [
+            "Numbers 22:39",
+            "Numbers 22:40"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 22:40",
+      "bibleText": "And Balak offered oxen and sheep, and sent to Balaam, and to the princes that were with him.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 22:17",
+        "Numbers 22:39",
+        "Numbers 23:1-5",
+        "1 Samuel 9:23-24"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Balak offers oxen and sheep and sends portions to Balaam and the accompanying princes. The action likely includes a shared feast and honors the newly arrived guest. The text does not explicitly identify the deity addressed by these offerings, so their exact ritual intention should not be pressed beyond what is said. Balak is nevertheless using lavish public acts to advance a mission against Israel.\n\nThe offerings have a social as well as a ritual setting. Portions sent to Balaam and the princes would draw the royal guest into the king’s circle and mark the success of his arrival. Such hospitality can be generous in ordinary circumstances, but its purpose here is tied to a commission against God’s people. The narrator states what Balak did without claiming that the sacrifice compelled the Lord. The distinction matters because the following chapter will feature even more elaborate offerings. Neither abundance nor ceremony can secure a divine word contrary to God’s settled blessing. The king can share meat and honor with Balaam; he cannot make the Lord share his fear of Israel.\n\nFood and ceremony can bind a guest to a patron’s expectations. Balaam receives hospitality from the very king whose request he has been forbidden to fulfill. Nothing in the meal changes God’s word, but it increases the human pressure surrounding the prophet. In the next chapter sacrifices will multiply as Balak and Balaam seek the desired oracle; God will still put blessing in Balaam’s mouth. The scene displays the limits of religious expenditure when it is used to secure an outcome contrary to the Lord’s declared purpose.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיִּזְבַּח (vayyizbach — offered)",
+          "explanation": "The verb denotes Balak’s slaughter of sacrificial animals. Portions are sent to his guest and princes, suggesting a communal meal, but this verse does not name the deity to whom the offering was directed.",
+          "scriptureReferences": [
+            "Numbers 22:40",
+            "Numbers 23:1-2"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 22:41",
+      "bibleText": "And it came to pass on the morrow, that Balak took Balaam, and brought him up into the high places of Baal, that thence he might see the utmost part of the people.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 22:12",
+        "Numbers 23:8-9",
+        "Numbers 23:20",
+        "Deuteronomy 23:5"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The following morning Balak leads Balaam up to a shrine on Baal’s heights. A portion of Israel’s camp is visible from there. The elevated site offers a view of the people he wants cursed and carries the associations of local worship. Balak appears to believe that location, ritual, and line of sight can strengthen his plan. The limited glimpse also reminds the reader how partial his perception is: he sees an exposed portion of a vast camp but cannot see the covenant protection over it.\n\nThis verse opens the sequence of attempts in chapters 23 and 24. Balak will move Balaam from height to height, hoping a new vantage will produce a different word. Yet God’s answer has already been spoken: Israel is blessed. The hill of Baal cannot overturn that verdict. The contrast with the angel’s road is striking. Balaam once lacked sight of the Lord’s messenger while riding his donkey; now he is shown the people, but only God can determine what he will say about them. The Lord will turn the intended curse into public testimony of His faithfulness.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "בָּמוֹת בָּעַל (bamot Baal — high places of Baal)",
+          "explanation": "The place name identifies an elevated cultic site associated with Baal. Balak chooses it as a vantage over Israel, but the location gives no power to reverse the Lord’s blessing.",
+          "scriptureReferences": [
+            "Numbers 22:41",
+            "Joshua 13:17"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    }
+  ],
+  "symbols": [],
+  "charts": [],
+  "images": [],
+  "crossReferences": [
+    "Genesis 12:2-3",
+    "Deuteronomy 23:4-5",
+    "Joshua 24:9-10",
+    "Numbers 23:8",
+    "Numbers 24:9",
+    "2 Peter 2:15-16",
+    "Revelation 2:14"
+  ],
+  "relatedConnections": [
+    {
+      "sourceText": "Numbers 22:12",
+      "relatedText": "Genesis 12:2-3",
+      "sources": []
+    },
+    {
+      "sourceText": "Numbers 22:28",
+      "relatedText": "2 Peter 2:15-16",
+      "sources": []
+    },
+    {
+      "sourceText": "Numbers 22:35",
+      "relatedText": "Deuteronomy 23:5",
+      "sources": []
+    }
+  ],
+  "teachingNotes": {
+    "openingQuestion": "Can an impressive offer change a clear word God has already given?",
+    "mainPoint": "God protects the people He has blessed and governs the speech of those who would harm them, while Balaam’s journey exposes the danger of loving reward more than obedience.",
+    "keyVerses": [
+      "Numbers 22:12",
+      "Numbers 22:20",
+      "Numbers 22:28",
+      "Numbers 22:35"
+    ],
+    "importantTerms": [
+      "blessed",
+      "curse",
+      "rewards of divination",
+      "honour",
+      "adversary",
+      "opened the eyes"
+    ],
+    "discussionQuestions": [
+      "Why does Balak fear Israel although God had forbidden Israel to seize Moabite land?",
+      "How does Balaam’s report in verse 13 differ from God’s answer in verse 12?",
+      "What distinguishes permission to travel from approval of Balaam’s purpose?",
+      "What do the donkey’s three turns reveal about Balaam’s sight and anger?",
+      "How does the Lord defend Israel before the camp knows of Balak’s plan?"
+    ],
+    "commonMisunderstandings": [
+      "The angel called an adversary is the Lord’s messenger opposing Balaam; the term does not identify him as Satan.",
+      "The second permission does not authorize a curse; both permissions bind Balaam to God’s word.",
+      "The donkey’s speech is presented as the Lord’s act and exposes Balaam’s blindness and cruelty."
+    ],
+    "emphasis": "Keep God’s explicit declaration that Israel is blessed at the center of the chapter. Balak’s money, Balaam’s skill, and the choice of a sacred height cannot reverse it.",
+    "closingAppeal": "Receive God’s word as final, turn from any reward that draws you toward disobedience, and trust the Lord who guards His people."
+  },
+  "evangelisticNotes": {
+    "mainDoctrinalTheme": "God’s covenant blessing is secure in His own word; through Christ, who bore the curse for sinners, that blessing reaches all who trust Him.",
+    "keyBibleTexts": [
+      "Numbers 22:12",
+      "Genesis 12:3",
+      "Deuteronomy 23:5",
+      "Galatians 3:13-14"
+    ],
+    "flow": [
+      "Balak fears Israel and tries to buy a curse against them.",
+      "God declares that Israel is already blessed and forbids the curse.",
+      "Balaam’s love of reward leads him onto a dangerous road, where the Lord mercifully confronts him.",
+      "The Lord alone gives the words that Balaam may speak, turning the intended attack into blessing.",
+      "Christ bears the curse due to sin so that Abraham’s blessing may reach believers through faith."
+    ],
+    "simpleIllustrations": [
+      "A king may hire a messenger, but he cannot alter a sealed decree from a higher authority; Balak’s offer cannot rewrite God’s blessing.",
+      "A traveler angry at a blocked road may later discover that the barrier kept him from danger; the donkey’s turns saved Balaam’s life."
+    ],
+    "appealQuestion": "Will you trust the blessing God gives through Christ and obey His word even when another path promises honor or gain?",
+    "cautions": [
+      "Do not turn Balaam’s experience into a method for reading every delay as a private sign; the account centers on God’s explicit word.",
+      "Do not present Israel’s blessing as permission for disobedience; the next chapter shows the danger of turning from God.",
+      "Do not suggest that spoken formulas possess independent power over God’s covenant purpose."
+    ],
+    "sources": []
+  },
+  "reflectionQuestions": [
+    "Where am I seeking a second answer because I dislike what God has already made clear?",
+    "Have I allowed honor or money to soften a truth I should speak plainly?",
+    "When someone or something obstructs my plans, do I pause before judging and striking back?",
+    "How has God protected me through a warning I first resented?",
+    "Am I resting in the blessing Christ gives while letting that grace lead me into obedience?"
+  ],
+  "sources": []
+}

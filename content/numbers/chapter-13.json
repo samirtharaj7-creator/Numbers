@@ -1,0 +1,1757 @@
+{
+  "chapterNumber": 13,
+  "title": "At the Border of Promise",
+  "summary": "Twelve leaders explore Canaan and bring its fruit to Israel, but fear reshapes the majority report while Caleb urges immediate trust and obedience.",
+  "historicalContext": "Israel has left Sinai and moved through the wilderness toward Canaan, stopping at Kadesh near its southern approach. The promise of land reaches back to Abraham and was renewed to his descendants, yet occupation would involve real peoples, settlements, and resistance. A representative from each non-Levitical tribe is sent to examine the country. Their journey takes place during the early grape harvest and lasts forty days. They travel through the southern region and report on territory extending toward the northern limit of Canaan. Hebron recalls the patriarchs and their burial place; the formidable descendants of Anak there also give the scouts a vivid reason to fear. Israel has already seen deliverance from Egypt and guidance through the wilderness, so the question at Kadesh is whether remembered divine action will govern its response to present obstacles.",
+  "literaryContext": "The account follows the disputes of chapters 11 and 12, where complaint and resistance to God’s appointed leadership threatened the camp. Here the crisis widens from particular persons to the whole congregation. The commission and list of leaders occupy verses 1–16; Moses’ instructions and the journey follow in verses 17–25; the public report and Caleb’s dissent fill verses 26–33. The fruit carried home visibly confirms the promise, even as the same reconnaissance supplies images that the majority uses to spread fear. The opening divine statement, “which I give,” frames the entire chapter; the final image of grasshoppers shows how far the scouts’ account has moved from that word. Chapter 14 records the congregation’s response and the judgment that follows. Hebrews 3–4 later reads this failure as a warning against hardened unbelief and a call to enter God’s rest through persevering faith.",
+  "themes": [
+    "God’s promised land as a gift",
+    "Leadership and responsibility for communal speech",
+    "Fruitful evidence and fearful interpretation",
+    "Courage grounded in God’s faithfulness",
+    "The danger of spreading unbelief",
+    "Obedience at the moment of decision"
+  ],
+  "outline": [
+    {
+      "range": "13:1-16",
+      "title": "Leaders Chosen to Search Canaan",
+      "summary": "At the Lord’s command Moses commissions twelve tribal representatives, including Caleb and Hoshea, whom he names Joshua."
+    },
+    {
+      "range": "13:17-20",
+      "title": "The Questions for the Journey",
+      "summary": "Moses directs the men through the south and hill country to examine the population, settlements, soil, and fruit."
+    },
+    {
+      "range": "13:21-25",
+      "title": "The Land Explored and Sampled",
+      "summary": "The scouts range across Canaan, encounter Anakite territory at Hebron, and bring back abundant produce after forty days."
+    },
+    {
+      "range": "13:26-29",
+      "title": "A Report of Fruit and Fortifications",
+      "summary": "At Kadesh the scouts display the fruit, affirm the land’s abundance, and describe its powerful inhabitants and defended cities."
+    },
+    {
+      "range": "13:30-33",
+      "title": "Caleb’s Call and the Evil Report",
+      "summary": "Caleb calls for immediate possession, while the other scouts declare defeat inevitable and magnify their fear before Israel."
+    }
+  ],
+  "verses": [
+    {
+      "verse": "Numbers 13:1",
+      "bibleText": "And the LORD spake unto Moses, saying,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 1:22-23",
+        "Numbers 12:16",
+        "Exodus 3:17",
+        "Hebrews 3:16-19"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The Lord’s speech opens a new stage in Israel’s journey. The camp has reached the threshold of the country promised to the fathers, and the question of entering it can no longer remain distant. The brief formula places the coming expedition under divine authority before a single scout is named. Israel is about to gather information, but the meaning of that information must be heard within what God has already said.\n\nDeuteronomy recalls that the people proposed sending men ahead and that Moses accepted their proposal. Numbers records the Lord’s command to Moses. Together the accounts show a human request brought under divine direction. The request itself need not have been faithless: knowing routes, settlements, and produce could serve a people preparing to advance. The ensuing report will reveal whether the men use knowledge in service of obedience or turn it into a reason to resist the promise.\n\nThe previous chapter ended after Miriam’s exclusion and restoration, with the people moving on from Hazeroth to Paran. Now the whole congregation faces a wider test. God’s word to Moses once directed Israel out of Egypt; here it directs them toward an inheritance. The central issue is whether the Lord who speaks at the border will be trusted as fully as the Lord who acted at the sea.\n\nThe narrative does not yet tell us how the people will answer. That suspense is intentional. God speaks clearly, but human hearing remains to be tested. A familiar formula of revelation thus opens an unfamiliar crisis, one in which the obstacle will be less the distance to Canaan than the distance between the promise heard and the trust required to follow it.\n\nThe testing of faith begins before the men encounter any city. It begins with whether the congregation regards the Lord’s speech as the first and lasting reality in its deliberation.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיְדַבֵּר יְהוָה (vayedabber YHWH) — and the LORD spake",
+          "explanation": "The familiar heading marks a fresh divine instruction. Here it establishes the authority of the mission before the narrative turns to its human participants and their disputed judgment. The same formula introduces commands for Israel’s journey and worship.",
+          "scriptureReferences": [
+            "Numbers 10:1",
+            "Numbers 12:4"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 13:2",
+      "bibleText": "Send thou men, that they may search the land of Canaan, which I give unto the children of Israel: of every tribe of their fathers shall ye send a man, every one a ruler among them.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 17:8",
+        "Exodus 6:4-8",
+        "Deuteronomy 1:22",
+        "Matthew 28:18-20"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The command begins with the destination as gift: Canaan is the land “which I give unto the children of Israel.” The present promise precedes the survey, so the scouts are being sent to examine an inheritance already pledged by God. Their findings will matter for the route and the work ahead, yet cannot overturn the Giver’s word. That order is decisive for reading the entire chapter.\n\nOne man from each ancestral tribe is to go, and each must be a ruler. Levi is absent from this territorial delegation, while Joseph’s sons appear separately as Ephraim and Manasseh. The selection makes the survey a national undertaking. These men have standing among their people, so their eventual speech will carry weight beyond a private impression. They bear responsibility not only to observe carefully but to report in a manner faithful to the mission they received.\n\nGod’s gift does not remove the need for Israel to move, investigate, and face resistance. Biblical faith can plan soberly because it trusts the promise that gives planning its purpose. Christ later calls His disciples to count the cost of following Him, while assuring them of His presence. Neither passage makes courage a substitute for truth. The scouts are to tell the truth within the larger truth that the Lord gives what He has promised.\n\nThe phrase “of every tribe” also prevents one faction from claiming privileged knowledge of the land. The witnesses are distributed across Israel. When the report is debated, the congregation will be weighing testimony that belongs to its own households. This makes the failure of the majority more tragic: representative leadership, designed to support common action, becomes a channel for common dread.\n\nTheir office gives them influence, yet it grants no right to edit away the promise when they describe the obstacles. Authority is safest when it remains answerable to the God who sent them.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "תּוּר (tur) — search",
+          "explanation": "The verb concerns exploring or reconnoitering a place. It appears repeatedly through this account and describes the mission before the men turn their observations into a public report. Its meaning does not itself imply distrust; the response to what they discover exposes their trust or unbelief.",
+          "scriptureReferences": [
+            "Numbers 13:21",
+            "Numbers 13:25"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 13:3",
+      "bibleText": "And Moses by the commandment of the LORD sent them from the wilderness of Paran: all those men were heads of the children of Israel.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 12:16",
+        "Numbers 13:26",
+        "Numbers 32:8",
+        "Deuteronomy 1:19"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses sends the representatives “by the commandment of the LORD.” The narrator thus links the human act directly to the divine instruction of verses 1–2. Whatever confusion may arise when the men return, Moses has not dispatched them on an independent venture. The mission belongs to Israel’s movement toward the land, undertaken under the authority that led the camp from Sinai.\n\nThe wilderness of Paran is the broad region from which they depart; their return will locate the assembly at Kadesh. The text does not require a precise line on a modern map to make its point. Israel is near enough to Canaan for scouts to travel there and return, and close enough for the people’s next decision to matter. The names that follow give concrete form to the statement that these men were “heads” of Israel.\n\nLeaders can receive a true commission and still misuse the trust placed in them. Their representative status increases the force of their future testimony. This verse therefore prepares the reader to weigh the report ethically as well as geographically. The Lord who called Israel forward has provided recognized witnesses; the congregation will have to decide which voice interprets the land faithfully.\n\nParan is no longer simply a wilderness camp along the route. It becomes the place from which Israel can look toward the fulfillment of an old oath. The geographic transition heightens the moral transition. A people can travel a great distance under God’s guidance and still falter at the moment when guidance calls for a costly step.\n\nThe journey ahead is therefore both geographical and spiritual. The appointed witnesses will cross the border, but their return will show whether they have moved any nearer to confidence in the Lord.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "רָאשִׁים (rashim) — heads",
+          "explanation": "The plural identifies recognized leaders among the Israelites. Their standing explains why the expedition’s report could influence the assembly so strongly. The word describes social responsibility here, not a guarantee that every leader will judge faithfully.",
+          "scriptureReferences": [
+            "Numbers 1:16",
+            "Deuteronomy 1:15"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 13:4",
+      "bibleText": "And these were their names: of the tribe of Reuben, Shammua the son of Zaccur.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 29:32",
+        "Numbers 1:5",
+        "Numbers 13:2",
+        "Deuteronomy 1:23"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Reuben, Jacob’s firstborn, appears first in the roster, and Shammua son of Zaccur represents that tribe. The list is more than a formality. It assures the congregation that the expedition is not the venture of a single household or region. Each territorial tribe receives a voice in the observation of the land, and the sons of Israel are drawn into a common decision.\n\nThe father’s name identifies Shammua as a particular man rather than an interchangeable tribal label. Such specificity also fixes responsibility. A report delivered by named leaders can be tested against the charge they received. The narrative later speaks of the fearful majority collectively, but this opening will not allow their words to become an anonymous force.\n\nReuben’s place at the head of the list does not decide which testimony will be true. Scripture repeatedly shows that rank and birth order do not secure faithfulness. The reader must listen for the voice that honors God’s promise, wherever it comes from. Israel’s inheritance depends on the Lord’s covenant faithfulness, and the tribal order gives every household a stake in receiving it.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "שַׁמּוּעַ (Shammua) — Shammua",
+          "explanation": "The personal name identifies Reuben’s chosen scout. The narrative gives no speech of his own here; the importance of the name lies in the public, accountable character of the delegation. Another Shammua appears in a later generation without being this man.",
+          "scriptureReferences": [
+            "Numbers 13:4",
+            "1 Chronicles 4:26"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 13:5",
+      "bibleText": "Of the tribe of Simeon, Shaphat the son of Hori.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 29:33",
+        "Numbers 1:6",
+        "Numbers 13:31",
+        "Deuteronomy 1:22"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Shaphat son of Hori stands for Simeon. The terse entry keeps the pace of the roster while extending the same responsibility to another tribe. Every appointed man will see the land promised to the whole people. None can later claim that Canaan was only a rumor carried by distant strangers.\n\nThe tribal names recall Jacob’s family, now a large nation at the border. The promise to the patriarchs is becoming a practical question for their descendants: will they cross from wilderness into a country occupied by others? Simeon’s representative takes part in gathering evidence, so his observation belongs to the covenant community rather than to private curiosity.\n\nThe text does not tell us Shaphat’s individual response or assign him a separate speech. We should preserve that restraint. The later contrast is between Caleb and the men who oppose him, not a series of biographies inferred from names alone. What the list does show is that leaders chosen for a common task can become responsible for a common failure. The formality of appointment cannot replace the personal faith needed when the report is delivered.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "שָׁפָט (Shaphat) — Shaphat",
+          "explanation": "This is the name of Simeon’s delegate. The narrative offers no basis for deriving his later motives from the meaning of his name. Its function in the list is to identify an accountable representative who joined the journey.",
+          "scriptureReferences": [
+            "Numbers 13:5",
+            "Numbers 13:16"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 13:6",
+      "bibleText": "Of the tribe of Judah, Caleb the son of Jephunneh.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 49:10",
+        "Numbers 13:30",
+        "Numbers 14:24",
+        "Joshua 14:12"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Caleb son of Jephunneh is named for Judah, long before the story singles out his voice. At this point he is one of twelve qualified leaders with one shared commission. The placement does not announce a hero in advance; the narrative allows his faith to become visible when the evidence is interpreted and the assembly begins to fear.\n\nJudah’s role in Israel’s future gives Caleb’s presence added resonance. The royal promise attached to Judah will eventually lead to David and, in the fullness of time, to Christ. That later history must not flatten Caleb into a mere symbol. His immediate calling is to inspect real ground and speak truthfully about what he finds. He will do so as a member of the same expedition that sees the strong cities and the descendants of Anak.\n\nWhen Caleb later asks for Hebron, he remembers the very region that the scouts had found alarming. Faith is shown over time: the man who says Israel can enter will still trust the Lord decades later. His confidence does not grow from tribal superiority. It rests on the God who has promised the land and can bring His people into it. His later inheritance will show that the promise was worth waiting for, even through the years that others’ unbelief brought upon the camp.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "כָּלֵב (Kalev) — Caleb",
+          "explanation": "The name identifies Judah’s scout, who later stands apart from the fearful majority. Its significance in this account comes from his actions and speech, especially his call to possess the land and the later testimony that he followed the Lord fully.",
+          "scriptureReferences": [
+            "Numbers 13:30",
+            "Joshua 14:14"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 13:7",
+      "bibleText": "Of the tribe of Issachar, Igal the son of Joseph.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 30:18",
+        "Numbers 1:8",
+        "Numbers 13:2",
+        "Deuteronomy 33:18"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Issachar’s representative is Igal son of Joseph. The repeated pattern of tribe, man, and father continues to give the expedition breadth. Israel will hear a report formed by men drawn from across the nation, not only from those who lived nearest the southern route. The list makes the eventual division in judgment all the more serious because the same land is open to each scout’s examination.\n\nThe father named Joseph in this verse is Igal’s father, not the patriarch whose descendants are represented by Ephraim and Manasseh later in the roster. The distinction matters in a chapter crowded with ancestral names. Scripture records individuals within tribes without turning each personal name into a coded message.\n\nIssachar had a share in the covenant expectation, just as Reuben, Simeon, and Judah did. The Lord’s promise was addressed to all Israel. The coming test therefore cannot be reduced to one scout’s temperament. A whole people must learn to receive accurate information without surrendering the certainty of God’s word. Even a name in a list helps establish the breadth of that shared responsibility.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "יִשָּׂשכָר (Yissakhar) — Issachar",
+          "explanation": "The tribal designation places Igal within Jacob’s family and within the national delegation. Here it is an identifying term, not a prediction of his conduct. The promised land is to be considered by representatives of all the tribes that will receive inheritance.",
+          "scriptureReferences": [
+            "Genesis 49:14",
+            "Numbers 13:7"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 13:8",
+      "bibleText": "Of the tribe of Ephraim, Oshea the son of Nun.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 17:9-13",
+        "Numbers 11:28",
+        "Numbers 14:6-9",
+        "Joshua 1:6-9"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Ephraim’s scout is Oshea son of Nun, the man later known throughout the conquest narrative as Joshua. His earlier name is preserved here because verse 16 will draw attention to Moses’ naming of him. The list thus introduces a future leader in the ordinary setting of a present assignment. He must first serve as one of the witnesses before he guides Israel into the land.\n\nJoshua has already appeared as Moses’ attendant and as a commander against Amalek. Those experiences do not exempt him from seeing Canaan for himself. His faith will be tested by the same visible facts that unsettle the others. In chapter 14 he joins Caleb in pleading with the congregation to trust the Lord rather than rebel.\n\nThe order of events resists a shallow view of courage. Joshua’s confidence is formed in service, conflict, and attention to God’s word. Later, when Moses’ work ends, the Lord commands him to be strong and courageous for the task of bringing Israel over Jordan. The name Oshea here is the first step in that long story of divine salvation carried through human obedience.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הוֹשֵׁעַ (Hoshea) — Oshea",
+          "explanation": "The Hebrew name relates to deliverance or salvation. Verse 16 records Moses’ fuller form of the name, Joshua, which explicitly directs attention to the Lord as the source of deliverance. The change serves the story’s concern with whom Israel will trust.",
+          "scriptureReferences": [
+            "Numbers 13:16",
+            "Deuteronomy 32:44"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 13:9",
+      "bibleText": "Of the tribe of Benjamin, Palti the son of Raphu.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 35:18",
+        "Numbers 1:11",
+        "Numbers 13:2",
+        "Deuteronomy 1:23"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Palti son of Raphu is named for Benjamin. The tribe was smaller than some of its brothers, yet it receives the same place in the survey. The Lord’s instruction in verse 2 gives each ancestral tribe a representative, and the list honors that equality of participation. A small tribe’s witness counts in the public deliberation that lies ahead.\n\nThe genealogy names Palti’s father and so anchors him in a particular household. The narrative gives no additional character sketch, and it is best to let that silence stand. His assigned work was to travel, see, and return with a truthful account. Leadership here is measured by faithfulness to a charge, not by the amount of attention a name receives in the story.\n\nBenjamin’s later history includes both bitter disorder and notable service in Israel. None of that future is required to interpret this line. At Kadesh the question is immediate: will the evidence of Canaan be placed under God’s promise? The repetitive roster slows the reader enough to see how many distinct lives are involved in the decision. God deals with a people, but the people are made up of responsible persons.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "בִּנְיָמִן (Binyamin) — Benjamin",
+          "explanation": "The tribe of Benjamin is named among the twelve territorial delegations. Its inclusion shows that the reconnaissance speaks for the whole inheritance community. The verse supplies identity and representation without assigning a special meaning to Palti’s later conduct.",
+          "scriptureReferences": [
+            "Numbers 13:9",
+            "Joshua 18:11"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 13:10",
+      "bibleText": "Of the tribe of Zebulun, Gaddiel the son of Sodi.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 30:20",
+        "Numbers 1:9",
+        "Numbers 13:26",
+        "Joshua 19:10"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Zebulun sends Gaddiel son of Sodi. Another tribe, another father, and another named man are added to the mission. The steady sequence has a cumulative effect: when the scouts return, the people will hear from an expedition broad enough to seem authoritative. The list itself explains why a distorted conclusion can become so dangerous when spoken by trusted representatives.\n\nThe promise to Israel involves a land in which distinct tribes will eventually receive portions. Zebulun’s place among the scouts anticipates that shared possession, even though no allotment is being made yet. The people must first decide whether they will move toward what God has pledged. Practical preparation is proper; the failure comes when preparation becomes a pretext for refusing the Lord’s command.\n\nGaddiel’s own words are not separately recorded. That narrative restraint guards against imagining a private motive or biography beyond the text. What is visible is the responsibility attached to his office. Every witness who has seen the land must decide whether to present danger in a way that illuminates the path of obedience or closes it off. The same choice confronts later communities when leaders report difficult facts. The authority of his office made careful, proportionate speech especially necessary when the assembly waited for news.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "גַּדִּיאֵל (Gaddiel) — Gaddiel",
+          "explanation": "The proper name identifies Zebulun’s representative. Its presence in the roster makes the delegation concrete and traceable. The narrative does not use the meaning of the name to explain the outcome; the decisive evidence will be what the scouts say after their return.",
+          "scriptureReferences": [
+            "Numbers 13:10",
+            "Numbers 13:16"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 13:11",
+      "bibleText": "Of the tribe of Joseph, namely, of the tribe of Manasseh, Gaddi the son of Susi.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 48:5-6",
+        "Genesis 50:24-25",
+        "Numbers 13:8",
+        "Joshua 17:1"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The text specifies “of the tribe of Joseph, namely, of the tribe of Manasseh.” Joseph receives two lines in this territorial list through his sons, Ephraim and Manasseh. That arrangement allows twelve representatives while Levi, whose service centers on the sanctuary, is not counted as a landholding tribe in the same manner. Gaddi son of Susi speaks for Manasseh.\n\nJoseph’s story gives the land promise a long horizon. He died in Egypt confessing that God would surely visit his brothers and bring them to the land sworn to the fathers. His bones were carried out of Egypt as a testimony to that hope. Now descendants bearing his name stand close enough to examine the country. The pledge has moved from deathbed expectation to visible hills and inhabited towns.\n\nThe man sent from Manasseh is not thereby guaranteed to share Joseph’s confidence. The chapter separates inherited covenant privilege from present trust. A faithful ancestor can hand down the promise, but each generation must answer God’s word for itself. The report that follows will show how easily a people can stand at the edge of fulfillment and still retreat inwardly to fear. The next generation would inherit only after this generation had answered the present call to trust.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מְנַשֶּׁה (Menasheh) — Manasseh",
+          "explanation": "Joseph’s older son names one of the two Josephite tribes in the landholding arrangement. The explanatory wording in this verse distinguishes tribal descent from the personal father named for Igal in verse 7. It helps account for the structure of the twelve-man delegation.",
+          "scriptureReferences": [
+            "Genesis 48:1",
+            "Numbers 1:10"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 13:12",
+      "bibleText": "Of the tribe of Dan, Ammiel the son of Gemalli.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 30:6",
+        "Numbers 1:12",
+        "Numbers 13:23",
+        "James 3:5-6"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Dan’s representative, Ammiel son of Gemalli, joins the roster after the two Josephite tribes. The order is not a ranking of spiritual worth. It records a selection broad enough to bind the tribes together in one mission. Every part of the future inheritance has an interest in what the scouts discover.\n\nThe task assigned to Ammiel is the same as that assigned to Caleb and Joshua. Each will travel through Canaan and return with knowledge of its terrain, people, and produce. The later difference does not arise because some scouts had a harder assignment or less access to the promise. The decisive separation is in the judgment formed from their shared observations.\n\nA named delegate also brings speech under moral responsibility. Reports do more than transfer data; they guide the expectations and actions of others. The Lord had said He was giving the land, and the fruit of that land would be carried back in sight of all. A leader who allows fear to govern his account can hinder an entire congregation. The brevity of this line should not hide the seriousness of the trust placed in each man. The test was shared by every delegate, regardless of the relative size of his tribe.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "דָּן (Dan) — Dan",
+          "explanation": "The tribal name identifies Ammiel’s constituency. The term functions within the list of representatives and does not itself imply a separate role in the reconnaissance. His accountability arises from the common charge to search and report.",
+          "scriptureReferences": [
+            "Numbers 13:12",
+            "Joshua 19:40"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 13:13",
+      "bibleText": "Of the tribe of Asher, Sethur the son of Michael.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 30:13",
+        "Numbers 1:13",
+        "Numbers 13:27",
+        "Joshua 19:24"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Sethur son of Michael is chosen from Asher. The name of the tribe recalls one of Jacob’s sons, and the father’s name gives the appointed scout a definite identity. Israel’s future in Canaan concerns the entire family grown into a nation. A mission this representative ought to clarify how that nation will take its next step.\n\nAsher will later receive a northern coastal allotment, but the scouts do not yet divide the land. They first bring its reality before a camp still outside its borders. The sequence of names keeps the inheritance from becoming an abstract phrase. Men from each tribe will see cities, hills, and fruit that their people have known only by promise.\n\nThe shared experience will not lead to shared faith. This contrast matters more than any speculation about Sethur individually. Repeated access to evidence cannot compel a trusting response if the heart treats the Lord’s ability as absent from the calculation. Israel’s leaders must do more than describe Canaan accurately; they must remember whose gift it is. Their words will either strengthen communal obedience or make retreat appear wise.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אָשֵׁר (Asher) — Asher",
+          "explanation": "Asher names the tribe represented by Sethur. In this passage the name locates one participant within the whole covenant people. The chapter’s interest is the common expedition and its conflicting public reports rather than a separate story about this delegate.",
+          "scriptureReferences": [
+            "Numbers 13:13",
+            "Genesis 49:20"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 13:14",
+      "bibleText": "Of the tribe of Naphtali, Nahbi the son of Vophsi.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 30:8",
+        "Numbers 1:15",
+        "Numbers 13:30-31",
+        "Deuteronomy 1:28"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Naphtali’s scout is Nahbi son of Vophsi. The roster approaches its end with the same plain specificity used at the beginning. A land promised to the descendants of Jacob has called forth descendants from many households to examine it. The individual men are named because the testimony that comes from their journey matters for the whole people.\n\nThe verse gives neither a virtue nor a vice to Nahbi. Later judgment on the fearful report concerns the men who spread it, yet the list should not be turned into invented stories about each member. It is enough to notice that the mission’s authority is collective. The people will not be hearing one fearful traveler; they will be confronted with a majority of appointed leaders.\n\nThat majority will make Caleb’s public dissent costly. Naphtali’s inclusion contributes to the narrative pressure building beneath the simple names. When God gives a promise, counting voices is an inadequate way to test whether it is true. The congregation’s calling is to hear the Lord above the weight of reputation and number, while giving honest attention to the facts those witnesses have seen. The force of numbers is strong, but it cannot make a fearful judgment faithful.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "נַפְתָּלִי (Naftali) — Naphtali",
+          "explanation": "This tribal designation identifies the constituency of Nahbi. The name carries the older family history into a present national decision. The text uses it for representation, leaving his individual reasoning unreported.",
+          "scriptureReferences": [
+            "Numbers 13:14",
+            "Joshua 19:32"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 13:15",
+      "bibleText": "Of the tribe of Gad, Geuel the son of Machi.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 30:11",
+        "Numbers 1:14",
+        "Numbers 32:1-5",
+        "Deuteronomy 1:23"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Geuel son of Machi completes the twelve as the delegate from Gad. The roster began with Reuben and ends with another son of Jacob’s household. Its shape reflects Israel’s corporate identity: the mission belongs to tribes that have journeyed together under one God and one promise. The final name closes the formal selection before the narrator returns to the purpose of the expedition.\n\nGad would later settle east of the Jordan with Reuben and part of Manasseh, but that choice lies far beyond the present moment. At Kadesh the command is to examine Canaan, the land God has pledged to Israel. Reading later boundaries into this assignment would obscure the common decision facing every tribe here.\n\nThe long list may feel slower than the dramatic report at the chapter’s end, yet it explains the report’s power. Twelve recognizable leaders can carry a story through the camp with extraordinary speed. God has entrusted these men with a task that should help the nation move forward. Their subsequent words will demonstrate how public authority can either serve faith or lend fear a persuasive voice. Each representative must speak as one who remembers the Giver as well as the ground he has walked.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "גָּד (Gad) — Gad",
+          "explanation": "The tribal name completes the set of representatives selected for the survey. Its position in this list does not anticipate the tribe’s later request for land east of Jordan. Here Gad shares the same commission to examine Canaan as the other tribes.",
+          "scriptureReferences": [
+            "Numbers 13:15",
+            "Numbers 32:6"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 13:16",
+      "bibleText": "These are the names of the men which Moses sent to spy out the land. And Moses called Oshea the son of Nun Jehoshua.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 17:9",
+        "Numbers 13:8",
+        "Joshua 1:1-9",
+        "Matthew 1:21"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The narrator closes the register by restating the mission: these are the men sent to search the land. The reminder turns the names into a commissioned body, accountable for the report that will follow. One naming receives special attention. Moses called Oshea son of Nun “Jehoshua,” the fuller form commonly rendered Joshua.\n\nOshea is associated with salvation or deliverance; Jehoshua places the Lord’s name with that hope. The text does not give a date for Moses’ act of naming, and Joshua has already been called by the fuller name in earlier scenes. The parenthesis identifies the scout known to readers as Joshua and focuses attention on the source of salvation at a moment when Israel will soon measure its prospects by military size.\n\nJoshua will later lead the people into Canaan, but the name does not make his path effortless. He must face the land’s defenses, stand against the congregation’s fear, and wait through the wilderness years. In the New Testament Jesus bears the Greek form of the same name; He saves His people from their sins. That connection illuminates the name’s confession without making Joshua’s scouting trip a hidden allegory. Deliverance belongs to the Lord, and His servants act because He is faithful.\n\nMoses’ naming also belongs within the communal story rather than private encouragement alone. When the congregation hears the report, it will need more than the assurance of a brave individual. It needs to remember the Lord as Savior. Joshua’s later endurance through the long delay shows how a confession in a name can become a pattern of sustained service.\n\nThe name also guards against a merely heroic reading of the conquest that follows. Israel’s eventual arrival will testify to the Lord’s faithfulness across a generation of waiting. Joshua serves that purpose as a leader, but he cannot become the source of the deliverance named in his own identity.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "יְהוֹשֻׁעַ (Yehoshua) — Jehoshua",
+          "explanation": "The fuller form of Oshea’s name names the Lord as the source of salvation. Scripture uses Joshua for Moses’ attendant and later successor. The naming is especially apt before the report in which Israel must decide whether deliverance depends on its own strength.",
+          "scriptureReferences": [
+            "Numbers 13:8",
+            "Deuteronomy 3:28"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 13:17",
+      "bibleText": "And Moses sent them to spy out the land of Canaan, and said unto them, Get you up this way southward, and go up into the mountain:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 13:1",
+        "Genesis 23:17-20",
+        "Numbers 13:22",
+        "Deuteronomy 1:19-20"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses gives the scouts a route into Canaan: go through the southern country and rise into the hill country. From Israel’s position near Kadesh they would travel northward into the region called the Negeb, though the KJV says “southward” from the land’s own geographical point of view. The mountain is the central highland region, where Hebron will become a memorable stop.\n\nThe instruction is practical. Moses wants knowledge of an approach to the land, including its terrain and inhabitants. Sending scouts does not show that God’s promise is uncertain. Israel must enter a real country with roads, settlements, and defenders. The Lord’s gift does not dissolve the ordinary demands of travel and action.\n\nThe route also brings the people close to ancestral memory. Abraham lived near Hebron and purchased a burial site there. A scout looking upon that country could see both a difficult military prospect and the place where God’s earlier promise had been held across generations. Which fact would set the horizon for the report? The narrative will expose the difference between gathering information to obey and gathering reasons to delay obedience.\n\nThe ascent into the hill country matters because high ground can both shelter inhabitants and challenge an approaching force. Moses does not hide that difficulty. He sends observers who can return with informed judgment. The land’s topography is thus part of the mission’s realism, while the covenant promise remains the source of its hope.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "נֶגֶב (negev) — south country",
+          "explanation": "The term names the dry southern region of Canaan and can also serve as a direction word for south. From Kadesh, entering this region meant moving toward the land. The geographical sense explains why the scouts “went up” though the KJV says “southward.”",
+          "scriptureReferences": [
+            "Genesis 12:9",
+            "Joshua 15:21"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 13:18",
+      "bibleText": "And see the land, what it is; and the people that dwelleth therein, whether they be strong or weak, few or many;",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 14:10-16",
+        "Deuteronomy 1:28-30",
+        "Numbers 13:28",
+        "Psalm 106:24"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The first questions concern the land and its population. Moses asks whether the inhabitants are strong or weak, few or many. These are normal concerns for a community preparing to enter occupied territory. He does not ask the scouts to pretend that the people are weak; a truthful report is essential to wise action.\n\nThe paired alternatives keep the assignment open. Moses has not dictated a favorable answer. The men must observe and distinguish what they actually find. Their later report of strong inhabitants is therefore not itself the sin. The breach comes when observed strength is treated as proof that the Lord cannot fulfill His pledge. Facts have a proper place, but they must not be granted authority over God’s word.\n\nIsrael knows from Egypt that power cannot be measured by the visible numbers alone. Pharaoh’s army was stronger than an unarmed people at the sea, yet the Lord opened a way and brought Israel through. This memory would not make the Canaanites imaginary or the coming battles painless. It would give the scouts a true comparison for their judgment: the strength of the inhabitants must be considered alongside the demonstrated power of Israel’s God.\n\nThe question “few or many” matters as much as “strong or weak.” A people can be physically formidable yet thinly spread; another can be numerous yet poorly defended. Moses asks for distinctions rather than one overwhelming impression. The report later loses that measured quality as selected observations swell into a verdict about every inhabitant.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "חָזָק (chazaq) — strong",
+          "explanation": "The adjective in Moses’ question refers to the capacity of the people living in Canaan. It invites honest observation of their strength. In the later report, the same reality becomes a ground of fear when the scouts omit the Lord’s power from their conclusion.",
+          "scriptureReferences": [
+            "Numbers 13:28",
+            "Deuteronomy 1:28"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 13:19",
+      "bibleText": "And what the land is that they dwell in, whether it be good or bad; and what cities they be that they dwell in, whether in tents, or in strong holds;",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 3:8",
+        "Deuteronomy 1:28",
+        "Numbers 13:20",
+        "Numbers 13:27-28"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The scouts must also assess the country’s quality and the character of its towns. Are the settlements open camps, or are they fortified places? Moses is asking for information that could shape the manner of entry. A stronghold would pose different challenges from an unwalled village. Such details belong to responsible preparation, even when the outcome rests on God’s promise.\n\n“Good or bad” refers to the land as inhabited and used, not to a moral verdict on its people. The next verse adds questions about soil and trees, making the agricultural concern plain. The expedition is to learn whether the country can sustain the nation as well as how its inhabitants might resist. God had described it as a good and spacious land; the scouts will soon bring back fruit confirming its abundance.\n\nThe later report mentions walled cities accurately enough, yet its emphasis changes the effect of the information. What Moses requested as one part of a broader survey becomes the rhetorical center of an argument for retreat. The shift is a warning about truthful facts arranged to serve a false conclusion. Israel needed the whole picture, including the Lord’s pledge and the land’s fertility, before deciding how to respond.\n\nThe scouts also have an obligation to separate a city’s physical defenses from the moral question of whether Israel should go forward. Walls reveal how inhabitants have prepared to resist. They do not reveal the limits of God’s power. Sound judgment keeps those categories distinct and refuses to turn military intelligence into a substitute for obedience.\n\nThe later occupation of Canaan would involve actual battles and decisions about routes. Moses’ questions acknowledge that task in advance. Trust in God never required Israel to call a wall an open gate; it required them to refuse the idea that a wall could overrule the Giver.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מִבְצָרִים (mivtzarim) — strong holds",
+          "explanation": "The word denotes fortified places. Moses asks whether towns are defended so Israel can know the conditions of entry. The existence of walls is a real observation; it does not by itself decide whether God can give the land.",
+          "scriptureReferences": [
+            "Deuteronomy 1:28",
+            "Joshua 10:20"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 13:20",
+      "bibleText": "And what the land is, whether it be fat or lean, whether there be wood therein, or not. And be ye of good courage, and bring of the fruit of the land. Now the time was the time of the firstripe grapes.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 8:7-10",
+        "Numbers 13:23",
+        "Numbers 13:27",
+        "Joshua 1:9"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses completes the survey with the soil, the trees, and a sample of fruit. “Fat or lean” asks whether the ground is productive or poor. The men are to return with evidence that the congregation can see and handle, not simply an account of what they claim to have observed. The early grape season gives them an immediate opportunity to bring back produce.\n\n“Be ye of good courage” belongs to the assignment itself. Courage is needed to enter a populated land, make careful observations, and carry back a report that serves the Lord’s purpose. Moses does not require reckless behavior. He calls the scouts to face the task with steadiness before its dangers become the subject of public debate.\n\nFruit will later become a powerful witness: a large cluster, pomegranates, and figs demonstrate that the promised country can nourish Israel. Yet material proof alone will not create trust. The same men who carry it can describe the land in ways that discourage the people. Faith receives evidence gratefully while allowing God’s word to give it its proper meaning. The Lord’s generosity is visible in what the earth bears, and His people must decide whether to follow where that gift points.\n\nThe command to take fruit gives the whole camp a way to participate in the discovery. Most Israelites will never walk the scout route, but they can look upon what the earth has yielded. The sample is modest beside the whole promised inheritance, yet it is enough to turn an ancient pledge into something immediate and concrete.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "בִּכּוּרִים (bikkurim) — firstripe fruit",
+          "explanation": "The term points to early produce, here the first ripe grapes of the season. The timing explains how the scouts could carry back a visible sample of Canaan’s abundance. Later biblical uses connect firstfruits with grateful acknowledgment of God’s provision.",
+          "scriptureReferences": [
+            "Numbers 18:13",
+            "Deuteronomy 26:2"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 13:21",
+      "bibleText": "So they went up, and searched the land from the wilderness of Zin unto Rehob, as men come to Hamath.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 13:3",
+        "Numbers 20:1",
+        "Numbers 34:7-8",
+        "Deuteronomy 1:24"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The scouts carry out the journey, ranging from the wilderness of Zin in the south toward Rehob near the approach to Hamath in the north. The endpoints give the report a wide geographical scope. Canaan is not reduced to the one valley from which the fruit will come, or the one city whose formidable inhabitants will trouble the scouts.\n\nZin is associated elsewhere with Kadesh and the southern boundary of the land; it should not be confused with the wilderness of Sin named earlier in Exodus. Rehob’s exact site is uncertain, but the mention of Hamath points toward the northern limit of the promised territory. The text’s purpose is to show the reach of the reconnaissance, not to supply a complete daily itinerary.\n\nThe repeated verb “searched” confirms that the men did what Moses commanded. The problem will emerge in their speech after the search. This distinction matters: fulfilling the outward activity of a commission is possible while failing to embrace its purpose. Israel’s leaders went into the land God said He would give; they returned knowing its reality. The next question is whether their account will help the people move toward the inheritance or make its breadth appear only as a field of threats.\n\nThe wide sweep of the journey also explains why the later report names peoples in several regions. The men can claim considerable reach. Yet breadth of travel does not automatically produce wisdom. They may see more places than the rest of Israel and still interpret the country less faithfully than the Lord’s promise requires.\n\nThe endpoints should also restrain a reading focused solely on Hebron. The scouts examined more than the place where they met the Anakites. Their final language about the whole land needs to be measured against the range and variety of what they actually saw.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "צִן (Tzin) — Zin",
+          "explanation": "Zin names a wilderness region associated with Kadesh and the southern edge of Canaan. The verse uses it as a starting boundary for the search. It is distinct from the wilderness of Sin encountered earlier in Israel’s route from Egypt.",
+          "scriptureReferences": [
+            "Numbers 20:1",
+            "Exodus 16:1"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 13:22",
+      "bibleText": "And they ascended by the south, and came unto Hebron; where Ahiman, Sheshai, and Talmai, the children of Anak, were. (Now Hebron was built seven years before Zoan in Egypt.)",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 23:17-20",
+        "Joshua 14:12-15",
+        "Joshua 15:14",
+        "Deuteronomy 9:2"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The southern ascent brings the scouts to Hebron. There they encounter Ahiman, Sheshai, and Talmai, men associated with Anak. The names give the feared inhabitants a concrete presence; they are not creatures of a vague legend. The later report will remember them, and the challenge of entering Canaan will be made vivid through this city.\n\nHebron also carries a different memory. Abraham dwelt nearby, and he bought the cave of Machpelah there as a burial place for Sarah. That purchase was a small legal foothold in a land still promised for a future generation. The scouts now stand near the place where the patriarchs were buried and see how much remains to be possessed. The parenthetical comparison with Zoan in Egypt emphasizes Hebron’s antiquity; it need not be turned into a precise modern chronology of either city.\n\nThe verse thus places ancestral promise and present difficulty in one location. Later Caleb will receive Hebron and drive out the Anakite clans. That future does not erase the danger the scouts saw; it shows that the Lord’s promise was stronger than it. The reader can understand the fear without granting it final authority. God had brought Israel to a place rich in memory, where faith needed to read the visible city in light of His long-standing word.\n\nThe three Anakite names anchor the danger in an identifiable family or clan setting. The later image of an entire land filled with towering people goes beyond this particular observation. The narrator’s specificity helps the reader notice that expansion. Fear often begins with something real and then spreads that reality beyond its proper bounds.\n\nA city linked with Abraham’s family becomes an arena in which their descendants must exercise the same kind of trust. The patriarch waited for what God had promised; his descendants now face the costly moment of receiving it.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "חֶבְרוֹן (Chevron) — Hebron",
+          "explanation": "Hebron is the hill-country city associated with the patriarchs’ burial place and with Anakite inhabitants in this account. The name identifies a real site where the promise and a formidable obstacle meet. Caleb later receives this region as an inheritance.",
+          "scriptureReferences": [
+            "Genesis 23:19",
+            "Joshua 14:13"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 13:23",
+      "bibleText": "And they came unto the brook of Eshcol, and cut down from thence a branch with one cluster of grapes, and they bare it between two upon a staff; and they brought of the pomegranates, and of the figs.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 13:20",
+        "Deuteronomy 8:8",
+        "Deuteronomy 1:25",
+        "Romans 8:23"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "At the brook of Eshcol the scouts cut a grape cluster so large that two men carry it on a staff. They also collect pomegranates and figs. The narrative lingers on physical fruit because Israel’s promise concerns a real, sustaining country. The scouts can bring its produce into the camp as evidence before anyone crosses the border.\n\nThe “brook” is a valley or seasonal watercourse, fitting the southern hill country. The staff makes the cluster visible and transportable; it need not be imagined as a miraculous object. Its abundance is enough to make the point. Moses asked for fruit, and the men return with several kinds, demonstrating agricultural variety as well as productivity. This evidence will support their acknowledgment that the land flows with milk and honey.\n\nThe produce also creates a moral tension. The men who carry it will not all let its witness encourage entry. Fruit can confirm that God has told the truth about the land, yet fear can still seize the interpretation of what must happen next. Scripture later uses firstfruits as a sign of an inheritance still awaited. Here the cluster is a foretaste, urging Israel to trust the Giver and proceed toward what has already been displayed.\n\nThe staff borne between two men also makes the evidence communal rather than private. Others can witness the burden, touch the produce, and hear where it came from. The Lord’s promised provision is brought within reach of the congregation. The question is no longer whether the land can produce fruit, but whether Israel will walk toward it.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אֶשְׁכּוֹל (eshkol) — cluster",
+          "explanation": "The noun means a cluster of grapes and gives this valley its remembered name in the next verse. The large sample is tangible evidence of the land’s produce. Its weight and visibility heighten the contrast with the fearful interpretation that follows.",
+          "scriptureReferences": [
+            "Genesis 40:10",
+            "Numbers 13:24"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 13:24",
+      "bibleText": "The place was called the brook Eshcol, because of the cluster of grapes which the children of Israel cut down from thence.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 13:23",
+        "Numbers 13:27",
+        "Deuteronomy 1:25",
+        "Psalm 106:24"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The valley receives the name Eshcol from the grape cluster cut there by the Israelites. A place encountered during reconnaissance becomes attached to a visible sign of the land’s goodness. The name fixes the memory of what the scouts brought home, even when their later words threaten to overshadow it.\n\nNaming a site after an event is common in the wilderness story. Such names keep particular acts and discoveries from fading into general impression. Here the remembered object is fruit rather than a fortification or an enemy. The narrator could have allowed the frightening encounter at Hebron to dominate the journey; instead, the grape cluster remains lodged in the geography of the account.\n\nThe place-name cannot compel the congregation to trust, but it leaves a witness against the claim that Canaan offers only danger. The promise has taken material form in the hands of the delegates. Their speech must now answer to what they have carried. In the same way, grateful remembrance can guard faith when a new threat tries to rewrite the whole story. Israel will have to decide whether Eshcol’s fruit is a sign pointing forward or a beautiful object that fear has emptied of hope.\n\nEshcol will be remembered even after the wilderness sentence. Its name therefore carries a gentle rebuke: Israel had received a trustworthy sign before it refused entry. The narrator does not allow the physical proof to disappear simply because the people later preferred the account of fear.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "נַחַל אֶשְׁכּוֹל (nachal Eshkol) — brook of Eshcol",
+          "explanation": "The phrase names a valley or seasonal streambed by the cluster taken there. Its remembered meaning ties a location to the evidence of Canaan’s fruitfulness. The name keeps that evidence present when the scouts give their competing judgments.",
+          "scriptureReferences": [
+            "Numbers 13:23",
+            "Deuteronomy 1:24"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 13:25",
+      "bibleText": "And they returned from searching of the land after forty days.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 14:34",
+        "Deuteronomy 1:25-26",
+        "Psalm 106:24",
+        "Hebrews 3:19"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "After forty days the scouts return. The period gives time for a substantial journey and examination of the land, not a glance across the border. Their report will therefore carry the authority of firsthand observation. They have seen enough to answer Moses’ questions about people, towns, soil, and fruit.\n\nThe forty days also prepare the consequence narrated in the next chapter. Israel’s years in the wilderness will be counted in relation to the days of this search. The number is not a hidden code in chapter 13; it becomes part of an explicit judgment when the congregation refuses to enter. The length of the expedition underlines the seriousness of that refusal. The people will reject a promise confirmed by sustained examination and visible produce.\n\nReturning from a mission is a moment of stewardship. The men now have knowledge that others lack, and they can use it to help the nation obey or to magnify dread. The value of information depends partly on the integrity with which it is communicated. Hebrews later recalls this generation as one that heard good news but failed to enter through unbelief. The forty-day search sets the stage for that sobering contrast between hearing and trusting.\n\nThe scouts have spent longer examining Canaan than many of their hearers will spend considering the report before agitation rises. That imbalance underscores the influence entrusted to witnesses. Careful observation can be wasted if a hasty conclusion is pressed upon the community. Their forty days should have supplied measured counsel; instead, the majority will rush toward impossibility.\n\nThe narrative moves quickly from the return to the report, but the forty days lie behind every sentence the men will speak. That history gives their testimony credibility and also makes their distortion harder to excuse.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אַרְבָּעִים יוֹם (arbaim yom) — forty days",
+          "explanation": "The stated period marks the duration of the reconnaissance. In Numbers 14:34 it becomes the measure by which Israel’s wilderness years are explained. The connection is made by the narrative itself rather than by an inferred symbolic calculation here.",
+          "scriptureReferences": [
+            "Numbers 14:34",
+            "Deuteronomy 1:25"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 13:26",
+      "bibleText": "And they went and came to Moses, and to Aaron, and to all the congregation of the children of Israel, unto the wilderness of Paran, to Kadesh; and brought back word unto them, and unto all the congregation, and shewed them the fruit of the land.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 13:2",
+        "Numbers 13:23",
+        "Numbers 32:8",
+        "Deuteronomy 1:19"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The scouts return to Moses, Aaron, and the entire congregation at Kadesh in Paran. The audience is emphatically public: their words will affect the leaders and the people together. They also show the fruit. Before the disputed interpretation begins, everyone can see a sample of the land that God promised.\n\nKadesh marks Israel’s position at a threshold. The camp has come out of Egypt, received the covenant at Sinai, and traveled toward Canaan. Now the testimony of its own representatives stands before it. The assembly is not asked to act on rumor; it has named witnesses and visible produce. The gravity of the coming choice grows from the abundance of what has been given.\n\nThe narrative’s order matters. Fruit is displayed before obstacles are rehearsed. The scouts could have let the sight encourage obedience while still reporting the strength of the cities. Instead, most will use real dangers to redefine the meaning of the gift. Their public standing makes the failure communal. Speech addressed to all can stir courage or spread unbelief through all. The congregation must learn to test testimony against the Lord’s earlier word, “which I give,” even when the speakers are its own chosen leaders.\n\nMoses and Aaron hear the report alongside the congregation, which means the leaders cannot quietly revise its first impression before the people react. The public setting turns interpretation into a test of communal discernment. Israel must hear the Lord’s covenant word amid the words of its own representatives.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "קָדֵשׁ (Qadesh) — Kadesh",
+          "explanation": "Kadesh names the encampment to which the scouts return and where their report is heard. It is associated with Paran in this verse and with Zin elsewhere. The location becomes the scene of Israel’s decisive response to the promised land.",
+          "scriptureReferences": [
+            "Numbers 20:1",
+            "Deuteronomy 1:19"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 13:27",
+      "bibleText": "And they told him, and said, We came unto the land whither thou sentest us, and surely it floweth with milk and honey; and this is the fruit of it.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 3:8",
+        "Deuteronomy 8:7-9",
+        "Numbers 13:23",
+        "Romans 8:23"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The first words confirm the promise of abundance. The scouts say that the land “surely” flows with milk and honey, and they point to its fruit. They have seen enough to affirm the Lord’s earlier description. This agreement between divine word and eyewitness testimony should have been a foundation for trust.\n\nMilk and honey is an image of plenty suited to a country that can support flocks and fruitful cultivation. It does not claim that every part of Canaan is effortless farmland. The fruit in their hands provides a direct, concrete illustration of the expression. Moses had asked about the land’s productivity, and this answer is favorable. The report begins truthfully, which makes the shift in the next verse more consequential.\n\nThe men do not yet deny the land’s goodness. Their failure will arise when they treat its defenders as a reason the gift cannot be received. Believers can confess God’s generosity and still hesitate to follow where it leads. The chapter asks whether visible evidence of His faithfulness will shape the next decision. The sample fruit is not the inheritance itself; it is a summons to trust the One who promised the full country. Later Scripture describes the Spirit’s firstfruits as a pledge of a greater inheritance still awaited, preserving this pattern of present assurance and future fulfillment.\n\nThe strong opening “surely” makes the later discouragement especially painful. There is no dispute that the Lord described the land truthfully. The scouts are standing before the people with proof of His faithfulness in their hands. The coming disagreement concerns whether the same faithful God can carry His people past the defenses they have seen.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "זָבַת חָלָב וּדְבַשׁ (zavat chalav udevash) — flowing with milk and honey",
+          "explanation": "The familiar phrase describes a land of abundance, with pasture and agricultural produce. In this report the scouts confirm it by displaying fruit. The expression belongs to God’s promise before it becomes their testimony.",
+          "scriptureReferences": [
+            "Exodus 3:8",
+            "Deuteronomy 6:3"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 13:28",
+      "bibleText": "Nevertheless the people be strong that dwell in the land, and the cities are walled, and very great: and moreover we saw the children of Anak there.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 1:28-30",
+        "Exodus 14:13-14",
+        "Numbers 13:18-19",
+        "Hebrews 3:19"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“Nevertheless” turns the report from abundance to danger. The scouts describe strong inhabitants, large fortified cities, and descendants of Anak. These are not invented details; Moses had specifically asked about the people and their settlements. The problem lies in the force the speakers give those facts, as though they cancel the promise just acknowledged.\n\nThe word introducing the objection signals an effective veto on what preceded it. Israel hears that the land is good and sees its fruit, then is directed to imagine walls and tall defenders as the final reality. The Anakites of Hebron become especially vivid evidence in the speech. A truthful account would include them without concluding that the Lord cannot give victory.\n\nIsrael had faced a stronger power in Egypt and had watched God defeat it. That history does not make Canaan’s resistance trivial. It does make the scouts’ implied calculation incomplete. The narrative neither calls the people to disregard danger nor to secure the land by mere enthusiasm. It calls them to trust the God who has pledged the country. Hebrews later locates this generation’s failure in unbelief, a judgment that reaches beyond the existence of walls to the refusal to rely on the Lord who spoke.\n\nThe word “moreover” adds the Anakites as a further intensification after walls and strength. The ordering is rhetorical, moving from military facts to a memorable human image. The scouts can make the whole land feel like Hebron, even though their own journey ranged much farther. The people need discernment about how such details shape their emotions.\n\nThe strong people and defended towns remain in the text because the Lord’s faithfulness is demonstrated amid real resistance. An account that erased the obstacles would offer shallow comfort. The failure of the majority lies in allowing those obstacles to pronounce a verdict beyond their authority, turning reconnaissance into an argument that Israel should remain outside. Such a conclusion places the future in the hands of Canaan’s defenders rather than in the hands of Israel’s covenant Lord.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אֶפֶס כִּי (efes ki) — nevertheless",
+          "explanation": "The phrase introduces a strong qualification to the positive testimony. In context it shifts attention from the land’s confirmed abundance to its defenders. The rhetorical turn matters because the scouts treat obstacles as if they determine whether God’s promise can stand.",
+          "scriptureReferences": [
+            "Numbers 13:27",
+            "Deuteronomy 1:28"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 13:29",
+      "bibleText": "The Amalekites dwell in the land of the south: and the Hittites, and the Jebusites, and the Amorites, dwell in the mountains: and the Canaanites dwell by the sea, and by the coast of Jordan.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 17:8-13",
+        "Genesis 15:19-21",
+        "Deuteronomy 1:7",
+        "Joshua 5:1"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The report now spreads danger across the map. Amalekites occupy the southern region, Hittites, Jebusites, and Amorites the hill country, and Canaanites the coast and Jordan valley. The arrangement makes every possible direction seem guarded. It gives geographical information, yet its accumulation can leave the congregation feeling enclosed before it has taken a step.\n\nAmalek was no unknown name to Israel. That people had attacked the Israelites soon after the exodus, and God had given victory when Moses’ hands were upheld. The Jebusites are associated with Jerusalem, while the other names refer to groups distributed across the country. The exact boundaries of every ancient population need not be fixed to understand the report. The scouts portray the land as fully inhabited and contested.\n\nWhat is absent from this catalogue is the Lord’s promise and the remembered deliverance from Amalek. A map of opponents can be useful for planning, yet a map that excludes God’s action cannot guide Israel faithfully. Caleb will answer with an immediate call to possess the land. His confidence does not depend on denying the peoples just named; it depends on refusing to make their presence more decisive than the One who brought Israel to Canaan’s border.\n\nThe coastal and Jordan regions extend beyond Moses’ initial instruction to examine the southern approach and the hill country. A broad survey could be helpful, but this final sweep functions to close off hope in every direction. The report’s effect depends on arrangement as well as accuracy: each new name seems to add another locked gate.\n\nThe memory of victory over Amalek should have interrupted this catalogue. Israel had already met a fierce enemy while vulnerable on the road from Egypt, and the Lord had not abandoned them. The present list gains its power by being heard in isolation from that history. A fuller account would include both the peoples in the land and the Lord’s acts along the way. Geography cannot erase what Israel has already learned about divine help.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "עֲמָלֵק (Amaleq) — Amalek",
+          "explanation": "The name identifies a people in the southern region who had already fought Israel in the wilderness. That earlier battle supplied a memory of divine help, even as the present report uses Amalek’s presence to enlarge fear.",
+          "scriptureReferences": [
+            "Exodus 17:8",
+            "Numbers 14:45"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 13:30",
+      "bibleText": "And Caleb stilled the people before Moses, and said, Let us go up at once, and possess it; for we are well able to overcome it.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 14:6-9",
+        "Joshua 14:12",
+        "Hebrews 4:1-2",
+        "Philippians 4:13"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Caleb stills the people before Moses. The need for quiet shows that the report has already unsettled the assembly. He speaks into a growing public reaction, not into a calm strategy meeting. His proposal is direct: go up now and possess the land. He has heard the same information and seen the same defenders, but he refuses to let fear dictate the conclusion.\n\n“We are well able” could sound like confidence in Israel’s own military strength if isolated from the story. Chapter 14 makes Caleb’s ground explicit: the Lord is with His people and will bring them into the land if they do not rebel. His certainty rests on the divine gift announced at the beginning of this chapter. Immediate action is appropriate because the opportunity to obey stands before them now. Delay would give fear room to harden into refusal.\n\nCaleb’s lone speech here also shows that a majority of recognized leaders need not hold the faithful judgment. Joshua will join him openly in the next chapter. Both men call Israel toward trust expressed in obedience, not toward an empty claim that danger is unreal. Their stance anticipates the New Testament warning that a heard promise must be met with faith. God’s grace gives what His people cannot achieve by unaided strength, and that grace calls them to follow.\n\nCaleb does not wait for a revised census, better weapons, or a change in the size of the cities. His urgency comes from the Lord’s present promise. That is a specific call to Israel at Kadesh, not a rule that every difficult human plan must be attempted immediately. Faithful action begins with what God has actually spoken.\n\nHis words are spoken before Moses, the leader who has heard and carried the divine command. Caleb does not ask Moses to retreat from that command or place the people’s panic over it. He calls the assembly back to the direction already set for the nation. The courage required here is loyalty to God’s promise under public pressure.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "עָלֹה נַעֲלֶה (aloh naaleh) — let us go up",
+          "explanation": "The emphatic construction intensifies Caleb’s call for action. His words answer the report’s fearful implication with a proposal to enter the land at once. The following chapter explains that he expects the Lord’s presence to make obedience possible.",
+          "scriptureReferences": [
+            "Numbers 14:8-9",
+            "Deuteronomy 1:21"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 13:31",
+      "bibleText": "But the men that went up with him said, We be not able to go up against the people; for they are stronger than we.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 13:2",
+        "Deuteronomy 1:29-32",
+        "Psalm 106:24-25",
+        "Hebrews 3:18-19"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The other men who traveled with Caleb reject his proposal: “We be not able to go up.” Their comparison is between Israel and the inhabitants, “they are stronger than we.” On that narrow measure the scouts may be right. The failure is to treat the visible balance of human power as the whole question after God has pledged to give the land.\n\nTheir speech is more than a caution about fortified cities. It is a verdict that Israel cannot obey the direction in which the Lord has led them. The same eyewitness status that makes Caleb’s testimony credible gives their denial persuasive force. The congregation is now hearing two interpretations from men who shared the journey. One looks to divine faithfulness; the other limits the future to what Israel can accomplish unaided.\n\nThis is the point where fear begins to turn into communal unbelief. The majority can easily sound prudent, especially because the obstacles are real. Yet prudence that excludes the Lord’s promise becomes a path away from obedience. Hebrews remembers those who could not enter because of unbelief, and it warns later hearers against a heart that hardens while hearing God’s voice. The issue is not whether Israel feels small. It is whether small people will trust the God who brought them out of Egypt.\n\nThe pronouns expose the narrowing of the majority’s vision. They see “we” and “they,” with no mention of the Lord who brought Israel out. The congregation has already been shown a different kind of arithmetic at the sea and in the wilderness. Their future cannot be reckoned by comparing two human groups alone.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "לֹא נוּכַל (lo nukhal) — we are not able",
+          "explanation": "The phrase is the majority’s categorical answer to Caleb’s call. It evaluates the mission by Israel’s relative strength and leaves God’s promised action unspoken. In the narrative this conclusion is the turning point from reconnaissance to refusal.",
+          "scriptureReferences": [
+            "Numbers 13:30",
+            "Deuteronomy 1:28"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 13:32",
+      "bibleText": "And they brought up an evil report of the land which they had searched unto the children of Israel, saying, The land, through which we have gone to search it, is a land that eateth up the inhabitants thereof; and all the people that we saw in it are men of a great stature.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 13:23",
+        "Numbers 13:27",
+        "Numbers 14:36-37",
+        "Hebrews 3:12"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The discouragement becomes an “evil report” spread among the children of Israel. Earlier the men agreed that the land flowed with milk and honey and displayed its fruit. Now they portray it as a land that eats its inhabitants. The expression may evoke danger from conflict or harsh conditions, but its sweeping force clashes with the flourishing population and produce they have just described.\n\nThe claim that all the people they saw were of great stature likewise broadens a particular encounter with the Anakites into a picture of the whole country. The scouts are no longer simply answering Moses’ questions. They are shaping the congregation’s imagination so that entry appears hopeless. Their report becomes evil through the way it distorts proportion and undermines trust in the Lord’s promise.\n\nSpeech can spread fear faster than firsthand evidence can correct it. The congregation had seen fruit, but most had not seen the land; they depended on these leaders to speak responsibly. The New Testament warns against an evil heart of unbelief that departs from the living God. Here that inner failure becomes public testimony with consequences for a whole generation. Faithful speech would name the dangers and the abundance together, then direct Israel to the Lord whose word made the journey possible.\n\nThe text later says that the men who made the congregation murmur died under judgment. Their speech therefore has a grave public consequence. It matters that the report was circulated “unto the children of Israel”: private fear was organized into communal resistance. A leader’s words may make obedience seem possible or impossible long before a community acts.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "דִּבַּת הָאָרֶץ (dibbat haaretz) — evil report of the land",
+          "explanation": "The phrase describes a damaging report circulated about the country. Its moral force comes from the scouts’ discouraging portrayal after they had confirmed the land’s fruitfulness. The later narrative holds the men accountable for making the congregation murmur.",
+          "scriptureReferences": [
+            "Numbers 14:36",
+            "Proverbs 10:18"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 13:33",
+      "bibleText": "And there we saw the giants, the sons of Anak, which come of the giants: and we were in our own sight as grasshoppers, and so we were in their sight.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 6:4",
+        "Deuteronomy 9:2",
+        "Isaiah 40:22",
+        "Hebrews 3:7-8"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The scouts end with the most intimidating image in their account. They identify the Anakites with the Nephilim and say that they felt like grasshoppers beside them. The reference recalls the mighty figures named in Genesis 6, though the scouts’ claim should be read within a fearful report rather than treated as an independently verified genealogy across the flood.\n\n“In our own sight” is revealing. The speakers confess how small they felt, then assert that they appeared the same way to the inhabitants. They cannot know every defender’s private judgment. Their fear has begun to supply the other side’s thoughts. The image is memorable and effective precisely because it turns a real difference in stature into a total judgment of Israel’s prospects.\n\nIsaiah later pictures the nations as grasshoppers from the Lord’s exalted vantage. The comparison in Numbers moves in the opposite direction: Israel sees only itself and the imposing inhabitants. Caleb’s faith will not make the people taller or the Anakites shorter. It will restore the Lord to the center of their vision. The chapter closes with this distorted self-image and leaves the assembly to respond in chapter 14. Hebrews urges believers who hear God’s voice to resist the same hardening: the promise must be received with faith before fear becomes the final word.\n\nThe closing question is whether Israel will accept the scouts’ self-description as the measure of its calling. A grasshopper cannot conquer a giant by changing its self-image. Israel’s hope is neither self-esteem nor denial of its weakness. It is the Lord’s pledged presence. Chapter 14 will show how costly it is to reject that ground of confidence after so much evidence of His faithfulness.\n\nThe image also prepares the emotional collapse in chapter 14. The people will weep and speak of returning to Egypt because the report has given them a story in which defeat is inevitable. The promise has not changed, and the land has not changed during the scouts’ speech. What changes is the congregation’s willingness to believe the Lord in the face of fear.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "נְפִילִים (nefilim) — giants",
+          "explanation": "The term also occurs in Genesis 6:4. Here it appears in the scouts’ alarming description of Anakite people, so the report’s rhetoric must be weighed carefully. Scripture gives no warrant here for constructing a continuous pedigree of supernatural beings after the flood.",
+          "scriptureReferences": [
+            "Genesis 6:4",
+            "Numbers 13:22"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    }
+  ],
+  "symbols": [],
+  "charts": [],
+  "images": [],
+  "crossReferences": [
+    "Genesis 15:18-21",
+    "Exodus 3:8",
+    "Deuteronomy 1:19-33",
+    "Joshua 14:6-14",
+    "Psalm 106:24-25",
+    "Hebrews 3:16-19",
+    "Hebrews 4:1-2"
+  ],
+  "relatedConnections": [
+    {
+      "sourceText": "Numbers 13:2",
+      "relatedText": "Genesis 15:18",
+      "sources": []
+    },
+    {
+      "sourceText": "Numbers 13:23-27",
+      "relatedText": "Deuteronomy 8:7-10",
+      "sources": []
+    },
+    {
+      "sourceText": "Numbers 13:30-33",
+      "relatedText": "Hebrews 3:18-19",
+      "sources": []
+    }
+  ],
+  "teachingNotes": {
+    "openingQuestion": "When have accurate observations led people to opposite conclusions about what they should do?",
+    "mainPoint": "Faith receives God’s promise as decisive while honestly facing the obstacles to obedience.",
+    "keyVerses": [
+      "Numbers 13:2",
+      "Numbers 13:23",
+      "Numbers 13:30",
+      "Numbers 13:32"
+    ],
+    "importantTerms": [
+      "Canaan",
+      "Paran",
+      "Negeb",
+      "Eshcol",
+      "Anak",
+      "evil report"
+    ],
+    "discussionQuestions": [
+      "What does “which I give” establish before the scouts depart?",
+      "Why did the sample of fruit fail to settle the congregation’s response?",
+      "Where do the majority’s facts give way to interpretation and exaggeration?",
+      "How does Caleb’s proposal differ from confidence in Israel’s own strength?",
+      "What responsibility do leaders bear for the fears they spread?"
+    ],
+    "commonMisunderstandings": [
+      "The reconnaissance itself was rebellion; the decisive failure lay in rejecting God’s promise after the evidence was gathered.",
+      "Faith required Israel to deny the strength of Canaan’s inhabitants; Caleb knew the same facts and trusted the Lord’s power.",
+      "The majority report was simply neutral information; its sweeping claims and fearful conclusion shaped the congregation toward disobedience."
+    ],
+    "emphasis": "Read the scouts’ words beside the Lord’s opening promise. Distinguish observation from the judgment placed upon it, and connect Caleb’s courage to God’s prior deliverance.",
+    "closingAppeal": "Bring the facts of a difficult decision before God’s word, and take the next obedient step in trust."
+  },
+  "evangelisticNotes": {
+    "mainDoctrinalTheme": "God gives what human strength cannot secure, and calls His people to trusting obedience.",
+    "keyBibleTexts": [
+      "Numbers 13:2",
+      "Numbers 13:30",
+      "Hebrews 3:19",
+      "Ephesians 2:8-10"
+    ],
+    "flow": [
+      "Begin with the Lord’s promise to give Canaan before any scouting occurs.",
+      "Show the real fruit and the real obstacles reported by the same witnesses.",
+      "Compare Caleb’s call to act with the majority’s conclusion that Israel cannot prevail.",
+      "Trace how unbelief in chapter 14 leads to refusal of the offered inheritance.",
+      "Invite trust in Christ, whose grace saves and enables obedient perseverance."
+    ],
+    "simpleIllustrations": [
+      "A traveler can have an accurate map yet refuse to follow it when the road looks steep.",
+      "Fruit brought from a distant field gives a foretaste of a harvest that still requires a journey."
+    ],
+    "appealQuestion": "Where is God calling you to obey His word despite a fear that has grown larger than His promise?",
+    "cautions": [
+      "Do not promise that every desired outcome is guaranteed as Canaan was specifically promised to Israel.",
+      "Do not treat careful planning or honest recognition of danger as unbelief.",
+      "Keep salvation grounded in Christ’s grace rather than in human daring."
+    ],
+    "sources": []
+  },
+  "reflectionQuestions": [
+    "Where do I allow a genuine obstacle to outweigh a clear word from God?",
+    "How have I used my speech to strengthen or weaken another person’s trust?",
+    "What evidence of God’s goodness have I overlooked while focusing on danger?",
+    "What obedient step can I take today without pretending the difficulty is small?",
+    "How does Christ’s faithfulness steady me when my confidence fails?"
+  ],
+  "sources": []
+}

@@ -1,0 +1,2593 @@
+{
+  "chapterNumber": 16,
+  "title": "Rebellion, Judgment, and Priestly Mercy",
+  "summary": "Korah challenges Aaron, Dathan and Abiram reject Moses, judgment falls, and Aaron’s intercession stops a deadly plague.",
+  "historicalContext": "Israel remains in the wilderness after the refusal to enter Canaan. The condemned generation must face years of wandering, and disappointment gives force to accusations against Moses. Korah comes from Kohath, the Levite family charged with carrying the sanctuary’s most holy furnishings after priests cover them. Dathan and Abiram come from Reuben, whose camp lies near the Kohathites on the south side of the tabernacle. Their alliance joins a demand for priestly authority to a grievance over national leadership and the missing inheritance of fields and vineyards. God had called all Israel holy, yet He had assigned incense service to Aaron’s descendants and warned against unauthorized approach. The deaths of Aaron’s sons for improper fire were already part of the community’s memory. Those arrangements make the censer test a grave confrontation, and the Lord’s dwelling at the camp’s center makes the revolt a public crisis for the whole people.",
+  "literaryContext": "Chapter 15 ended by calling every Israelite to remember the Lord’s commands and be holy; chapter 16 opens with leaders using communal holiness to challenge a particular command. The account develops two linked fronts. Korah and the two hundred and fifty seek priestly standing, while Dathan and Abiram reject Moses’ leadership and blame him for the wilderness. Moses answers with a censer test and a separate conditional sign at the rebel tents. The ground’s opening and the fire judge the two claims, and the censers become a lasting warning on the altar. Yet the next day’s murmuring shows that even visible judgment has not changed the congregation’s heart. Aaron then uses a censer for intercession, standing between the dead and the living. Chapter 17 confirms God’s choice of Aaron by a life-giving sign, and chapter 18 defines priestly and Levitical duties for Israel’s protection.",
+  "themes": [
+    "Holiness shaped by God’s command",
+    "Ambition disguised as communal equality",
+    "The danger of distorted covenant memory",
+    "Judgment and an offered path of escape",
+    "Priestly intercession for the guilty",
+    "Christ the appointed and enduring High Priest"
+  ],
+  "outline": [
+    {
+      "range": "16:1-11",
+      "title": "Korah Challenges the Priesthood",
+      "summary": "Korah and prominent allies claim equal priestly access; Moses directs them to bring censers before the Lord and reminds the Levites of their calling."
+    },
+    {
+      "range": "16:12-19",
+      "title": "Two Rebellious Claims Converge",
+      "summary": "Dathan and Abiram refuse Moses’ summons and accuse him, while Korah assembles his company with incense at the tent entrance."
+    },
+    {
+      "range": "16:20-35",
+      "title": "Intercession, Separation, and Judgment",
+      "summary": "Moses and Aaron plead for the congregation; the people leave the rebel tents before the earth swallows households and fire consumes the incense offerers."
+    },
+    {
+      "range": "16:36-40",
+      "title": "The Altar Bears a Warning",
+      "summary": "Eleazar turns the consecrated censers into bronze plates for the altar, a memorial against unauthorized incense service."
+    },
+    {
+      "range": "16:41-50",
+      "title": "Aaron Stands Among the Dying",
+      "summary": "The people accuse their mediators, a plague begins, and Aaron hurries with incense to make atonement and stop it."
+    }
+  ],
+  "verses": [
+    {
+      "verse": "Numbers 16:1",
+      "bibleText": "Now Korah, the son of Izhar, the son of Kohath, the son of Levi, and Dathan and Abiram, the sons of Eliab, and On, the son of Peleth, sons of Reuben, took men:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 3:27-32",
+        "Numbers 4:15",
+        "Numbers 2:10",
+        "Exodus 6:18-21"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The names at the opening join two grievances that will become clearer as the story unfolds. Korah belongs to Kohath, the Levitical family entrusted with carrying the covered sanctuary furnishings. Dathan, Abiram, and On belong to Reuben, Israel’s firstborn tribe. Kohathites and Reubenites camped on the same side of the tabernacle, so their households had opportunity to form an alliance. Yet proximity explains contact, not guilt. Each man remains responsible for the decision to join the challenge.\n\nThe KJV says Korah “took men,” although the Hebrew leaves the object of “took” unstated. The next verse supplies the company he gathered. On is named here and disappears from the subsequent account; the text gives no basis for inventing his later fate. Korah’s genealogy matters because his family already enjoyed a remarkable calling. Aaron and Moses were also Kohathites, but priestly service was assigned to Aaron’s line. The revolt begins when a sacred trust is treated as insufficient and a further office is seized. Numbers 4 had guarded this distinction for the Levites’ own safety.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "קֹרַח (Qorach) — Korah",
+          "explanation": "The personal name identifies a Levite from the Kohathite branch, a family close to the sanctuary and related to Aaron. His lineage establishes the privilege he already possessed; it does not itself confer the priesthood reserved for Aaron’s descendants (Numbers 3:10).",
+          "scriptureReferences": [
+            "Numbers 3:10",
+            "Exodus 6:18-21"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 16:2",
+      "bibleText": "And they rose up before Moses, with certain of the children of Israel, two hundred and fifty princes of the assembly, famous in the congregation, men of renown:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 1:16",
+        "Numbers 16:17",
+        "Psalm 106:16-18",
+        "Exodus 23:2"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "This is an organized uprising, not an isolated complaint. Two hundred and fifty leaders stand publicly before Moses. They are recognized men whom the assembly knew and heard. Their reputation increases the danger, for others could mistake their standing in the community for evidence that their claim was sound. Numbers has repeatedly named tribal heads and counted families; here the same public structures are turned toward resistance to God’s appointed servants.\n\nThe phrase “rose up before Moses” conveys a confrontation carried into the open. The leaders do not merely ask how priestly service works; they enlist their influence in a common accusation. The narrative does not identify every tribe represented among them, and the reader need not supply a roster. Their number anticipates the two hundred and fifty censers of verse 17, where each man must place his claim before the Lord. Public prominence cannot make an unauthorized approach safe. Israel’s later memory rightly treats this as a warning against joining a crowd when it gathers for evil (Psalm 106:16–18).\n\nThe leaders’ prominence also complicates the duty of everyone who hears them. A known voice can make a dangerous proposal sound responsible, especially when it speaks in the language of fairness. Israel’s own institutions gave these men access to the assembly, but the institutions could not confer the priestly appointment they now claimed. The coming test will require the congregation to distinguish between respected witnesses and a word from the Lord. Reputation is a reason to listen carefully, never a substitute for discernment.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "נְשִׂיאֵי עֵדָה (nesi’ei edah) — princes of the assembly",
+          "explanation": "These are recognized leaders within the congregation, not anonymous agitators. The title marks social responsibility and explains how their rebellion could draw wider support. A leader’s public standing heightens accountability when he misdirects others (Numbers 1:16).",
+          "scriptureReferences": [
+            "Numbers 1:16",
+            "Numbers 7:2"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 16:3",
+      "bibleText": "And they gathered themselves together against Moses and against Aaron, and said unto them, Ye take too much upon you, seeing all the congregation are holy, every one of them, and the LORD is among them: wherefore then lift ye up yourselves above the congregation of the LORD?",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 19:6",
+        "Numbers 15:40",
+        "Numbers 3:10",
+        "1 Peter 2:9",
+        "1 Corinthians 12:4-6"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Korah’s charge uses a real covenant truth for a false conclusion. The Lord had called Israel a holy nation, and the last command of chapter 15 told every Israelite to remember His commandments and be holy. Yet that shared calling did not erase the priestly assignment given to Aaron’s house. Korah treats holiness as a claim to any office one desires, then portrays Moses and Aaron as self-appointed rulers. His words turn a gift from God into a weapon against God’s order.\n\n“The LORD is among them” points to the sanctuary at the center of the camp. That presence makes the dispute more serious, because the Lord Himself had marked the boundaries of approach. Moses and Aaron had not invented those boundaries for personal advantage. The following test will let the Lord identify whom He chose. The New Testament speaks of believers as a priestly people through Christ, yet gifts and ministries remain distributed by His will. Common access to God through Jesus should enlarge humble service, never make ambition appear holy.\n\nKorah’s question about lifting themselves above the congregation has a personal edge. Moses had repeatedly interceded for that congregation, and Aaron’s priestly work existed to protect it. The charge therefore reverses the purpose of their offices. God had set them apart for service, not for exemption from His law. The final scene will show Aaron running into a plague for the very people now drawn to Korah’s claim. That action reveals more about the priesthood than Korah’s language of equality does.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "קְדֹשִׁים (qedoshim) — holy",
+          "explanation": "The plural describes people set apart to the Lord. Israel’s covenant holiness called for obedience from every member (Numbers 15:40); in this dispute the rebels wrongly use it to claim a specific priestly function that God assigned elsewhere (Numbers 3:10).",
+          "scriptureReferences": [
+            "Numbers 15:40",
+            "Numbers 3:10"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 16:4",
+      "bibleText": "And when Moses heard it, he fell upon his face:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 14:5",
+        "Numbers 16:22",
+        "Numbers 20:6",
+        "Psalm 62:5-7"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses answers the accusation first with silence and prostration. Falling on his face is a posture of dependence before the Lord, not an admission that Korah is right. At Kadesh, Moses and Aaron had fallen before the assembly when the people threatened to reject the promised land. Here the threat moves from the land to the sanctuary. Moses again refuses to answer a spiritual crisis by defending his status alone.\n\nThe narrator records no words of prayer at this point, but the movement into the Lord’s presence prepares for the answer Moses gives in verse 5. Later Moses and Aaron fall on their faces explicitly to plead for the people who have joined the revolt. That pattern guards against imagining Moses as a rival strongman seeking to win a contest of honor. When his calling is attacked, he seeks the judgment of the One who called him. Servants of Christ may have to answer false claims, but the chapter begins by locating their security in God rather than applause or rank.\n\nThere is also restraint in the narrator’s silence. We are not told exactly what Moses prayed or whether he felt fear, grief, or both. The visible act is enough to show the direction of his appeal. In a conflict fueled by confident accusations, he kneels before the Lord. Later his words will be severe, but they emerge from this posture. The order is instructive: he seeks God’s presence before he sets the test and calls the challengers to account.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיִּפֹּל עַל־פָּנָיו (vayyippol al-panav) — he fell upon his face",
+          "explanation": "The posture expresses humility and appeal before God. Moses uses it amid crisis here and again when he and Aaron plead that the whole congregation be spared (Numbers 16:22). The action should be read with his later intercession, not as a gesture of surrender to Korah.",
+          "scriptureReferences": [
+            "Numbers 16:22",
+            "Numbers 14:5"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 16:5",
+      "bibleText": "And he spake unto Korah and unto all his company, saying, Even to morrow the LORD will shew who are his, and who is holy; and will cause him to come near unto him: even him whom he hath chosen will he cause to come near unto him.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 28:1",
+        "Numbers 3:10",
+        "Leviticus 10:3",
+        "2 Timothy 2:19"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses announces a decision for the morning: the Lord will disclose who belongs to Him and whom He has set apart to draw near. The repeated language of choosing and approaching moves the argument away from human popularity. Korah has gathered leaders; God will identify His own minister. The delay until morning leaves a night in which the challengers can consider the gravity of their plan, though the narrative does not say that any of the two hundred and fifty turn back.\n\n“Who is holy” here concerns authorized access for priestly service, rather than a claim that no other Israelite may live a holy life. God had already commanded Aaron’s consecration and restricted priestly duties to his sons. Moses does not offer a new election with uncertain rules; he proposes a public demonstration of the choice already revealed. Paul later draws on the assurance that the Lord knows those who are His while also calling those who name Him to depart from iniquity. Divine knowledge comforts faithful servants and exposes pretended holiness.\n\nThe phrase “who are his” reaches beyond the question of office. It speaks of belonging to the Lord, whose presence Korah had invoked. One cannot claim divine nearness while disregarding the way God has ordered approach to Him. Yet the verse should not be used to conclude that every Israelite outside Aaron’s family is rejected by God. The particular issue is who may perform the priestly act at stake. Israel as a whole remains God’s covenant people, summoned to faithful obedience.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "יִבְחָר (yivchar) — will choose",
+          "explanation": "The verb centers the matter on the Lord’s decision. The question is who may approach Him in this priestly task, not who can assemble the largest following. God had already named Aaron and his sons for priestly service (Exodus 28:1).",
+          "scriptureReferences": [
+            "Exodus 28:1",
+            "Numbers 17:5"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 16:6",
+      "bibleText": "This do; Take you censers, Korah, and all his company;",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 30:7-9",
+        "Leviticus 10:1-2",
+        "Numbers 3:10",
+        "Hebrews 7:25"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The proposed test is concrete: Korah and his company must bring censers. A censer held live coals and incense for presentation before the Lord. Incense belonged to the appointed ministry of the priests; Aaron’s sons had died when they offered it contrary to God’s command. For a Levite to carry a censer into this dispute was therefore no harmless symbol. The men would enact the authority they claimed, before the God whose authority they questioned.\n\nMoses’ instruction makes the issue visible to the whole camp. Argument can hide the difference between a general calling to holiness and a specific appointment to priestly ministry; the incense test cannot. Each participant will have to act on his claim. Their later death is not proof that worship was arbitrary. The earlier laws had warned against unauthorized approach, and the event confirms that the holy presence at Israel’s center cannot be used to authenticate ambition. In Christ, believers draw near through the priest God has provided, rather than by assuming His place.\n\nThe censer also brings the issue of prayer and worship into focus. Incense in the sanctuary was fragrant and fitting when offered according to the Lord’s direction. Its fragrance could not shield a person from judgment when the action expressed defiance. Later Scripture compares prayer to incense, but the comparison does not turn prayer into a method for overruling God. True approach listens to the One addressed. Korah’s company must decide whether it wants communion with God or the honor of standing where Aaron stands.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מַחְתּוֹת (machtot) — censers",
+          "explanation": "These portable firepans carried coals and incense. Their use in the coming test places the claim to priestly service before the Lord. The same kind of implement appears when Aaron’s sons offer unauthorized fire (Leviticus 10:1).",
+          "scriptureReferences": [
+            "Leviticus 10:1",
+            "Numbers 16:17"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 16:7",
+      "bibleText": "And put fire therein, and put incense in them before the LORD to morrow: and it shall be that the man whom the LORD doth choose, he shall be holy: ye take too much upon you, ye sons of Levi.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Leviticus 10:1-2",
+        "Numbers 3:38",
+        "Numbers 16:3",
+        "Hebrews 5:4"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Fire and incense are to be placed in the censers before the Lord the next morning. Moses says the person the Lord chooses will be recognized as holy for this service. The test follows Korah’s claim on its own terms: if all may perform Aaron’s priestly work, their incense should be accepted. The danger of that test is already known from the death of Nadab and Abihu. The rebels proceed despite a plain warning in Israel’s worship laws.\n\nMoses repeats their words, “ye take too much upon you,” and directs them back at the sons of Levi. His answer is sharp because the accusation has reversed reality. Aaron did not take a post beyond his call; the Levites now seek the office beyond theirs. Moses’ rebuke should not be detached from his prostration and later intercession. He tells the truth about rebellion while still seeking mercy for the wider community. Holiness cannot be claimed by force of conviction alone; it receives its shape from the God who calls and commands.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "רַב־לָכֶם (rav-lakhem) — ye take too much upon you",
+          "explanation": "Moses repeats the phrase first spoken by the rebels in verse 3. The echo exposes the reversal: those accusing Aaron of excess are seeking a ministry God did not give them. Compare the same wording in Numbers 16:3.",
+          "scriptureReferences": [
+            "Numbers 16:3",
+            "Numbers 16:10"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 16:8",
+      "bibleText": "And Moses said unto Korah, Hear, I pray you, ye sons of Levi:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 4:15",
+        "Numbers 16:10",
+        "1 Corinthians 12:18-20",
+        "Romans 12:4-6"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses now addresses Korah’s Levite supporters directly. “Hear, I pray you” calls them to consider the assignment they already possess before they take the next step toward the sanctuary. His appeal is personal and urgent. These men are not outsiders ignorant of Israel’s worship. Their own work has brought them close to the holy things and taught them the difference between carrying a covered vessel and officiating as a priest.\n\nThe shift in address also clarifies the coalition. Dathan and Abiram will accuse Moses of failed leadership, while Korah’s Levite company covets Aaron’s priestly role. Moses does not flatten the grievances into one generic act of disobedience. He names the calling most directly endangered and seeks to awaken gratitude within it. A community can honor every member’s service without making every role interchangeable. Paul’s picture of a body with many members gives the same moral direction: different gifts serve one Lord and one people.\n\nThe order of the conversation matters. Moses does not begin by asserting that the Levites lack dignity; he calls them by their shared tribal name and asks them to hear. Their problem is less an absence of privilege than a failure to recognize its source. Korah has persuaded some to define dignity by the one office they do not hold. That measure leaves no room for gratitude or for the safety built into their existing work.\n\nThe address to the sons of Levi is a chance to reconsider before the public test. Their service had been defined in detail, and many would have known the death warnings attached to priestly encroachment. Moses speaks to them as people able to remember and reason, not as a mass beyond appeal. This strengthens the moral force of their later decision to bring censers. The coming judgment follows a warning directed to the exact group most able to understand it.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "שִׁמְעוּ־נָא (shim‘u-na) — hear, I pray you",
+          "explanation": "This urgent imperative asks the Levites to listen before acting. The added particle softens the form without weakening the warning. Moses similarly calls Israel to hear the Lord’s instruction when covenant obedience is at stake (Deuteronomy 6:4).",
+          "scriptureReferences": [
+            "Deuteronomy 6:4",
+            "Numbers 16:9"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 16:9",
+      "bibleText": "Seemeth it but a small thing unto you, that the God of Israel hath separated you from the congregation of Israel, to bring you near to himself to do the service of the tabernacle of the LORD, and to stand before the congregation to minister unto them?",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 3:5-10",
+        "Numbers 4:19",
+        "Numbers 8:19",
+        "1 Corinthians 12:18"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The God of Israel had already separated the Levites from the other tribes, brought them near to His sanctuary, and entrusted them with work on behalf of the congregation. Moses frames all three privileges as divine actions. Their service was neither a low rank to escape nor a favor granted by Aaron. In Numbers 3 and 4 the Levites guarded the tent and carried its furnishings under priestly direction; their labor protected Israel as it traveled with God in its midst.\n\n“Seemeth it but a small thing unto you?” exposes how ambition can shrink a large gift. Korah’s companions have become unable to see the honor of serving where God put them. The question reaches beyond the ancient camp: work can be sacred even when it is bounded. Yet the point is not that leaders may never be questioned. The test concerns a revealed appointment and a bid to replace it by presumption. The Lord who assigns the task also values it, even when the servant stops valuing it.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הִבְדִּיל (hivdil) — hath separated",
+          "explanation": "God is the subject of the verb: He distinguished Levi for sanctuary service. Separation here gives responsibility as well as privilege. The same divine assignment is explained when the Levites are given to Aaron for the work of the tent (Numbers 3:5-9).",
+          "scriptureReferences": [
+            "Numbers 3:5-9",
+            "Numbers 8:14"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 16:10",
+      "bibleText": "And he hath brought thee near to him, and all thy brethren the sons of Levi with thee: and seek ye the priesthood also?",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 3:10",
+        "Exodus 28:1",
+        "Hebrews 5:4-6",
+        "Hebrews 7:25"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses names the desire hidden beneath the appeal to equal holiness: “seek ye the priesthood also?” Korah and his brethren had been brought near, but now they want Aaron’s distinct work as well. The word “also” matters. They are not protesting exclusion from all sacred service; they are pressing beyond an existing privilege. God’s generosity toward them has become a platform for demanding what He gave to another family.\n\nThis question keeps the chapter from becoming a general defense of unlimited human authority. The priesthood is a specific covenant office established by God, with duties and boundaries laid down before Korah speaks. Aaron himself was chosen, not self-promoted. Hebrews applies that pattern to Christ, who did not glorify Himself by seizing high-priestly honor but was appointed by the Father. The believer’s confidence rests in this chosen High Priest. His ministry opens access to God and makes rivalry for a mediator’s place unnecessary.\n\nThe desire for priesthood also puts the wider congregation at risk. The priests guarded the holy approach and bore responsibility for sanctuary service; replacing that order by popular claim would expose many people to danger. Moses’ question is therefore pastoral as well as corrective. The office Korah seeks is a burden of mediation, not a prize detached from the lives it protects.\n\nThe New Testament’s language of a royal priesthood should be read through the Messiah who grants it. Every believer may offer spiritual sacrifices through Jesus Christ, while none becomes a second savior or replaces His heavenly service. Shared standing before God encourages mutual care. It does not vindicate the claim that any individual may appoint himself to whatever sacred authority he wants.\n\nThe later movement of the chapter gives a further answer to the ambition exposed here. Aaron’s distinctive office brings him into the path of a plague. Priesthood is not an exemption from the people’s distress but a commission to serve them in it. Korah’s company desires the censer as a sign of standing. Aaron will carry one as a means of intercession. The contrast reveals the spiritual difference between coveting a role and bearing its burden.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "כְּהֻנָּה (kehunnah) — priesthood",
+          "explanation": "The noun names the priestly office sought by Korah’s company. It is distinct from the Levitical service already granted to them. Later instructions again distinguish Aaron’s priesthood from the assisting work of the Levites (Numbers 18:1-7).",
+          "scriptureReferences": [
+            "Numbers 18:1-7",
+            "Exodus 29:9"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 16:11",
+      "bibleText": "For which cause both thou and all thy company are gathered together against the LORD: and what is Aaron, that ye murmur against him?",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 16:8",
+        "Numbers 3:10",
+        "Exodus 32:21-24",
+        "Hebrews 7:26-27"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses identifies the ultimate object of the revolt: the Lord. Aaron is a servant under appointment, so murmuring against him in this matter contests the One who assigned his work. This does not make every complaint about a religious leader rebellion against God. The text has already specified the office God established and the forbidden action Korah’s company intends. Its conclusion is grounded in those revealed facts.\n\n“What is Aaron?” strips away the imagined contest of personalities. Moses does not claim that his brother is flawless or naturally superior. Aaron had sinned at the golden calf and needed mercy like everyone else. Yet God had chosen him for a role that belonged to His provision for Israel. The New Testament warns against rejecting the mediator whom God has appointed; Christ’s priesthood, unlike Aaron’s, is sinless and enduring. To receive it is to trust grace rather than compete for sacred standing.\n\nThe Lord’s appointment carries moral weight precisely because Aaron is fallible. If the narrative rested on his flawless character, his failures would make the office collapse. Instead, the priesthood is a provision of divine mercy administered through a human servant who also needs atonement. That difference both forbids worship of leaders and forbids contempt for the way God has chosen to help His people. Christ finally unites the office with a perfect priest.\n\nThe difference between resisting misuse of human power and resisting God’s stated command is crucial. Israel has seen Moses consult the Lord, accept correction, and refuse personal gain. Here his claim can be tested against instructions already given. Future communities must likewise measure leaders by Scripture and conduct, rather than assuming that every protest against them is rebellion. Moses’ words identify the Lord as the injured party because the contested priestly boundary was the Lord’s own provision.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "נוֹעָדִים (no‘adim) — gathered together",
+          "explanation": "The verb carries the sense of assembling by agreement or appointment. Here the company has deliberately joined against the Lord’s arrangement, though its spoken complaint names Aaron. A similar gathering against God’s command is recalled in Numbers 14:35.",
+          "scriptureReferences": [
+            "Numbers 14:35",
+            "Numbers 16:19"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 16:12",
+      "bibleText": "And Moses sent to call Dathan and Abiram, the sons of Eliab: which said, We will not come up:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 16:1",
+        "Numbers 16:25",
+        "Numbers 16:30",
+        "Deuteronomy 25:7"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "After addressing Korah, Moses summons Dathan and Abiram. Their answer, “We will not come up,” refuses even to appear. The call might have given them a chance to state their case and hear Moses’ reply, but they reject the encounter. Their words also begin a series of reversals about going up and down: they accuse Moses of bringing them up from Egypt, while the ground will soon take them down.\n\nThese Reubenites are not seeking incense duty in the way Korah’s Levite allies are. Their quarrel centers on Moses’ leadership and the promised land. The narrative distinguishes the two fronts of revolt before displaying their shared refusal to accept God’s direction. Moses does not send soldiers to force an audience. He hears their message and later walks toward their tents with a warning to the surrounding people. Rejection of an invitation does not cancel his duty to seek the safety of others.\n\nThe refusal also shapes the later judgment. Moses does not deny the Reubenites a hearing; they deny him an audience. When he finally goes to their tents, they have another opportunity to respond to a warning delivered publicly. The narrative lets readers see the sequence of choices. It is easier to grasp their defiance when the words “we will not come up” are heard before the earth opens, rather than treating the judgment as an isolated surprise.\n\nThe wording “come up” may also suggest the formality of an appearance before a leader who hears a case. The Reubenites refuse the setting in which their accusation could be examined. That refusal does not prove every concern about the journey was invented; it shows that they will not submit their grievance to truthful review. The story can therefore distinguish honest lament over hardship from a campaign that rejects the possibility of correction.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "לֹא נַעֲלֶה (lo na‘aleh) — we will not come up",
+          "explanation": "The expression literally refuses to ascend, here meaning to appear before Moses. Its repetition in verse 14 underscores deliberate refusal, while the later descent into the earth supplies a grave narrative reversal (Numbers 16:30).",
+          "scriptureReferences": [
+            "Numbers 16:14",
+            "Numbers 16:30"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 16:13",
+      "bibleText": "Is it a small thing that thou hast brought us up out of a land that floweth with milk and honey, to kill us in the wilderness, except thou make thyself altogether a prince over us?",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 3:8",
+        "Exodus 2:23-25",
+        "Numbers 14:28-35",
+        "Psalm 106:24-25"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Dathan and Abiram echo Moses’ “small thing” question and turn it against him. They call Egypt “a land that floweth with milk and honey,” stealing the phrase used for the land God promised. Egypt had held Israel in bondage; memory shaped by anger now recasts slavery as abundance. They then say Moses brought them into the wilderness to kill them, although the Lord had delivered them from Pharaoh and had judged their refusal to enter Canaan in chapter 14.\n\nTheir charge that Moses makes himself “a prince” joins disappointment about the journey to suspicion of personal ambition. The wilderness graves were real and terrible, yet the cause cannot be told honestly while erasing Israel’s unbelief at Kadesh. When grievance reshapes a community’s memory, even deliverance can be called oppression. Moses’ response in verse 15 will deny that he has used his office for gain. The words here reveal how thoroughly the rebels have inverted the story of grace.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אֶרֶץ זָבַת חָלָב וּדְבָשׁ (erets zavat chalav udevash) — a land flowing with milk and honey",
+          "explanation": "The phrase normally describes the promised land, as in the Lord’s call to Moses (Exodus 3:8). Dathan and Abiram apply it to Egypt, reversing the story of liberation and revealing how resentment has altered their judgment.",
+          "scriptureReferences": [
+            "Exodus 3:8",
+            "Numbers 14:8"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 16:14",
+      "bibleText": "Moreover thou hast not brought us into a land that floweth with milk and honey, or given us inheritance of fields and vineyards: wilt thou put out the eyes of these men? we will not come up.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 13:27-32",
+        "Numbers 14:28-35",
+        "Deuteronomy 1:34-40",
+        "Joshua 24:13"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The complaint now turns from a distorted past to an unfulfilled future. Dathan and Abiram have no fields or vineyards in Canaan. That absence is true, but the accusation conceals the reason: the congregation refused to trust the Lord’s promise when the spies returned. The rebels make Moses solely responsible for a judgment pronounced after their own generation rejected the land. Their desire for inheritance is understandable; their refusal to reckon with the covenant story is destructive.\n\n“Wilt thou put out the eyes of these men?” likely accuses Moses of trying to blind or deceive the people. It can also evoke the violence of blinding, which makes the insult especially severe. In either case they end with the same refusal: “we will not come up.” The argument cannot move forward while the speakers refuse both the summons and the facts. The passage warns against using a real disappointment to justify false charges. God’s promise remained, but rebellion could not make its fulfillment immediate.\n\nThe promise of fields and vineyards was not an empty invention of Moses. The Lord had pledged a land with fruitfulness, and the scouts had seen its produce. Dathan and Abiram speak as though Moses personally owed them an estate at once. Their accusation removes God’s promise and the congregation’s refusal from the account. It makes a human leader the sole explanation for a covenant delay that the people’s own unbelief had brought about.\n\nFields and vineyards are concrete signs of settled life, precisely what wandering Israel lacks. The complaint touches a real ache in the camp. That is why it is powerful rhetoric. But a true description of present loss can carry a false account of its cause. The Lord had promised an inheritance and had led Israel to its threshold; the generation turned away. The accusation against Moses works by removing that refusal from the story.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "תְנַקֵּר (tenaqqer) — wilt thou put out",
+          "explanation": "The verb can describe gouging out eyes (Judges 16:21). Here the question may be a sharp figure for deceiving the leaders, though its violent literal sense sharpens the accusation. The text gives no evidence that Moses planned such an act.",
+          "scriptureReferences": [
+            "Judges 16:21",
+            "Numbers 16:12"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 16:15",
+      "bibleText": "And Moses was very wroth, and said unto the LORD, Respect not thou their offering: I have not taken one ass from them, neither have I hurt one of them.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "1 Samuel 12:3",
+        "Numbers 16:17",
+        "Numbers 16:22",
+        "Exodus 18:21"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses is “very wroth” at the charge, yet he carries his response to the Lord. He asks that their offering not be accepted, with the approaching incense test in view. His anger follows a grave public falsehood, rather than wounded vanity alone. He places his integrity before the divine Judge: he has not taken even a donkey from them and has injured none of them. The concrete animal makes the denial of exploitation unmistakable.\n\nSamuel will later ask Israel whether he has taken an ox or donkey or oppressed anyone. Both leaders recognize that public authority must be accountable in ordinary material dealings. Moses’ protest cannot make anger automatically righteous in every servant of God; it shows a leader answering a particular accusation with a verifiable claim. The Lord will decide the dispute. Moses’ later intercession for the congregation also prevents this prayer from being read as a wish for indiscriminate ruin.\n\nThe request concerning their offering also sharpens the distinction between appearance and acceptance. Incense can have the right smell and still be offered in a wrong spirit and by unauthorized hands. Cain’s offering had shown that God’s regard rests on more than the outward gift. Moses asks the Lord to disclose this moral reality publicly. That is a serious request, which must be read alongside his immediate plea for the surrounding congregation in verse 22.\n\nMoses’ denial of taking a donkey gives the community a standard it can assess. He has not enriched himself at their expense or injured the men now accusing him. Leaders who invoke divine authority must still answer questions about their conduct. This episode gives no shelter to exploitation cloaked in sacred language. Its defense of Moses rests partly on a claim about his actual treatment of the people.\n\nThe passage also asks readers to distinguish an honest plea for justice from a desire to see enemies ruined. Moses’ appeal about the offering is severe, and the text does not soften it. Yet he soon falls before God to plead that others not be consumed. The same leader can oppose a false claim and still seek the preservation of people caught near it. Holding both movements together keeps the chapter’s moral picture from becoming simple retaliation.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מִנְחָתָם (minchatam) — their offering",
+          "explanation": "The noun can describe a gift or offering presented to God. In this setting the anticipated incense presentation supplies the immediate reference. Moses asks the Lord to judge the men’s approach rather than accepting their allegation against him (Numbers 16:17-18).",
+          "scriptureReferences": [
+            "Numbers 16:17-18",
+            "Genesis 4:4-5"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 16:16",
+      "bibleText": "And Moses said unto Korah, Be thou and all thy company before the LORD, thou, and they, and Aaron, to morrow:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 16:5-7",
+        "Exodus 28:1",
+        "Numbers 3:10",
+        "Leviticus 10:3"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses returns to Korah and fixes the appointed encounter: his whole company and Aaron must stand before the Lord tomorrow. The repeated timing connects this instruction to the earlier promise that God would reveal whom He had chosen. No one should mistake the event for a private contest arranged behind closed doors. It will take place where Israel worships, under the Lord’s gaze.\n\nAaron is named alongside the challengers, so the test compares their claims directly. His inclusion does not put his priesthood up for a vote. God’s earlier instruction had already established it, and the test will expose the cost of contradicting Him. The narrative has allowed space for warning, rebuke, and reconsideration. Korah still leads his company toward the tent. By showing these steps, the chapter depicts judgment after sustained defiance rather than a sudden penalty for a misunderstood rule.\n\nThe appointed time also leaves the participants unable to hide behind confusion. Moses has identified the question, the location, and the action required. Korah’s company could still put down the censers and step back from its claim. The story records that they instead prepare to stand before God. Their choice makes the later fire an answer to a deliberate act, rather than to a stray word spoken in a heated argument.\n\nAaron’s presence in the announced assembly also prevents the contest from becoming a contest among rebels alone. The appointed priest stands as the visible alternative to their claim. His authority is not supplied by a larger faction, and the narrative does not ask him to campaign for support. The Lord will show what He has chosen. In that setting, the decisive question is not whose speech persuades most hearers, but whose offering God authorizes.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "לִפְנֵי יְהוָה (lifne YHWH) — before the LORD",
+          "explanation": "The expression locates the encounter in God’s presence and under His judgment. It is used of legitimate sanctuary service as well as this illicit attempt, so the identity and obedience of the worshipper matter (Leviticus 10:1-3).",
+          "scriptureReferences": [
+            "Leviticus 10:1-3",
+            "Numbers 16:18"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 16:17",
+      "bibleText": "And take every man his censer, and put incense in them, and bring ye before the LORD every man his censer, two hundred and fifty censers; thou also, and Aaron, each of you his censer.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 30:7-9",
+        "Numbers 16:2",
+        "Numbers 16:35",
+        "Hebrews 4:14-16"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The number of censers matches the number of leaders introduced at the opening. Each man must bring his own vessel, while Korah and Aaron bring theirs as well. What could sound like a shared political demand becomes a series of individual acts. The men cannot hide inside the prestige of a delegation: every censer represents a personal claim to draw near in priestly service.\n\nIncense had a place in Israel’s appointed worship, with Aaron’s sons charged to burn it. A fragrant offering does not become acceptable simply because it resembles a commanded rite outwardly. Who offers it, where, and under whose word all matter in this narrative. Hebrews later speaks of Christ as the High Priest appointed for us; through Him believers may approach God with confidence. The answer to a guarded sanctuary is God’s gracious mediator, not the assertion that any desired access is automatically safe.\n\nThe scene recalls an older warning about incense. Aaron’s sons had legitimate priestly status but died when they supplied unauthorized fire. Korah’s supporters lack even the office those sons possessed. They have reason to fear the test, yet reputation and the support of a crowd seem to make the risk acceptable to them. The narrative shows how a common cause can strengthen confidence without changing the truth of God’s instruction.\n\nThe phrase “every man” also prevents a leader from carrying the moral burden for everyone else. Korah initiated the challenge, but each of the two hundred and fifty takes a censer and acts. Group pressure may explain how they arrived, but it cannot make the offering someone else’s deed. This personal dimension will matter when Moses later pleads that the wider congregation not perish with the instigators. The story holds together shared influence and individual responsibility.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אִישׁ מַחְתָּתוֹ (ish machtato) — every man his censer",
+          "explanation": "The repeated individual expression assigns each challenger responsibility for his own act. The two hundred and fifty men named in verse 2 now present two hundred and fifty vessels, and each will face the outcome of that approach (Numbers 16:35).",
+          "scriptureReferences": [
+            "Numbers 16:2",
+            "Numbers 16:35"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 16:18",
+      "bibleText": "And they took every man his censer, and put fire in them, and laid incense thereon, and stood in the door of the tabernacle of the congregation with Moses and Aaron.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Leviticus 10:1-2",
+        "Numbers 16:7",
+        "Numbers 16:37-38",
+        "Exodus 30:34-38"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The company carries out Moses’ instructions. Fire and incense are placed in the censers, and the men stand at the entrance of the tent with Moses and Aaron. Their willingness to proceed is striking because the precedent of Aaron’s sons was well known. At this point the narrative offers no speech from the challengers. Their action itself is their answer to the warning.\n\nThe entrance gathers the opposing claims in one visible place. Aaron stands there as the priest whom God had appointed; the men stand there claiming the same privilege. Sacred objects and a sacred location cannot convert disobedience into worship. The later fate of the censers will make the distinction even sharper: the vessels become holy through presentation before the Lord, while their users are condemned. The holiness of God’s presence is real regardless of the motives with which people approach it.\n\nTheir location at the door is significant because it is a threshold. Israel could come to the sanctuary, but the priestly work within was assigned and regulated. The men stand at the point where their language of equal holiness must meet an actual boundary. The issue is no longer a theory about who matters to God. It is a concrete act at a holy place, performed in front of the ministers God had already named.\n\nTheir obedience to Moses’ procedural instruction is not obedience to the Lord’s priestly command. They follow the steps of the test in order to press a claim forbidden by the law that governs the sanctuary. This distinction guards against a shallow reading of ritual correctness. The coals, incense, and location can all be present while the heart of the action is rebellion. The test will reveal that holiness is not produced by assembling the right objects.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "פֶּתַח אֹהֶל מוֹעֵד (petach ohel mo‘ed) — door of the tabernacle of the congregation",
+          "explanation": "This is the meeting place at the sanctuary entrance, where the Lord could address Israel and His ministers. The location makes the challenge public and places it at the boundary of priestly service (Exodus 29:42-43).",
+          "scriptureReferences": [
+            "Exodus 29:42-43",
+            "Numbers 16:19"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 16:19",
+      "bibleText": "And Korah gathered all the congregation against them unto the door of the tabernacle of the congregation: and the glory of the LORD appeared unto all the congregation.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 14:10",
+        "Exodus 40:34-38",
+        "Numbers 16:24",
+        "Psalm 99:1"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Korah brings the wider congregation to the tent entrance against Moses and Aaron. The dispute has spread beyond the original leaders. A crowd gathered around the sanctuary may look like a religious assembly, but its purpose here is resistance to the Lord’s appointed servants. The people have heard the rebels’ language about common holiness; now they stand where that claim will be judged.\n\nThe glory of the Lord appears to all. Earlier, when Israel threatened Joshua and Caleb after the spies’ report, the same divine glory interrupted the congregation. Its appearance makes clear that God has not abandoned His dwelling or left the matter to human force. Yet the sight alone does not guarantee safety; the following command warns of judgment on the entire gathering. Revelation calls for a response. The crowd must decide whether to remain attached to Korah or heed the Lord’s word of separation.\n\nKorah’s ability to gather the congregation shows that influence can survive even after a clear warning. The crowd is no proof that his reading of holiness is right. Moses and Aaron appear greatly outnumbered, but the visible glory changes the terms of the confrontation. Israel must learn that God’s presence among them does not make the majority sovereign over His sanctuary. The One in their midst is free to judge their claims.\n\nThe appearance of glory also brings a limit to Moses’ speech. He has warned, rebuked, and specified the test; now God acts. A faithful servant may speak clearly without imagining that persuasion alone can settle every hardened dispute. Yet the Lord’s intervention will not remove Moses’ duty to plead for the people. He and Aaron will use their access to ask that the assembled congregation be spared. Their response rebuts the charge that they value position above people.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "כְּבוֹד־יְהוָה (kevod-YHWH) — glory of the LORD",
+          "explanation": "The expression marks God’s manifest presence, often associated with the cloud at the sanctuary. Its appearance before all Israel makes the coming verdict public, as it did during the earlier crisis at Kadesh (Numbers 14:10).",
+          "scriptureReferences": [
+            "Numbers 14:10",
+            "Exodus 40:34-35"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 16:20",
+      "bibleText": "And the LORD spake unto Moses and unto Aaron, saying,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 3:5-10",
+        "Numbers 4:17-20",
+        "Numbers 16:24",
+        "Hebrews 3:7-8"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The divine speech interrupts the crowded scene. Moses and Aaron are addressed together, although the rebels have accused both. The narrator gives no long preface or explanation before the command that follows. The brevity makes the moment urgent: the Lord who had promised to show His choice now speaks from His own dwelling.\n\nThroughout Numbers, divine speech has ordered the camp, assigned the Levites, and guarded the sanctuary. Here it must also answer the attempt to overturn those instructions. The same voice that gave Israel a place of approach will set a boundary against rebellion. Moses’ calling is not proven by his ability to win the crowd; it is confirmed by hearing and carrying out the Lord’s word. The community’s survival will depend on whether it listens when that word is relayed.\n\nThe verse’s shortness can be heard as a pause after the glory appears. No human argument fills it. Israel’s crisis now moves into the Lord’s speech, and the next verse will reveal the danger to the entire assembled community. That movement also prepares for Moses and Aaron’s intercession. They must respond to a judgment announced by God, not simply to the insult directed at themselves.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיְדַבֵּר יְהוָה (vayedabber YHWH) — and the LORD spake",
+          "explanation": "The familiar formula introduces divine instruction rather than Moses’ personal decree. Its placement after the visible glory ties the coming warning to the Lord who dwells among Israel (Numbers 16:19).",
+          "scriptureReferences": [
+            "Numbers 16:19",
+            "Numbers 16:23"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 16:21",
+      "bibleText": "Separate yourselves from among this congregation, that I may consume them in a moment.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 32:10-14",
+        "Numbers 16:22-24",
+        "Genesis 19:17",
+        "Jude 1:23"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "God tells Moses and Aaron to separate from the congregation because judgment is imminent. The warning assumes that they can move away; it is not a description of a blind force beyond God’s control. It also reveals how far the rebellion has spread. Korah’s organizers had drawn many into the gathering, so the assembly itself stood in danger.\n\nThe words “in a moment” communicate the speed with which divine judgment could fall. Moses and Aaron do not use the opening to secure their own safety. In the next verse they fall before the Lord and plead for the community. Their response is crucial to the chapter’s portrait of leadership: the men accused of self-exaltation seek life for the very people who opposed them. The Lord’s subsequent command will distinguish the instigators and call others away from their tents. Mercy comes through a warning that must be obeyed.\n\nThe command to separate also tests the leaders’ motives. If they chiefly sought personal vindication, they could obey at once and leave the hostile crowd behind. Instead they plead for others before moving. Their prayer does not deny that judgment is deserved. It asks God to act with knowledge of persons and degrees of responsibility. The later instruction to clear the rebel tents shows that this plea is heard without erasing the seriousness of the offense.\n\nThe contrast with Korah’s movement is sharp. He gathers people into danger; Moses and Aaron ask God to spare them. Korah speaks of the congregation’s holiness to justify an unauthorized offering; the two servants acknowledge its guilt and seek a way through it. The Lord will soon give the people a plain command to withdraw. Intercession and obedience meet there: the leaders ask for mercy, and the congregation must act upon the merciful warning it receives.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הִבָּדְלוּ (hibbadelu) — separate yourselves",
+          "explanation": "The command calls for physical separation from the endangered assembly. It reverses the Levites’ earlier separation for sanctuary service: here loyalty to God requires distance from a rebellious crowd (Numbers 16:9).",
+          "scriptureReferences": [
+            "Numbers 16:9",
+            "Numbers 16:24"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 16:22",
+      "bibleText": "And they fell upon their faces, and said, O God, the God of the spirits of all flesh, shall one man sin, and wilt thou be wroth with all the congregation?",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 18:23-25",
+        "Numbers 27:16",
+        "Hebrews 7:25",
+        "Numbers 16:24-26"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses and Aaron fall on their faces and address God as the One who knows the spirits of all flesh. Their plea asks whether the whole congregation should suffer for the sin of one man. Korah is the named instigator, though the narrative has shown others actively joining him. The prayer does not declare the wider crowd innocent. It appeals to God’s ability to distinguish the chief offenders from those who can still be called away.\n\nThis is a moment of intercession under threat. The two leaders had been accused of placing themselves above Israel, yet they place themselves before God on Israel’s behalf. Abraham had asked whether the Judge of all the earth would destroy righteous people with the wicked; Moses now seeks a discriminating judgment. The Lord answers with instructions that give the community room to separate from the rebel tents. God’s knowledge of each person supports the appeal for mercy without making defiance harmless.\n\nThe title “God of the spirits of all flesh” should be kept in this living scene. Moses is asking the Creator who knows every human breath and inward purpose to judge justly. It is not a lesson about disembodied souls. The concern is whether the entire assembly should be consumed with its ringleader. The Lord’s answer will preserve a broad way of escape while allowing the leaders’ defiance to meet a distinct verdict.\n\nMoses and Aaron had grounds to resent the crowd: it had listened to an accusation that they exalted themselves. Yet their first shared act after the threat is to speak for its preservation. This anticipates the shape of Christ’s mediation without making Moses or Aaron equal to Him. The Son intercedes for sinners on the basis of His own sacrifice, even though human hostility toward Him was far greater than the contempt faced by these servants.\n\nThe Lord’s answer does not erase every painful consequence. The rebel households will still face judgment, and children will be named among those present at the tents. The prayer instead keeps the whole congregation from being treated as one undifferentiated offender. Its success appears as an opportunity to leave. That is a merciful answer with an obligation attached. The people must respond to the warning if they are to benefit from the distinction Moses and Aaron sought.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אֵל אֱלֹהֵי הָרוּחֹת לְכָל־בָּשָׂר (el elohe haruchot lekhol-basar) — God of the spirits of all flesh",
+          "explanation": "The title confesses God’s authority over the life of every person and His knowledge of their inward condition. It gives no teaching here about conscious existence after death; Moses uses it to ask for a judgment that distinguishes persons (Numbers 27:16).",
+          "scriptureReferences": [
+            "Numbers 27:16",
+            "Genesis 18:25"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 16:23",
+      "bibleText": "And the LORD spake unto Moses, saying,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 16:22",
+        "Numbers 16:24-26",
+        "Exodus 32:14",
+        "Hebrews 3:7-8"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The Lord answers Moses’ plea with another instruction. The short verse matters because the next command is God’s response to intercession, not an independent scheme devised by Moses. The threatened destruction of the whole gathering gives way to a warning that people can obey. The one who prays must now speak and act.\n\nNumbers repeatedly joins prayer, revelation, and practical obedience. Moses does not treat God’s willingness to distinguish among the people as a reason to remain still. He receives a message that will require movement through the camp. Christ’s intercession likewise does not make His summons to repentance unnecessary. The Lord’s mercy reaches people through a word they must hear, and the remainder of the episode will show the urgency of leaving the rebels’ vicinity.\n\nA verse consisting only of the speech heading can still carry the story forward. God responds neither by abandoning His threatened judgment nor by dismissing the leaders’ prayer. He gives Moses a message that will spare those who take heed. The distinction between divine warning and human response is vital. The people must hear the command and move; the prayer of their leaders does not make their remaining beside the rebel tents harmless.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיְדַבֵּר יְהוָה אֶל־מֹשֶׁה (vayedabber YHWH el-Mosheh) — the LORD spake unto Moses",
+          "explanation": "The divine speech comes immediately after the leaders’ prayer. Moses will relay a command to the community, showing that the offered path of escape originates with God (Numbers 16:24).",
+          "scriptureReferences": [
+            "Numbers 16:24",
+            "Numbers 15:1"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 16:24",
+      "bibleText": "Speak unto the congregation, saying, Get you up from about the tabernacle of Korah, Dathan, and Abiram.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 16:22",
+        "Numbers 16:26-27",
+        "Genesis 19:12-17",
+        "2 Corinthians 6:17"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The congregation must move away from the dwellings of Korah, Dathan, and Abiram. The command turns an imminent communal catastrophe into an urgent choice. Those who gathered around the leaders are told to withdraw; nearness to the rebels can no longer be treated as neutral. God is marking a visible division before judgment falls.\n\n“Tabernacle” here refers to their encampment or tents, not the Lord’s sanctuary. The wording may describe the connected holdings of the leaders and their followers, while verse 27 specifically pictures Dathan and Abiram at their tent doors. The precise layout is less important than the public call to leave. Moses and Aaron had asked God to spare the congregation from the instigators’ fate. The Lord provides a way of separation, and Moses must announce it. Mercy is offered in a command that demands prompt obedience.\n\nThe call to move away gives the people a test quite unlike the censer test. They do not need to claim an office, carry an object, or perform a rite. They need to believe the warning enough to leave the dangerous place. Their obedience will be visible to one another and to the households that remain. The Lord’s mercy here takes the plain form of a direction that ordinary Israelites can understand and carry out.\n\nThe decision will be visible before the ground opens. Those who retreat show that they have received the warning, even if their earlier sympathies were mixed. Those who remain cannot say the Lord gave no opportunity to move. This public separation also helps the rest of Israel understand the coming judgment. It is directed at the rebel center after the wider congregation is called away, not an arbitrary disaster sweeping indiscriminately through every tent.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מִסָּבִיב לְמִשְׁכַּן (missaviv lemishkan) — from about the tabernacle",
+          "explanation": "In context mishkan denotes the leaders’ dwelling or encampment, since the people must move away from the rebel households. The same noun can denote the Lord’s tabernacle elsewhere, but its sense here is governed by the named men and their tents (Numbers 16:27).",
+          "scriptureReferences": [
+            "Numbers 16:27",
+            "Numbers 24:5"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 16:25",
+      "bibleText": "And Moses rose up and went unto Dathan and Abiram; and the elders of Israel followed him.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 11:16-17",
+        "Numbers 16:12",
+        "Numbers 16:26",
+        "Ezekiel 33:7-9"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses gets up and goes to Dathan and Abiram, the very men who had refused to come to him. He does not wait for them to change their minds before carrying the Lord’s warning to their neighborhood. The elders of Israel accompany him, making the action public and showing that the recognized leadership of the camp has not all joined the rebellion.\n\nThe movement is easy to miss amid the larger judgments. Moses crosses the camp in order to give surrounding people a chance to withdraw. His earlier prayer had sought to spare them; now he undertakes the costly work of warning them face to face. This is faithful leadership under accusation. It neither excuses the rebels nor abandons everyone near them to their fate. The elders’ presence also makes it harder to portray the warning as a private grudge. The Lord’s word is about to be heard where the danger lies.\n\nThe elders’ presence also prevents the episode from becoming a private clash between cousins or neighboring families. These are public representatives who follow Moses as he speaks near the Reubenite tents. The congregation has already seen prominent men join Korah; now it sees other leaders stand with the warning that comes from the Lord. Social standing alone cannot establish truth, but witnesses can help make a public appeal clear and accountable.\n\nMoses’ trip also sets his conduct against the charge that he wants the people dead in the wilderness. A leader seeking their destruction could have stayed away and let the crisis run its course. Instead he goes to the site of danger and speaks to the crowd. He cannot make the rebels repent, but he can ensure that others hear the Lord’s instruction. The action gives visible content to his earlier prayer that the whole congregation not be consumed.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיֵּלֶךְ (vayyelekh) — and went",
+          "explanation": "The verb marks Moses’ move toward those who refused his summons. His journey brings the divine warning to the endangered part of the camp. The elders follow as witnesses to this public appeal (Numbers 16:26).",
+          "scriptureReferences": [
+            "Numbers 16:12",
+            "Numbers 16:26"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 16:26",
+      "bibleText": "And he spake unto the congregation, saying, Depart, I pray you, from the tents of these wicked men, and touch nothing of their's, lest ye be consumed in all their sins.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 19:15-17",
+        "Numbers 16:24",
+        "Joshua 7:11-12",
+        "Revelation 18:4"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses addresses the surrounding congregation with a direct appeal to leave the tents and touch none of the rebels’ belongings. The instruction creates a practical path of escape. People may sympathize with Korah’s claims, but they need not stay entangled with the leaders once God has made the danger plain. The warning reaches beyond attitudes to physical movement and even to possessions.\n\n“Lest ye be consumed in all their sins” describes the danger of sharing the fate of those who persist in rebellion. It does not say every Israelite nearby has committed precisely the same offense. God is separating the community from the chief offenders while giving each hearer a chance to obey. The command resembles the call to leave a doomed place before judgment, as Lot was told to leave Sodom. Mercy is not passive here. It calls for a decisive departure from the place where defiance has settled.\n\nMoses’ warning names the tents “of these wicked men,” which is a moral judgment after the men have refused summons and rebuke. The surrounding people are still addressed as capable of departure. This difference matters. The chapter is severe, yet it does not erase the possibility of a changed course for those drawn near to the revolt. They can stop touching its goods and leave its shelter. The invitation to separate is itself an act of care.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "סוּרוּ־נָא (suru-na) — depart, I pray you",
+          "explanation": "The imperative asks the people to turn away from the rebel tents at once. It gives concrete form to the Lord’s prior command to move away, making separation a response to divine warning (Numbers 16:24).",
+          "scriptureReferences": [
+            "Numbers 16:24",
+            "Genesis 19:17"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 16:27",
+      "bibleText": "So they gat up from the tabernacle of Korah, Dathan, and Abiram, on every side: and Dathan and Abiram came out, and stood in the door of their tents, and their wives, and their sons, and their little children.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 26:10-11",
+        "Numbers 16:12-14",
+        "Ezekiel 18:20",
+        "Psalm 42:1"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The people withdraw from the area as commanded. Dathan and Abiram, however, stand at their tent doors with their households. Their posture is public and defiant after two refusals to come to Moses and after a warning delivered in person. The narrative places them visibly at the center of the coming event, while others have moved away.\n\nThe mention of wives, sons, and little children gives the judgment its painful human weight. It should not be flattened into a story about adult leaders only. The text does not assign the children their fathers’ guilt, and a later census explicitly says that Korah’s sons did not die in this event. Families can suffer terribly from a leader’s obstinacy. The scene calls for grief as well as sober recognition of judgment. It also prevents easy assumptions that every descendant of a rebel was condemned; God’s mercy preserved a line that would later serve in Israel’s worship.\n\nThe verse creates a painful contrast between the movement of the wider crowd and the stillness of the households at the doors. Some who had been near the rebels obeyed and withdrew. Dathan and Abiram remain visible with their families. The account does not tell us what each family member understood or chose, so it should not be used to assign equal moral guilt to every person named. It shows how an adult leader’s stance can expose dependents to catastrophe.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "טַפָּם (tappam) — their little children",
+          "explanation": "The term names dependents in the households standing at the tents. Their presence gives the scene its tragedy, while Numbers 26:11 cautions against concluding that every child in Korah’s line perished.",
+          "scriptureReferences": [
+            "Numbers 26:11",
+            "Deuteronomy 1:39"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 16:28",
+      "bibleText": "And Moses said, Hereby ye shall know that the LORD hath sent me to do all these works; for I have not done them of mine own mind.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 3:10-12",
+        "Numbers 12:6-8",
+        "Numbers 16:29-30",
+        "Deuteronomy 18:21-22"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses states the purpose of the sign before anything happens: Israel will know that the Lord sent him to perform these works. The issue is not whether Moses can produce an impressive display. His accusers have said he acts from self-interest and has failed the people. He now puts his whole commission under a public test that he cannot control by ordinary means.\n\n“Of mine own mind” points to an action springing from Moses’ own heart or initiative. Earlier the Lord had commissioned him and repeatedly spoken the instructions that shaped Israel’s journey. The coming event will confirm that the authority behind his work is divine. This does not make every later leader’s personal claim to speak for God self-authenticating. Moses specifies a sign before the witnesses and places its outcome beyond himself. Scripture calls God’s people to test claims of authority by His revealed word and acts.\n\nThe phrase “all these works” reaches beyond the next moment. Moses has led Israel from Egypt, transmitted sanctuary instructions, and carried the people through repeated crises. Dathan and Abiram have portrayed that service as a private bid to rule. The sign will not provide a full biography of Moses, but it will vindicate the source of his commission at the point where it is challenged. His words direct attention away from his own power to the Lord who sent him.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מִלִּבִּי (millibbi) — of mine own mind",
+          "explanation": "Literally “from my heart,” the phrase denies that Moses invented these works from private desire. The approaching sign is meant to vindicate the Lord’s commission, which began when God sent him to bring Israel out of Egypt (Exodus 3:10).",
+          "scriptureReferences": [
+            "Exodus 3:10",
+            "Numbers 16:30"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 16:29",
+      "bibleText": "If these men die the common death of all men, or if they be visited after the visitation of all men; then the LORD hath not sent me.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 14:28-35",
+        "Numbers 16:30-31",
+        "Deuteronomy 18:21-22",
+        "Psalm 90:10"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses first names the outcome that would disprove his claim. If the rebels die an ordinary human death, then the Lord has not sent him in this matter. The statement is unusually stark: Moses allows the congregation to weigh the coming event against a clear condition rather than leaving room for a vague interpretation afterward.\n\nThe “common death of all men” does not make ordinary dying insignificant. It contrasts a natural end with the sudden, distinctive event Moses predicts next. Israel’s earlier generation had already been told it would die in the wilderness because it refused to enter the land. Dathan and Abiram would eventually share that general fate if no special judgment occurred. Moses’ point is that a singular divine act will settle whether their present accusations are against a man grasping for power or against the Lord who sent him.\n\nThe conditional form gives the witnesses a way to understand the event without being told merely to trust Moses’ interpretation after the fact. There will be an observable contrast between an ordinary death and the predicted opening of the earth. Scripture sometimes sets prophetic claims beside such public signs, yet it also warns against signs that draw people away from God’s revealed commands. Here the sign supports a commission already grounded in the Lord’s dealings with Israel.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "כְּמוֹת כָּל־הָאָדָם (kemot kol-ha’adam) — the common death of all men",
+          "explanation": "The phrase denotes the ordinary course of human mortality. Moses contrasts it with the extraordinary judgment he will announce in the next verse; the distinction serves as a public test of his commission (Numbers 16:30).",
+          "scriptureReferences": [
+            "Numbers 16:30",
+            "Ecclesiastes 3:19"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 16:30",
+      "bibleText": "But if the LORD make a new thing, and the earth open her mouth, and swallow them up, with all that appertain unto them, and they go down quick into the pit; then ye shall understand that these men have provoked the LORD.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 16:33",
+        "Psalm 106:17",
+        "Ecclesiastes 9:5",
+        "1 Corinthians 15:52-54"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses now names the other outcome: if the Lord brings about a new event and the ground opens beneath the rebels, Israel will know that they have despised Him. “Quick” means alive. The predicted descent is terrifying precisely because they stand healthy before the camp and will be suddenly buried. Moses attributes the act to the Lord; he does not claim control over the earth.\n\n“The pit” translates Sheol, the realm of the dead or the grave in Old Testament speech. The verse describes death by the earth’s opening, not a journey into conscious life beneath the ground. Verse 33 makes the outcome explicit: they perished from among the congregation. The miracle’s meaning is also explicit. Rebellion against Moses’ God-given commission has become contempt for the Lord. The passage should be allowed to teach that grave judgment without importing a picture of immortal souls surviving the collapse. Hope beyond death must come from God’s power to raise the dead.\n\nThe verse’s use of “create” for the new event highlights the Lord’s power over the ground beneath Israel’s feet. The land they had refused to enter remained a promised inheritance, but the earth of the camp would now become a witness against those who charged Moses with withholding it. The sign is tailored to their accusation. Those demanding a place of higher rule are removed from the living assembly by a descent no human leader could arrange.\n\nReading Sheol as the grave preserves the order of the narrative. The people descend alive because the rupture catches them before death; they perish when the ground closes. The Old Testament can use the language of going down to Sheol for death without describing conscious residence there. The later biblical hope is that the Lord will call the dead from their graves. Christ’s resurrection gives that hope its sure foundation.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "שְׁאוֹל (she’ol) — the pit",
+          "explanation": "The term here names the grave or the state of the dead, into which the rebels are taken by a sudden burial. The narrative says they “perished” (Numbers 16:33); it gives no basis for conscious activity beneath the earth.",
+          "scriptureReferences": [
+            "Numbers 16:33",
+            "Psalm 16:10"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 16:31",
+      "bibleText": "And it came to pass, as he had made an end of speaking all these words, that the ground clave asunder that was under them:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 16:28-30",
+        "Deuteronomy 11:6",
+        "Psalm 106:17",
+        "Exodus 15:12"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The ground splits as Moses finishes speaking. The timing is the center of the verse. He had set out a public condition, and the event occurs at once, before the witnesses can treat his announcement as a prediction fitted to an ordinary accident. The narrative presents the opening as the Lord’s answer to the challenge against His chosen servant.\n\nNo geological explanation is offered, and none is needed to grasp the claim being made. The text does not invite readers to search for a particular fault line; it connects a specific, sudden rupture to Moses’ words and God’s judgment. This sober account also keeps the destruction from becoming spectacle for its own sake. The split ground is a sign to the congregation that its accusations had crossed from human resentment into contempt for God. The next verses name the lives and households lost, forcing the reader to face the cost rather than admire the wonder.\n\nThe timing also answers the charge that Moses has staged a human punishment. No sword is raised by an army, and no tribunal sentences the men after a lengthy hearing. Moses has spoken in the hearing of the people; the ground acts as he said the Lord would cause it to act. That does not turn the event into a model for human leaders to imitate. It remains a singular divine sign within Israel’s wilderness history.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַתִּבָּקַע הָאֲדָמָה (vattibbaqa ha’adamah) — the ground clave asunder",
+          "explanation": "The verb depicts the earth splitting open. Its occurrence immediately after Moses’ conditional words makes the rupture the promised public sign, not simply a background feature of the wilderness (Numbers 16:30).",
+          "scriptureReferences": [
+            "Numbers 16:30",
+            "Psalm 106:17"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 16:32",
+      "bibleText": "And the earth opened her mouth, and swallowed them up, and their houses, and all the men that appertained unto Korah, and all their goods.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 26:10-11",
+        "Deuteronomy 11:6",
+        "Exodus 15:12",
+        "1 Chronicles 6:31-38"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The earth swallows the rebels, their households, their goods, and the men belonging to Korah’s company in that location. The judgment strips away the possessions and standing for which the leaders had contended. Those who had challenged God’s appointed order are removed from the congregation they sought to lead. The verb “swallowed” recalls earlier acts in which the Lord defeated enemies threatening His people.\n\nThe account does not require the claim that every person related to Korah died. Numbers 26:11 says his sons survived; later Scripture names descendants who served as singers. Nor does it clearly locate Korah himself at one precise point when the ground opened, since his challenge also involved the censers at the sanctuary. The narrative emphasizes the fate of his company and the public verdict. Such care over the text’s limits matters when speaking of a judgment that reached households. The loss is real and tragic without adding names or scenes the passage does not supply.\n\nThe narrative’s restraint is important. It does not catalogue every child or explain every household’s location, and later Scripture makes clear that some of Korah’s descendants lived. The reader can therefore mourn the breadth of the loss without claiming knowledge the text withholds. What is certain is that the rebel households and possessions are taken, and Israel sees that the Lord has judged the challenge to His commission.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַתִּבְלַע (vattivla) — and swallowed",
+          "explanation": "The verb describes complete engulfing by the opened earth. It echoes the song of deliverance in which the earth swallowed Egypt’s forces, but here the judgment falls within Israel’s camp (Exodus 15:12).",
+          "scriptureReferences": [
+            "Exodus 15:12",
+            "Psalm 106:17"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 16:33",
+      "bibleText": "They, and all that appertained to them, went down alive into the pit, and the earth closed upon them: and they perished from among the congregation.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 16:30",
+        "Numbers 26:11",
+        "Ecclesiastes 9:5",
+        "John 5:28-29"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The wording joins an extraordinary manner of death to an unmistakable end. They go down alive, the earth closes over them, and “they perished from among the congregation.” “Alive” describes their condition at the moment the ground opens, not their condition after it closes. The horror lies in sudden burial before the eyes of Israel. The narrative gives no report of speech, movement, or awareness continuing beneath the earth.\n\nSheol, rendered “the pit,” is used here for the grave. This is not a descent to a conscious underworld. Ecclesiastes says the dead know nothing, and the hope of God’s people rests in resurrection rather than an immortal soul that escapes death. Numbers itself later notes that Korah’s sons did not perish, preserving a distinction between those swallowed and surviving descendants. The verse calls Israel to take divine judgment seriously while keeping its language about death in the bounds the text provides. The Lord who can close the earth over the living is also the One who will ultimately raise the dead through Christ.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיֹּאבְדוּ (vayovedu) — and they perished",
+          "explanation": "The final verb states the outcome of the descent: the people were lost from the living congregation. It rules out reading the scene as a report of conscious existence in an underworld; resurrection remains a distinct future act of God (John 5:28-29).",
+          "scriptureReferences": [
+            "Numbers 16:30",
+            "John 5:28-29"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 16:34",
+      "bibleText": "And all Israel that were round about them fled at the cry of them: for they said, Lest the earth swallow us up also.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 16:26-27",
+        "Numbers 16:41",
+        "Psalm 106:17-18",
+        "Hebrews 3:12-13"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The surrounding Israelites flee when they hear the cry. Their fear is understandable: they have just watched a division open beneath people who stood among them. “Lest the earth swallow us up also” shows that the event reaches beyond the destroyed households. Those who had gathered around Korah recognize that their own position might have placed them in danger.\n\nThe flight also confirms the mercy in Moses’ earlier warning to leave the tents. Distance did not make the judgment unreal, but obedience to the call had separated the congregation from the point of destruction. Fear alone, however, will not settle their hearts. The next day many will accuse Moses and Aaron again despite what they have seen. The chapter therefore distinguishes a moment of terror from lasting repentance. God’s people need more than shock; they need a renewed trust in His word and the mediator He provides.\n\nTheir cry, “Lest the earth swallow us up also,” reveals a fear that reaches the bystanders’ own bodies. They are no longer debating whether the congregation is holy in the abstract. They must reckon with the Lord’s power in the middle of their camp. Yet the subsequent complaint shows how quickly fear can be reorganized into anger when the heart refuses the meaning of a warning. A momentary escape needs to become enduring obedience.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "קֹלָם (qolam) — their cry",
+          "explanation": "The word can mean sound or voice. Here it conveys the audible alarm accompanying the collapse, which drives the surrounding Israelites away. Their response shows that they witnessed the judgment as a danger near them, not a distant rumor (Numbers 16:27).",
+          "scriptureReferences": [
+            "Numbers 16:27",
+            "Numbers 16:41"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 16:35",
+      "bibleText": "And there came out a fire from the LORD, and consumed the two hundred and fifty men that offered incense.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Leviticus 10:1-2",
+        "Numbers 3:10",
+        "Numbers 16:17-18",
+        "Hebrews 5:4-6"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Fire from the Lord consumes the two hundred and fifty men who offered incense. Their fate answers the priestly claim, while the opened ground answered the challenge to Moses’ commission. The two judgments thus correspond to the two parts of the rebellion. Aaron’s sons had also died by divine fire when they brought unauthorized fire before the Lord; the precedent should have made the risk unmistakable.\n\nThe statement identifies the men by their action: they offered incense. They were not condemned for wanting the congregation to be holy; they enacted a claim to priestly service contrary to the Lord’s command. The fire is judgment, and the death is real. Later instructions about their censers will show that holiness cannot be reduced to moral approval of a person. The objects had been presented before God and must be handled as holy, though the offerers died. The scene points to the necessity of the mediator God appoints, fulfilled in Christ’s priesthood.\n\nThis fire is not an invitation for later communities to punish dissent by violence. The narrative attributes the act to the Lord and links it to a specific priestly boundary repeatedly given in the law. Human authorities are themselves subject to God’s word and to justice. For the Christian reader, the enduring lesson concerns reverence for the appointed mediator and humility before the holiness of God, rather than a license to seize divine judgment into human hands.\n\nThere is also a stark difference between the challengers’ incense and Aaron’s in the final scene. Their vessels express a bid to acquire the priesthood; his censer will be carried into the plague on behalf of others. The same material object exposes two very different purposes. That literary pairing prevents the chapter from ending its teaching at the fire. It leads the reader onward to the priestly ministry that preserves life.\n\nLater Scripture remembers Korah’s rebellion as a warning about defiance, yet it does not invite delight in the deaths. Moses and Aaron’s intercession already taught the congregation to seek life where possible. The fire’s public certainty should lead hearers to sober self-examination and renewed trust in God’s provision. The chapter’s movement toward Aaron’s rescue of the accused community shows that judgment is never its only concern. The Lord also appoints a mediator to preserve those who will receive His mercy.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַתֹּאכַל (vattokhal) — and consumed",
+          "explanation": "The verb literally depicts fire eating or consuming. Its use here presents a decisive death, like the fire that came from the Lord against Aaron’s sons after their unauthorized offering (Leviticus 10:2).",
+          "scriptureReferences": [
+            "Leviticus 10:2",
+            "Numbers 16:21"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 16:36",
+      "bibleText": "And the LORD spake unto Moses, saying,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 16:35",
+        "Numbers 16:37-40",
+        "Numbers 17:10",
+        "1 Corinthians 10:11"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The Lord speaks again after the fire. Judgment is followed by instruction, because the aftermath of unauthorized worship still requires careful handling. The men have died, but the censers they carried remain at the sanctuary. Israel must learn from the event without treating sacred objects as ordinary debris.\n\nThis brief transition also keeps the narrative anchored in God’s word. Moses does not decide on his own how to display the rebels’ equipment or how to teach the community. The Lord directs Eleazar through him. The pattern will turn a moment of destruction into a lasting warning at the altar. Divine judgment is not presented as an outburst with no further purpose; the next command will preserve a visible memory so that future worshippers need not repeat the same fatal presumption.\n\nThe chapter could have moved directly from the fire to the next day’s murmuring, but the Lord pauses to preserve a lesson. The bronze of the censers will be worked into the altar. Thus the place of sacrifice receives a testimony from the failed approach to God. Worshippers will see that sacred service cannot be claimed by ambition and that warnings serve their future safety. Memory is made part of the camp’s ongoing worship.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיְדַבֵּר יְהוָה (vayedabber YHWH) — and the LORD spake",
+          "explanation": "The recurring formula introduces a fresh command after the deaths. God now orders the treatment of the censers and the lesson they will teach Israel, as He had ordered the original boundaries of priestly service (Numbers 3:10).",
+          "scriptureReferences": [
+            "Numbers 3:10",
+            "Numbers 16:37"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 16:37",
+      "bibleText": "Speak unto Eleazar the son of Aaron the priest, that he take up the censers out of the burning, and scatter thou the fire yonder; for they are hallowed.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 3:32",
+        "Leviticus 21:10-12",
+        "Numbers 16:38",
+        "Exodus 29:37"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Eleazar, Aaron’s son, must collect the censers from the burned area and scatter their coals away. The separation of vessel and fire is deliberate: the offered fire is removed, while the metal objects are kept. Eleazar’s role fits his responsibility for the sanctuary and avoids drawing Aaron himself into the remains of those who died.\n\nThe Lord says the censers “are hallowed.” Their sacred status comes from having been presented before Him, not from the moral worth of their owners. That distinction might seem surprising after the judgment, but it prevents Israel from treating the holy sphere as something people can manipulate. Even an unauthorized offering does not make contact with God’s presence trivial. The censers will be reshaped for the altar, where they will tell future generations both that the Lord is holy and that He has appointed a way for His people to approach.\n\nEleazar’s selection also matters for the family line at issue. The Lord directs the son of Aaron to handle the objects left by those who contested Aaron’s priesthood. He does so under command, not as a victory display. His work is humble and practical: collect metal, scatter coals, and prepare the material for craftsmen. The task demonstrates that priestly authority includes careful stewardship after crisis, even where the work is difficult and uncelebrated.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "קָדֵשׁוּ (qadeshu) — they are hallowed",
+          "explanation": "The plural refers to the censers after their presentation before the Lord. Their consecrated status does not approve the offerers’ rebellion. The altar likewise makes what touches it holy in Exodus 29:37.",
+          "scriptureReferences": [
+            "Exodus 29:37",
+            "Numbers 16:38"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 16:38",
+      "bibleText": "The censers of these sinners against their own souls, let them make them broad plates for a covering of the altar: for they offered them before the LORD, therefore they are hallowed: and they shall be a sign unto the children of Israel.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 27:1-2",
+        "Exodus 30:1-3",
+        "Numbers 16:40",
+        "Hebrews 10:19-22"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The dead are described as sinners who acted against their own lives. Their censers are to be hammered into broad plates for the altar. A vessel once held in self-assertion becomes a fixed covering at the place of sacrifice. Each worshipper who sees it is to remember the fate of those who tried to cross the priestly boundary.\n\nThe altar in view is the bronze altar in the court, suited to bronze plating; the incense altar inside the tent was covered with gold. The text does not claim the metal itself can atone for the rebels. It says the censers were presented before the Lord and therefore must remain in sacred use. God turns their failed act into a sign for others. The warning protects life by teaching that access to God follows His appointment. Christ later provides the enduring priestly access toward which Israel’s guarded sanctuary pointed.\n\nA “sign unto the children of Israel” is meant to be seen repeatedly. Bronze attached to the altar will catch attention when sacrifices are brought, binding memory of judgment to the place where God receives offerings. The people are meant to ask why the covering is there and learn the boundary before anyone tests it again. The sign’s purpose is protection through remembrance, even while it bears witness to the real deaths of the first offenders.\n\nThe wording “against their own souls” should be read as life language. The men’s defiance cost their lives; the verse offers no portrait of souls escaping the fire. In Numbers, life is precious and can be lost through rebellion, while the Lord remains able to give life beyond death. The altar covering teaches the living to heed Him. It does not create a shrine to the dead or ask Israel to imagine their continuing presence in the metal.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "בְּנַפְשֹׁתָם (benafshotam) — against their own souls",
+          "explanation": "Here nephesh concerns their lives: the men sinned at the cost of life. The phrase should not be read as a claim about an immortal soul. Similar usage speaks of a person endangering his own life (Proverbs 20:2).",
+          "scriptureReferences": [
+            "Proverbs 20:2",
+            "Numbers 16:35"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 16:39",
+      "bibleText": "And Eleazar the priest took the brasen censers, wherewith they that were burnt had offered; and they were made broad plates for a covering of the altar:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 16:37-38",
+        "Exodus 27:1-2",
+        "Numbers 16:40",
+        "Numbers 17:10"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Eleazar carries out the command. The bronze censers used by the men who died are collected and hammered into plates for the altar. The narrator does not linger over the work, but the labor matters. A priestly son handles the remains under God’s direction, and the finished metal makes the warning durable. The altar itself will bear the memory each time Israel comes with offerings.\n\nThe change from portable censer to attached covering is a fitting reversal. The rebels had carried the vessels as claims to authority; now no one can carry them away for private advancement. Their metal remains in the service of worship under the Lord’s command. The act also refuses to waste the sacred material or treat it as a trophy. It is neither a celebration of the men’s deaths nor an erasure of them. The community must remember the danger and the gracious boundary that guards future worshippers.\n\nThe command is fulfilled without a new dispute over what to do with the metal. Eleazar accepts the Lord’s direction, and the community’s altar is altered. In a chapter crowded with refusal, this simple obedience has quiet weight. It shows how the sanctuary returns to ordered service after a public breach. The priest does not claim the censers for his family’s wealth, nor are they thrown away as though contact with the holy place meant nothing.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "רִקֻּעֵי פַחִים (riqqu‘ei pachim) — broad plates",
+          "explanation": "The expression describes metal beaten thin into sheets. The censers lose their former use as handheld incense vessels and become a fixed covering on the altar, preserving the warning in a visible form (Numbers 16:40).",
+          "scriptureReferences": [
+            "Numbers 16:40",
+            "Exodus 39:3"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 16:40",
+      "bibleText": "To be a memorial unto the children of Israel, that no stranger, which is not of the seed of Aaron, come near to offer incense before the LORD; that he be not as Korah, and as his company: as the LORD said to him by the hand of Moses.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 3:10",
+        "2 Chronicles 26:16-19",
+        "Hebrews 5:4-6",
+        "Hebrews 10:19-22"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The purpose of the altar covering is stated plainly: no one outside Aaron’s line is to come near to offer incense before the Lord. “Stranger” here means a person unauthorized for that priestly act, including a Levite from another family. The memorial is preventive. It warns Israel so that another household need not learn the same boundary through death.\n\nThe wording returns to the central dispute of verse 3. All Israel was called to holiness, yet this particular ministry remained assigned to Aaron’s descendants. The lesson is about the Lord’s choice, not the inherent superiority of Aaron’s family. Later a king who tried to burn incense would meet resistance from the priests. In the New Testament, Christ is the appointed High Priest who opens the way to God through His own sacrifice. Believers share in His grace by coming through Him, rather than claiming an independent right to replace His mediation.\n\nThe memorial addresses a danger that could recur long after the first witnesses die. Generations who never saw Korah’s company will still encounter the altar covering and the explanation attached to it. God’s command therefore guards future worshippers through inherited memory. The boundary remains tied to the purpose of the priesthood: someone appointed by God must draw near on behalf of the people. The final plague episode will show why that office matters for their survival.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "זָר (zar) — stranger",
+          "explanation": "The term here denotes anyone outside the authorized priestly line for incense service. It is a boundary of office, not a statement that other Israelites lack covenant worth. Numbers 3:10 had already warned against an unauthorized person approaching priestly duties.",
+          "scriptureReferences": [
+            "Numbers 3:10",
+            "Numbers 18:7"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 16:41",
+      "bibleText": "But on the morrow all the congregation of the children of Israel murmured against Moses and against Aaron, saying, Ye have killed the people of the LORD.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 16:22-26",
+        "Numbers 16:35",
+        "Psalm 106:24-25",
+        "Hebrews 3:12"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The very next day, the congregation accuses Moses and Aaron of killing “the people of the LORD.” The speed of the reversal is unsettling. They have heard the warning, seen the ground open, and witnessed fire consume the incense offerers, yet they recast the deaths as the work of the mediators who had pleaded for them. Korah’s claim that the whole congregation was holy still shapes their interpretation.\n\nThe accusation is false in the story’s own terms. Moses had asked God to spare the gathering and had gone to warn those near the tents. Aaron had stood where the Lord commanded. The people’s grief over lost leaders may be real, but grief does not make blame true. By attributing divine judgment to human malice, they refuse the meaning the event was meant to teach. The episode warns how a hardened reading of events can survive even overwhelming evidence and quickly threaten a community again.\n\nThe words “people of the LORD” are painful because the speakers apply them to the rebels while denying the Lord’s own verdict on the rebellion. The title itself is true of Israel’s covenant community; its use here becomes a way to dismiss God’s action. The error lies not in caring about those who died, but in charging their rescuers with murder. The congregation has begun to call good evil at the very moment it most needs discernment.\n\nTheir accusation also shows that a dramatic sign cannot force trust. The previous day provided visible judgments and an audible warning, yet the people interpret them through loyalty to the fallen leaders. The next divine appearance will meet the same hardened outlook. This makes Aaron’s later run into the plague even more striking: he acts for people whose false account of the recent deaths has put him and Moses under renewed suspicion.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיִּלֹּנוּ (vayyillonu) — murmured",
+          "explanation": "The verb describes collective grumbling against Moses and Aaron. It recalls the earlier wilderness complaints, many of which were ultimately directed against the Lord who led Israel (Exodus 16:8).",
+          "scriptureReferences": [
+            "Exodus 16:8",
+            "Numbers 14:27"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 16:42",
+      "bibleText": "And it came to pass, when the congregation was gathered against Moses and against Aaron, that they looked toward the tabernacle of the congregation: and, behold, the cloud covered it, and the glory of the LORD appeared.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 16:3",
+        "Numbers 16:19",
+        "Exodus 40:34-38",
+        "Numbers 14:10"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The gathering against Moses and Aaron draws the congregation’s eyes toward the tent. The cloud covers it, and the Lord’s glory appears again. The scene repeats the visible divine intervention at the earlier crisis, but the people have returned to opposition after only one night. What they call the leaders’ crime is about to be answered by the God who dwells in the tabernacle.\n\nThe cloud had guided Israel and marked the Lord’s presence throughout the journey. Here its familiar sign becomes a witness against the crowd’s refusal to learn. God is present among His people, just as Korah had argued in verse 3; that presence cannot be enlisted to support every claim made in His name. It is both gift and searching holiness. The renewed appearance sets the stage for another threat of judgment and, astonishingly, another act of mediation for the same congregation.\n\nThe cloud’s covering recalls the day the tabernacle was filled with glory. Israel’s camp was never an ordinary political gathering with a distant deity invoked for legitimacy. The Lord truly dwelt among them and guided their journey. Korah had cited that presence as if it erased priestly distinctions. Here it answers the crowd on its own terms: the God among them can reveal whether their accusation accords with His will.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הֶעָנָן (he‘anan) — the cloud",
+          "explanation": "The cloud marks the Lord’s dwelling and guidance. Its covering of the tent makes the divine presence visible in this new crisis, as at the dedication of the tabernacle (Exodus 40:34-35).",
+          "scriptureReferences": [
+            "Exodus 40:34-35",
+            "Numbers 9:15"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 16:43",
+      "bibleText": "And Moses and Aaron came before the tabernacle of the congregation.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 16:22",
+        "Numbers 16:45-47",
+        "Exodus 29:42-43",
+        "Hebrews 5:1"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses and Aaron move before the tent as the glory appears. The verse gives no speech from them. Their movement puts them at the place where God speaks, rather than at the front of a crowd they might attempt to control. They have been accused of killing the Lord’s people; they now stand before the Lord on those people’s behalf.\n\nThe act prepares for a second moment of intercession. Earlier they fell on their faces and received a command to separate the congregation from the rebel tents. This time the plague will begin before there is time for a long appeal. The two leaders’ presence at the sanctuary positions Aaron to carry the censer outward. The irony is profound: the priest whose office the rebels rejected will be the means by which many survive. His service is defined by bearing danger for others, not by enjoying religious rank.\n\nThere is no suggestion that Aaron runs into the people because he enjoys winning a contest. He first stands before the tent as a servant waiting on divine direction. When Moses gives the urgent order, he will move away from the safer sanctuary entrance into the diseased crowd. The narrative thus prepares the reader to see the priesthood as a ministry exposed to the people’s need, rather than an honor insulated from it.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיָּבֹא (vayyavo) — came",
+          "explanation": "The verb marks Moses and Aaron’s approach to the tent at the moment the glory appears. They go toward the place of divine instruction and the ministry that will soon be required of Aaron (Numbers 16:46).",
+          "scriptureReferences": [
+            "Numbers 16:46",
+            "Exodus 29:42"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 16:44",
+      "bibleText": "And the LORD spake unto Moses, saying,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 16:20-24",
+        "Numbers 16:36-38",
+        "Numbers 16:45-46",
+        "Hebrews 3:7-8"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "A new word from the Lord opens the final crisis. The brief announcement follows the crowd’s renewed accusation and the visible glory. It makes the command in verse 45 a divine response to rebellion, rather than Moses’ emotional reaction to slander. The Lord speaks while the congregation is again gathered against His appointed servants.\n\nThe repetition of divine speech across this chapter is deliberate. God named the way of separation, directed the altar memorial, and now addresses the danger of a community still refusing His warning. Human leaders do not have the last word over life and death here. Moses receives the word and immediately seeks a way for Aaron to act before the plague spreads further. In the midst of judgment, the story continues to make space for mediation.\n\nThe scene moves quickly from accusation to appearance to speech. The brevity leaves little room for the congregation to revise its claim before the threat is announced. Earlier warnings had been abundant: the censer test, the command to separate, the public judgment, and the new altar covering. The Lord’s next word arrives after those opportunities have been ignored. This order helps explain the speed of the final crisis without softening its severity.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיְדַבֵּר יְהוָה (vayedabber YHWH) — the LORD spake",
+          "explanation": "The formula again marks God as the source of the next instruction. It follows the appearance of His glory and precedes the warning of swift judgment (Numbers 16:42-45).",
+          "scriptureReferences": [
+            "Numbers 16:42-45",
+            "Numbers 16:36"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 16:45",
+      "bibleText": "Get you up from among this congregation, that I may consume them as in a moment. And they fell upon their faces.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 16:21-22",
+        "Numbers 16:41",
+        "Numbers 16:46-48",
+        "Exodus 32:11-14"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The Lord again tells His servants to move away so that the congregation may be consumed quickly. Moses and Aaron fall on their faces. Their posture repeats the intercession of verse 22, but the situation has grown more urgent: the people have rejected the first judgment’s lesson and directly blamed the mediators who had sought their safety.\n\nThe verse does not record a spoken prayer. The fallen posture is itself a plea, and Moses immediately instructs Aaron to hurry with incense. They do not stand aside to watch their accusers die. This response overturns the charge that they seek only power over the congregation. True priestly leadership is shown in an urgent movement toward endangered people. The judgment is real and severe, yet the narrative refuses to let it eclipse the labor of mercy that follows.\n\nThey fall where the people can be seen and the tent is near. Their posture asks God to spare those who have just maligned them, repeating the moral character of their earlier plea. But a plague can outrun speech, and Moses responds to its beginning with a direct command to Aaron. The moment shows prayer and action joined: dependence on God does not delay the work required to protect the endangered community.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיִּפְּלוּ עַל־פְּנֵיהֶם (vayyippelu al-peneihem) — they fell upon their faces",
+          "explanation": "The plural posture recalls their earlier appeal for the congregation. Here it leads immediately into Aaron’s urgent atoning action, showing intercession even when no words of prayer are recorded (Numbers 16:22).",
+          "scriptureReferences": [
+            "Numbers 16:22",
+            "Numbers 16:46"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 16:46",
+      "bibleText": "And Moses said unto Aaron, Take a censer, and put fire therein from off the altar, and put on incense, and go quickly unto the congregation, and make an atonement for them: for there is wrath gone out from the LORD; the plague is begun.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Leviticus 16:12-13",
+        "Numbers 16:35",
+        "Psalm 141:2",
+        "Hebrews 7:25",
+        "Revelation 8:3-4"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses tells Aaron to take a censer with fire from the altar and incense, then hurry into the congregation to make atonement. The irony is central. Men died because they used censers to seize priestly honor; Aaron uses one to save the very people who have challenged him. His fire comes from the appointed altar, and his action follows Moses’ direction in the face of divine wrath.\n\nThe plague has already begun, so the words “go quickly” matter. No animal is brought for sacrifice in this instant. Incense serves here in an extraordinary act of priestly intercession that turns aside judgment; it does not replace the ordinary sacrifices or become an independent source of forgiveness. The rising fragrance can call to mind prayer before God. Aaron’s ministry anticipates Christ, the greater High Priest, whose once-for-all sacrifice grounds His continuing intercession. The ancient priest runs through the camp; the risen Christ lives to intercede for those who come to God through Him.\n\nThe contrast with Korah is precise. Both scenes involve a censer, fire, and incense before the Lord. The rebels use them to challenge the appointed priesthood; Aaron receives an urgent charge to use them for atonement. The object has no independent power apart from God’s word and the authorized service. What saves the congregation is not a technique that anyone may copy at will, but the Lord’s merciful provision through the priest He chose.\n\nChrist fulfills the pattern without repeating the emergency ritual. His own blood, offered once, is sufficient for salvation, and His heavenly ministry continues to apply its benefits. Aaron had to rush because death was already moving through the camp. Jesus’ intercession does not depend on physical speed or a fresh sacrifice. His life is permanent, and His invitation to draw near remains open to those who trust Him.\n\nThe urgency of “go quickly” reveals the peril of delaying a response to the Lord’s warning. Earlier, the congregation had been told to leave the rebel tents before the ground opened. Now Aaron must move before the plague reaches more people. Both scenes portray mercy taking action in time. For Christians, the call to come to Christ should be heard with the same seriousness. His priestly intercession is sufficient, and the present opportunity to trust Him is a gift to receive rather than postpone.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וְכַפֵּר (vek happer) — and make an atonement",
+          "explanation": "The verb denotes an action that averts wrath here through authorized priestly mediation. The emergency setting explains the use of incense without a new animal sacrifice; Moses had likewise sought atonement for Israel through intercession (Exodus 32:30-32).",
+          "scriptureReferences": [
+            "Exodus 32:30-32",
+            "Numbers 16:47"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 16:47",
+      "bibleText": "And Aaron took as Moses commanded, and ran into the midst of the congregation; and, behold, the plague was begun among the people: and he put on incense, and made an atonement for the people.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 16:41",
+        "Numbers 16:46",
+        "Luke 23:34",
+        "Hebrews 7:25"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Aaron obeys and runs into the middle of the people. The plague is already among them, so his movement is toward danger rather than safety. He places incense on the altar fire in his censer and makes atonement for the congregation. The priest they accused of killing the Lord’s people now acts to halt their deaths.\n\nThe verse gives Aaron no speech, only swift obedience. That restraint suits the urgency of the moment. His action does not suggest that the people have earned rescue by repentance; the text records no such change in them. Grace reaches them while they are still guilty, through an appointed mediator. Yet the cost of rebellion is not erased: many have already died. The scene offers a powerful pattern of intercession for enemies, ultimately fulfilled by Christ, who entered our condition and now ministers for us before God. Aaron’s running is a small human picture of costly, active mercy.\n\nThe phrase “in the midst” places Aaron among those who had accused him. He does not pray from a distant safe point while other people bear all the risk. His obedience carries the appointed incense into the center of suffering. This is why the account can speak so forcefully about mediation: it becomes visible in the priest’s body and movement. Christ’s incarnation gives the greater reality, for He entered human life and bore sin to bring people to God.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיָּרָץ (vayyarots) — and ran",
+          "explanation": "Aaron’s speed answers the command to go quickly after the plague had begun. The verb gives physical force to his intercession: he moves into the stricken congregation to perform the priestly act (Numbers 16:46).",
+          "scriptureReferences": [
+            "Numbers 16:46",
+            "Numbers 16:48"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 16:48",
+      "bibleText": "And he stood between the dead and the living; and the plague was stayed.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 16:35",
+        "Psalm 106:23",
+        "Hebrews 7:25",
+        "Romans 5:8-10"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Aaron stands “between the dead and the living,” and the plague stops. The phrase gives spatial shape to mediation. On one side lie those already lost; on the other are people still in danger. Aaron’s presence with the censer marks the point at which the spreading judgment is stayed. The story neither minimizes the deaths nor treats the survivors as safe by their own merit.\n\nThis moment answers Korah’s challenge more fully than the fire did. Aaron’s priesthood exists for the life of the congregation. The same office that could not be seized by ambitious men is now exercised for those who opposed it. Christ’s priesthood exceeds Aaron’s: He offered Himself once and lives continually to intercede. His saving work is the only secure ground on which sinners may draw near to the holy God. The verse asks the reader to behold both the seriousness of death and the mercy of an appointed mediator.\n\nThe plague’s stoppage is a divine answer, not proof that Aaron possesses independent power over death. His censer and standing are meaningful because the Lord appointed him to serve and accepted his mediation. The office is vindicated by its life-preserving purpose. It was never meant to furnish Aaron with a throne above Israel or a reason to despise those outside his family.\n\nThe line between dead and living also points forward to resurrection hope. Aaron could halt the plague, but he could not restore those already dead. Christ has conquered death itself and promises to call the sleepers from their graves. The ancient intercession is therefore a real mercy with a limit; the greater High Priest brings a hope beyond the immediate survival of the camp. That hope rests on His risen life.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַתֵּעָצַר הַמַּגֵּפָה (vatte‘atsar hammaggefah) — the plague was stayed",
+          "explanation": "The verb means the outbreak was restrained or stopped. The cessation follows Aaron’s atoning intercession in the midst of the people, making the saving function of his appointed ministry unmistakable (Numbers 16:47).",
+          "scriptureReferences": [
+            "Numbers 16:47",
+            "Numbers 16:50"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 16:49",
+      "bibleText": "Now they that died in the plague were fourteen thousand and seven hundred, beside them that died about the matter of Korah.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 16:2",
+        "Numbers 16:35",
+        "1 Corinthians 10:11-12",
+        "Hebrews 3:12-13"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The narrator counts fourteen thousand seven hundred dead from the plague, in addition to those lost in Korah’s rebellion. The number refuses to let the reader turn the event into a vague lesson about authority. These were human lives in Israel’s camp, and the scale of loss shows how destructive the renewed accusation became. The count also distinguishes the plague from the earlier judgments rather than merging every death into one scene.\n\nThe verse follows the statement that Aaron stopped the plague. Mercy saved many, but it did not undo deaths that had already occurred. This tension belongs to the chapter’s sober theology. God’s judgment against defiant rebellion is real, and intercession is urgently needed. The New Testament reads wilderness failures as warnings for those who stand within a community of faith. Such warnings should produce humility and trust in Christ, not delight in the destruction of others. The numbered dead call the living to heed God’s word while the opportunity remains.\n\nThe total should be read after the report of the plague’s stoppage, so the count is both a record of loss and a measure of the disaster from which the rest were spared. It prevents easy triumphal language about the outcome. Aaron’s ministry matters because each person in the camp mattered. The narrative’s arithmetic preserves grief even as it witnesses to divine mercy.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אַרְבָּעָה עָשָׂר אֶלֶף וּשְׁבַע מֵאוֹת (arba‘ah ‘asar elef usheva me’ot) — fourteen thousand and seven hundred",
+          "explanation": "The precise tally identifies the scale of this later plague and separates it from the deaths connected with Korah. Numbers often counts people carefully, including when judgment has taken lives (Numbers 25:9).",
+          "scriptureReferences": [
+            "Numbers 25:9",
+            "Numbers 16:35"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 16:50",
+      "bibleText": "And Aaron returned unto Moses unto the door of the tabernacle of the congregation: and the plague was stayed.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 16:18",
+        "Numbers 16:48",
+        "Numbers 17:10",
+        "Hebrews 7:24-25"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Aaron returns to Moses at the entrance of the tent after the plague has stopped. The place where the challengers assembled with their censers now receives the priest who used a censer to protect the congregation. The repeated notice that the plague was stayed closes the episode on the fact of rescue rather than leaving the reader only with the death toll.\n\nThe return also restores the partnership of Moses and Aaron. Moses received and relayed the Lord’s word; Aaron carried out the priestly act among the people. Neither man’s role was self-created, and both roles served Israel’s life. Chapter 17 will give another sign of God’s choice, while chapter 18 will spell out responsibilities that guard the sanctuary and the congregation. Here the final image is a mediator back at the tent after standing among the dying. It points beyond Aaron to the faithful High Priest whose ministry does not end with one emergency, and through whom God’s people may live.\n\nThe final scene is calm in comparison with the running of the preceding verses. Aaron has completed the urgent service, the plague has ceased, and he stands again with Moses at the tent. The chapter has moved from a demand for priestly honor to a display of priestly responsibility. The next chapter’s budding rod will give a positive sign of life, but this ending has already shown that God’s chosen mediator serves the life of His people.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיָּשָׁב (vayyashav) — and returned",
+          "explanation": "Aaron comes back to the sanctuary entrance after the plague is halted. His return completes the movement outward to the people and back, leaving the congregation alive through the mediation God appointed (Numbers 16:46-48).",
+          "scriptureReferences": [
+            "Numbers 16:46-48",
+            "Hebrews 7:25"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    }
+  ],
+  "symbols": [],
+  "charts": [],
+  "images": [],
+  "crossReferences": [
+    "Exodus 19:6",
+    "Numbers 3:10",
+    "Leviticus 10:1-2",
+    "Psalm 106:16-18",
+    "Hebrews 5:4-6",
+    "Hebrews 7:24-25",
+    "1 Corinthians 10:11"
+  ],
+  "relatedConnections": [
+    {
+      "sourceText": "Numbers 16:3",
+      "relatedText": "Exodus 19:6",
+      "sources": []
+    },
+    {
+      "sourceText": "Numbers 16:33",
+      "relatedText": "Ecclesiastes 9:5",
+      "sources": []
+    },
+    {
+      "sourceText": "Numbers 16:48",
+      "relatedText": "Hebrews 7:25",
+      "sources": []
+    }
+  ],
+  "teachingNotes": {
+    "openingQuestion": "How can a true statement about everyone’s holiness be used to justify a false claim?",
+    "mainPoint": "God appoints the way His people approach Him; rebellion brings real judgment, while faithful mediation opens a path of mercy.",
+    "keyVerses": [
+      "Numbers 16:3",
+      "Numbers 16:22",
+      "Numbers 16:33",
+      "Numbers 16:48"
+    ],
+    "importantTerms": [
+      "holy",
+      "come near",
+      "censer",
+      "the pit",
+      "memorial",
+      "atonement"
+    ],
+    "discussionQuestions": [
+      "What part of Korah’s claim was true, and where did his conclusion go wrong?",
+      "How did Dathan and Abiram reshape the memory of Egypt and the promised land?",
+      "Why did Moses and Aaron plead for the people after being accused by them?",
+      "What does the altar covering teach about the purpose of a warning?",
+      "How does Aaron’s action in verses 46–48 illuminate Christ’s priestly ministry?"
+    ],
+    "commonMisunderstandings": [
+      "The shared holiness of Israel did not authorize every member to perform Aaron’s assigned priestly tasks.",
+      "The people swallowed by the earth died; the passage does not describe conscious souls living in an underworld.",
+      "Moses’ defense of his commission should not be used to shield every later leader from examination.",
+      "Aaron’s incense during the plague was an emergency act of appointed mediation, not a replacement for the sacrificial system."
+    ],
+    "emphasis": "Hold the two uses of the censer together: self-advancing incense brings judgment, while Aaron’s authorized incense protects the people who opposed him.",
+    "closingAppeal": "Heed the Lord’s warning, leave rebellion behind, and draw near through Jesus Christ, the High Priest who lives to intercede."
+  },
+  "evangelisticNotes": {
+    "mainDoctrinalTheme": "The holy God judges rebellion and provides an appointed mediator who brings life to guilty people, fulfilled in Christ’s enduring priesthood.",
+    "keyBibleTexts": [
+      "Numbers 16:22",
+      "Numbers 16:48",
+      "Hebrews 7:25",
+      "Romans 5:8"
+    ],
+    "flow": [
+      "Begin with the truth that God called His people holy and also gave them a way to approach Him.",
+      "Show how Korah’s company turned privilege into a demand for priestly authority and ignored God’s warning.",
+      "Describe Moses and Aaron pleading for the congregation, then Aaron running into the plague with incense.",
+      "Explain that Jesus is the appointed High Priest whose sacrifice and continuing intercession secure access to God.",
+      "Invite repentance, trust in Christ, and grateful obedience to His word."
+    ],
+    "simpleIllustrations": [
+      "A warning at a dangerous crossing protects travelers when they heed it; the bronze altar covering kept the cost of presumption before Israel.",
+      "A rescuer running toward a spreading fire gives a small picture of Aaron moving toward the plague for the people who accused him."
+    ],
+    "appealQuestion": "Will you come to God through Jesus, trusting the High Priest who gave Himself for sinners and lives to intercede for you?",
+    "cautions": [
+      "Do not portray the swallowed households as conscious in a world beneath the earth; the narrative says they perished.",
+      "Do not treat every challenge to a human leader as Korah’s rebellion; the issue here is a clearly revealed divine appointment.",
+      "Do not imply that Aaron’s incense or any human ritual earns the salvation Christ provides through His sacrifice."
+    ],
+    "sources": []
+  },
+  "reflectionQuestions": [
+    "Where am I tempted to discount a calling God has already given me because I desire another person’s role?",
+    "How might disappointment be distorting my memory of God’s past care?",
+    "When have I mistaken fear after a crisis for lasting repentance?",
+    "Am I willing to heed God’s warning and step away from a harmful allegiance?",
+    "How can I draw near to God through Christ and intercede for people who have opposed me?"
+  ],
+  "sources": []
+}

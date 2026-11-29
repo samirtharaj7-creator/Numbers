@@ -1,0 +1,2346 @@
+{
+  "chapterNumber": 14,
+  "title": "Unbelief, Intercession, and the Wilderness Sentence",
+  "summary": "Israel rejects the promised land; Moses pleads for mercy, God preserves the children, and a presumptuous assault ends in defeat.",
+  "historicalContext": "Israel stands near Canaan after the scouts have returned from forty days of surveying the land. The people have left Egypt, received the covenant at Sinai, built the tabernacle, and traveled under the cloud through the wilderness of Paran. Kadesh places them at the edge of a land promised long before to Abraham’s descendants. The scouts agree that the land is fruitful but differ sharply about whether Israel can enter it. Ten emphasize fortified towns and powerful inhabitants; Joshua and Caleb trust the Lord who brought the nation this far. Amalekites and Canaanites guard the southern approaches. The nation’s response therefore carries immediate military consequences and enduring covenant consequences. A generation counted for service and war must decide whether it will follow the Lord’s promise into the land.",
+  "literaryContext": "The chapter completes the scouting story begun in Numbers 13 and brings the unrest of chapters 11–12 to a decisive crisis. It moves from the people’s night of weeping and demand for a return to Egypt, through the faithful scouts’ appeal and the appearance of divine glory, to Moses’ intercession. God grants pardon to the nation while barring the unbelieving adults from Canaan. The forty scouting days become the measure of forty wilderness years; the children feared as prey receive the promise of entry. The immediate death of the ten misleading scouts confirms the verdict. The final ascent reverses the people’s earlier refusal in outward action while repeating its inward disobedience. Hebrews 3–4 later uses this failure to warn hearers against unbelief and to urge them to enter God’s rest through obedient faith.",
+  "themes": [
+    "Unbelief at the edge of promise",
+    "Faithful witness against the crowd",
+    "Moses’ intercession and divine mercy",
+    "Judgment within a preserved covenant",
+    "The children’s inheritance and patient waiting",
+    "Obedience to God’s present word"
+  ],
+  "outline": [
+    {
+      "range": "14:1-10",
+      "title": "The Congregation Rejects the Land",
+      "summary": "Israel weeps, proposes a return to Egypt, and threatens Joshua and Caleb when they urge trust in the Lord."
+    },
+    {
+      "range": "14:11-19",
+      "title": "Moses Pleads for the People",
+      "summary": "God announces possible destruction; Moses appeals to His name, revealed character, and past mercy."
+    },
+    {
+      "range": "14:20-25",
+      "title": "Pardon With a Generation Excluded",
+      "summary": "The Lord preserves the nation yet swears that the unbelieving adults will not enter, while Caleb will inherit."
+    },
+    {
+      "range": "14:26-35",
+      "title": "Forty Years for Forty Days",
+      "summary": "God sentences the counted rebels to die in the wilderness and promises that their children will know the land."
+    },
+    {
+      "range": "14:36-45",
+      "title": "The Scouts Judged and the Ascent Defeated",
+      "summary": "The ten misleading scouts die; the people mourn but defy the command to turn back and suffer defeat."
+    }
+  ],
+  "verses": [
+    {
+      "verse": "Numbers 14:1",
+      "bibleText": "And all the congregation lifted up their voice, and cried; and the people wept that night.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 13:31-33",
+        "Exodus 14:10-12",
+        "Psalm 106:24-25",
+        "Hebrews 3:16-19"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The night after the scouts’ report becomes a night of communal lament. The congregation has heard that the land is fruitful, yet its inhabitants and fortified towns now dominate the imagination. The people raise a single voice and weep as though defeat were already certain. Their tears are understandable as an expression of fear, but the narrative soon shows that fear is hardening into revolt. Israel is standing at the threshold of the gift promised to the fathers, with the evidence of God’s provision still fresh in memory.\n\nThe scene recalls earlier cries in the wilderness, when hunger and thirst seemed to cancel the meaning of the exodus. Here the threatened loss is greater: the people despair of receiving the land itself. Grief can be offered to God honestly, as the psalms teach; this gathering instead lets a hostile report define what God can do. The whole night gives time for anxiety to spread from one household to another. A shared emotion becomes a shared verdict before the Lord has been heard.\n\nHebrews remembers this generation as a warning about hearts that see God’s works and still refuse His promise. The chapter begins with weeping and ends with mourning after judgment, but between those tears lies a decision. The question is whether the people will bring their fear under God’s word or make fear their guide.\n\nThe account gives no speech from the people during the night, only sound and tears. Their later words expose what the weeping has come to mean. The pause between the report and the accusation is a reminder that a community’s interpretation of bad news is formed over time and can still be redirected by a faithful voice.\n\nThe Lord has given the congregation room to hear competing testimonies. The night’s end will therefore expose a choice, not an absence of information. Caleb had already challenged the fearful report before the general weeping began.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיִּבְכּוּ (vayyivku) — they wept",
+          "explanation": "The verb names real communal crying through the night. In this context the tears follow the discouraging report and precede open complaint; the action itself must be understood from the response it produces.",
+          "scriptureReferences": [
+            "Genesis 21:16",
+            "Numbers 14:39"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 14:2",
+      "bibleText": "And all the children of Israel murmured against Moses and against Aaron: and the whole congregation said unto them, Would God that we had died in the land of Egypt! or would God we had died in this wilderness!",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 16:2-3",
+        "Numbers 14:28-29",
+        "Psalm 106:24-25",
+        "Hebrews 3:18-19"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Israel’s grief turns toward Moses and Aaron in murmuring. The leaders are visible targets, but the complaint reaches the Lord who brought the people out and promised the land. Their wish to have died in Egypt or in the wilderness reverses the story of rescue. Egypt, the place of bondage and death for many of their children, is remembered as a preferable end. The wilderness, through which God has sustained them, is imagined only as a grave.\n\nThe complaint is collective: “all the children of Israel” and “the whole congregation” emphasize the breadth of the failure. Yet the next verses will identify a faithful minority, so the general wording need not erase Joshua and Caleb. The force of the speech lies in its rejection of the journey’s destination. Israel has been counted, ordered around the sanctuary, and led by the cloud; now the assembly speaks as if none of those gifts carried a promise worth trusting.\n\nTheir words will return in the divine sentence: the adults who ask to die in the wilderness will indeed fall there. Scripture treats speech as morally serious because it discloses the direction of the heart. The New Testament’s use of this episode joins unbelief to disobedience. Faith does not deny the existence of an armed enemy; it remembers whose covenant and presence define the contest.\n\nEarlier grumbling arose over immediate needs such as food and water. This complaint reaches the purpose of the whole journey. It shows how repeated unbelief can move from mistrusting God in a moment to questioning the goodness of His entire plan.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיִּלֹּנוּ (vayyillonu) — murmured",
+          "explanation": "This verb describes grumbling directed here at Moses and Aaron. The Lord later says that the same murmuring is against Him, revealing the covenantal weight of the people’s speech.",
+          "scriptureReferences": [
+            "Exodus 16:8",
+            "Numbers 14:27"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 14:3",
+      "bibleText": "And wherefore hath the LORD brought us unto this land, to fall by the sword, that our wives and our children should be a prey? were it not better for us to return into Egypt?",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 1:27-39",
+        "Numbers 14:31",
+        "Exodus 14:11-12",
+        "Psalm 106:24-27"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The people now accuse the Lord’s purpose itself. They ask why He has brought them to the land if swords will kill the men and their families will become spoil. The fears draw on the military obstacles described by the scouts, but the conclusion is an accusation against the giver of the promise. God’s deliverance is recast as a scheme to expose His people to ruin. Their concern for wives and children is sincere enough to move them, yet it rests on the assumption that God will abandon those very families.\n\nThe proposal to return to Egypt completes the inversion. Enslavement is treated as safety; freedom under divine guidance is treated as a trap. The text does not require Israel to pretend that Canaanite forces are harmless. Caleb and Joshua will urge them to reckon with a more decisive fact: the Lord is with them. At this point the assembly makes an enemy’s strength its final authority.\n\nGod will answer the specific fear about the little ones in verse 31. The children presumed doomed will enter and know the land their parents rejected. This does not make the forty wilderness years easy for them. It shows that God’s covenant purpose continues beyond the generation that has lost confidence. Parents who use their children’s future to excuse unbelief are confronted with God’s own care for those children.\n\nThe chapter’s structure sets up a deliberate irony. The adults predict the children’s capture, but God’s answer names those same children as future inhabitants. The narrative asks whose judgment about their welfare can be trusted.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "לָבַז (lavaz) — for a prey",
+          "explanation": "The expression pictures captives or goods taken as spoil after battle. Israel uses it for the children it fears losing; God takes up the same image when He promises their entry into the land.",
+          "scriptureReferences": [
+            "Numbers 14:31",
+            "Deuteronomy 1:39"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 14:4",
+      "bibleText": "And they said one to another, Let us make a captain, and let us return into Egypt.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Nehemiah 9:16-17",
+        "Exodus 13:21-22",
+        "Numbers 10:33-36",
+        "Acts 7:39-40"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The assembly moves from complaint to a plan: appoint a captain and go back to Egypt. Replacing Moses would mean rejecting the leader through whom the Lord had spoken and guided their march. The proposal also assumes that the way back can be chosen independently of the cloud and the covenant. The people want another authority because the present one continues to lead toward the land they now fear.\n\nNehemiah later remembers this moment as an attempt to return to bondage. That retrospective description exposes what fear has hidden from the assembly. The exodus was not simply a change of location; it was the Lord’s act of bringing slaves into His service and fellowship. Going back would deny both the rescue and the promise. Moses is not seeking to preserve a personal office. His leadership is part of the larger divine ordering of Israel’s journey.\n\nA crowd can make retreat appear courageous when it calls the retreat a new strategy. Here the proposed captain cannot make Egypt into a home of freedom. The narrative presses the reader to examine the direction of a decision, not merely its energy or apparent unity. God’s people need leaders who keep them attentive to His word, especially when the visible route seems dangerous.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "רֹאשׁ (rosh) — captain",
+          "explanation": "The word commonly means head and can denote a leader. In this proposal the chosen head would replace Moses for a journey backward, showing how leadership can be enlisted to formalize rebellion.",
+          "scriptureReferences": [
+            "Nehemiah 9:17",
+            "Deuteronomy 1:13"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 14:5",
+      "bibleText": "Then Moses and Aaron fell on their faces before all the assembly of the congregation of the children of Israel.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 16:22",
+        "Numbers 20:6",
+        "Deuteronomy 9:18-20",
+        "Psalm 106:23"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses and Aaron fall face down before the gathered assembly. The posture expresses alarm and humility in the presence of a crisis they cannot settle by argument or force. They have heard the people demand a replacement and a return to Egypt. They do not answer with a contest for personal authority. Their bodies acknowledge the gravity of defying the God whose sanctuary stands in the camp.\n\nFalling on the face recurs when Israel’s leaders confront a threat of judgment. It may accompany prayer, and the subsequent intercession shows that Moses’ concern is the nation’s life. The text does not record words from the two men here. That silence allows Joshua and Caleb to speak to the assembly while Moses and Aaron remain in an attitude of dependence. The leaders are powerless to manufacture trust in the people; only God’s presence and truth can turn them.\n\nThis posture also anticipates the mediator’s plea in verses 13–19. Moses will seek mercy for the very people who have rejected him. His willingness to stand for them foreshadows the greater intercession of Christ, who acts for sinners without sharing their rebellion. Authority in God’s household is thus shown in service and prayer at the moment when self-defense would be most tempting.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיִּפְּלוּ עַל־פְּנֵיהֶם (vayyippelu al-peneihem) — fell on their faces",
+          "explanation": "Prostration can mark reverence, distress, or petition. Here it occurs before the whole assembly at the height of rebellion and leads into the account of Moses’ intercession.",
+          "scriptureReferences": [
+            "Numbers 16:22",
+            "Joshua 7:6"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 14:6",
+      "bibleText": "And Joshua the son of Nun, and Caleb the son of Jephunneh, which were of them that searched the land, rent their clothes:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 13:6-8",
+        "Genesis 37:29-34",
+        "Joshua 14:6-9",
+        "Hebrews 3:12-14"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Joshua and Caleb tear their garments. Both had walked through the land with the other scouts and could speak as eyewitnesses. Their grief is therefore directed neither at ignorance of the dangers nor at disappointment in the soil. They lament the congregation’s refusal to trust God after receiving a good report alongside the fearful one. Torn clothing gives visible form to a moral and spiritual rupture within Israel.\n\nThe gesture differs from the posture of Moses and Aaron, yet the four men are united in opposing the revolt. Joshua, who will later lead Israel across the Jordan, and Caleb, who will receive territory near Hebron, begin here as witnesses whose testimony is rejected. Their position offers no immediate security. The crowd will soon discuss stoning them. Faithfulness is not measured by how quickly a true warning gains public support.\n\nThe New Testament calls believers to hold fast when many voices press toward unbelief. Joshua and Caleb do so from within the covenant community. They do not despise the people; they appeal to them. Their grief and speech belong together, because love for the assembly requires them to name its danger plainly while the opportunity to turn remains.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיִּקְרְעוּ בִּגְדֵיהֶם (vayyiqreʿu vigdeihem) — rent their clothes",
+          "explanation": "Tearing garments was a public sign of severe grief or shock. The two faithful scouts display sorrow over the community’s response before they try to persuade it.",
+          "scriptureReferences": [
+            "Genesis 37:29",
+            "Joshua 7:6"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 14:7",
+      "bibleText": "And they spake unto all the company of the children of Israel, saying, The land, which we passed through to search it, is an exceeding good land.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 13:23-27",
+        "Deuteronomy 1:25",
+        "Genesis 15:18-21",
+        "Hebrews 4:1-2"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Joshua and Caleb begin with the land itself: it is “an exceeding good land.” They had seen the same territory and the same inhabitants as the ten scouts. Their judgment does not erase fortified cities or strong peoples; it refuses to let those features cancel the goodness of what God has promised. The produce brought back in chapter 13 offered tangible evidence. The land is not a deceptive lure. It is a real inheritance capable of sustaining the people.\n\nThe intensified description answers the bad report at its root. Israel has heard that the land devours its inhabitants, a claim that transforms abundance into danger. The two witnesses restore the land’s proper significance as a gift. Their testimony invites the assembly to interpret what it has seen in the light of the covenant given to Abraham and renewed through Moses.\n\nThe goodness of the gift matters for faith. Trust in God is not contempt for the created world or indifference to the future of families. The Lord means to establish His people in a place where they can live under His instruction. Even so, no fertile soil can replace the giver. Later Scripture uses the failed entry to warn that a promise must be received through obedient trust; possession cannot be secured by sight alone.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "טוֹבָה הָאָרֶץ מְאֹד מְאֹד (tovah ha-aretz meod meod) — an exceeding good land",
+          "explanation": "The doubled intensifier stresses the scouts’ strong firsthand assessment of the land. Their words directly counter the frightening interpretation that has captured the congregation.",
+          "scriptureReferences": [
+            "Numbers 13:27",
+            "Deuteronomy 1:25"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 14:8",
+      "bibleText": "If the LORD delight in us, then he will bring us into this land, and give it us; a land which floweth with milk and honey.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 10:15",
+        "Numbers 13:27",
+        "Deuteronomy 1:30-31",
+        "Hebrews 4:2"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The two scouts make the promised gift depend on the Lord’s favor: if He delights in Israel, He will bring them in and give the land. Their conditional wording does not cast doubt on His power. It directs attention to the people’s relationship with Him. The nation cannot claim the gift while repudiating its giver. Yet the scouts speak with confidence that the Lord who led Israel from Egypt is able to complete the journey He began.\n\n“Milk and honey” is the familiar covenant picture of a land capable of sustaining households and flocks. It is concrete language for abundance, not a claim that entry will involve no struggle. The verbs “bring” and “give” place initiative with God. Israel will have to move and fight, but military success cannot be detached from divine presence. This is the heart of the witnesses’ answer to the spies’ fearful arithmetic.\n\nGod’s delight is never earned by an army’s size. It is received within a covenant of grace and expressed in trusting obedience. The pattern reaches its fullness in Christ, in whom the Father’s pleasure and the gift of life are secured for those who believe. For Israel at Kadesh, the next faithful act is simple and demanding: hear the Lord’s promise and follow where He leads.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "חָפֵץ (chafets) — delight",
+          "explanation": "The verb describes pleasure or favorable regard. Joshua and Caleb use it to locate Israel’s hope in the Lord’s gracious will and presence rather than in the nation’s military strength.",
+          "scriptureReferences": [
+            "2 Samuel 22:20",
+            "Psalm 18:19"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 14:9",
+      "bibleText": "Only rebel not ye against the LORD, neither fear ye the people of the land; for they are bread for us: their defence is departed from them, and the LORD is with us: fear them not.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 7:17-21",
+        "Psalm 27:1-3",
+        "Numbers 14:42-43",
+        "Hebrews 3:18-19"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The appeal sharpens: “rebel not ye against the LORD.” Fear of Canaan’s people has become rebellion because it governs Israel’s response to a clear divine promise. Joshua and Caleb do not claim the inhabitants are imaginary. They deny that those inhabitants possess a protection greater than the Lord’s. Calling them “bread for us” turns the ten scouts’ image of a devouring land upside down. Under God’s leadership, the feared enemy can be overcome.\n\n“Their defence is departed from them” uses the image of a protective shade. The faithful scouts place this against the Lord’s presence with Israel. The cloud over the camp has visibly guided and sheltered the nation; the Canaanites have no comparable covenant protection. The repeated “fear them not” is grounded in a stated fact, not in a demand for bold feelings. God is with His people, and therefore the assembly can act despite trembling.\n\nThe New Testament likewise joins trust and obedience. Faith receives God’s word as more decisive than the obstacle, and obedience follows from that trust. Courage detached from God will appear in verses 40–45 and fail. Here courage means refusing rebellion while moving in the direction He commands. The community must choose which presence it considers decisive: the armed defenders of the land or the Lord at the center of its own camp.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "צִלָּם (tsillam) — their defence",
+          "explanation": "Literally their shade, an image of shelter or protection. Joshua and Caleb say that such protection has left the inhabitants, whereas the Lord remains with Israel.",
+          "scriptureReferences": [
+            "Psalm 91:1",
+            "Isaiah 30:2-3"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 14:10",
+      "bibleText": "But all the congregation bade stone them with stones. And the glory of the LORD appeared in the tabernacle of the congregation before all the children of Israel.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 40:34-38",
+        "Numbers 16:19",
+        "Numbers 20:6",
+        "Hebrews 1:3"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The congregation answers the witnesses with a call to stone them. Persuasion has failed so completely that a faithful report is treated as a threat deserving death. The sentence is directed toward the men who have challenged the crowd’s fear, and the wider scene also imperils Moses and Aaron. Israel stands near the sanctuary while preparing violence against those who speak in the Lord’s name.\n\nBefore the stones are thrown, the Lord’s glory appears at the tent of meeting before all Israel. The visible manifestation recalls Sinai and the filling of the tabernacle. His presence interrupts the assembly and makes clear that the controversy is before Him. The God whom the people say has abandoned them is in their midst, but His nearness now exposes rather than comforts their unbelief. The glory that guides and shelters can also confront rebellion.\n\nThe episode moves from human debate to divine judgment. Joshua and Caleb cannot save themselves by a stronger argument, and Moses cannot govern the crowd by force. God preserves His witnesses and takes up the matter Himself. Scripture later identifies Christ with the radiance of divine glory; His presence too reveals the heart’s response to God. The question at Kadesh is whether Israel will welcome the Lord’s truth when it contradicts the crowd.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "כְּבוֹד־יְהוָה (kevod-YHWH) — glory of the LORD",
+          "explanation": "The phrase denotes the visible disclosure of God’s presence. Here it appears at the tabernacle in a moment of threat and judgment, recalling the glory that filled the sanctuary.",
+          "scriptureReferences": [
+            "Exodus 40:34",
+            "Numbers 16:19"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 14:11",
+      "bibleText": "And the LORD said unto Moses, How long will this people provoke me? and how long will it be ere they believe me, for all the signs which I have shewed among them?",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 14:31",
+        "Psalm 106:24-25",
+        "John 12:37",
+        "Hebrews 3:18-19"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The Lord addresses Moses with two searching questions. “How long” names an extended pattern rather than a single frightened response. Israel has witnessed deliverance from Egypt, the crossing of the sea, provision in the wilderness, and the divine presence at Sinai. Yet the people now act as though those signs give no reason to trust the promise of Canaan. Their refusal “to believe me” is personal: they reject the Lord’s word and treat His character as unreliable.\n\nThe KJV’s “provoke” carries the force of despising or spurning. The people are not merely uncertain about tactics. They have accused God of leading their families toward slaughter and have threatened those who defend His promise. Signs can establish that God has acted; they do not compel a heart to entrust itself to Him. The question therefore exposes the gulf between seeing wonders and hearing His voice.\n\nHebrews interprets the wilderness failure as unbelief that expressed itself in disobedience. That warning belongs to the church as well as to Israel’s history. Familiarity with sacred events and language is no substitute for present trust. Christ calls His people to hear Him today, while His word can still be received. The Lord’s question also prepares Moses’ plea: if the people deserve judgment, their hope must rest in God’s mercy.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "יְנַאֲצֻנִי (yenaatsuni) — provoke me",
+          "explanation": "The Hebrew verb conveys contempt or spurning. In this setting it describes treating the Lord and His promise as unworthy of trust after repeated signs of His faithfulness.",
+          "scriptureReferences": [
+            "Numbers 14:23",
+            "Psalm 10:3"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 14:12",
+      "bibleText": "I will smite them with the pestilence, and disinherit them, and will make of thee a greater nation and mightier than they.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 32:9-14",
+        "Deuteronomy 9:13-19",
+        "Psalm 106:23",
+        "Hebrews 7:25"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The Lord declares that He could strike the assembly with pestilence, disinherit it, and make a larger nation from Moses. The threat is severe because the rebellion is severe. Israel’s corporate survival is no automatic entitlement. The covenant giver remains free to judge a people who refuse His word, even while His promises to the fathers remain in view. Pestilence would bring the immediate end the murmurers themselves had imagined.\n\nThe offer to Moses recalls the golden calf crisis, when God spoke of beginning again through him. It tests what kind of mediator Moses will be. A private future of greatness is set before the man whose leadership the people have rejected. He does not accept it or argue for his own vindication. His answer will seek the preservation of the very nation that has challenged him.\n\nThe scene makes intercession more than a polite expression of sympathy. Moses stands between threatened judgment and guilty people and appeals to God’s own revealed character. In this he anticipates Christ, whose priestly ministry rests on His perfect obedience and saving sacrifice. God’s judgment is real; mercy is therefore costly and purposeful. The ensuing pardon will preserve Israel as a people without declaring the present generation’s rebellion harmless.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וְאוֹרִשֶׁנּוּ (veorishennu) — disinherit them",
+          "explanation": "The verb can mean dispossess or remove from an inheritance. In this context the Lord threatens to set aside the rebellious assembly and begin a greater nation through Moses.",
+          "scriptureReferences": [
+            "Numbers 14:23",
+            "Deuteronomy 9:14"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 14:13",
+      "bibleText": "And Moses said unto the LORD, Then the Egyptians shall hear it, (for thou broughtest up this people in thy might from among them;)",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 32:11-12",
+        "Deuteronomy 9:26-29",
+        "Joshua 7:9",
+        "Hebrews 7:25"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses begins his response with Egypt. The Egyptians know that the Lord brought Israel out “in thy might”; they had seen their own power overcome and would hear if the people were destroyed before reaching the land. Moses is not trying to inform God of a political fact. He is pleading from the public meaning of the exodus. The rescue of Israel has made the Lord’s name known beyond the camp.\n\nThis appeal is striking because Moses has personal cause to resent the assembly. Its members have murmured against him and spoken of appointing another captain. He nevertheless thinks first of how God’s saving work will be understood. He seeks a future for Israel that will honor the Lord rather than an enlarged house for himself. The prayer is grounded in the covenant story, not in any claim that the people are innocent.\n\nMoses’ words recall his plea after the golden calf. There too he invoked what Egypt might say if the delivered nation perished. This pattern teaches that intercession can be both honest about sin and bold about God’s promises. Believers have a greater mediator in Christ, who represents His people before the Father. His intercession never conceals guilt; it rests on the saving purpose that He Himself has accomplished.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "בְּכֹחֲךָ (bekhochaka) — in thy might",
+          "explanation": "The noun denotes strength or power. Moses invokes the Lord’s proven ability in bringing Israel from Egypt as he begins to plead for the nation’s preservation.",
+          "scriptureReferences": [
+            "Exodus 32:11",
+            "Deuteronomy 4:37"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 14:14",
+      "bibleText": "And they will tell it to the inhabitants of this land: for they have heard that thou LORD art among this people, that thou LORD art seen face to face, and that thy cloud standeth over them, and that thou goest before them, by day time in a pillar of a cloud, and in a pillar of fire by night.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 13:21-22",
+        "Exodus 33:11",
+        "Numbers 12:8",
+        "Deuteronomy 4:7"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The nations around Canaan have heard of the Lord’s extraordinary nearness to Israel. Moses lists what makes that reputation distinctive: God is among the people, He communicates with them, the cloud stands over them, and the pillar leads by day and by night. These details are the visible grammar of covenant guidance. Israel’s own complaint has ignored them, but the neighboring peoples have not. The sanctuary and the cloud make God’s relationship to the camp public.\n\n“Face to face” expresses the directness of divine communication; it does not mean that Israel has seen the unveiled divine essence. Moses himself had been told that no human can see God’s face in that sense and live. The phrase underlines the intimacy and clarity of guidance given through Moses. The Lord who directs the march has supplied more than a distant promise.\n\nMoses uses these realities to press his appeal. If the nation is wiped out, those who know of its unique guidance will draw conclusions about the Lord. The prayer seeks a way for mercy and justice to make His name known truthfully. The later church also bears a public witness: what it says about God must be joined to trust in His leading. Israel’s cloud reminds readers that God’s presence is a gift to obey, not a sign that disobedience has no consequence.\n\nThe image of cloud by day and fire by night also links the present camp with the departure from Egypt. God has accompanied Israel across each stage. The nations’ knowledge of that guidance becomes an argument for finishing the journey in a way that displays His faithfulness.\n\nThe description of the cloud also clarifies what is at stake in the proposed return to Egypt. To turn back would be to leave the path marked by the Lord who had sheltered them through the desert. Moses’ argument is therefore tied to the visible story of Israel’s actual march, not to an abstract concern for public relations. The memory of guidance leaves Israel responsible for what it does next, even as Moses asks the Lord to preserve its future before the watching nations.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "עַיִן בְּעַיִן (ayin beayin) — face to face",
+          "explanation": "Literally eye to eye, an idiom for direct encounter or clear communication. It emphasizes the Lord’s evident relationship with Israel through Moses, without claiming an unveiled vision of God.",
+          "scriptureReferences": [
+            "Numbers 12:8",
+            "Exodus 33:11"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 14:15",
+      "bibleText": "Now if thou shalt kill all this people as one man, then the nations which have heard the fame of thee will speak, saying,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 32:12",
+        "Deuteronomy 9:28",
+        "Joshua 7:9",
+        "Psalm 79:9-10"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses states the imagined result with painful plainness: if the Lord kills the people “as one man,” the nations will speak. The phrase pictures a complete and sudden destruction, as though a vast assembly could fall in a single blow. Moses does not dispute that God has power to do this or that Israel deserves judgment. His concern is how such an end would be read by peoples who have heard of the exodus and the Lord’s presence.\n\nThe prayer unfolds in stages. Egypt first hears; Canaan’s inhabitants repeat the account; then the nations draw a verdict. Moses sees Israel’s story as a public testimony to the Lord. The people’s conduct has already distorted that testimony, and a total destruction could add another false interpretation. This argument depends on God’s commitment to make His name known among the nations, a purpose larger than the survival of any one generation.\n\nIntercession here refuses indifference to both justice and mission. Moses asks for mercy because the Lord’s saving intention has been announced to the world. Christians pray with similar concern for God’s name when communities fail, though they have no ground for excusing wrong. Christ, the faithful mediator, secures the mercy toward which Moses’ prayer points, and He calls His people to bear a truthful witness to the Father.\n\nMoses has no assurance that the crowd will thank him if his prayer succeeds. His concern for their lives is therefore a form of leadership free from dependence on their approval. The prayer’s public horizon widens mercy beyond personal affection.\n\nThe prayer also refuses to separate Israel from the surrounding world. The nations are attentive, and their reading of events matters because the Lord has acted openly in history. Moses wants the final account to display the truth about God’s power and patience. That concern does not erase Israel’s guilt; it magnifies the need for a response in which mercy can be seen alongside judgment.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "כְּאִישׁ אֶחָד (keish echad) — as one man",
+          "explanation": "The idiom presents a whole group as if it were a single person. Moses uses it to describe a sudden destruction of the entire people, sharpening his appeal about what the nations would hear.",
+          "scriptureReferences": [
+            "Judges 6:16",
+            "Numbers 14:15"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 14:16",
+      "bibleText": "Because the LORD was not able to bring this people into the land which he sware unto them, therefore he hath slain them in the wilderness.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 15:18-21",
+        "Exodus 32:12-13",
+        "Deuteronomy 9:28",
+        "Romans 3:25-26"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses gives voice to the accusation he fears the nations will make: the Lord was unable to bring Israel into the promised land and therefore killed them in the wilderness. That inference would be false. God’s power has already been displayed over Egypt and at the sea. Yet the public knows only fragments of Israel’s inner history; observers could mistake divine judgment on unbelief for inability to fulfill a sworn promise.\n\nThe wording recalls the covenant oath to the fathers. Moses does not say that Israel can force God’s hand through its ancestry. He places the threatened destruction beside God’s announced purpose and asks that His action make the truth of His character visible. The problem is not a weakness in the Lord. It is the possibility that a ruined people would become the occasion for a lie about Him.\n\nThis prayer teaches concern for the Lord’s reputation without making human opinion the measure of divine justice. God will answer by preserving the nation and judging the rebellious generation over time. His promise will reach the children whom their parents thought doomed. In the gospel, Christ’s saving work likewise shows that God is both righteous and merciful. The cross answers human claims that grace is weakness or that judgment has the final word over those who trust Him.\n\nThe imagined report would turn the wilderness into evidence against God, though Israel’s own refusal is the immediate cause of the crisis. Moses seeks an answer in which the land promise and the Lord’s holiness both remain visible.\n\nMoses anticipates a particular false conclusion: inability. The accusation would make God’s covenant oath seem empty. His prayer asks the Lord to demonstrate that neither Canaan’s defenses nor Israel’s rebellion can cancel His ultimate purpose. The later entry of the children will answer that charge in history. God will keep the promise even as He refuses to reward the present refusal.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "יְכֹלֶת (yekholet) — able",
+          "explanation": "The expression concerns capacity to accomplish an undertaking. Moses quotes the possible charge that God lacked power, although the exodus had already disproved such a claim.",
+          "scriptureReferences": [
+            "Deuteronomy 9:28",
+            "Psalm 78:19-20"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 14:17",
+      "bibleText": "And now, I beseech thee, let the power of my Lord be great, according as thou hast spoken, saying,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 34:5-7",
+        "Psalm 62:11-12",
+        "Micah 7:18-19",
+        "Hebrews 7:25"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Having spoken of God’s reputation among the nations, Moses asks that the Lord’s power now be great “according as thou hast spoken.” The power he seeks is the strength to act in accordance with God’s self-disclosure at Sinai. Mercy toward a rebellious people is no lesser exercise of divine sovereignty. The Lord can hold back immediate destruction, preserve His covenant purpose, and still judge the wrong that has been committed.\n\nMoses’ wording prepares the quotation in the next verse. He does not devise a new portrait of God to fit the emergency; he returns to what God Himself said after the golden calf. That revelation came in another setting of grave covenant failure, so it is precisely suited to the crisis at Kadesh. Prayer draws courage from the consistency of the Lord’s character.\n\nThe request also exposes a false picture of strength. A ruler may display force by destroying opponents. The Lord reveals greater freedom: He can forgive, sustain a future for Israel, and make His justice known without surrendering His holiness. Christ’s intercession brings this pattern into clearer view. His saving power is exercised through self-giving obedience and a priestly ministry that keeps sinners before the Father’s mercy.\n\nThe verb “be great” is a request for the Lord’s power to be displayed, not a suggestion that His strength has diminished. Moses asks Him to act openly in keeping with the words He chose to reveal at Sinai.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "כֹּחַ אֲדֹנָי (koach Adonai) — power of my Lord",
+          "explanation": "The noun means strength or capacity. In this prayer Moses asks for divine power to be shown through the character God has already proclaimed, especially patience and mercy.",
+          "scriptureReferences": [
+            "Numbers 14:17",
+            "Nahum 1:3"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 14:18",
+      "bibleText": "The LORD is longsuffering, and of great mercy, forgiving iniquity and transgression, and by no means clearing the guilty, visiting the iniquity of the fathers upon the children unto the third and fourth generation.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 34:6-7",
+        "Deuteronomy 5:9-10",
+        "Ezekiel 18:20",
+        "Romans 3:25-26"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses recites the Lord’s declaration after the golden calf: He is patient, abundant in mercy, and forgiving of iniquity and transgression. The prayer does not minimize Israel’s rebellion. Its chosen words are broad enough to name twisted conduct and open defiance. Mercy is needed precisely because the people have no defense based on innocence. Moses relies on what the Lord has revealed about Himself.\n\nThe same confession says that God will not clear the guilty and that wrongdoing can reach succeeding generations. This is no contradiction within His character. Forgiveness does not declare evil good or erase every consequence. At Kadesh the nation will be spared immediate extinction, while the rebellious adults lose the land and their children endure years in the wilderness. The Lord’s patience preserves a future; His justice makes plain that covenant privileges cannot be used to sanctify revolt.\n\nThe reference to children describes the generational reach of sin, not an assertion that a child is condemned for a parent’s guilt irrespective of personal response. Later Scripture expressly distinguishes individual responsibility. Here the parents’ decisions shape the children’s circumstances, even as God promises those children the inheritance. At the cross, divine mercy and justice meet most fully: Christ bears sin so that forgiveness remains righteous and life can be offered to the guilty.\n\nThe order of the confession is instructive. Moses first names patience and mercy, then refuses to omit justice. Hope for the guilty is therefore grounded in the full divine character. A selective appeal to mercy that forgot holiness would no longer be Moses’ prayer.\n\nThe phrase about visiting iniquity should be heard within the covenant’s social reality. Adults teach, lead, and decide in ways that shape their children’s lives. The young at Kadesh will carry the cost of delay, yet they receive a distinct promise of entry. God’s justice takes generations seriously without dissolving each person’s responsibility to hear and respond to Him.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "רַב־חֶסֶד (rav-chesed) — of great mercy",
+          "explanation": "Chesed speaks of faithful covenant love, and the adjective stresses its abundance. Moses appeals to this revealed quality while acknowledging the Lord’s judgment of guilt in the same sentence.",
+          "scriptureReferences": [
+            "Exodus 34:6",
+            "Psalm 103:8"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 14:19",
+      "bibleText": "Pardon, I beseech thee, the iniquity of this people according unto the greatness of thy mercy, and as thou hast forgiven this people, from Egypt even until now.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 32:30-32",
+        "Psalm 106:23",
+        "Daniel 9:18-19",
+        "Hebrews 7:25"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The prayer finally becomes direct petition: “Pardon, I beseech thee.” Moses names the people’s iniquity and asks forgiveness according to the greatness of God’s mercy. He points to the Lord’s dealings with Israel from Egypt until this moment. The repeated failures of the journey have not exhausted His patience, and that history gives Moses grounds to plead again. The appeal rests wholly on divine compassion, not on a new promise of improved conduct from the crowd.\n\nMoses asks for the people’s continued life as a nation. He does not specify that every consequence must vanish. The answer in verse 20 will grant pardon, while verses 21–35 will bar the unbelieving adults from the land. This distinction matters. Forgiveness is a real act of mercy, yet it need not undo damage already done or remove every judicial result. The future of the covenant community can be preserved while particular rebels face the fruit of their choice.\n\nMoses’ words are an intercessor’s words. He is personally wronged by the people and still seeks their good before God. The greater mediator, Christ, offers more than a plea grounded in earlier patience: He has given Himself for sinners and lives to intercede. His grace summons a response of faith and obedience. The congregation at Kadesh shows how dangerous it is to receive repeated mercy while refusing the voice that calls one forward.\n\nThe prayer contains no bargain about an immediate military victory. Moses asks for the people to be spared before he knows how the route to Canaan will unfold. That restraint leaves room for the Lord’s answer to combine pardon with a long discipline.\n\nThe words “from Egypt even until now” cover a journey marked by both divine provision and human complaint. Moses recalls continuity in God’s mercy without claiming that the people have improved. The prayer therefore asks for a future grounded in the Lord’s long fidelity rather than a future guaranteed by Israel’s record. This is a fitting way to intercede when those prayed for cannot establish their own worthiness.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "סְלַח־נָא (selach-na) — pardon, I beseech thee",
+          "explanation": "The imperative requests forgiveness, with a particle of earnest entreaty. Moses places the people’s iniquity before God and asks for mercy on the basis of God’s own character.",
+          "scriptureReferences": [
+            "Numbers 14:20",
+            "Amos 7:2"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 14:20",
+      "bibleText": "And the LORD said, I have pardoned according to thy word:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 32:14",
+        "Psalm 106:23",
+        "Numbers 14:23",
+        "Hebrews 7:25"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The Lord answers with a clear grant: “I have pardoned according to thy word.” Moses’ intercession has mattered. The nation will not be destroyed in one stroke and replaced by Moses’ descendants. The divine response gives weight to prayer without suggesting that Moses has persuaded an unwilling God to become merciful. He pleaded from the Lord’s revealed character and covenant purpose, and the Lord acts consistently with them.\n\nThe following oath defines the scope of the pardon. Corporate preservation is granted, but the adults who rejected the promise will not enter Canaan. Mercy and judgment stand together in the narrative. The Lord remains with Israel through the wilderness and brings the next generation toward the land. The present refusal still has lasting consequences. A superficial reading of “pardoned” would miss both the reality of grace and the seriousness of unbelief.\n\nPsalm 106 recalls Moses as one who stood in the breach. His mediatorial role points forward to Christ, who lives to intercede and whose sacrifice supplies the foundation of forgiveness. Believers may therefore pray boldly for those who have failed, while telling the truth about the failure. The answer at Kadesh gives hope that God can preserve His work even amid grave rebellion, though His mercy must never be presumed upon.\n\nThe briefness of the divine answer contrasts with the length of Moses’ petition. God does not need to be informed or persuaded by a catalogue of merits. The decisive words come from His own freedom to forgive while governing the covenant justly.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "סָלַחְתִּי (salachti) — I have pardoned",
+          "explanation": "This direct divine declaration grants Moses’ plea. Its scope becomes clear from the ensuing judgment: the people continue as a nation, while the rebellious generation loses entry into the land.",
+          "scriptureReferences": [
+            "Numbers 14:19",
+            "Psalm 99:8"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 14:21",
+      "bibleText": "But as truly as I live, all the earth shall be filled with the glory of the LORD.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Isaiah 6:3",
+        "Habakkuk 2:14",
+        "Psalm 72:19",
+        "Hebrews 3:18-19"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The Lord solemnly swears by His own life. The oath gives certainty to what follows: His glory will fill the earth, and those who have repeatedly spurned Him will not see the land. God’s glory cannot be confined to the camp or made dependent on one generation’s obedience. He will make Himself known through both His faithfulness to the promise and His righteous response to rebellion.\n\nThe announcement follows the pardon and guards against mistaking it for an absence of judgment. The God whose glory appeared at the tent does not surrender His holiness when He spares Israel. His worldwide purpose continues while the unbelieving adults are excluded. The new generation will inherit a future that proves the covenant has not failed.\n\nThe language of glory also widens the horizon beyond Canaan. Israel was called to display the Lord’s name among the nations. Later prophecy looks for the whole earth to know His glory, and the New Testament locates its clearest disclosure in Jesus Christ. The oath invites confidence in God’s final purpose while warning that proximity to holy things does not guarantee participation in the promised rest. His glory is certain; the human response to His voice remains urgent.\n\nFor the generation hearing the oath, glory has a double edge. They had witnessed it as evidence of God’s nearness, but at the tent it now accompanies a verdict. The same holiness that makes the promise secure makes contempt for the giver perilous.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "חַי־אָנִי (chai-ani) — as I live",
+          "explanation": "The Lord swears by His own life to mark the certainty of the sentence. The formula introduces a solemn divine declaration rather than an uncertain possibility.",
+          "scriptureReferences": [
+            "Isaiah 49:18",
+            "Ezekiel 33:11"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 14:22",
+      "bibleText": "Because all those men which have seen my glory, and my miracles, which I did in Egypt and in the wilderness, and have tempted me now these ten times, and have not hearkened to my voice;",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 17:2-7",
+        "Psalm 95:8-11",
+        "Hebrews 3:7-12",
+        "Luke 4:1-13"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The sentence concerns people who have seen the Lord’s glory and His signs in Egypt and the wilderness. Their history of firsthand evidence makes the refusal at Kadesh especially grave. The ten plagues, the sea, food and water, and the sanctuary presence were not distant reports. These adults have lived through acts that displayed both God’s power and His commitment to bring them onward.\n\n“Tempted me now these ten times” describes repeated testing of the Lord. The number may express a full pattern of provocations rather than invite a precise list of ten incidents. The point is persistence: again and again the people have demanded that God prove Himself while refusing to heed His voice. Signs are meant to support trust in the speaker; here they are consumed without obedience. The final clause gives the decisive diagnosis.\n\nHebrews quotes the wilderness story to warn hearers against hardening their hearts after they have known God’s works. A history of received blessings does not make present disobedience safe. Christ faced testing in the wilderness and remained faithful to the Father, revealing the obedience Israel lacked. Those who follow Him are called to receive God’s gifts with grateful hearing, allowing remembered mercy to strengthen trust rather than become an excuse for another refusal.\n\nThe phrase “have not hearkened” gathers the earlier tests into one continuing refusal. The Lord had spoken through commands, promises, and appointed leaders. The crisis is thus an issue of listening as much as an issue of looking at the land.\n\nThe tenfold testing also reverses the purpose of the signs. Each work in Egypt and the wilderness should have taught the people that the Lord could be trusted at the next difficulty. Instead, they used each new challenge to put His faithfulness on trial again. The accumulation makes Kadesh a climax rather than an isolated lapse. Faith remembers what God has done and lets that memory govern a new act of obedience, while unbelief demands a fresh proof without ever accepting the former ones.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "נִסּוּ אֹתִי (nissu oti) — tempted me",
+          "explanation": "The verb means put to the test. Here the people repeatedly require God to prove Himself despite His prior acts, and the context links this testing to failure to hear His voice.",
+          "scriptureReferences": [
+            "Exodus 17:2",
+            "Psalm 95:9"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 14:23",
+      "bibleText": "Surely they shall not see the land which I sware unto their fathers, neither shall any of them that provoked me see it:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 15:18",
+        "Deuteronomy 1:34-35",
+        "Psalm 95:10-11",
+        "Hebrews 4:1-3"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The adults who have provoked the Lord will not see the land sworn to their fathers. Their exclusion is precise. God does not revoke the promise to Abraham, Isaac, and Jacob; He denies participation to the generation that refuses to trust Him. The land remains a gift and will be given to their children. The judgment therefore distinguishes covenant faithfulness from an unconditional guarantee to every individual who began the journey.\n\nThe repeated “see” language matters. The people saw God’s glory and signs, but they will not see the inheritance toward which those signs were leading. Sight of divine wonders alone did not produce faithful hearing. Their refusal to enter when commanded has closed this particular opportunity. The rest of the chapter will show that a later attempt to seize the land without God cannot reopen it.\n\nHebrews takes this event as a warning about failing to enter God’s rest through unbelief. Its application extends beyond geography while retaining the seriousness of the historical event. Faith receives the promise and moves with God’s word. Christ opens the way to the final inheritance through His obedience and priestly work; His people should not confuse association with the covenant community with a living response to His voice.\n\nThis exclusion marks a real loss within Israel’s historical calling. The later promise of resurrection does not make the forfeited life in Canaan trivial. God’s gifts in the present matter, and repeated refusal can close opportunities that cannot be recovered by a later show of resolve.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "לֹא־יִרְאוּ (lo-yirʾu) — shall not see",
+          "explanation": "The negative form states exclusion from the promised land. It contrasts with the same generation having seen the Lord’s glory and miracles in verse 22.",
+          "scriptureReferences": [
+            "Numbers 14:22",
+            "Deuteronomy 1:35"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 14:24",
+      "bibleText": "But my servant Caleb, because he had another spirit with him, and hath followed me fully, him will I bring into the land whereinto he went; and his seed shall possess it.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 14:6-14",
+        "Deuteronomy 1:36",
+        "Numbers 32:11-12",
+        "Hebrews 10:35-36"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Caleb is named as an exception because he had “another spirit” and followed the Lord fully. His distinction is a settled disposition of trust expressed in loyal action. He saw Canaan’s giants, stood beside the other scouts, and heard the crowd’s threats, yet he took the Lord’s promise as decisive. This faithfulness is not presented as an isolated burst of bravery. It marks the direction of his life.\n\nGod promises to bring Caleb into the land he explored and to give his descendants a possession there. Joshua will also be named in verse 30, so Caleb’s mention here does not exclude his fellow witness. The promise will wait through long wilderness years. Caleb’s obedience includes patient fellowship with a community whose unbelief delays his inheritance. Later he will ask for the hill country he once saw, still trusting the Lord in old age.\n\nThe expression “my servant” gives Caleb an honor higher than the crowd’s approval. Grace has formed in him a willing response to God’s word. The New Testament’s call to perseverance speaks to the same need: faith continues over time, not only at the first moment of danger. Caleb’s story encourages steadfast obedience while leaving the inheritance firmly in God’s giving hand.\n\nCaleb’s descendants share the promised possession, extending the effect of one man’s fidelity beyond his lifetime. The same chapter has shown that parents’ unbelief burdens children. Here faithful trust leaves a different inheritance, though that inheritance still arrives by the Lord’s gift.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "רוּחַ אַחֶרֶת (ruach acheret) — another spirit",
+          "explanation": "The phrase describes a different disposition from the fearful assembly. Caleb’s trust in God showed itself in consistently following the Lord where the others refused to go.",
+          "scriptureReferences": [
+            "Numbers 32:12",
+            "Joshua 14:8"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 14:25",
+      "bibleText": "(Now the Amalekites and the Canaanites dwelt in the valley.) To morrow turn you, and get you into the wilderness by the way of the Red sea.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 1:40",
+        "Deuteronomy 2:1",
+        "Numbers 14:42-45",
+        "Numbers 21:4"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The parenthetical notice places Amalekites and Canaanites in the valley, precisely where an attempted advance would meet armed resistance. The command that follows is therefore a real change of route. Israel must turn toward the wilderness by the way of the Red Sea. The people who wished to go back to Egypt are sent away from Canaan, though the Lord does not command a return to slavery. Their journey continues under judgment and under His care.\n\nThe timing is immediate: “To morrow turn you.” After refusing the Lord’s invitation to enter, the assembly cannot keep the timetable it prefers. The divine direction moves them away from the border, beginning the long years in which another generation will grow. The terrain and the enemy presence make the order practical as well as judicial. To push forward now would expose them to the very forces they feared, without the promise of God’s accompanying victory.\n\nThe instruction tests whether Israel will finally obey when obedience means retreat. Trust is not identical with always advancing. Caleb and Joshua had urged entry while God commanded it; Moses will soon urge withdrawal because God now commands that. A faithful people must attend to the present word of the Lord rather than repeat yesterday’s action as if circumstances and command had not changed.\n\nThe route toward the Red Sea will become the setting of further instruction and provision. Deuteronomy later recalls the long circuit around Seir. Israel’s detour is real judgment, yet it remains a journey under God’s command rather than a collapse into aimless abandonment.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "דֶּרֶךְ יַם־סוּף (derekh yam-suf) — way of the Red sea",
+          "explanation": "The phrase names the route toward the Red Sea region. In context it sends Israel away from the promised land and into the wilderness, not back into Egyptian bondage.",
+          "scriptureReferences": [
+            "Deuteronomy 1:40",
+            "Numbers 21:4"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 14:26",
+      "bibleText": "And the LORD spake unto Moses and unto Aaron, saying,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 14:5",
+        "Numbers 14:20",
+        "Numbers 16:20-22",
+        "Hebrews 3:15-19"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "A new divine speech begins, now addressed to both Moses and Aaron. The earlier answer to Moses’ prayer established that the nation would be spared while the unbelieving adults lost the land. This speech makes the sentence public and specific. The two leaders who faced the congregation’s murmuring are charged with conveying God’s verdict to that same congregation.\n\nThe formula separates the private intercessory exchange from the announced judgment. The Lord has heard every accusation directed at His servants and at Himself. He will state who is affected, how long the consequence will last, and what will happen to the children. The measured form of the speech prevents the reader from treating the sentence as a burst of uncontrolled anger. It is a judicial word within a covenant whose future God still preserves.\n\nMoses and Aaron must remain faithful messengers even when the message is grievous. Their role is neither to soften the verdict nor to abandon the people. Later Scripture calls ministers to speak God’s word with the same combination of truth and intercession. Christ is the supreme faithful witness and mediator: He speaks the Father’s judgment truthfully while opening the way of mercy through His own saving work.\n\nThe pairing of the leaders also recalls how often they have carried the people’s complaints together. Aaron’s priestly office does not shield him from responsibility to hear this hard word. He and Moses must serve as witnesses to a decision neither invented, preserving the distinction between divine authority and human leadership. That distinction was precisely what the assembly had obscured when it blamed the two men for its fear.\n\nThe new speech is also a mercy to the children, because it states their future clearly while the adults hear the loss of their own. A vague announcement of anger would leave the camp uncertain about whether any promise remained. God instead distinguishes the condemned generation from the young who will enter. The precision of His word gives the community a task for the years ahead: raise those children for the inheritance.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיְדַבֵּר יְהוָה (vayedabber YHWH) — the LORD spake",
+          "explanation": "The standard introduction marks a fresh divine address. Naming Moses and Aaron together identifies them as the recipients who must bear the judgment to the congregation.",
+          "scriptureReferences": [
+            "Numbers 4:1",
+            "Numbers 14:26"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 14:27",
+      "bibleText": "How long shall I bear with this evil congregation, which murmur against me? I have heard the murmurings of the children of Israel, which they murmur against me.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 16:7-8",
+        "Numbers 14:2",
+        "Psalm 95:8-10",
+        "Hebrews 3:12-13"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The Lord asks how long He must bear this “evil congregation.” The question echoes His earlier “How long” to Moses, but now the murmuring itself is named twice. Israel has aimed its words at Moses and Aaron; God says the complaint is against Him. The assembly’s conduct cannot be reduced to a disagreement over military strategy. It rejects the Lord who has guided, fed, and promised them a home.\n\n“I have heard” gives the scene solemn force. The people’s speech was public within the camp, and it was fully known to the God dwelling at its center. Their fear did not remain an inward feeling. It became accusations, a plan to appoint a new leader, and a threat to stone the faithful witnesses. The coming verdict answers a recorded pattern of defiance.\n\nScripture treats grumbling as spiritually serious when it contests God’s goodness and calls others to distrust Him. This does not forbid lament or honest prayer in suffering. Moses himself brings hard questions to the Lord elsewhere. Israel’s failure at Kadesh is the refusal to hear the answer already given. Hebrews warns Christian hearers to encourage one another daily so that sin’s deceit does not harden the heart in a similar way.\n\nThe Lord’s hearing is not a passive detail. The congregation has spoken as if the Lord were absent from the border and powerless over Canaan; He now declares that none of its murmuring escaped His attention. This shifts the scene from a dispute among Israelites to a covenant hearing before God. The words of the accused community will become part of the announced sentence.\n\nThe repeated question asks how long this way of living can continue. God’s patience since Egypt has been real, and so has Israel’s accumulation of complaints. The answer will be given in years, births, and deaths. The community will survive, but the particular adults who keep contesting the Lord will not be allowed to bring that posture into the land. Patience is not the same as indifference to a pattern that has grown settled.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "תְּלֻנּוֹת (telunnot) — murmurings",
+          "explanation": "The plural noun gathers the congregation’s complaints. The Lord identifies the words directed at the leaders as complaints against Himself because He appointed the journey and its promise.",
+          "scriptureReferences": [
+            "Exodus 16:7",
+            "Numbers 14:27"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 14:28",
+      "bibleText": "Say unto them, As truly as I live, saith the LORD, as ye have spoken in mine ears, so will I do to you:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 14:2",
+        "Numbers 14:29",
+        "Deuteronomy 1:34-35",
+        "Matthew 12:34-37"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The Lord commands Moses to announce a solemn reversal: “as ye have spoken in mine ears, so will I do to you.” Earlier the people wished to die in the wilderness rather than face Canaan. Their own words now frame the sentence. God does not grant their broader wish to undo the exodus or destroy their children. He answers the adult generation’s declared preference by letting the wilderness become the place of its death.\n\nThe oath “as truly as I live” removes any suggestion that the verdict is provisional or a threat meant only to startle. The following verses specify its limits and exceptions. The precision matters: God’s response is neither indiscriminate nor capricious. The children are promised the land; Caleb and Joshua are preserved; the guilty generation bears the consequence of a sustained refusal.\n\nWords spoken in panic can disclose a settled unbelief when they join repeated resistance to God’s voice. Jesus teaches that the mouth reveals what fills the heart. The lesson is more than a call to careful phrasing. Israel needed renewed trust in the Lord whose deeds it had seen. Christians likewise need grace that changes the heart and forms obedient speech, lest complaint become the public language of rebellion.\n\nThe correspondence between speech and outcome is severe, yet it also reveals a limit to what God grants. He does not carry Israel back to Egypt, appoint another captain, or surrender the children to Canaan. He answers the self-directed wish for wilderness death while preserving the larger promise. The distinction shows judgment fitted to the refusal rather than a simple abandonment of the whole people.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "חַי־אָנִי (chai-ani) — as truly as I live",
+          "explanation": "The oath formula guarantees the announced action. Here it connects the Lord’s judgment directly to the congregation’s own words spoken within His hearing.",
+          "scriptureReferences": [
+            "Numbers 14:21",
+            "Ezekiel 33:11"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 14:29",
+      "bibleText": "Your carcases shall fall in this wilderness; and all that were numbered of you, according to your whole number, from twenty years old and upward, which have murmured against me,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 1:2-3",
+        "Numbers 14:2",
+        "Deuteronomy 1:34-35",
+        "Hebrews 3:17-19"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The sentence identifies the group: those numbered from twenty years old upward who murmured against the Lord. The earlier census had counted men ready for military service. At Kadesh that generation was called to move toward the land under God’s command; instead its members declared that death in the wilderness was preferable. The words “your carcases shall fall” answer their wish with severe finality. God does not describe conscious life continuing in a hidden realm; He describes their bodies dying in the wilderness.\n\nThe census boundary also prevents an unqualified claim that every adult Israelite without exception is named here. Caleb and Joshua are explicitly spared, and the Levites were not counted in the military census in the same way. The focus is the accountable fighting generation whose revolt has been narrated. The Lord’s judgment is particular even as its consequences reach the whole community.\n\nThis verse is sobering because privilege and responsibility travel together. Being counted among the redeemed people did not make refusal of God’s voice harmless. Hebrews later uses the failure to warn those who have heard the gospel. Yet the warning is given while entry into God’s rest remains open through Christ. His grace awakens the trust that obeys, and His resurrection promises life beyond the grave for those who belong to Him.\n\nThe generation’s age threshold corresponds to the men registered for war, the very task that fear had led them to reject. The census had counted capacity for service under God’s command. It now helps identify those accountable for refusing that service. The chapter thereby links privilege, public responsibility, and judgment without implying that the number itself determined anyone’s faith.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "פִּגְרֵיכֶם (pigreikhem) — your carcases",
+          "explanation": "The noun refers to dead bodies. The repeated wording stresses the bodily death of the rebellious generation in the wilderness, in direct answer to its earlier wish.",
+          "scriptureReferences": [
+            "Numbers 14:32",
+            "Ezekiel 6:5"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 14:30",
+      "bibleText": "Doubtless ye shall not come into the land, concerning which I sware to make you dwell therein, save Caleb the son of Jephunneh, and Joshua the son of Nun.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 15:18",
+        "Deuteronomy 1:36-38",
+        "Joshua 14:6-14",
+        "Hebrews 4:1-3"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The Lord specifies the lost privilege: the murmuring adults will not enter the land He had sworn to give as their dwelling. The oath to the fathers remains true, but its fulfillment will pass to another generation. This distinction protects the covenant from two opposite mistakes: imagining that God has abandoned His word, or imagining that His word grants an unconditional claim to those who reject Him.\n\nCaleb and Joshua stand as named exceptions. Both searched the land and pleaded with the assembly to trust the Lord. Their inclusion shows that the judgment is tied to unbelief, not to age alone or to the mere experience of the wilderness. The two men will also wait through the forty years. Their future inheritance is a promise to be held with patience among people who did not receive their testimony.\n\nThe land was intended as a place to dwell under God’s rule, not simply territory to occupy. Hebrews takes the failed entry as a warning about the deeper rest God offers. Through Christ, that rest is still proclaimed. Faithful response does not earn the inheritance; it receives the divine promise and follows the giver. Caleb and Joshua embody that response while the majority demonstrate how a spoken covenant identity can coexist with practical unbelief.\n\nJoshua’s inclusion matters because the first exception speech had singled out Caleb. The later wording prevents any uncertainty about the other faithful scout. God remembers the witness of both men even when the crowd has refused to listen. Their names also connect this judgment scene to the future conquest, where the promised outcome will be carried into history under Joshua’s leadership and Caleb’s inheritance.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אִם־אַתֶּם תָּבֹאוּ (im-attem tavoʾu) — ye shall not come",
+          "explanation": "The oath construction gives emphatic force to the exclusion. The verse then names Caleb and Joshua as exceptions who will enter the promised dwelling.",
+          "scriptureReferences": [
+            "Numbers 14:30",
+            "Deuteronomy 1:35-38"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 14:31",
+      "bibleText": "But your little ones, which ye said should be a prey, them will I bring in, and they shall know the land which ye have despised.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 14:3",
+        "Deuteronomy 1:39",
+        "Joshua 3:14-17",
+        "Psalm 78:5-7"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "God answers the parents’ most painful accusation with a promise. The little ones whom they imagined as prey will be brought into the land and will know it firsthand. Israel had used concern for children to argue against obeying the Lord. He now declares that those children, rather than the fearful adults, will receive the inheritance. The reversal vindicates His care for the vulnerable and His faithfulness to the covenant.\n\nThe children are not untouched by their parents’ decision. They must grow up during forty years of wilderness life. Yet that hardship is not the same as exclusion. God preserves them and promises a future their parents have despised. “Know the land” suggests more than hearing about its fruit or viewing a cluster of grapes. They will live there. The promise has a concrete generational fulfillment in the crossing under Joshua.\n\nDeuteronomy recalls that the children whom the adults said would be spoiled would enter. The account teaches that fear can distort a parent’s judgment about what protects a family. The safest path is the one God commands, even when it passes through visible danger. His grace can also carry a new generation beyond the failures it inherits. The church is therefore called to teach children trust in the Lord rather than pass down a theology of fear.\n\nThe children’s future is a direct answer to a claim made in verse 3, so the promise has a pastoral edge as well as a judicial one. God knows whom the adults fear losing. He refuses their account of His intentions and gives the young a role in His unfolding purpose. This does not romanticize the years ahead; it names a real hope strong enough to survive them.\n\nThe promise also corrects the parents’ assumption that they alone can secure the children’s future. They had used anticipated suffering to justify a return to Egypt, where their descendants had already suffered oppression. God names a better future that depends on His own fidelity.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וְהֵבֵיאתִי (veheveiti) — I will bring",
+          "explanation": "The Lord takes the children’s future into His own action. The verb directly answers the fear that they would be seized as spoil by the inhabitants of the land.",
+          "scriptureReferences": [
+            "Numbers 14:8",
+            "Deuteronomy 1:39"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 14:32",
+      "bibleText": "But as for you, your carcases, they shall fall in this wilderness.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 14:29",
+        "Numbers 14:31",
+        "Psalm 95:10-11",
+        "1 Corinthians 15:51-54"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The sentence turns from the children back to their parents: “But as for you, your carcases, they shall fall in this wilderness.” The abrupt contrast makes the reversal impossible to miss. The people had claimed that their little ones would perish in Canaan; God says the little ones will inherit it while the adults who spoke in unbelief die away from it. The promised land is not withdrawn from Israel, yet the generation that scorned it is excluded.\n\nThe repetition of “carcases” from verse 29 presses the material reality of death. The text speaks of bodies falling and later being spent in the wilderness. It gives no picture of the dead watching the journey from an underworld. The hope of God’s people rests on His power to raise the dead, a truth disclosed more fully later, not on treating this judgment as a change of address for conscious souls.\n\nThe concentrated warning invites sober reflection on the cost of unbelief. God’s mercy has spared the nation and promised the children an inheritance, but mercy is not permission to continue refusing His voice. Hebrews asks hearers to respond today. Christ’s resurrection gives a hope beyond the wilderness grave, while His word calls the living to trust and obey before the opportunity passes.\n\nThe shorter sentence repeats the bodily outcome without the census details. Its force lies in the direct address, “as for you,” after the children’s promise. The generation cannot hide within the continuing life of Israel. The covenant will advance, yet their own chosen refusal has an end. The contrast gives particular urgency to the later appeal in Hebrews that each hearer respond while it is still called today.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וּפִגְרֵיכֶם (ufigreikhem) — your carcases",
+          "explanation": "The repeated noun keeps the sentence focused on the adults’ bodily death in the wilderness. Its contrast with the children’s entry is the point of the verse.",
+          "scriptureReferences": [
+            "Numbers 14:29",
+            "Numbers 14:35"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 14:33",
+      "bibleText": "And your children shall wander in the wilderness forty years, and bear your whoredoms, until your carcases be wasted in the wilderness.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 14:31",
+        "Deuteronomy 2:14",
+        "Deuteronomy 8:2-4",
+        "Ezekiel 18:20"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The children will spend forty years as shepherds in the wilderness and bear the results of their parents’ unfaithfulness. The verb behind “wander” can evoke tending flocks. Israel will continue to live, travel, and rear a new generation, but it will do so outside the land it might have entered. The delay is a family and national burden, not merely an abstract date on a timeline.\n\n“Whoredoms” is strong covenant language for faithlessness toward the Lord. Here the charge belongs to the parents’ rejection of His promise. The children bear its consequences through years of hardship; the text does not say they are personally guilty for a choice they did not make. The distinction is reinforced by the promise that they will enter the land. Human sin often passes costs to those who did not choose it, while God can still preserve and guide those affected.\n\nThe forty years also become a time of dependence. The Lord continues to feed and lead Israel even as the old generation dies. Caleb and Joshua must wait with them. The story resists the idea that grace always removes temporal consequences. It can instead sustain people through them and prepare a future beyond them. Christ calls His people to such patient faithfulness, including care for children who live with the effects of earlier failures.\n\nThe word rendered “wasted” points to the completion of the generation’s years rather than a description of decay. Israel will not vanish in a single disaster; households will continue, children will mature, and funerals will mark the passage of time. The long duration may make the sentence feel ordinary, but the text insists that each year remains connected to the decision at the border.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "רֹעִים (roʿim) — wander",
+          "explanation": "The word is associated with shepherding. It pictures the children spending long years with the flocks in wilderness life rather than immediately dwelling in Canaan.",
+          "scriptureReferences": [
+            "Genesis 47:3",
+            "Exodus 2:17"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 14:34",
+      "bibleText": "After the number of the days in which ye searched the land, even forty days, each day for a year, shall ye bear your iniquities, even forty years, and ye shall know my breach of promise.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 13:25",
+        "Ezekiel 4:6",
+        "Daniel 9:24-27",
+        "Daniel 8:14"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The duration of the sentence corresponds to the scouting journey: forty days searching the land, forty years bearing the consequence of unbelief. “Each day for a year” gives the proportion explicitly. In this immediate narrative it explains a historical judgment, not a license to assign symbolic values to every number in Scripture. The people will learn what it means for God to withhold the promised entry after they have treated His promise as unreliable.\n\nThis day-for-a-year principle also appears in prophetic symbolism. Ezekiel is assigned a day for a year in his sign act, and the historicist reading of Daniel’s time prophecies attends to that biblical pattern, including the seventy weeks and the period named in Daniel 8:14. These uses require attention to each passage’s genre and context; the verse supplies no warrant for speculative date-setting. At Kadesh the measure is plain because the Lord states both the days and the years.\n\nThe KJV’s “my breach of promise” can sound as if God has broken faith. The point is that Israel will experience His opposition and the withdrawal of the expected immediate blessing. His covenant purpose remains: the children will enter. The hard years reveal the seriousness of rejecting God’s word while His continued care in the wilderness shows that judgment has not ended His mercy.\n\nThe historical case must remain first when this verse is read. Israel searched for forty literal days, and the Lord expressly assigned forty literal years. Ezekiel’s enacted prophecy uses the same correspondence by divine appointment. In Daniel, the prophetic periods are read within a larger symbolic setting and the movement of redemptive history. Careful interpretation traces these biblical links without turning every occurrence of “day” into a calculation.\n\nThe proportional sentence makes the delay intelligible to the people who experienced the scouting mission. Their fear of a land explored for forty days has shaped a generation’s future. The measured correspondence turns an abstract period into a moral memory.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "יוֹם לַשָּׁנָה (yom lashanah) — each day for a year",
+          "explanation": "The phrase states the measure directly: the forty scouting days correspond to forty years of wilderness consequence. Ezekiel uses the same day-for-a-year principle in a prophetic sign.",
+          "scriptureReferences": [
+            "Numbers 14:34",
+            "Ezekiel 4:6"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 14:35",
+      "bibleText": "I the LORD have said, I will surely do it unto all this evil congregation, that are gathered together against me: in this wilderness they shall be consumed, and there they shall die.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 14:27-28",
+        "Deuteronomy 2:14-16",
+        "Psalm 95:10-11",
+        "Hebrews 3:17-19"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“I the LORD have said” seals the sentence with divine authority. The congregation has gathered against Him, even when its anger seemed directed toward Moses, Aaron, Joshua, and Caleb. In the wilderness where the adults wished to die, they will be consumed over the appointed years. God’s speech makes their future certain; the next morning’s attempt to climb into Canaan cannot undo it.\n\nThe corporate language should be read with the stated exceptions in view. Caleb and Joshua will survive, and the children will enter. The verdict falls on the rebellious generation as a body. Its death is the end of a historical opportunity, while the covenant continues through those whom God preserves. The sentence is severe, yet its careful limits are part of the chapter’s witness to His justice and mercy.\n\nThis closure echoes the Lord’s question about how long He must bear their murmuring. Forty years will answer it. During those years God remains with Israel, provides for it, and prepares the next generation. Hebrews later turns the episode into a present call to hear God’s voice. The living should not postpone trust until obedience feels safe, because a divine promise is received along the path He appoints.\n\nThe finality of the declaration also prevents the next scene from being mistaken for a negotiated second chance to invade. God has specified the direction, the duration, and the people who will inherit. His word is not a mood that the crowd can reverse by changing its enthusiasm overnight. Obedience now means receiving a humbling route and trusting His care there.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אֲנִי יְהוָה דִּבַּרְתִּי (ani YHWH dibbarti) — I the LORD have said",
+          "explanation": "The formula seals the announced judgment as the Lord’s own word. It emphasizes certainty after the detailed sentence and before the narrative reports its first fulfillment.",
+          "scriptureReferences": [
+            "Ezekiel 5:15",
+            "Ezekiel 24:14"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 14:36",
+      "bibleText": "And the men, which Moses sent to search the land, who returned, and made all the congregation to murmur against him, by bringing up a slander upon the land,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 13:31-33",
+        "Numbers 14:7-9",
+        "Deuteronomy 1:28",
+        "James 3:1-2"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The narrative returns to the scouts who set the crisis in motion. Moses had sent them to search the land, a responsible mission meant to inform Israel about the promised inheritance. Ten returned and used their report to make the congregation murmur. The text identifies a chain of influence: observations became a slanderous interpretation, that interpretation spread through the camp, and the people turned against the Lord. Those who speak for a community bear responsibility for how they frame what they have seen.\n\n“Slander upon the land” does not mean every mention of strong inhabitants was false. Joshua and Caleb did not deny the military challenge. The evil lay in portraying God’s good gift as a place that could only destroy His people, while excluding His promise from the assessment. Their words made fear seem like wisdom and trust seem like recklessness. The verse distinguishes legitimate information from a report that corrupts the hearers’ judgment.\n\nThe Lord’s judgment of the leaders of the report comes before the long death of the wider generation. Scripture regularly treats teaching and testimony as weighty acts because words can draw many toward faith or unbelief. Christ’s followers are called to speak truthfully about difficulty while giving God’s word its proper place. A faithful report neither hides obstacles nor lets them become the final authority over the Lord’s promise.\n\nThe verse names Moses as the one who sent the men, which underscores the legitimacy of the original mission. The failure was not in gathering knowledge. It came when the scouts turned their knowledge into a verdict that God could not fulfill His promise. That distinction matters for any community weighing difficult facts: honest investigation can serve faith, while interpretation that excludes the Lord’s word can mislead.\n\nThe contrast between the ten and the two faithful scouts also limits what “majority” can prove. The larger group controlled the emotional tone of the camp, yet its report was judged false in the decisive matter of God’s ability to give the land. Discernment required listening to the minority witnesses who kept the promise in view.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "דִּבַּת הָאָרֶץ (dibbat ha-aretz) — slander upon the land",
+          "explanation": "The expression refers to a damaging report about the land. In context it is the scouts’ portrayal of the promised gift that incited the assembly’s murmuring.",
+          "scriptureReferences": [
+            "Numbers 13:32",
+            "Proverbs 10:18"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 14:37",
+      "bibleText": "Even those men that did bring up the evil report upon the land, died by the plague before the LORD.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 13:32",
+        "Numbers 14:10",
+        "Numbers 16:46-49",
+        "James 3:1"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The men who brought the evil report die by a plague before the Lord. Their judgment is immediate, unlike the gradual death appointed for the murmuring adults. This difference recognizes their leading role in turning the congregation against the promise. The report was not an innocent mistake in measurement. It was a public act with destructive consequences for the whole camp.\n\nThe text gives no medical description of the plague. Its emphasis is that the men die under divine judgment “before the LORD.” The same Lord whose glory appeared at the tent now acts against those whose testimony discredited His gift. The death of the ten scouts also confirms the seriousness of the sentence Moses has announced. The larger generation will have time in the wilderness, but the instigators do not continue to shape Israel’s speech.\n\nThe episode warns against using authority or firsthand experience to spread unbelief. A witness may truly have seen difficult facts and still give a false account by omitting God’s pledged presence. The New Testament urges sober care in teaching because speech affects others. This judgment does not invite readers to wish sudden death on opponents; it calls them to examine whether their own words strengthen trust in the Lord or undermine it.\n\nThe immediate plague is a sharp contrast to the forty years assigned to the rest of the adult generation. Scripture does not invite a precise medical reconstruction, because the manner of the stroke is not its central point. The point is accountability for a public message that moved a nation from fear into rebellion. The narrative locates their death before the Lord, who alone judges with full knowledge of their influence and intent.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מַגֵּפָה (maggefah) — plague",
+          "explanation": "The noun denotes a deadly stroke or outbreak. The account attributes the scouts’ death to the Lord’s judgment without specifying the physical form of the event.",
+          "scriptureReferences": [
+            "Numbers 16:48",
+            "Exodus 9:14"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 14:38",
+      "bibleText": "But Joshua the son of Nun, and Caleb the son of Jephunneh, which were of the men that went to search the land, lived still.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 14:6-9",
+        "Numbers 14:24",
+        "Joshua 14:10-14",
+        "Hebrews 10:36"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Joshua and Caleb, the two scouts who urged trust, remain alive. The contrast with the ten is direct. All twelve had entered the land and returned to the same assembly, but their testimony and allegiance differed. Survival here is a sign of God’s approval of faithful witness, and it prepares for their later entry into Canaan. The verse names them fully, preserving the identity of those who stood against the crowd.\n\nTheir lives will include a long delay. They are not transported immediately into the promised inheritance. They remain with Israel as it turns toward the wilderness. The preservation of these men therefore includes a call to endure alongside a generation whose unbelief has altered the course of their own years. Caleb’s later request for Hebron and Joshua’s leadership at the Jordan show that the Lord kept His word through that waiting.\n\nFaith is shown both in speaking at the crisis and in continuing afterward. Joshua and Caleb cannot make the congregation obey, but they can remain available for the future God has promised. Their story points beyond human perseverance to the Lord who preserves His servants. In Christ, believers receive a firmer hope of life and inheritance, and are called to patient witness even when the immediate outcome appears to favor unbelief.\n\nThe simple phrase “lived still” carries the weight of everything that has just happened. Two witnesses survive when the ten die, yet their preservation also means decades of sharing wilderness life with the people who opposed them. God’s promise does not exempt them from a community’s history. Their continued life is thus both vindication and vocation: they remain to bear witness until the time of entry arrives.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "חָיוּ (chayu) — lived still",
+          "explanation": "The verb marks the survival of Joshua and Caleb in contrast to the ten scouts who died. Their continued life serves the promise that they will enter the land.",
+          "scriptureReferences": [
+            "Numbers 14:37",
+            "Joshua 14:10"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 14:39",
+      "bibleText": "And Moses told these sayings unto all the children of Israel: and the people mourned greatly.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 14:1-2",
+        "Numbers 14:25",
+        "Deuteronomy 1:41",
+        "2 Corinthians 7:9-10"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses tells the congregation the Lord’s sentence, and the people mourn greatly. The announcement is not kept within a small circle of leaders. Those who had shared in the night of weeping now hear what their unbelief has cost. This second wave of sorrow has a different cause from the first. They lament the loss of immediate entry and the prospect of dying in the wilderness.\n\nMourning can be the beginning of repentance, but tears alone do not establish that a heart has turned. The next morning will show the people trying to enter the land despite a direct command to go toward the wilderness. Their sadness is real; its spiritual direction remains untested until they respond to God’s present word. The chapter is careful not to equate emotional intensity with obedient faith.\n\nMoses fulfills his duty by speaking the entire verdict, including its mercy toward the children and its judgment on the adults. He does not withhold the hard word to protect himself from an already angry crowd. Christian proclamation likewise must hold together the grace of God and the seriousness of refusing Him. Christ calls the sorrowful to return to the Father, and such return takes shape in listening and following rather than in an attempt to reclaim a lost opportunity on one’s own terms.\n\nThe transition from divine speech to the people’s response is immediate. Moses does not announce a softened version of the verdict, and the congregation cannot claim the sentence was hidden from it. The narrative leaves a narrow but real path of obedience: accept the turn toward the wilderness and teach the children to trust the Lord. The next morning’s action shows how difficult that humble path has become for a people accustomed to steering by fear.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיִּתְאַבְּלוּ (vayyitʾabbelu) — mourned",
+          "explanation": "The verb denotes grief or lament. The narrative tests the meaning of this sorrow through the people’s next action, when they reject the newly given direction.",
+          "scriptureReferences": [
+            "Genesis 37:34",
+            "Numbers 14:39"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 14:40",
+      "bibleText": "And they rose up early in the morning, and gat them up into the top of the mountain, saying, Lo, we be here, and will go up unto the place which the LORD hath promised: for we have sinned.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 14:25",
+        "Deuteronomy 1:41",
+        "2 Corinthians 7:10",
+        "Hebrews 12:16-17"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "At daybreak the people climb toward the hill country and announce readiness to go to the place the Lord promised. “For we have sinned” sounds like confession, and their willingness to advance appears to answer Joshua and Caleb’s earlier appeal. Yet the Lord has now commanded them to turn toward the wilderness. The same action that would have been obedience before the verdict has become disobedience afterward. Their resolve is out of step with His present word.\n\nThe timing is revealing. They would not go up when God promised to accompany them; they go up when He has withdrawn that commission. The mountain becomes a stage for self-directed courage. They acknowledge their prior wrong without accepting the consequence God has stated. True repentance would receive the mercy He has offered and obey the route He now appoints, even though it is painful and humiliating.\n\nThis episode warns against treating confession as a way to make God endorse a preferred plan. Faith does not seize the form of yesterday’s command while ignoring today’s. Christ calls sinners to turn to Him, receive forgiveness, and follow His word. That response can include accepting losses that repentance cannot reverse. The people at Kadesh need grace to walk back into the wilderness under God’s care, not confidence to force a victory He has not promised.\n\nThe people’s early rising recalls the urgency that had been missing when Caleb urged them to enter. Timing alone does not make the new action faithful. Their “we have sinned” could have opened the way to surrender, prayer, and acceptance of the Lord’s direction. Instead it becomes the preface to another self-chosen journey. The story distinguishes a truthful statement about the past from a changed allegiance in the present.\n\nTheir proposed correction also leaves out the children whom God has just named as heirs. The adults still act as though their own immediate possession is the only acceptable outcome. Humble obedience would have invested in the next generation’s future while waiting under the Lord’s care.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "חָטָאנוּ (chataʾnu) — we have sinned",
+          "explanation": "The confession correctly names a wrong, but the following action shows that the people have not submitted to the Lord’s newly spoken command.",
+          "scriptureReferences": [
+            "Deuteronomy 1:41",
+            "1 John 1:9"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 14:41",
+      "bibleText": "And Moses said, Wherefore now do ye transgress the commandment of the LORD? but it shall not prosper.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 14:25",
+        "Deuteronomy 1:41-42",
+        "1 Samuel 15:22-23",
+        "John 14:15"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses exposes the contradiction in the proposed ascent: they are transgressing the Lord’s command, and the venture will not prosper. The objection comes before the battle, so Israel cannot claim it lacked warning. God has ordered a turn toward the wilderness. To march into the hill country now is to cross the boundary of His word even while saying that the land is His promised gift.\n\nThe people may imagine that reversing yesterday’s refusal repairs it. Moses makes clear that obedience is more than repeating an action previously requested. It means responding to the Lord’s actual instruction in the present. The promised land has not ceased to be good, and God has not ceased to be faithful. The timing and the appointed generation have changed because the people rejected the earlier call.\n\n“It shall not prosper” is a sober forecast, not resentment from a leader whose advice was ignored. Moses has pleaded for the community and now tries to keep it from needless defeat. Christians can likewise confuse religious energy with obedience when they pursue an apparently worthy end by refusing a clear divine word. Christ’s call is to follow Him, including when He directs retreat, waiting, or acknowledgment of consequences.\n\nMoses’ question gives the people a chance to recognize the inconsistency before they climb farther. He names their action by its covenant meaning rather than by its outward appearance. A campaign toward the promised land can still be a transgression if it refuses the Lord’s timing. The warning that it will fail is therefore inseparable from the moral diagnosis; military defeat is not a random reversal of fortune.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "עֹבְרִים (overim) — transgress",
+          "explanation": "The participle describes crossing or violating a command. Moses uses it for the people’s present advance against the Lord’s instruction to turn toward the wilderness.",
+          "scriptureReferences": [
+            "Deuteronomy 1:41",
+            "Joshua 7:11"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 14:42",
+      "bibleText": "Go not up, for the LORD is not among you; that ye be not smitten before your enemies.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 14:9",
+        "Numbers 14:44",
+        "Deuteronomy 1:42",
+        "Joshua 1:5"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses states the central reason for refusing the ascent: “the LORD is not among you.” Israel had been urged to enter because the Lord was with them. Now the divine command has moved them toward the wilderness, and the promised presence for conquest is absent. The warning is specific to this unauthorized campaign; it does not mean God has abandoned the nation to perish without guidance or provision during the forty years.\n\nThe consequence is equally concrete. Without the Lord’s leading, the army will be struck before its enemies. Military numbers and renewed confidence cannot replace the covenant condition Joshua and Caleb had named. The same Canaanites whom Israel feared yesterday are now confronted without the divine aid that would have made victory possible. This is the tragic irony of presumption.\n\nThe warning also clarifies how grace relates to action. God’s people are not called to passivity; He had earlier called them to go forward. Yet action gains its meaning from listening to Him. The church’s hope in Christ’s promised presence is a reason to obey His commission, not a warrant to attach His name to self-chosen plans. Moses’ words ask whether the people will value the Lord Himself more than the appearance of boldness.\n\nThe phrase “not among you” is carefully situated between the earlier assurance of divine presence and the later note that the ark remains in camp. It does not teach that the Lord is unable to be present wherever He wills. It declares that the people cannot claim His accompanying aid for a venture He has forbidden. The distinction protects both His continued care for Israel and the seriousness of this particular departure.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אֵין יְהוָה בְּקִרְבְּכֶם (ein YHWH beqirbekhem) — the LORD is not among you",
+          "explanation": "The expression denies the Lord’s accompanying presence for this campaign. It contrasts directly with the scouts’ earlier assurance that He was with Israel when entry was commanded.",
+          "scriptureReferences": [
+            "Numbers 14:9",
+            "Deuteronomy 1:42"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 14:43",
+      "bibleText": "For the Amalekites and the Canaanites are there before you, and ye shall fall by the sword: because ye are turned away from the LORD, therefore the LORD will not be with you.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 17:8-13",
+        "Numbers 13:29",
+        "Deuteronomy 1:42-44",
+        "Psalm 60:10"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses names the opposing forces: Amalekites and Canaanites stand ahead, and Israel will fall by the sword. The danger the assembly feared has not disappeared. What has changed is the Lord’s directive. Before, His presence made the way forward possible. Now the people have turned from Him by ignoring His order, and they cannot demand His aid for an attack He has forbidden.\n\n“Because ye are turned away” gathers the chapter’s movements into one moral judgment. The congregation first turned away from the promised land toward Egypt in its imagination. Then it refused to turn toward the wilderness when God commanded it. Both choices arise from the same insistence on setting the route for itself. This is why the later charge up the mountain is not the opposite of the earlier rebellion but its continuation.\n\nThe warning is merciful even though it announces defeat. Moses speaks before the sword falls, giving the people another opportunity to obey. Scripture often places such a warning between a reckless plan and its consequence. Christ calls His followers to hear and follow rather than rely on religious confidence detached from His voice. A brave advance against God’s word is still a dangerous turning away.\n\nThe named enemies were known from the scouting report and from Israel’s earlier conflicts. The people possess information about the danger, but their new confidence does not arise from a promise of victory. Moses identifies the actual cause of defeat in advance: a broken relationship between the expedition and the Lord’s command. The soldiers therefore face more than a difficult battlefield; they face it after refusing the one source of their hope.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "סַרְתֶּם מֵאַחֲרֵי יְהוָה (sartem meacharei YHWH) — turned away from the LORD",
+          "explanation": "The expression describes departure from faithful following. Moses applies it to the unauthorized ascent, showing that apparent zeal can still be disobedience.",
+          "scriptureReferences": [
+            "Deuteronomy 1:43",
+            "Numbers 14:43"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 14:44",
+      "bibleText": "But they presumed to go up unto the hill top: nevertheless the ark of the covenant of the LORD, and Moses, departed not out of the camp.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 10:33-36",
+        "Numbers 14:25",
+        "Deuteronomy 1:43",
+        "Joshua 6:6-9"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Despite the warning, the people presume to climb into the hill country. The narrator sets their upward movement against two things that remain in the camp: Moses and the ark of the covenant. The appointed mediator does not lead them, and the central sign of the Lord’s covenant presence does not go before them. The column of worship and guidance stays where God has directed it to stay. Their expedition is visibly detached from the means by which Israel has been led.\n\nThe ark is no magic object that would have guaranteed victory if carried along. Its absence here shows that the Lord has not authorized the march. Earlier, the ark’s movement in the wilderness was linked to Moses’ prayer for God to arise and scatter enemies. At Kadesh neither the prayer nor the movement accompanies the people. Their confidence has outrun obedience.\n\nPresumption can resemble courage because both take risks. The difference is whose word the risk serves. Caleb and Joshua were ready to face the land while God promised to give it; this group faces it after God has said to turn away. Christ’s people are called to costly faith, but faith cannot be manufactured by ignoring a command. The stationary ark and Moses testify that the Lord’s presence matters more than the army’s momentum.\n\nThe stationary ark is especially telling because Israel’s journey had been ordered around the sanctuary from the beginning of Numbers. It was carried by appointed servants when the camp set out under the cloud. Now the force separates itself from that ordered life. Even if individual soldiers speak the language of promise, the absence of Moses and the ark exposes the campaign as an attempt to claim the gift apart from the giver.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיַּעְפִּלוּ (vayyaʿpilu) — presumed",
+          "explanation": "The verb marks a bold, reckless undertaking in this context. The people climb despite the warning, while Moses and the covenant ark remain in the camp.",
+          "scriptureReferences": [
+            "Deuteronomy 1:43",
+            "Numbers 14:44"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 14:45",
+      "bibleText": "Then the Amalekites came down, and the Canaanites which dwelt in that hill, and smote them, and discomfited them, even unto Hormah.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 1:44-46",
+        "Numbers 21:1-3",
+        "Psalm 95:10-11",
+        "Hebrews 4:1-3"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The Amalekites and Canaanites come down from the heights, strike Israel, and drive the force as far as Hormah. The outcome confirms Moses’ warning. The people had feared the sword when God told them to enter; they now meet the sword after refusing His command to withdraw. Their military defeat is the visible result of a deeper refusal to be led. The chapter closes without a triumphant reversal of the sentence.\n\nHormah is associated with destruction, and its precise location is uncertain. The later account of victory over a Canaanite king near this region should not be read back into this failed attack. Here the name marks a humiliating retreat. The people do not reach the promised inheritance by speed, remorse, or force. They must live through the wilderness years, while their children are prepared to enter under the Lord’s renewed guidance.\n\nThe ending brings the whole chapter into focus. Fear was faithless when it kept Israel from advancing with God; boldness was faithless when it sent Israel forward without Him. The needed response is trust that listens and obeys. Hebrews uses this generation to urge present hearers not to harden their hearts. Christ, the faithful Son, opens the promised rest, and His people enter by relying on His grace rather than by trying to secure the inheritance through self-directed effort.\n\nThe defeat closes the failed attempt without detailing every loss or naming a commander. The focus falls on the outcome and its cause already explained by Moses. Deuteronomy remembers the enemy pursuing Israel like bees, a vivid image of panic after the climb. The story is left unfinished in one sense: the land remains promised to the children, and God will lead them there. Its immediate ending, however, gives no shortcut around trustful obedience.\n\nThe final defeat would have been avoidable if the people had heeded Moses’ warning. Its place at the chapter’s end gives the narrative a sharp boundary: fear cannot be cured by presumption. The promised future lies through the Lord’s mercy and command, not through the crowd’s sudden confidence.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "חָרְמָה (Chormah) — Hormah",
+          "explanation": "The place name is related to a word for devotion to destruction. Here it marks the limit of Israel’s defeat; the exact site is uncertain, and a later victory is narrated separately.",
+          "scriptureReferences": [
+            "Numbers 21:3",
+            "Judges 1:17"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    }
+  ],
+  "symbols": [],
+  "charts": [],
+  "images": [],
+  "crossReferences": [
+    "Genesis 15:18-21",
+    "Exodus 34:6-7",
+    "Deuteronomy 1:26-46",
+    "Psalm 95:7-11",
+    "Ezekiel 4:6",
+    "Hebrews 3:7-19",
+    "Hebrews 4:1-11"
+  ],
+  "relatedConnections": [
+    {
+      "sourceText": "Numbers 14:18-20",
+      "relatedText": "Exodus 34:6-7",
+      "sources": []
+    },
+    {
+      "sourceText": "Numbers 14:22-23",
+      "relatedText": "Hebrews 3:16-19",
+      "sources": []
+    },
+    {
+      "sourceText": "Numbers 14:34",
+      "relatedText": "Ezekiel 4:6",
+      "sources": []
+    }
+  ],
+  "teachingNotes": {
+    "openingQuestion": "When fear makes God’s promise seem impossible, what determines whether we trust or retreat?",
+    "mainPoint": "The Lord preserves His covenant people through merciful intercession, yet the generation that refuses His word loses the land; faith listens and follows His present command.",
+    "keyVerses": [
+      "Numbers 14:9",
+      "Numbers 14:18-20",
+      "Numbers 14:31",
+      "Numbers 14:34"
+    ],
+    "importantTerms": [
+      "murmuring",
+      "glory of the LORD",
+      "pardon",
+      "another spirit",
+      "each day for a year",
+      "presumed"
+    ],
+    "discussionQuestions": [
+      "How do the crowd and the two faithful scouts interpret the same land differently?",
+      "What does Moses appeal to when he asks the Lord to spare Israel?",
+      "How can the nation be pardoned while the rebellious adults still lose entry?",
+      "Why do the children receive the land after their parents call them prey?",
+      "What makes the final ascent disobedient even though the people say they have sinned?"
+    ],
+    "commonMisunderstandings": [
+      "The pardon of verse 20 preserves Israel as a nation; it does not erase the adults’ stated sentence.",
+      "The children bear the practical cost of their parents’ failure, while God promises them entry rather than treating them as personally guilty for that failure.",
+      "The day-for-a-year statement first measures this historical sentence and must be used in prophecy with attention to each passage’s context.",
+      "The final march is presumptuous because God has now commanded a turn toward the wilderness."
+    ],
+    "emphasis": "Hold mercy and judgment together: Moses’ plea is heard, the children are promised the land, and the repeated refusal of God’s voice still has consequences. Hebrews applies this episode as a present call to trust Christ.",
+    "closingAppeal": "Hear the Lord’s voice today, receive His mercy through Christ, and follow where His word leads even when fear or pride presses another way."
+  },
+  "evangelisticNotes": {
+    "mainDoctrinalTheme": "God’s grace receives the intercessor’s plea and preserves a future for sinners; entry into His promised rest calls for faith that obeys His voice.",
+    "keyBibleTexts": [
+      "Numbers 14:18-20",
+      "Psalm 95:7-11",
+      "Hebrews 3:18-19",
+      "Hebrews 4:1-3"
+    ],
+    "flow": [
+      "God promised Israel a good land and led the people to its border.",
+      "Fear turned the congregation from His word, showing that signs alone do not create faith.",
+      "Moses pleaded for mercy, and God spared the nation while judging persistent rebellion.",
+      "The children inherited the promised land; Hebrews uses the event to call us to hear God today.",
+      "Jesus, our faithful mediator, opens the way into God’s rest and gives grace for obedient trust."
+    ],
+    "simpleIllustrations": [
+      "A traveler can stand at an open gate yet remain outside by refusing the guide who knows the safe way through.",
+      "A child may inherit a house after a parent has refused to enter; the gift remains real, while the earlier refusal has lasting effects."
+    ],
+    "appealQuestion": "Will you trust Christ’s mercy and follow His voice today rather than let fear or self-confidence choose your path?",
+    "cautions": [
+      "Do not present Moses as overcoming a reluctant God; his plea rests on the mercy God had already revealed.",
+      "Do not treat the children’s wilderness years as proof of their personal guilt for their parents’ choice.",
+      "Do not use the day-for-a-year principle for speculative date-setting or detach it from biblical context."
+    ],
+    "sources": []
+  },
+  "reflectionQuestions": [
+    "Where am I allowing fear to define what God can do?",
+    "Do I receive correction as a call to obey God’s present word?",
+    "How am I speaking about difficult facts in ways that strengthen or weaken trust?",
+    "Am I relying on Christ’s intercession rather than my own resolve to secure the inheritance?",
+    "What can I do to pass on faith rather than fear to the next generation?"
+  ],
+  "sources": []
+}

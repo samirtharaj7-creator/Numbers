@@ -1,0 +1,1854 @@
+{
+  "chapterNumber": 21,
+  "title": "Healing and Inheritance on the Way",
+  "summary": "Israel wins at Hormah, receives healing through the raised serpent, finds water, and possesses the lands of Sihon and Og.",
+  "historicalContext": "The chapter follows Aaron’s death at Mount Hor and Edom’s refusal to let Israel pass through its territory. The generation that will enter Canaan must travel around Edom and Moab, respecting the lands of related peoples while moving toward the Jordan from the east. A Canaanite king in the south attacks and takes captives; later the Amorite rulers Sihon and Og meet Israel with armies. Between those conflicts, the wilderness remains dangerous: scarce water, daily dependence on manna, and venomous serpents make the journey a test of trust. The Zared and Arnon valleys mark successive borders, while Heshbon and Bashan become the first substantial lands Israel occupies east of the Jordan. The events belong to the closing phase of the wilderness journey, before the camp reaches the plains opposite Jericho and before Moses’ final instruction in Deuteronomy.",
+  "literaryContext": "Numbers 21 moves through five linked scenes: victory over Arad, complaint and healing on the Edom detour, a route marked by the well and border notices, Sihon’s refusal and defeat, and Og’s defeat in Bashan. The first victory reverses the earlier loss near Hormah, yet the next scene shows that the new generation can still echo its parents’ unbelief. The serpent episode places judgment, confession, intercession, and God’s appointed remedy at the center of the chapter; Jesus later applies the raised serpent to His own lifting up (John 3:14–15). The itinerary then changes the sound of the story from accusation to song at Beer. Ancient poetry about Heshbon explains why Israel’s new territory was Amorite land, while the final divine promise to Moses grounds victory over Og. Chapter 22 opens with Moab’s fearful response to these eastern conquests.",
+  "themes": [
+    "Trusting God through a difficult route",
+    "Judgment and healing through God’s provision",
+    "Christ lifted up for those facing death",
+    "Water received with song and labor",
+    "Respect for boundaries set by God",
+    "The Lord’s faithfulness in granting land"
+  ],
+  "outline": [
+    {
+      "range": "21:1-3",
+      "title": "Arad Defeated at Hormah",
+      "summary": "After Arad takes captives, Israel vows to devote his cities and the Lord grants victory."
+    },
+    {
+      "range": "21:4-9",
+      "title": "Serpents and the Raised Remedy",
+      "summary": "Impatience turns to accusation, serpents bring death, and the Lord gives life to those who look at the raised bronze serpent."
+    },
+    {
+      "range": "21:10-20",
+      "title": "Borders, a Well, and a Song",
+      "summary": "Israel journeys around Moab, receives promised water at Beer, sings, and approaches the heights of Pisgah."
+    },
+    {
+      "range": "21:21-32",
+      "title": "Sihon’s Kingdom Taken",
+      "summary": "Sihon refuses passage and attacks; Israel defeats him, occupies his Amorite cities, and takes Jaazer."
+    },
+    {
+      "range": "21:33-35",
+      "title": "Og Defeated in Bashan",
+      "summary": "Og meets Israel at Edrei, the Lord promises victory, and Israel possesses his land."
+    }
+  ],
+  "verses": [
+    {
+      "verse": "Numbers 21:1",
+      "bibleText": "And when king Arad the Canaanite, which dwelt in the south, heard tell that Israel came by the way of the spies; then he fought against Israel, and took some of them prisoners.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 14:44-45",
+        "Numbers 20:20-21",
+        "Joshua 12:14",
+        "Deuteronomy 2:4-5"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The king of Arad strikes first and carries away Israelites as captives. The setting is the southern approach to Canaan, where Israel had once suffered defeat after trying to enter against the Lord’s command (14:44–45). This attack tests whether the next generation will repeat that presumption or seek God’s help. The KJV’s “way of the spies” represents a difficult place-name, usually read as Atharim; the narrative gives no reason to identify the route with the earlier spies’ exact path.\n\nCaptivity makes the conflict personal. The text does not portray Israel as looking for a fight or taking territory at this point. A Canaanite ruler hears of their approach, chooses violence, and takes prisoners. The contrast with Edom in the preceding chapter matters: Israel withdrew when their brother nation denied passage, whereas Arad’s aggression receives a different answer. The approaching land is still a promise, yet possession cannot be seized through mere confidence in numbers. Israel’s first response to loss will show whether it has learned to depend on the Lord.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "דֶּרֶךְ הָאֲתָרִים (derekh ha-atharim) — the way of Atharim",
+          "explanation": "The phrase appears here as a route designation. Its second word is uncertain; rendering it as a place-name avoids treating it as the ordinary Hebrew word for spies. The location is less important to the account than Arad’s attack on people nearing Canaan.",
+          "scriptureReferences": [
+            "Numbers 13:21",
+            "Numbers 21:1"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 21:2",
+      "bibleText": "And Israel vowed a vow unto the LORD, and said, If thou wilt indeed deliver this people into my hand, then I will utterly destroy their cities.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 14:40-43",
+        "Leviticus 27:28-29",
+        "Deuteronomy 7:1-2",
+        "Joshua 6:17-19"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Faced with captured companions, Israel addresses a vow to the Lord. Its conditional form asks for deliverance before promising an action. That order acknowledges that victory belongs to God, while Israel must still fight. Earlier at Kadesh the people charged ahead after the Lord had forbidden entry; here they first seek His favor. The change in posture is significant even though the verse leaves the details of their prayer unreported.\n\n“To utterly destroy their cities” renders a term for placing something under a ban devoted to God. The cities and their goods are not to become private gain for the victors. This is a solemn judgment within Israel’s particular conquest setting, where Canaanite aggression and the Lord’s direction meet. It must not become a general license for religious violence. The vow binds the people who make it; divine help cannot be treated as permission to enrich themselves. Faith is visible here in dependence and in a costly pledge to surrender the spoils of success.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "חֵרֶם (cherem) — a devoted ban",
+          "explanation": "The related verb in this vow concerns irrevocable dedication to the Lord, here carried out by destruction of the hostile cities. The term belongs to this specific covenant judgment and cannot be detached from the Lord’s command or applied to ordinary disputes.",
+          "scriptureReferences": [
+            "Leviticus 27:28",
+            "Joshua 6:17"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 21:3",
+      "bibleText": "And the LORD hearkened to the voice of Israel, and delivered up the Canaanites; and they utterly destroyed them and their cities: and he called the name of the place Hormah.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 14:45",
+        "Deuteronomy 1:44",
+        "Joshua 12:14",
+        "Judges 1:16-17"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The narrative assigns the victory plainly: “the LORD hearkened.” Israel’s vow did not force His hand; He chose to answer the appeal and hand over the attackers. The people then carried out the promised ban. Their action contrasts with the episode at Kadesh, where they tried to fight after hearing that the Lord would not go with them. Here divine aid precedes success, and the name Hormah preserves the memory of what was devoted.\n\nHormah also recalls the place to which Israel had been driven in the earlier defeat (14:45). The name now marks a reversal, though the text does not say that all the consequences of that former rebellion have been erased. The victory is a foretaste of the land rather than the completion of the journey; verse 4 immediately turns Israel away on a difficult route around Edom. A gracious answer in one battle does not remove every hardship ahead. The same generation that trusted God against Arad will soon speak bitterly against Him on the road.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "חָרְמָה (chormah) — Hormah",
+          "explanation": "The place-name is related to the verb for devotion under a ban in verse 2. The shared sound binds the name to Israel’s vow and the defeat of Arad’s cities; the same name appears in the account of Israel’s earlier failure.",
+          "scriptureReferences": [
+            "Numbers 14:45",
+            "Judges 1:17"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 21:4",
+      "bibleText": "And they journeyed from mount Hor by the way of the Red sea, to compass the land of Edom: and the soul of the people was much discouraged because of the way.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 20:22-29",
+        "Deuteronomy 2:4-8",
+        "Deuteronomy 8:15",
+        "1 Corinthians 10:11"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "After victory in the south, the camp sets out from Mount Hor toward the Red Sea route in order to go around Edom. Aaron has died on that mountain, and Edom has refused Israel passage. The detour therefore carries the weight of bereavement, delay, and rough terrain. To march away from the direct approach to Canaan after a victory could feel like losing ground. The text names the response with unusual precision: the people’s inner endurance became short “because of the way.”\n\nThe hardship was real, yet the route was still part of the Lord’s leading. Israel had been told to respect Edom’s territory, and its refusal did not cancel God’s promise. The chapter distinguishes discouragement from the speech it soon produces. Weariness in a barren place is understandable; accusation against the One who has sustained them is a further choice. The detour exposes how quickly trust in God’s help at Arad can give way to resentment when the next step is longer than expected. Later Scripture treats wilderness failures as instruction for those still travelling by faith.\n\nThe route itself becomes a moral test. Israel cannot measure the Lord’s faithfulness by whether each day points visibly toward Canaan. A command to turn aside may serve the promise as truly as a command to advance.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַתִּקְצַר נֶפֶשׁ הָעָם (vattiqtsar nephesh ha-am) — the people grew impatient",
+          "explanation": "The expression pictures the people’s inner capacity as becoming short. It describes the strain of the journey without yet excusing the accusations that follow. A related expression speaks of spirit made short under oppressive labor.",
+          "scriptureReferences": [
+            "Exodus 6:9",
+            "Numbers 21:5"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 21:5",
+      "bibleText": "And the people spake against God, and against Moses, Wherefore have ye brought us up out of Egypt to die in the wilderness? for there is no bread, neither is there any water; and our soul loatheth this light bread.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 16:3-4",
+        "Numbers 11:5-6",
+        "Psalm 78:24-25",
+        "John 6:32-35"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The people direct their complaint against both God and Moses. Their question repeats the old accusation that the exodus was designed to end in wilderness death. They say there is no bread, then immediately despise the bread they have. This contradiction reveals the complaint’s moral center: the daily manna has become contemptible to those who remember Egypt’s variety more readily than its slavery. Their lack of water belongs to the hardship of the route, but it does not make their contempt for God’s provision truthful.\n\n“Light bread” conveys their dismissal of the food that had sustained them for years. The new generation speaks in the voice of the old rebellion, showing that unbelief is not confined to one age group. God’s patient gift can become invisible through familiarity. Jesus later calls Himself the true bread from heaven, yet the connection does not make manna identical with Him in every detail. The shared point is that life depends on what God gives, received with trust rather than scorn. Israel’s words sharpen the danger: an appetite trained by complaint can reject the very means through which the Lord preserves it.\n\nThe complaint reveals how memory can be edited by craving. Egypt’s food is recalled, but the bondage and the death of its firstborn recede from view. Manna, meanwhile, is present every morning and treated as though it were absence. Scripture later warns believers against tempting Christ as Israel did in the wilderness. That warning calls for honest naming of need, joined to grateful remembrance of what God has already supplied. The people had reason to ask for water; they had no reason to charge their deliverer with intending their destruction.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הַלֶּחֶם הַקְּלֹקֵל (hallechem haqqeloqel) — this light bread",
+          "explanation": "The rare adjective occurs only here and expresses contempt for the manna. Its exact nuance is uncertain, but the people’s next words and the earlier complaint in Numbers 11 show that they held God’s provision in low esteem.",
+          "scriptureReferences": [
+            "Numbers 11:6",
+            "Exodus 16:15"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 21:6",
+      "bibleText": "And the LORD sent fiery serpents among the people, and they bit the people; and much people of Israel died.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 8:15",
+        "1 Corinthians 10:9",
+        "Psalm 78:31-32",
+        "Romans 6:23"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The Lord allows venomous serpents to enter the camp, and many die from their bites. The wilderness was already a place of serpents and scorpions; Israel’s survival there had depended on protection that could easily be overlooked. Now a danger usually held back becomes visible. The “fiery” description most naturally points to the burning effects of the venom. The judgment is severe, and the text does not soften the deaths into a lesson without victims.\n\nThe serpents expose the deadly character of the speech in verse 5. Israel had called the bread of life worthless while accusing its giver of intending death. The camp now faces death directly. Scripture presents this as the Lord’s judgment, while Deuteronomy’s description of the wilderness helps explain why removal of divine protection could be disastrous. Such a passage gives no warrant to identify every illness with a person’s particular sin. Here the connection is revealed in the narrative itself. The coming remedy will likewise be God’s initiative, showing that His judgment is followed by a merciful opening for those who turn to Him.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הַנְּחָשִׁים הַשְּׂרָפִים (hannechashim hasseraphim) — the fiery serpents",
+          "explanation": "The adjective can evoke burning and here describes venomous serpents whose bites brought painful injury and death. It should be read from this immediate setting rather than equated with the heavenly beings called seraphim in Isaiah’s vision.",
+          "scriptureReferences": [
+            "Deuteronomy 8:15",
+            "Isaiah 6:2"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 21:7",
+      "bibleText": "Therefore the people came to Moses, and said, We have sinned, for we have spoken against the LORD, and against thee; pray unto the LORD, that he take away the serpents from us. And Moses prayed for the people.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 11:2",
+        "Numbers 14:19-20",
+        "Psalm 106:23",
+        "Hebrews 7:25"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The people come to Moses with a confession that names both targets of their speech: “the LORD” and his servant. They ask Moses to intercede because the serpents have made their need undeniable. The wording does not claim they have earned relief by confessing. It shows a turn from accusation to appeal, and Moses prays for the very people who had spoken against him. His intercession is part of the mercy of the scene.\n\nTheir request is specific: they want the serpents taken away. The Lord’s answer will instead provide life to those who are bitten, so the danger is not removed before trust is called for. This difference matters. God meets the urgent need through an appointed sign, making each sufferer face His promise personally. Moses’ prayer recalls his earlier intercession when fire struck the camp, yet the remedy now takes a different form. The mediator does not heal by independent power; he receives and obeys God’s instruction. In his readiness to plead for offenders, Moses also anticipates the greater Mediator who intercedes for those who depend on Him.\n\nIntercession is especially striking after a personal accusation. Moses does not demand an apology before praying. His action keeps the route back to God open for people who have made themselves his opponents. The text records the prayer without turning Moses into the source of life.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "חָטָאנוּ (chatanu) — we have sinned",
+          "explanation": "This direct confession acknowledges guilt for the community’s speech rather than blaming the difficult route. Its value is seen in the turn toward the Lord and the request for intercession, not in any power of the words alone.",
+          "scriptureReferences": [
+            "Numbers 14:40",
+            "Psalm 32:5"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 21:8",
+      "bibleText": "And the LORD said unto Moses, Make thee a fiery serpent, and set it upon a pole: and it shall come to pass, that every one that is bitten, when he looketh upon it, shall live.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 21:7",
+        "John 3:14-15",
+        "Isaiah 45:22",
+        "Romans 6:23"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The Lord answers Moses by commanding a likeness of the threat to be raised where bitten people can see it. He promises life to every sufferer who looks. The command is deliberately simple, yet nothing in the material or shape can counter venom by itself. Healing rests on the Lord’s word and the trust that receives His provision. The pole functions as a visible standard in the camp, making the promise accessible to people whose strength is failing.\n\nGod does not first remove all serpents, as the people requested. He establishes a way for the bitten to live amid a danger that remains. The form of the sign confronts them with the source of their suffering; there is no room to pretend the wounds are harmless. Jesus later identifies His own lifting up with this event (John 3:14–15). That comparison gives the passage a Christ-centered meaning without making the bronze object itself a savior. Christ bears sin’s consequence and gives eternal life to believers; the wilderness image directed dying Israelites toward the God who alone could heal them.\n\nThe command also requires trust from Moses. Fashioning an image of the biting creature may appear strange amid Israel’s strict warnings against idolatry, but this particular sign is appointed by the Lord for this particular crisis. Its later misuse proves why the command must be read with its purpose and limits intact. God may use a visible means to summon faith without granting that means an independent sacred power.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "נֵס (nes) — a raised standard",
+          "explanation": "The noun denotes a conspicuous signal or banner. Here the serpent is set high enough for afflicted Israelites to see. Its visibility serves the Lord’s promise of life; the staff or pole is no independent source of healing.",
+          "scriptureReferences": [
+            "Exodus 17:15",
+            "Isaiah 11:10"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 21:9",
+      "bibleText": "And Moses made a serpent of brass, and put it upon a pole, and it came to pass, that if a serpent had bitten any man, when he beheld the serpent of brass, he lived.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "John 3:14-16",
+        "2 Kings 18:4",
+        "Isaiah 45:22",
+        "1 Peter 2:24"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses obeys, making the serpent of bronze and raising it. The verse then reports the promised result in individual terms: when a bitten person looked, that person lived. It does not describe a healing ceremony, payment, or human achievement. The dying received what God had made available. Their act of looking mattered because it trusted the word attached to the sign. The narrative’s repeated reference to the serpent of bronze keeps the object visible, but the Lord remains the healer throughout.\n\nThe later history of this same object confirms the distinction. Hezekiah broke it when people burned incense to it (2 Kings 18:4). A sign that once served obedient faith became an idol when treated as a source of power. Jesus restores the proper focus when He tells Nicodemus that the Son of man must be lifted up so believers may have eternal life. He does not suggest that His body is a magical object. His death is the saving act to which faith looks. The wilderness healing was bodily and immediate; the life He promises reaches through death to resurrection. Sin’s wound is real, yet grace appoints a remedy that no wounded person can manufacture.\n\nThe people’s need is universal within the bitten camp, but the response is personal: each sufferer must look. No one can lend another person sight or trust. The promise is generous because it excludes neither rank nor strength; it is urgent because those who refuse the appointed remedy remain under the venom’s danger. John’s Gospel retains that open invitation when it says that whoever believes in the lifted Son may live. The contrast in scale is profound: the wilderness recovery preserves mortal life, while Christ grants life that death cannot finally take away.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "נְחַשׁ נְחֹשֶׁת (nechash nechoshet) — a serpent of bronze",
+          "explanation": "The two Hebrew nouns sound alike, joining the serpent’s shape with the metal from which Moses made it. The material is specified in the account but carries no stated power to heal. Later idolatry of the object was rightly rejected.",
+          "scriptureReferences": [
+            "Numbers 21:9",
+            "2 Kings 18:4"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 21:10",
+      "bibleText": "And the children of Israel set forward, and pitched in Oboth.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 21:4",
+        "Numbers 33:41-43",
+        "Deuteronomy 8:15-16",
+        "Psalm 136:16"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "With the crisis at the serpent ended, Israel moves on to Oboth. The bare itinerary is a sign that the people who were bitten did not remain fixed in the place of judgment. God’s promise of life allowed the camp to resume its journey toward Canaan. Numbers 33 gives additional stations between Mount Hor and Oboth, so this shorter account selects places relevant to the movement around Edom and Moab. The exact location of Oboth is uncertain; its role in the story is as a step on the eastward route.\n\nThere is no claim here that every Israelite survived or that the losses were trivial. The community carries the memory of discipline and mercy as it advances. The verse’s restraint also prevents turning each campsite into a hidden spiritual symbol. The Lord’s work includes the ordinary continuance of a people after an extraordinary deliverance. Those who have been spared must still walk the next stage, obey boundaries, and trust for water and safety. Later, Israel will remember this journey as evidence that the Lord led them through a dangerous wilderness.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אֹבֹת (Ovoth) — Oboth",
+          "explanation": "The place-name is preserved without an explanation of its meaning or precise site. The itinerary in Numbers 33 includes intervening stations, showing that this chapter gives a selective route rather than an exhaustive travel diary.",
+          "scriptureReferences": [
+            "Numbers 33:42-43",
+            "Numbers 21:10"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 21:11",
+      "bibleText": "And they journeyed from Oboth, and pitched at Ije-abarim, in the wilderness which is before Moab, toward the sunrising.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 33:44-45",
+        "Deuteronomy 2:9",
+        "Judges 11:18",
+        "Numbers 21:13"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "From Oboth the camp reaches Ije-abarim, in the wilderness facing Moab toward the sunrise. The geographical markers matter: Israel is moving along Moab’s eastern side, outside the settled heart of its territory. This course follows the restraint commanded concerning Moab, a people related to Israel through Lot. A nation destined for land must learn that the Lord’s promise does not authorize taking whatever lies in its path. The eastern wilderness may be difficult travel, but it preserves a boundary God has told them to honor.\n\nThe phrase “toward the sunrising” orients the reader on the far side of Moab from the Jordan crossing still ahead. Israel’s route is becoming a long arc toward the land rather than a straight advance. Such travel can look like delay when judged only by distance. In the narrative, however, fidelity to God’s directions gives the detour its purpose. The people who accused Him on the earlier road are now passing through the next stage under His care. The movement prepares for the river boundaries and negotiations that follow.\n\nThat restraint gives weight to the later description of land won from Sihon. The narrator is already teaching the reader to distinguish a protected neighbor’s territory from land held by an attacking Amorite ruler. Geography and obedience are woven together.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "עִיֵּי הָעֲבָרִים (iyye ha-avarim) — Ije-abarim",
+          "explanation": "The name can be understood as ruins of Abarim, referring to the region of the eastern heights. The text identifies it by its position facing Moab, so its geographical function is clearer than a proposed modern site.",
+          "scriptureReferences": [
+            "Numbers 33:44",
+            "Numbers 27:12"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 21:12",
+      "bibleText": "From thence they removed, and pitched in the valley of Zared.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 2:13-16",
+        "Numbers 14:32-35",
+        "Numbers 33:44-45",
+        "Judges 11:18"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The next encampment lies in the valley of Zared, a watercourse marking the southern edge of Moab’s region. A short sentence carries a major transition. Deuteronomy recalls the crossing of Zered as the point at which the generation condemned after Kadesh had passed away and a new phase of Israel’s march began. Numbers does not pause here to rehearse those years; it lets the named valley bear the weight of the journey.\n\nThe Israelites are being led from the country of Edom toward the lands east of Jordan. A river valley can supply a natural route and a sharp boundary, yet crossing it is more than an achievement of navigation. The Lord had preserved the people through decades of wandering while keeping His promise to their descendants. The brief notice belongs beside the fuller memory in Deuteronomy: a divine judgment was completed, and the people were still moving toward inheritance. The line teaches patience with the text’s economy. Not every decisive change receives a long account, and the absence of drama does not make the crossing insignificant.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "נַחַל זָרֶד (nachal zared) — the Zared valley",
+          "explanation": "Nachal can refer to a stream and the valley through which it runs. Here it marks a stage in the eastern journey. Deuteronomy highlights the crossing as a generational boundary, lending this compact itinerary notice wider significance.",
+          "scriptureReferences": [
+            "Deuteronomy 2:13",
+            "Numbers 21:12"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 21:13",
+      "bibleText": "From thence they removed, and pitched on the other side of Arnon, which is in the wilderness that cometh out of the coasts of the Amorites: for Arnon is the border of Moab, between Moab and the Amorites.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 21:26",
+        "Deuteronomy 2:24-27",
+        "Judges 11:18-22",
+        "Deuteronomy 2:9"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Israel next camps beyond the Arnon, in wilderness opening toward Amorite territory. The narrator identifies the Arnon as the boundary between Moab and the Amorites. This detail will matter when Israel defeats Sihon: the land they occupy north of the river had been taken from Moab by the Amorite king before Israel arrived. The account is careful about whose territory is in view, not simply listing scenery along a march.\n\nThe Arnon gorge is a formidable natural border. Crossing into its region places Israel near a new political power, unlike Edom and Moab, whose land they have been told to spare. The description therefore prepares the negotiations and battle in verses 21–24. It also anticipates the argument in Judges 11, where Israel’s route and the origin of Sihon’s land are rehearsed against a later territorial claim. God’s guidance in Numbers works through real borders and decisions. Trust in His promise includes attention to the limits He sets, as well as courage when an adversary attacks beyond those limits.\n\nThe later poem about Heshbon would make little sense without this border notice. Sihon had forced Moab south of the Arnon before Israel arrived, and the river marks the edge of the land he held. Thus a natural landmark becomes a witness to historical sequence. Reading the account in that order guards against the mistaken impression that Israel used the promise to take Moab’s surviving land. It also shows how the Lord’s guidance can demand patient attention to facts that appear minor at first reading: a river name, a direction of travel, and the identity of a kingdom all shape the moral meaning of the campaign.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אַרְנוֹן (Arnon) — Arnon",
+          "explanation": "The name designates the stream and gorge used here as Moab’s northern border. Its repeated mention anchors the later account of Sihon’s territory, which Israel takes from the Arnon northward.",
+          "scriptureReferences": [
+            "Numbers 21:24",
+            "Judges 11:22"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 21:14",
+      "bibleText": "Wherefore it is said in the book of the wars of the LORD, What he did in the Red sea, and in the brooks of Arnon,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 17:14",
+        "Joshua 10:13",
+        "2 Samuel 1:18",
+        "Numbers 21:15"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "A quotation from “the book of the wars of the LORD” supports the boundary description just given. Scripture can cite a remembered record without requiring that the entire earlier work be preserved in the biblical canon. The title attributes the decisive events of Israel’s journey to the Lord, even where human travel, songs, and battles are recorded. The quoted line is terse and textually difficult; its ancient place names cannot all be located with confidence.\n\nThe KJV reads “what he did in the Red sea,” while the Hebrew may preserve names often rendered Waheb and Suphah. The verse should therefore not be made to prove a fresh Red Sea crossing at this point. Its clear role in context is to lead into the ravines of the Arnon and the Moabite border in verse 15. The narrator draws on a known song or record to give the geography a remembered history. Israel’s story is being placed in the terrain where the Lord will soon grant victory, and the reader is asked to see that victory as His work rather than a mere change on a map.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "סֵפֶר מִלְחֲמֹת יְהוָה (sefer milchamoth YHWH) — book of the wars of the LORD",
+          "explanation": "This title identifies a source quoted for the Arnon region. Its full contents are no longer known. The citation’s presence in Scripture gives the quoted material a role in the present narrative without making every line of the lost source available.",
+          "scriptureReferences": [
+            "Numbers 21:14-15",
+            "Exodus 17:14"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 21:15",
+      "bibleText": "And at the stream of the brooks that goeth down to the dwelling of Ar, and lieth upon the border of Moab.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 21:13-14",
+        "Deuteronomy 2:9",
+        "Numbers 21:26",
+        "Judges 11:18"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The quotation continues down the Arnon’s branching streams toward Ar and the Moabite border. The terrain is presented as a web of ravines rather than a single line drawn across open ground. This matters because Israel’s route is being distinguished from Moab’s land. The narrator has already said that the Arnon separates Moab from the Amorites; the old geographical lines reinforce that statement before the account turns to Sihon.\n\nAr may denote a settlement or district associated with Moab, and its exact identification remains uncertain. The verse gives enough to establish its place near the boundary, without supporting a confident reconstruction of every campsite. Israel’s movement around the territories of its relatives is a practical form of obedience. The Lord’s promise of Canaan does not flatten the claims of others. Later, when the Amorite kingdom falls, this border will help explain why its conquest is distinguished from an attack on Moab. The ancient quotation is therefore serving the moral and legal shape of the narrative as well as its scenery.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "עָר (Ar) — Ar",
+          "explanation": "This name marks a Moabite settlement or area near the Arnon. Its precise site is uncertain, but its position in the quotation helps identify the river’s border function. Scripture elsewhere associates Ar directly with Moab.",
+          "scriptureReferences": [
+            "Deuteronomy 2:9",
+            "Numbers 21:28"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 21:16",
+      "bibleText": "And from thence they went to Beer: that is the well whereof the LORD spake unto Moses, Gather the people together, and I will give them water.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 21:5",
+        "Numbers 20:2-8",
+        "Exodus 15:25-27",
+        "Psalm 105:41"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "At Beer the Lord calls the people together with a promise: “I will give them water.” The place name simply means well, yet the narrative makes the water a fresh gift of divine care. Earlier the people had complained that there was no water and had despised the food already provided. Here the Lord speaks first, summons them into one company, and promises the resource they need. The answer does not arrive as a rebuke to Moses, as at Meribah, or through a plague. It comes as provision in the course of travel.\n\nGathering the people matters because the gift is for the whole congregation. Their leaders will dig, and the people will sing, but the promise begins with the Lord. Human labor and divine generosity stand together in the next two verses. The well does not diminish the miracle of being sustained in wilderness country; it gives the camp a task by which to receive what God has promised. The episode shows a more hopeful response to need than the bitter speech of verse 5. Trust can sing and work before it sees the full supply, because it has heard the One who gives water.\n\nThe scene also shows that provision need not always arrive in the same form. At the rock, water came after Moses acted with anger; at Beer, a gathered community waits on a clear promise and its leaders dig. The Lord remains the giver in both episodes, while the response at Beer offers a healthier pattern. The work of digging also gives the people a way to participate without claiming to control the gift. They can obey the promise and prepare to receive it.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "בְּאֵר (be-er) — well",
+          "explanation": "The common noun also serves as this station’s name. Wells were essential to travel and settlement in dry country. Here the Lord explicitly promises the water, while the people’s leaders carry out the digging that follows.",
+          "scriptureReferences": [
+            "Genesis 21:19",
+            "Numbers 21:18"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 21:17",
+      "bibleText": "Then Israel sang this song, Spring up, O well; sing ye unto it:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 15:1-2",
+        "Numbers 21:16",
+        "Psalm 105:41",
+        "John 4:13-14"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Israel answers the promised well with a song: “Spring up, O well.” The imperative is poetic celebration, not a command that water must obey human voices. The Lord has already promised to provide it, and the people now give their expectation a shared voice. The change from the complaint on the Red Sea road is striking. There they spoke against God and Moses; here they sing together over His provision. Their words anticipate or acclaim the water found through the digging described next.\n\nThis short song recalls the great singing after the crossing of the sea, yet its subject is ordinary survival rather than the fall of an army. The same God who delivered Israel from Egypt sustains its daily life in the wilderness. Praise is fitting for both. Water also becomes a biblical image of life the Lord supplies, and Jesus speaks of living water to a thirsty woman at a well. That later promise reaches beyond Israel’s physical supply at Beer, while honoring the same truth that life is received from God. The song shows a community learning to turn its need into gratitude.\n\nSinging gives the whole camp a way to remember the giver. A well might soon become one more familiar stop, but a song can carry the memory forward after tents are struck and the people leave. Their praise resists the forgetfulness that fed the earlier complaint.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "עֲלִי בְאֵר (ali ve-er) — spring up, O well",
+          "explanation": "The compact command belongs to a song of celebration. It personifies the well while the context attributes the water to the Lord’s promise. The phrase should be heard as praise and confident expectation, not as a formula with power of its own.",
+          "scriptureReferences": [
+            "Numbers 21:16-18",
+            "Exodus 15:1"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 21:18",
+      "bibleText": "The princes digged the well, the nobles of the people digged it, by the direction of the lawgiver, with their staves. And from the wilderness they went to Mattanah:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 21:16-17",
+        "Genesis 26:19-22",
+        "Genesis 49:10",
+        "Psalm 78:15-16"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The song names the princes and nobles as the well’s diggers. Their staves, signs of authority in ordinary life, are brought into service for a task on which everyone depends. Leadership here is pictured as participation in common need rather than exemption from it. The KJV’s “direction of the lawgiver” reflects a difficult expression that may refer to a ruler’s staff or scepter. Either way, the verse joins leadership with labor under the Lord’s earlier promise.\n\nThe people’s song does not credit the nobles as creators of water. They dig where God has said water will be given. This combination preserves both obedience and gratitude: the provision is divine, and the work is real. Genesis tells of wells that became causes of dispute; this one becomes the occasion of shared praise. The line then moves abruptly from the wilderness to Mattanah, returning to the itinerary. A place whose name can suggest “gift” follows the account of water, though the text does not explicitly interpret the name as a theological slogan. The nation keeps walking after receiving what it needs for the day.\n\nThe staves are a telling detail. Objects that usually mark standing among the tribes are placed at the service of thirst. The verse thus honors leaders who bend toward the congregation’s need. Scripture’s later vision of greatness expressed through service finds a fitting, though distant, echo here. The nobles are remembered for helping make water available, not for preserving the dignity of their office.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מְחֹקֵק (mechoqeq) — lawgiver or ruler’s staff",
+          "explanation": "The word can describe governing authority or its staff. In this poetic line it stands with the nobles’ staves, placing signs of leadership beside the practical work of digging. The precise mechanics of the excavation are not specified.",
+          "scriptureReferences": [
+            "Genesis 49:10",
+            "Judges 5:14"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 21:19",
+      "bibleText": "And from Mattanah to Nahaliel: and from Nahaliel to Bamoth:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 21:20",
+        "Numbers 33:46-47",
+        "Deuteronomy 2:17-18",
+        "Deuteronomy 3:27"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Mattanah, Nahaliel, and Bamoth appear as successive stages after the well. Their locations are uncertain, and the verse offers no events to attach to each. The names belong to a movement north and west toward the heights overlooking the Jordan region. In a chapter where water and battles receive detailed narration, the rapid itinerary gives the journey pace. It also reminds the reader that a major act of provision did not end travel; the camp was still moving toward the promised inheritance.\n\nNahaliel can sound like “stream of God,” and Bamoth means heights. Such meanings may enrich the sound of the sequence, but the narrative presents them as places, not as a coded account of spiritual stages. The following verse locates the camp near Pisgah. Israel has gone around the lands it was not to seize and now approaches the territory of Sihon. The unadorned names are part of faithful history: the Lord’s guidance extended through ordinary departures and arrivals, not only through dramatic signs. Their very brevity keeps attention on where the journey is heading.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "בָּמוֹת (bamoth) — heights",
+          "explanation": "The plural noun serves as a place-name here. It may relate to elevated ground in the region, though its exact site cannot be fixed from this verse. Context, rather than the name’s possible associations elsewhere, governs its use in the itinerary.",
+          "scriptureReferences": [
+            "Numbers 22:41",
+            "Joshua 13:17"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 21:20",
+      "bibleText": "And from Bamoth in the valley, that is in the country of Moab, to the top of Pisgah, which looketh toward Jeshimon.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 27:12-14",
+        "Deuteronomy 3:27",
+        "Deuteronomy 34:1-4",
+        "Numbers 21:26"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "From Bamoth the route reaches a valley in the region of Moab and the top of Pisgah, facing Jeshimon, the wasteland. The viewpoint opens the landscape toward the Dead Sea and Jordan country. Israel has not yet crossed into Canaan, but the long detour around Edom is nearly behind it. The terrain named here will return when Moses is told to view the land from the heights of Abarim. The itinerary thus begins to place the congregation near the threshold of promise and near the place where its leader will look across without entering.\n\nThe phrase “country of Moab” is geographical; it need not mean that Israel conquered Moabite land. This chapter has repeatedly located the camp around Moab’s borders and is about to distinguish Amorite territory from Moab’s former holdings. Pisgah gives a vantage point, but seeing the land will not be the same as possessing it. The promises of God remain ahead, and the next step requires diplomacy and conflict with Sihon. The view toward Jeshimon holds together desolation and hope: Israel has traversed waste places under the Lord’s care and now stands near the route into inheritance.\n\nFor Moses personally, this height will gain a painful meaning. He will be allowed to view the land but not cross into it. The present verse does not tell that later scene, yet its mention of Pisgah lets the route carry an approaching farewell alongside the nation’s hope.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הַיְשִׁימֹן (hayeshimon) — the wasteland",
+          "explanation": "The noun denotes a desolate tract and may function as a regional name here. From Pisgah it describes the terrain in view toward the Jordan and Dead Sea area. The wording supplies orientation without fixing one precise modern boundary.",
+          "scriptureReferences": [
+            "Deuteronomy 32:10",
+            "Numbers 23:28"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 21:21",
+      "bibleText": "And Israel sent messengers unto Sihon king of the Amorites, saying,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 2:24-27",
+        "Numbers 20:14-17",
+        "Judges 11:19",
+        "Psalm 135:10-11"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Israel sends messengers to Sihon before any battle is reported. The king of the Amorites controls the land north of the Arnon, with Heshbon as his royal city. Earlier the camp respected Edom’s refusal and passed around Moab. The new approach begins with a request for passage, showing that armed conquest was not the first move recorded in this encounter. Deuteronomy remembers the envoys as bearing words of peace.\n\nThe narrative will soon show that Sihon responds with an army, so this simple diplomatic sentence carries tension. Israel is close to the land of promise but must still travel through a ruler’s territory. The Lord’s purposes work through human decisions, including the hostile decision of a king. The people who once tried to force an entrance after God told them to turn back are now acting with an ordered request. Their eventual victory should be read in light of this opening. The conquest that follows is not presented as sudden violence against an unsuspecting neighbor, but as the outcome of a denied passage and Sihon’s attack.\n\nThe identity of the messengers is left in the background because their words and the king’s answer drive the account. Israel acts corporately through envoys, then faces the corporate consequences of Sihon’s choice. The story is therefore about more than the courage of one leader. A people must learn to seek peace, respect borders, and stand together when attacked. Moses will appear explicitly again when the Lord addresses him before Og, but the intervening narrative keeps the nation in view.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "סִיחֹן (Sichon) — Sihon",
+          "explanation": "The Amorite king’s name introduces the first of two rulers defeated east of Jordan. His territory lay beyond Moab’s northern border, and Heshbon is later identified as his seat. The name itself adds no moral judgment; his reply supplies that in the story.",
+          "scriptureReferences": [
+            "Numbers 21:26",
+            "Deuteronomy 2:26"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 21:22",
+      "bibleText": "Let me pass through thy land: we will not turn into the fields, or into the vineyards; we will not drink of the waters of the well: but we will go along by the king's high way, until we be past thy borders.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 20:17",
+        "Deuteronomy 2:26-29",
+        "Deuteronomy 20:10",
+        "Judges 11:19"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The message to Sihon asks only for passage. Israel pledges to stay on the king’s highway, to leave fields and vineyards untouched, and to take no water from wells. The terms answer practical fears a ruler might have about a large migrating people: crops, water, and security could all be threatened by an undisciplined march. Israel offers restraint in each area. This resembles the earlier request to Edom, though the two encounters will end differently.\n\nThe highway is an established route through the eastern country, and the request is limited by Sihon’s borders. The people do not present the promise of Canaan as a claim to every field on the way. Deuteronomy recalls that Moses sent peaceable words from the wilderness of Kedemoth. Such diplomacy belongs to the account of God’s conquest, showing that dependence on His promise can be expressed in a fair request before any sword is drawn. Sihon remains responsible for his answer. The next verse will show that he chooses more than refusal: he marches out to fight. The careful wording of this proposal lets readers see the aggression that follows with clarity.\n\nThe request also prevents a false reading of Israel’s later success. The land is gained after a proposal that would have let Sihon retain it. The text itself makes the causal sequence visible, so the victory should be judged from the whole encounter rather than from its final battlefield alone.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "דֶּרֶךְ הַמֶּלֶךְ (derekh hammelekh) — the king’s highway",
+          "explanation": "The phrase names a recognized main road suitable for travel across the region. Israel’s promise to remain on it limits the request and guards cultivated land from damage. The same expression appears in the message to Edom.",
+          "scriptureReferences": [
+            "Numbers 20:17",
+            "Numbers 21:22"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 21:23",
+      "bibleText": "And Sihon would not suffer Israel to pass through his border: but Sihon gathered all his people together, and went out against Israel into the wilderness: and he came to Jahaz, and fought against Israel.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 2:30-32",
+        "Numbers 20:20-21",
+        "Judges 11:20-21",
+        "Joshua 12:2"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Sihon rejects passage and assembles his people for battle at Jahaz. The action goes beyond closing a border. He brings an army into the wilderness to meet Israel, turning a request for transit into open war. The battle site’s precise modern location is uncertain, but its role is plain: Sihon chooses to confront Israel before it can cross his land by the highway. The narrative places the decisive initiative for this conflict in his hands.\n\nIsrael had walked around Edom when that nation denied entry. The Amorite king’s attack produces a different outcome because he does not leave the travelers to take another route. Deuteronomy’s fuller account places the encounter under the Lord’s promise to give Sihon over, while Numbers highlights the king’s refusal and march. These emphases fit together: God’s sovereignty does not erase Sihon’s culpable decision. Nor does this ancient battle become a pattern for believers to answer every rejection with force. The particular movement toward Canaan and the judgment on the Amorite kingdom belong to Israel’s covenant history. The passage asks readers to recognize both the reality of human aggression and the Lord’s ability to protect His people through it.\n\nThe repeated mention of “his people” places responsibility on the kingdom’s mobilization. Sihon’s decision draws many into danger. Leaders can turn a border problem into a war borne by households far beyond their own court. This does not diminish the judgment that follows, but it makes the human cost of proud refusal visible. Israel’s earlier offer would have preserved crops, wells, and lives on both sides; the king chooses a different path.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "יַהְצָה (Yahtsah) — Jahaz",
+          "explanation": "The site is named as the place of Sihon’s battle with Israel. Its exact location is uncertain, though later texts place it in the region east of the Dead Sea. The geography serves the report of Sihon’s deliberate advance.",
+          "scriptureReferences": [
+            "Deuteronomy 2:32",
+            "Jeremiah 48:21"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 21:24",
+      "bibleText": "And Israel smote him with the edge of the sword, and possessed his land from Arnon unto Jabbok, even unto the children of Ammon: for the border of the children of Ammon was strong.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 2:19",
+        "Deuteronomy 2:33-37",
+        "Judges 11:21-22",
+        "Psalm 136:17-19"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Israel defeats Sihon and takes his territory from the Arnon north to the Jabbok. The two rivers define a substantial stretch east of Jordan, turning a victory in battle into the first broad possession of land. The narrative also marks a limit at the children of Ammon. Israel had been forbidden to seize Ammonite land, and the text’s boundary keeps the conquest from becoming an indiscriminate sweep. The phrase that their border was strong may describe its defended character; it does not authorize assuming that Israel conquered everything it could reach.\n\nThis is a decisive reversal for a people who had feared Canaan’s strength and had spent decades in the wilderness. The Lord’s promise is taking visible shape before they cross the Jordan. Later songs will remember Sihon among the kings whose defeat displayed God’s enduring mercy to Israel. That praise must be read with the particular historical judgment in view, not as a general celebration of violence. Israel’s possession is narrated with borders, causes, and limits. Its confidence rests on the Lord who gave the land, and its obedience is tested by stopping where He has set a boundary.\n\nThe Jabbok itself was familiar from Jacob’s story, where he crossed in fear and wrestled through a night of dependence before meeting Esau. Israel now reaches the same eastern region as a nation. The parallel should not flatten distinct events, but it reminds the reader that the people’s history is tied to the patriarch’s promises. The boundaries of this first possession are concrete signs that the Lord has not forgotten those promises.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "יַבֹּק (Yabboq) — Jabbok",
+          "explanation": "The river marks the northern reach of Sihon’s land in this summary. Paired with the Arnon, it gives the conquest geographical limits. The Jabbok also appears in Jacob’s earlier journey east of the Jordan.",
+          "scriptureReferences": [
+            "Genesis 32:22",
+            "Deuteronomy 3:16"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 21:25",
+      "bibleText": "And Israel took all these cities: and Israel dwelt in all the cities of the Amorites, in Heshbon, and in all the villages thereof.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 21:26",
+        "Numbers 32:1-5",
+        "Deuteronomy 2:36",
+        "Joshua 13:15-21"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Israel takes the Amorite towns and settles in them, including Heshbon and its dependent villages. The verb “dwelt” is important. For the first time in this chapter, the people do more than pass, camp, or fight; they occupy a network of established settlements. Heshbon, Sihon’s royal city, anchors the new possession. The smaller places associated with it show that the victory reaches into the surrounding district, not only a fortified center.\n\nThe turn from wandering to dwelling is a real advance, though it is still east of the Jordan and before Canaan proper. Numbers 32 will show that some tribes later seek inheritance in this region. For now the verse emphasizes the scale and permanence of Sihon’s defeat. God’s promise to Abraham is beginning to appear in houses and towns where Israel can live. Yet the people should not confuse possession with self-sufficiency. Their route to this point has depended on daily bread, promised water, healing, and victories given by the Lord. Land is another gift to steward under His rule. The account’s plain list of cities presses that lesson into tangible form.\n\nSettlement also brings new responsibilities that a marching camp did not face in the same way. Homes, fields, and dependent villages will require justice and faithfulness under God’s law. The text says nothing yet about how Israel governs Heshbon, but the gift of a city cannot be separated from the character of the people who dwell in it. Conquest is a beginning, not the whole meaning of inheritance.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "בְּנֹתֶיהָ (benotheha) — its villages",
+          "explanation": "Literally the city’s daughters, an idiom for smaller settlements associated with a principal town. Heshbon is named as the center, and the phrase extends Israel’s occupation to its surrounding communities.",
+          "scriptureReferences": [
+            "Numbers 32:42",
+            "Joshua 15:45"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 21:26",
+      "bibleText": "For Heshbon was the city of Sihon the king of the Amorites, who had fought against the former king of Moab, and taken all his land out of his hand, even unto Arnon.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 2:9",
+        "Numbers 21:13",
+        "Judges 11:18-22",
+        "Jeremiah 48:45"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The narrator pauses to explain why Heshbon, formerly connected with Moab, belonged to the Amorites when Israel took it. Sihon had fought an earlier Moabite king and seized land down to the Arnon. Israel is therefore occupying the kingdom of the ruler who attacked them, not advancing into the Moabite territory it had been told to spare. This historical note protects the moral distinction drawn throughout the route around Edom and Moab.\n\nSihon’s earlier conquest also reveals the fragility of worldly power. The city from which he had extended his rule becomes the city Israel now inhabits. The poem that follows remembers his triumph over Moab, but its pride will be overtaken by a later defeat. The biblical account is not content to state that Israel won; it locates the land’s prior change of hands so readers can understand the justice and limits of the action. In Judges, the same history becomes part of Israel’s answer to a later claim about Transjordan. The Lord’s direction is never an excuse to ignore facts about neighbors and borders.\n\nThe flashback also explains the poem’s voice. A singer who calls for Heshbon to be rebuilt and mocks Moab is speaking from the world of Sihon’s earlier triumph. Israel’s narrator can preserve that song while placing it beneath a different conclusion. The proud ruler who once changed the border has now lost control of the same territory. The Lord’s action is understood more fully when that earlier history is remembered rather than erased.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "חֶשְׁבּוֹן (Cheshbon) — Heshbon",
+          "explanation": "The city was Sihon’s seat when Israel arrived, though the verse explains that its ruler had previously taken surrounding land from Moab. The name anchors the sequence of earlier conquest and Israel’s later possession.",
+          "scriptureReferences": [
+            "Numbers 21:25",
+            "Joshua 12:2"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 21:27",
+      "bibleText": "Wherefore they that speak in proverbs say, Come into Heshbon, let the city of Sihon be built and prepared:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 21:26",
+        "Numbers 21:28-30",
+        "Judges 5:11",
+        "Jeremiah 48:45"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The account introduces a saying of the poets or ballad singers about Heshbon. Its opening summons people to come and build up the city of Sihon. In its earlier setting, the song likely celebrated Amorite power after Sihon had wrested territory from Moab. Placed after Israel’s victory, the old boast acquires an ironic edge: the city praised as Sihon’s stronghold now belongs to another people. The verse does not ask readers to approve every claim of the singers. It quotes remembered words to illuminate the history of the land.\n\nAncient victory poetry could preserve political memory with images sharper than prose. The following lines will describe Sihon’s advance as fire, then turn toward defeat. This piece explains why Heshbon matters and why Moab’s old loss is relevant to Israel’s present settlement. Its presence also gives the chapter more than one song: the well song arose from gratitude for water, while this ballad grew amid struggles for territory. Both are set within a larger history governed by the Lord. Human praise of a powerful king can outlive its accuracy, and Scripture can reuse it to expose the limits of that power.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הַמֹּשְׁלִים (hamoshelim) — the proverb singers",
+          "explanation": "The term can refer to those who compose or recite pointed sayings and poems. Here they introduce a victory song about Heshbon. Its use in the narrative does not make the singers prophets; their words are quoted for their historical force.",
+          "scriptureReferences": [
+            "Numbers 21:27",
+            "1 Samuel 10:12"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 21:28",
+      "bibleText": "For there is a fire gone out of Heshbon, a flame from the city of Sihon: it hath consumed Ar of Moab, and the lords of the high places of Arnon.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 21:13",
+        "Numbers 21:26-27",
+        "Amos 1:4",
+        "Jeremiah 48:45"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Fire and flame move out from Heshbon in the poem, consuming Ar of Moab and the heights near the Arnon. The images speak of war’s reach, not a report of literal flames in every location named. Sihon’s capital is portrayed as the source of military power that overwhelmed Moabite territory. The language is forceful because the old defeat was painful and politically decisive. The Arnon became the boundary after that loss, explaining the geography Israel encountered.\n\nThe “high places” may refer to elevated settlements or cultic sites; the line alone does not settle the identification. Its essential point is the breadth of Sihon’s advance. The reader now knows that the Amorite kingdom Israel defeated had itself been built by conquest. Human dominion, once celebrated as an irresistible fire, proved temporary. The Lord’s gift of this land to Israel cannot be read as admiration for Sihon’s violence. It is a judgment and a promise unfolding within a real history of rivalry. The poem supplies that history through vivid speech, and the narrator places it where the border question can be understood.\n\nWar poetry often magnifies power by letting a city act like a living flame. Here the metaphor makes Heshbon appear capable of devouring everything before it. The surrounding prose quietly corrects that impression: Sihon’s rule had a beginning and an end, and his fire could not prevent his defeat. Even a vivid national song is therefore subordinate to the history the Lord is writing. The verse should be allowed its poetic force while its claims are weighed against the fall of the kingdom that sang it.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אֵשׁ (esh) — fire",
+          "explanation": "In this poetic line fire pictures the destruction associated with Sihon’s campaign from Heshbon. Prophetic books also employ fire for war and judgment. The image should be read as metaphor unless the surrounding account specifies an actual burning.",
+          "scriptureReferences": [
+            "Amos 1:4",
+            "Jeremiah 48:45"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 21:29",
+      "bibleText": "Woe to thee, Moab! thou art undone, O people of Chemosh: he hath given his sons that escaped, and his daughters, into captivity unto Sihon king of the Amorites.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 21:26-28",
+        "1 Kings 11:7",
+        "Jeremiah 48:13",
+        "Psalm 135:5-6"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The poem turns its victory over Moab into a lament: “Woe to thee, Moab!” It calls Moab the people of Chemosh, their national god, and speaks as though he had handed over sons and daughters to Sihon. That is the language of the old taunt, not a declaration that Chemosh exercised real divine power over Israel’s history. The line portrays Moab’s defeat as so complete that its supposed patron could not protect its children. Behind the boast lie actual fugitives and captives, whose suffering should not disappear beneath the poetry.\n\nFor the narrator, this remembered song helps establish that Sihon took the land north of the Arnon from Moab before Israel defeated him. The poem’s theological claim must be judged by the larger biblical account, which gives sovereignty to the Lord alone. The singers’ words also reveal the cruelty of triumphal speech: people in exile become material for a king’s glory. Israel will soon take Sihon’s cities, and the old mockery will be overtaken by events. No nation’s god or army can guarantee lasting security. The Lord’s people are called to remember that their own possession came by His grace, not by the permanence of military pride.\n\nThe naming of children as captives gives the taunt a sorrowful edge. The Lord’s people should never learn from the poem to enjoy another nation’s grief. The quoted words expose what conquest did to Moab and why fear will later seize Moab when Israel camps nearby. The new power on its border may seem to threaten a repetition of old suffering, even though Israel’s route has honored Moab’s boundary.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "כְּמוֹשׁ (Kemosh) — Chemosh",
+          "explanation": "Chemosh was the national deity associated with Moab. The poem speaks from the viewpoint of those taunting Moab after defeat. Scripture’s quotation of that taunt does not grant Chemosh power equal to the Lord’s.",
+          "scriptureReferences": [
+            "1 Kings 11:7",
+            "Jeremiah 48:46"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 21:30",
+      "bibleText": "We have shot at them; Heshbon is perished even unto Dibon, and we have laid them waste even unto Nophah, which reacheth unto Medeba.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 21:24-27",
+        "Judges 11:21-22",
+        "Jeremiah 48:18-22",
+        "Psalm 136:19"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The final line of the song shifts to “we” and describes ruin extending from Heshbon toward Dibon, Nophah, and Medeba. Its Hebrew is difficult, and ancient renderings differ over the precise wording and speaker. In this narrative setting the line naturally brings the old Amorite boast under the shadow of Israel’s victory: the power that once consumed Moab has now been brought down. The named towns spread the defeat across a region, while the exact site of Nophah remains uncertain.\n\nThe verse should not carry more geographical precision than its poetic form allows. Its purpose is to close the account of Heshbon’s changing masters. Sihon took Moabite land, celebrated his strength, and then lost his own city and district to Israel. In the larger chapter, Israel’s safety and possession come from the Lord rather than from an invincible army. The poem offers a warning about the instability of conquest pursued for self-glory. It also explains why the narrator has spent several verses on a remembered song: the history of this land matters for understanding whose territory Israel occupied and how swiftly human dominance can pass away.\n\nThe damaged certainty of the old boast is part of the poem’s force. Heshbon had sounded permanent when its singers called for the city to stand secure; now the account can speak of its fall. The named towns give readers a sense of real terrain while leaving several textual and geographical questions open. The central claim does not depend on settling every one of them: the Amorite strength that barred Israel’s way has failed.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "דִּיבוֹן (Divon) — Dibon",
+          "explanation": "The place-name marks a town north of the Arnon within the area described by the poem. Its appearance here helps convey the reach of the conflict, though the poetic line’s exact syntax remains debated.",
+          "scriptureReferences": [
+            "Numbers 33:45",
+            "Jeremiah 48:18"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 21:31",
+      "bibleText": "Thus Israel dwelt in the land of the Amorites.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 21:24-26",
+        "Numbers 32:1-5",
+        "Deuteronomy 2:36-37",
+        "Judges 11:21"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The prose resumes with a plain conclusion: Israel dwelt in the land of the Amorites. After the poem’s shifts of voice and memory, the sentence fixes the outcome without ambiguity. The people now live east of Jordan in territory held by Sihon when he attacked them. Moab’s earlier loss has been explained, and Israel’s occupation is carefully named as Amorite land. The summary safeguards the distinction between this conquest and any seizure of Moab’s remaining territory.\n\nDwelling also marks a new stage in the story. The wandering generation’s children have received a first substantial place to live, though the Jordan still lies between them and the central inheritance promised to the patriarchs. The victory is therefore both real and incomplete. It invites gratitude without allowing the people to stop listening to God’s future directions. Numbers 32 will show the difficulties that arise when some tribes desire this eastern country as their permanent share. Here the emphasis is simpler: the Lord has brought Israel through scarcity, discipline, and conflict into a place of settlement. His promise is becoming concrete in the very region where other kings had claimed enduring strength.\n\nThe sentence also resists a purely military summary of the chapter. Land matters because people can dwell there, raise families, tend flocks, and order life under the Lord’s instruction. The victory is therefore directed toward a future of covenant faithfulness rather than a monument to Israel’s skill in battle.\n\nIsrael’s eastern settlement will remain connected to the wider nation. Even those tribes who keep this territory must later cross the Jordan with their brothers. The gift of a home does not release them from shared responsibility for the promise given to all Israel.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיֵּשֶׁב (vayyeshev) — and he dwelt",
+          "explanation": "The verb denotes settled residence, a change from the repeated camping notices earlier in the chapter. Israel’s dwelling follows the defeat of Sihon and applies to the Amorite land described in the preceding verses.",
+          "scriptureReferences": [
+            "Numbers 21:25",
+            "Numbers 32:33"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 21:32",
+      "bibleText": "And Moses sent to spy out Jaazer, and they took the villages thereof, and drove out the Amorites that were there.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 13:1-3",
+        "Numbers 21:24-25",
+        "Numbers 32:1-3",
+        "Joshua 13:25"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses sends scouts to Jaazer before Israel takes its dependent settlements and drives out the Amorites there. This is a measured military step, unlike the fearful spying of Numbers 13. The scouts gather information; the people then act in the setting of recent victory and divine direction. Jaazer lies toward the northern edge of the territory associated with Sihon, though its exact site cannot be fixed with certainty. Its villages show that the campaign is extending beyond Heshbon’s immediate district.\n\nThe verb “drove out” highlights the transfer of control rather than merely the winning of a field battle. Israel is occupying a connected region east of Jordan. Yet the verse does not depict every opponent or describe the later allocation; those details are supplied elsewhere. The incident closes the Sihon section and prepares the move into Bashan. It also illustrates a mature relation between faith and prudence. Trust in the Lord’s promise does not forbid reconnaissance or planning. The earlier generation’s failure lay in refusing to trust God after seeing the land; here Moses’ scouting leads into action. The Lord’s people can use ordinary judgment while remaining dependent on Him for the result.\n\nThis movement toward Jaazer also changes the role of scouting in the reader’s memory. The earlier report from Canaan magnified obstacles until the congregation rejected the Lord’s promise. Here information serves action, and the record gives no sign that fear rules the camp. A faithful community may look carefully at the road ahead without letting what it sees cancel what God has spoken.\n\nJaazer’s capture is brief in the telling, but it makes the eastern occupation more secure before Israel turns toward Bashan. The camp is gaining a connected region, not collecting isolated victories. That practical consolidation belongs to the Lord’s faithfulness as much as the dramatic battle with a king.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "יַעְזֵר (Ya-zer) — Jaazer",
+          "explanation": "The name identifies a city and its surrounding district east of Jordan. Its precise location is uncertain. Later references connect the district with pastureland, fitting its importance for the tribes that would settle there.",
+          "scriptureReferences": [
+            "Numbers 32:1",
+            "Joshua 13:25"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 21:33",
+      "bibleText": "And they turned and went up by the way of Bashan: and Og the king of Bashan went out against them, he, and all his people, to the battle at Edrei.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 3:1-5",
+        "Joshua 12:4",
+        "Deuteronomy 1:4",
+        "Psalm 135:10-11"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Israel turns north toward Bashan, and another king comes out to meet them. Og brings his people to battle at Edrei, repeating Sihon’s choice to face the travelers with an army. Bashan was a rich region of pastures and fortified towns. Later Scripture remembers Og as a formidable ruler associated with the remnant of the Rephaim. Such details explain why an advancing camp might fear this encounter even after victory over Sihon. The narrative does not linger over strategy; it places the threatening king before Israel and then lets the Lord speak.\n\nThe turn toward Bashan expands the horizon beyond the Arnon–Jabbok corridor. Israel has begun to possess eastern land, but the next obstacle is already present. The pattern of the chapter is familiar: promise does not eliminate confrontation, and yesterday’s deliverance must be trusted in a new place. Og’s advance is a real military danger, not a token opponent inserted for an easy ending. Yet his strength is not the measure by which the outcome will be decided. The Lord’s word in verse 34 will answer fear before the battle is described, giving Israel a ground for courage greater than its recent success.\n\nBashan’s fertility would make its possession valuable, but the verse first presents its king as an armed threat. The sequence keeps the motive for the battle in view. Og is not shown inviting negotiation or offering safe passage; he comes out with his people to fight. The Lord’s command that follows answers the fear created by that concrete advance.\n\nThe remembered size of Og and the strength of his cities could have revived the terror that once defeated Israel at Kadesh. This generation must face a formidable inhabitant without repeating its parents’ conclusion that the Lord’s promise is impossible. The next words come before any account of Israel’s success.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "בָּשָׁן (Bashan) — Bashan",
+          "explanation": "The region north of Sihon’s territory was associated with productive grazing and Og’s fortified cities. Its mention signals a further campaign east of Jordan. The name itself should not be made into a symbol apart from the historical setting.",
+          "scriptureReferences": [
+            "Deuteronomy 3:1-5",
+            "Psalm 22:12"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 21:34",
+      "bibleText": "And the LORD said unto Moses, Fear him not: for I have delivered him into thy hand, and all his people, and his land; and thou shalt do to him as thou didst unto Sihon king of the Amorites, which dwelt at Heshbon.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 3:2-3",
+        "Deuteronomy 3:21-22",
+        "Numbers 21:24",
+        "Joshua 2:10"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Before the fight with Og, the Lord tells Moses, “Fear him not.” The reassurance is joined to a promise of deliverance: Og, his people, and his land are already placed within God’s announced purpose. Israel is told to treat this king as it treated Sihon. The earlier victory becomes a concrete memory through which to receive the new word. Courage here is neither denial of Og’s strength nor confidence in Israel’s own record. It is obedience grounded in what the Lord says He will do.\n\nThe direct address to Moses also restores the explicit divine voice after the account of embassies, battles, and poetry. The reader is reminded that the campaign’s outcome cannot be explained solely by military factors. At the same time, the command to act shows that promise calls for human response. The land will not be possessed by standing still. Deuteronomy repeats this reassurance and later recalls both kings as evidence that the Lord fought for Israel. That memory can steady faith amid new threats, though it does not authorize believers to claim every desired conflict as a battle God has promised to win in the same way. His particular word governs this particular moment.\n\nThe promise includes people and land as well as the king. It reaches beyond winning one encounter to the dismantling of Og’s rule and the transfer of his domain. Still, Israel must hear the opening words, “Fear him not,” before acting. Fear is met by the Lord’s speech, and obedience proceeds from assurance rather than from a claim of invulnerability.\n\nThe reference to Sihon does more than predict a similar result. It asks Israel to remember a recent act of God while facing a fresh danger. Memory becomes an aid to faith when it directs attention to the same faithful Lord, rather than turning yesterday’s victory into pride about today’s ability.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אַל־תִּירָא אֹתוֹ (al-tira otho) — fear him not",
+          "explanation": "The prohibition addresses Moses in the face of a specific enemy. It is supported immediately by the Lord’s promise concerning Og, his people, and land. The command calls for courage based on revelation rather than a denial of danger.",
+          "scriptureReferences": [
+            "Deuteronomy 3:2",
+            "Joshua 1:9"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 21:35",
+      "bibleText": "So they smote him, and his sons, and all his people, until there was none left him alive: and they possessed his land.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 3:3-13",
+        "Joshua 13:29-31",
+        "Psalm 136:19-22",
+        "Numbers 22:1-3"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The chapter closes with Og, his sons, and his people defeated and his land possessed. The compressed report fulfills the promise just spoken. It does not list every city or battle, but Deuteronomy later recalls numerous fortified towns in Bashan. The point here is the complete collapse of the king who came out against Israel at Edrei. A people once halted by fear of strong inhabitants now holds land on the eastern side of Jordan. That change is attributed to the Lord’s provision and to their response to His word.\n\nThe severity of the judgment should be read within this particular covenant campaign, not used to make violence a general religious method. Og attacked, the Lord spoke to Moses, and Israel acted under that promise. The land becomes part of the eastern inheritance later assigned to the half tribe of Manasseh. The chapter’s final possession prepares the next scene, where Moab sees Israel camped nearby and becomes afraid. Numbers 21 has moved from captives at Arad and deaths by serpents to healing, water, and settled territory. Its pattern is neither uninterrupted victory nor final arrival. God preserves a fallible people through judgment and mercy, and He remains faithful as they approach the Jordan.\n\nThe ending leaves Israel east of the river, with the central crossing still ahead. A series of victories has not completed the story or removed the need for dependence. The same people who sang at Beer must keep receiving the Lord’s instruction in the plains of Moab. The final verb of possession closes this chapter, while the next begins with neighbors watching the new arrivals in fear.\n\nThis conclusion also gives the opening battle at Arad a larger frame. The chapter began with Israelites carried away as prisoners; it ends with a kingdom unable to resist the Lord’s promise. Between those scenes stand real deaths and a gracious remedy. The whole movement is therefore a testimony to mercy amid judgment and to faithfulness amid Israel’s instability.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיִּירְשׁוּ (vayyirshu) — they possessed",
+          "explanation": "The verb marks Israel’s taking possession of Og’s land after victory. It completes the promise of verse 34 and prepares the later tribal allotment. The word describes a concrete transfer of territory in this historical setting.",
+          "scriptureReferences": [
+            "Numbers 21:34",
+            "Deuteronomy 3:13"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    }
+  ],
+  "symbols": [],
+  "charts": [],
+  "images": [],
+  "crossReferences": [
+    "Numbers 14:44-45",
+    "Deuteronomy 2:13-37",
+    "Deuteronomy 3:1-13",
+    "John 3:14-16",
+    "1 Corinthians 10:9-11",
+    "Psalm 136:16-22"
+  ],
+  "relatedConnections": [
+    {
+      "sourceText": "Numbers 21:8-9",
+      "relatedText": "John 3:14-15",
+      "sources": []
+    },
+    {
+      "sourceText": "Numbers 21:16-18",
+      "relatedText": "John 4:13-14",
+      "sources": []
+    },
+    {
+      "sourceText": "Numbers 21:21-35",
+      "relatedText": "Psalm 136:17-22",
+      "sources": []
+    }
+  ],
+  "teachingNotes": {
+    "openingQuestion": "What can turn a hard detour into distrust, and what helps a community remember God’s care along the way?",
+    "mainPoint": "The Lord disciplines rebellion, provides life through His appointed remedy, supplies daily needs, and keeps His promise as Israel approaches the land.",
+    "keyVerses": [
+      "Numbers 21:5",
+      "Numbers 21:8-9",
+      "Numbers 21:16-17",
+      "Numbers 21:34"
+    ],
+    "importantTerms": [
+      "Hormah",
+      "fiery serpents",
+      "bronze serpent",
+      "Beer",
+      "Arnon",
+      "Amorites"
+    ],
+    "discussionQuestions": [
+      "How does the victory at Hormah differ from Israel’s earlier defeat near that place?",
+      "What changes between the people’s request in verse 7 and God’s answer in verses 8–9?",
+      "How does the song at Beer answer the complaint about water earlier in the chapter?",
+      "Why does the narrator explain Sihon’s earlier conquest of Moabite land?",
+      "What grounds Israel’s courage when Og comes to Edrei?"
+    ],
+    "commonMisunderstandings": [
+      "The bronze object carried no healing power of its own; life came from the Lord as people trusted His promise.",
+      "Jesus’ comparison with the raised serpent identifies His saving lifting up, without making Christ a symbol of evil.",
+      "The conquest east of Jordan was a particular covenant judgment with stated borders, not a general mandate for religious violence."
+    ],
+    "emphasis": "Keep the sequence of need, divine word, responsive faith, and renewed obedience visible across the chapter; let John 3 interpret the serpent scene directly.",
+    "closingAppeal": "Turn from contempt for God’s gifts, look in faith to Christ who was lifted up, and receive His direction for the next stage of the journey."
+  },
+  "evangelisticNotes": {
+    "mainDoctrinalTheme": "God gives life to those under death’s sentence through faith in the Son of man lifted up for them.",
+    "keyBibleTexts": [
+      "Numbers 21:6-9",
+      "John 3:14-16",
+      "2 Corinthians 5:21",
+      "Romans 6:23"
+    ],
+    "flow": [
+      "Israel’s contempt for God’s provision exposes rebellion, and the serpent bites bring death.",
+      "The people confess and Moses intercedes, yet they cannot produce a cure.",
+      "God appoints a visible remedy and promises life to anyone who looks in trust.",
+      "Jesus identifies His own lifting up as the greater answer, giving eternal life to those who believe.",
+      "Faith receives grace and then walks in renewed obedience to God’s word."
+    ],
+    "simpleIllustrations": [
+      "A poisoned traveler needs the remedy supplied by someone able to heal, not confidence in the act of staring.",
+      "A sign on a dangerous road can direct people to safety, but the sign is never the rescuer."
+    ],
+    "appealQuestion": "Will you trust the crucified and risen Christ as God’s provision for your sin and receive the life He promises?",
+    "cautions": [
+      "Do not present the bronze image as a magical object or an object to worship.",
+      "Do not imply that a person earns healing or eternal life by the physical effort of looking.",
+      "Do not treat every illness or hardship as punishment for a particular personal sin."
+    ],
+    "sources": []
+  },
+  "reflectionQuestions": [
+    "Where has a long detour made me forget the ways God has already sustained me?",
+    "What gift from God have I begun to treat as ordinary or unwelcome?",
+    "Am I looking to Christ in faith when I cannot heal the harm of sin myself?",
+    "How can I turn a present need into prayer, grateful work, and praise?",
+    "Which boundary or next step is God asking me to respect as I trust His promise?"
+  ],
+  "sources": []
+}

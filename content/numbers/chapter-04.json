@@ -1,0 +1,2654 @@
+{
+  "chapterNumber": 4,
+  "title": "Bearing the Holy Things",
+  "summary": "God assigns the Kohathites, Gershonites, and Merarites their work in moving the tabernacle, guards the Kohathites from the holy things, and counts 8,580 working Levites.",
+  "historicalContext": "The setting is still the wilderness of Sinai in the second month of the second year after the Exodus, a few weeks before the cloud lifts and the tribes march (1:1; 10:11). Chapter 3 had counted every Levite male from a month old, 22,000 in all, to stand in for Israel’s firstborn. A tent-sanctuary that travels needs more than a roll of names; it needs a workforce. Chapter 4 therefore counts only the men between thirty and fifty, those mature enough to be trusted and strong enough to lift. The tabernacle’s gold-covered ark, table, lampstand, and incense altar, its bronze altar, its layered curtains and skins, and its frames and silver sockets all had to be packed and carried through desert country, then raised again wherever the cloud settled. Two sons of Aaron, Eleazar and Ithamar, oversee the work, since Nadab and Abihu had died for offering strange fire (Leviticus 10:1-2).",
+  "literaryContext": "Numbers 1-4 move inward from the armed tribes, to the order of the camp, to the tribe that surrounds the sanctuary, and finally to the holy things themselves. Chapter 4 falls into two halves: the Lord’s instructions for each Levite family (vv. 1-33) and the report that those instructions were carried out (vv. 34-49). Kohath now stands first, ahead of the firstborn Gershon, because the march begins with the most holy furniture. Two linked words, “service” and “burden,” recur throughout and are applied to all three families alike, while the repeated census formulas give the chapter a steady, measured rhythm. The warning that the Kohathites must neither touch nor see the holy things (vv. 15, 18-20) prepares for Korah, a Kohathite who will later grasp at the priesthood (16:1-10), and for the departure from Sinai in 10:17-21, where the plan of this chapter is put into motion.",
+  "themes": [
+    "The holiness of God’s presence among His people",
+    "Priestly mediation that shelters others from death",
+    "Every task in God’s service assigned and valued",
+    "Order, accountability, and named responsibility",
+    "A sanctuary carried toward the promised land",
+    "Mercy expressed through clear boundaries"
+  ],
+  "outline": [
+    {
+      "range": "4:1-16",
+      "title": "Priests Cover, Kohathites Carry",
+      "summary": "The Kohathites aged thirty to fifty are counted, Aaron’s sons wrap each holy furnishing in its coverings, and Eleazar receives charge of the oil, incense, offerings, and whole sanctuary."
+    },
+    {
+      "range": "4:17-20",
+      "title": "Guarding the Kohathites’ Lives",
+      "summary": "The Lord charges Moses and Aaron not to let the Kohathites be cut off; the priests must assign each man his load, and the bearers must not look on the holy things."
+    },
+    {
+      "range": "4:21-28",
+      "title": "The Gershonites and the Fabrics",
+      "summary": "The Gershonites are counted and given the curtains, coverings, screens, hangings, and cords, all under the direction of Ithamar."
+    },
+    {
+      "range": "4:29-33",
+      "title": "The Merarites and the Framework",
+      "summary": "The Merarites are counted and given the boards, bars, pillars, sockets, pins, and cords, each item reckoned by name, also under Ithamar."
+    },
+    {
+      "range": "4:34-49",
+      "title": "The Working Levites Counted",
+      "summary": "Moses, Aaron, and the leaders number 2,750 Kohathites, 2,630 Gershonites, and 3,200 Merarites, a total of 8,580, each assigned his service and burden as the Lord commanded."
+    }
+  ],
+  "verses": [
+    {
+      "verse": "Numbers 4:1",
+      "bibleText": "And the LORD spake unto Moses and unto Aaron, saying,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 3:5",
+        "Numbers 4:17",
+        "Exodus 25:9",
+        "Leviticus 11:1",
+        "Hebrews 8:5"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "A fresh word from the Lord opens the chapter, addressed this time to “Moses and unto Aaron” together. Chapter 3 had mostly been spoken to Moses alone, but what follows concerns the inner workings of the sanctuary, where Aaron’s priestly house carries direct responsibility. The joint address anticipates verses 5-20, in which Aaron and his sons must do what no other Levite may do.\n\nThe formula also reminds the reader that nothing in the organisation of Israel’s worship is improvised. Every assignment, down to the cords and pins of verse 32, comes as divine instruction, and the chapter will close by stating that the Levites were counted “as the LORD commanded Moses” (v. 49). Worship in Israel was shaped by what God revealed, not by human preference (Exodus 25:9, 40).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיְדַבֵּר יְהוָה (vayedabber YHWH) — and the LORD spake",
+          "explanation": "This is the standard heading for divine speech in Leviticus and Numbers, marking what follows as revelation rather than administrative custom. When Aaron is named alongside Moses, as here and in verse 17, the instruction usually touches priestly duties or matters of holiness that Aaron must enforce (Leviticus 11:1; Numbers 2:1).",
+          "scriptureReferences": [
+            "Leviticus 11:1",
+            "Numbers 2:1",
+            "Numbers 4:17"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 4:2",
+      "bibleText": "Take the sum of the sons of Kohath from among the sons of Levi, after their families, by the house of their fathers,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 1:2",
+        "Numbers 3:27-28",
+        "Exodus 6:16-20",
+        "Numbers 16:1",
+        "1 Chronicles 6:1-3"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“Take the sum of the sons of Kohath” uses the same idiom as the national census, literally “lift up the head” (1:2). Yet this count has a narrower aim. The Kohathites had already been numbered from one month old, 8,600 males (3:28); now Moses must find out how many are able to work. The phrase “from among the sons of Levi” sets them apart within a tribe that was itself set apart from Israel. The circles of holiness keep narrowing: Israel, then Levi, then Kohath, then Aaron’s sons within Kohath (Exodus 6:18, 20).\n\nKohath was Levi’s second son, yet his clan is named first here, ahead of the firstborn Gershon (3:17). Its rank comes from the work it is given, the most holy things, not from birth order. The count runs “after their families, by the house of their fathers,” so that every worker stood within a known household and could be assigned and held to account. Kohath’s line included Amram, the father of Moses and Aaron, and also Izhar, the father of Korah, whose later revolt shows how close privilege and presumption could lie (16:1).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "נָשֹׂא אֶת־רֹאשׁ (naso’ et-rosh) — take the sum",
+          "explanation": "Literally “lift the head,” an idiom for counting persons that is used for the military census and for Levi (Numbers 1:2; 3:40). The same verb nasa’ later describes the Kohathites’ task of bearing the holy things (Numbers 4:15), so the chapter counts men in order that they may lift loads. Exodus 30:12 uses the idiom for the census that required a ransom of half a shekel.",
+          "scriptureReferences": [
+            "Numbers 1:2",
+            "Numbers 4:15",
+            "Exodus 30:12"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 4:3",
+      "bibleText": "From thirty years old and upward even until fifty years old, all that enter into the host, to do the work in the tabernacle of the congregation.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 8:24-26",
+        "1 Chronicles 23:24-27",
+        "Luke 3:23",
+        "Genesis 41:46",
+        "2 Timothy 2:3-4"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The age range sets this census apart from every other in the book. Soldiers were counted from twenty with no upper limit (1:3); Levites for the firstborn exchange from a month old (3:15). The sanctuary workforce runs “from thirty years old and upward even until fifty years old.” These are men in their prime, seasoned enough to be trusted with sacred equipment and still strong enough to carry it through rough country. In Scripture thirty often marks the threshold of public responsibility: Joseph stood before Pharaoh at thirty (Genesis 41:46), David began to reign at thirty (2 Samuel 5:4), and Jesus began His ministry “about thirty years of age” (Luke 3:23).\n\nNumbers 8:24-25 sets the Levites’ starting age at twenty-five, and David later lowered it to twenty once the ark had a settled home (1 Chronicles 23:24-27). The simplest way to hold these together is that chapter 4 deals with the demanding work of moving the tabernacle, while chapter 8 covers the wider service at the sanctuary, possibly including a period of training. After fifty a Levite did not simply retire but assisted his brothers in lighter duties (8:25-26).\n\n“All that enter into the host” borrows military language. The word for “host” is the one used of Israel’s armies in chapter 1, so the Levites are enlisted for a campaign of their own, guarding and bearing the sanctuary instead of bearing arms. The Greek translation renders the idea with a word for public, priestly ministry, the same family of words used when the church at Antioch “ministered to the Lord” before sending out Barnabas, himself a Levite (Acts 13:2; 4:36). Paul speaks of Christian service in the same soldierly terms (2 Timothy 2:3-4).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "צָבָא (tsava’) — the host",
+          "explanation": "The ordinary word for an army or military service, used for Israel’s fighting men throughout Numbers 1 (Numbers 1:3). Applied to the Levites, it describes an enlisted term of sacred duty; Numbers 8:24-25 uses it the same way for the years of service and the release from it. It can also describe hard service generally (Job 7:1). The term fits a tribe that stood guard around the sanctuary.",
+          "scriptureReferences": [
+            "Numbers 1:3",
+            "Numbers 8:24-25",
+            "Job 7:1"
+          ]
+        },
+        {
+          "term": "מְלָאכָה (mela’khah) — the work",
+          "explanation": "A general word for work or craftsmanship, used of God’s finished work of creation (Genesis 2:2) and of the building of the tabernacle (Exodus 36:2; 39:43). Its use here links the Levites’ labour to the making of the sanctuary itself: the same kind of skilled work that built it would now keep it moving.",
+          "scriptureReferences": [
+            "Genesis 2:2",
+            "Exodus 36:2",
+            "Exodus 39:43"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 4:4",
+      "bibleText": "This shall be the service of the sons of Kohath in the tabernacle of the congregation, about the most holy things:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 3:31",
+        "Exodus 26:33-34",
+        "Exodus 30:26-29",
+        "Numbers 7:9",
+        "Luke 12:48"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The Kohathites’ assignment is summed up in a single phrase: “about the most holy things.” The Hebrew expression is the one used for the inner room of the tabernacle, the Most Holy Place (Exodus 26:33), but here it reaches wider, covering the ark, the table, the lampstand, the two altars, and the vessels used with them (3:31). The furniture was most holy because God had sanctified it by anointing and because it served His presence (Exodus 30:26-29). The Kohathites would handle, in bundled form, the objects through which Israel met its God.\n\nThe verse calls this their “service,” a word that can describe slave labour in Egypt (Exodus 1:14) as well as worship of the Lord (Exodus 12:25-26). The overlap is telling. Israel had been freed from forced service to Pharaoh in order to render willing service to the Lord (Exodus 4:23). For the Kohathites that service took the form of physical porterage: they would carry these things on their shoulders, without wagons (7:9).\n\nPrivilege and danger go together in what follows. The Kohathites stood closest to the holiest objects, yet they were not priests, and the chapter will repeatedly mark how far they could go. The arrangement reflects a principle the New Testament also affirms: nearness to holy things carries responsibility in proportion to the privilege (Luke 12:48).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "קֹדֶשׁ הַקֳּדָשִׁים (qodesh haqqodashim) — the most holy things",
+          "explanation": "Literally “holiness of holinesses,” a Hebrew way of expressing the superlative. It names the inner sanctuary in Exodus 26:33 and also anything consecrated to the highest degree, such as the furniture anointed with holy oil (Exodus 30:29) or the priests’ portion of certain offerings (Leviticus 2:3). Here it refers to the sanctuary furnishings the Kohathites must carry.",
+          "scriptureReferences": [
+            "Exodus 26:33",
+            "Exodus 30:29",
+            "Leviticus 2:3"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 4:5",
+      "bibleText": "And when the camp setteth forward, Aaron shall come, and his sons, and they shall take down the covering vail, and cover the ark of testimony with it:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 26:31-33",
+        "Exodus 25:16-22",
+        "Leviticus 16:2",
+        "Matthew 27:51",
+        "Hebrews 10:19-20"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Breaking camp begins in the innermost room. When the cloud lifted and the signal sounded (9:17; 10:5-6), “Aaron shall come, and his sons,” and the first object handled is the ark. Only priests may do this. They lower “the covering vail,” the curtain that hung between the Holy Place and the Most Holy Place, and they wrap the ark in it. The text assumes that the priests enter the inner room for this purpose; at other times only the high priest went in, once a year and with blood (Leviticus 16:2, 34). Moving the dwelling of God was a special occasion with its own rules.\n\nThe detail is striking. The veil that had stood between the ark and every human eye now becomes the ark’s first wrapping. As the priests lowered it, they could approach the ark from behind the curtain, letting it fall over the chest without exposing it to the Levites waiting outside. The barrier travels with the ark, so the throne of God is never put on display, not even in transit. The cherubim woven into the veil (Exodus 26:31) recall those set to guard the way to the tree of life (Genesis 3:24), and now they guard the ark on the road.\n\nThe ark is called “the ark of testimony” because it held the two tablets of the Ten Commandments, God’s covenant witness (Exodus 25:16, 21-22; 31:18). The law lay beneath the mercy seat where the blood of atonement was sprinkled. Righteousness and mercy were bound together at the heart of Israel’s worship, and the whole arrangement was carried at the centre of the marching nation.\n\nThe New Testament draws on this veil to explain the work of Christ. At His death “the vail of the temple was rent in twain” (Matthew 27:51), and Hebrews says believers now enter the holiest “by a new and living way… through the vail, that is to say, his flesh” (Hebrews 10:19-20). What remained wrapped and hidden in the wilderness has been opened through the sacrifice and priesthood of Jesus, who now ministers in the heavenly sanctuary in the very presence of God (Hebrews 9:24). The access is real, but it comes only through Him.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "פָּרֹכֶת הַמָּסָךְ (parokhet hammasakh) — the covering vail",
+          "explanation": "Literally “the veil of the screen.” Parokhet is the specific word for the inner curtain before the ark (Exodus 26:31-33), while masakh means a screen or covering and is also used for the outer entrance hangings (Exodus 26:36). Exodus 40:21 uses the same combined phrase when Moses first hung the veil to screen the ark. The Greek translation uses katapetasma, the word Hebrews 10:20 and the Gospels use for the temple veil.",
+          "scriptureReferences": [
+            "Exodus 26:31-33",
+            "Exodus 40:21",
+            "Hebrews 10:20"
+          ]
+        },
+        {
+          "term": "אֲרֹן הָעֵדֻת (’aron ha‘edut) — the ark of testimony",
+          "explanation": "Edut means a solemn witness or attestation, and here refers to the tablets of the covenant law placed in the ark (Exodus 25:16; 31:18). The ark therefore bore witness to the terms of God’s covenant. The tabernacle itself is called “the tabernacle of testimony” for the same reason (Numbers 1:50).",
+          "scriptureReferences": [
+            "Exodus 25:16",
+            "Exodus 31:18",
+            "Numbers 1:50"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 4:6",
+      "bibleText": "And shall put thereon the covering of badgers' skins, and shall spread over it a cloth wholly of blue, and shall put in the staves thereof.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 25:13-15",
+        "Exodus 28:31",
+        "Numbers 15:38-39",
+        "1 Chronicles 15:15",
+        "Exodus 26:14"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Three layers now enclose the ark: the veil, a covering of skins, and on the outside “a cloth wholly of blue.” Every other piece of furniture would have the skin covering on the outside (vv. 8, 10, 11, 12, 14). Only the ark wore its coloured cloth outermost. On the march, then, one bundle stood out from all the rest, and anyone watching could see where the ark was. The colour that marked the most holy object also marked the high priest’s robe (Exodus 28:31) and would later appear in the tassels every Israelite wore to remember the commandments (15:38-39). Blue tied the people’s daily obedience to the throne of the God they served.\n\nThe skins underneath are called by a word that is still uncertain. The KJV’s “badgers’ skins” is one guess; others include the hide of a sea creature, fine leather, or goatskin. Whatever the animal, the purpose is plain: a durable, weather-resistant layer protected the precious inner wrappings and the gold from sun, dust, and rain.\n\n“And shall put in the staves thereof” raises a question, because Exodus 25:15 commands that the ark’s poles stay in their rings permanently. The phrase may mean that the poles were adjusted or set in position for carrying once the wrappings were in place, without having been removed. Either way, the ark was to be carried by poles on the shoulders of consecrated men, never pushed along on a cart (7:9). Generations later, David learned the cost of ignoring this detail (2 Samuel 6:3, 6-7; 1 Chronicles 15:13-15).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "תְּכֵלֶת (tekhelet) — blue",
+          "explanation": "A costly blue-violet dye, used for the tabernacle curtains, the veil, and the priestly garments (Exodus 26:1; 28:31). Kelil tekhelet here means “entirely of blue,” a cloth of one colour. The same dye coloured the cord on Israel’s tassels (Numbers 15:38). Because it was precious and closely tied to the sanctuary, it marked things associated with God’s holy service.",
+          "scriptureReferences": [
+            "Exodus 26:1",
+            "Exodus 28:31",
+            "Numbers 15:38"
+          ]
+        },
+        {
+          "term": "תַּחַשׁ (tachash) — badgers’ skins",
+          "explanation": "The meaning is uncertain. Suggestions include a sea animal such as the dugong, a kind of fine leather, or goatskin; badger is an older guess. The material served as the outer roof covering of the tabernacle (Exodus 26:14) and was also used for fine sandals (Ezekiel 16:10), so it was durable and of good quality.",
+          "scriptureReferences": [
+            "Exodus 26:14",
+            "Ezekiel 16:10"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 4:7",
+      "bibleText": "And upon the table of shewbread they shall spread a cloth of blue, and put thereon the dishes, and the spoons, and the bowls, and covers to cover withal: and the continual bread shall be thereon:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 25:23-30",
+        "Leviticus 24:5-9",
+        "John 6:35",
+        "Hebrews 9:2",
+        "Matthew 12:3-4"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Next comes “the table of shewbread,” literally “the table of the face” or “of the Presence,” because its bread lay continually before the Lord (Exodus 25:30). A blue cloth is spread over the bare table, and the vessels are set on top of it: dishes, spoons (better, small pans for incense), bowls, and the jars used for drink offerings. Then comes a remarkable phrase: “and the continual bread shall be thereon.” Even on the march, the twelve loaves were not removed. The table travelled with its bread still in place.\n\nThe twelve loaves stood for the twelve tribes and were renewed every Sabbath as “an everlasting covenant” (Leviticus 24:5-8). Their constant presence before God declared that Israel was always remembered in His sight and always provided for at His table. Keeping the bread on the table during transit carried that message onto the road. The covenant relationship did not pause while the camp moved.\n\nThe New Testament points to the fulfilment of this sign. Jesus, after feeding the multitude in the wilderness, called Himself “the bread of life” who came down from heaven (John 6:35, 48-51). In one controversy He cited David’s eating of the holy bread to show that God’s ordinances were given for human good (Matthew 12:3-4). Hebrews lists the table and the bread among the furnishings of the first apartment, signs of a better ministry now carried out by Christ (Hebrews 9:2, 11). Israel in the wilderness carried bread before God; Christ now gives Himself as bread to His people.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "לֶחֶם הַתָּמִיד (lechem hattamid) — the continual bread",
+          "explanation": "Tamid means “continually” or “regularly,” and this exact phrase is found only here. Elsewhere the same loaves are called “the bread of the Presence” (Exodus 25:30) or the bread “set in order” before the Lord (1 Chronicles 9:32). Tamid also describes the daily burnt offering and the lamp that burned regularly (Exodus 27:20; 29:42), all expressing an uninterrupted relationship maintained by God’s appointment.",
+          "scriptureReferences": [
+            "Exodus 25:30",
+            "1 Chronicles 9:32",
+            "Exodus 29:42"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 4:8",
+      "bibleText": "And they shall spread upon them a cloth of scarlet, and cover the same with a covering of badgers' skins, and shall put in the staves thereof.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 25:26-28",
+        "Exodus 26:1",
+        "Exodus 28:5-6",
+        "Leviticus 14:4",
+        "Numbers 19:6"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Over the table and its vessels the priests spread “a cloth of scarlet,” then the protective skins, and they insert the carrying poles. The table therefore received three layers: blue beneath, scarlet over the vessels and bread, and skins outside. Only the table received two coloured cloths. The extra layer may reflect the table’s close association with the covenant people, since the loaves represented the twelve tribes, or it may simply have protected the bread and vessels that rested on it.\n\nScarlet appeared in the tabernacle curtains, the veil, and the high priest’s garments (Exodus 26:1, 31; 28:5-6), and it was used in rituals of cleansing (Leviticus 14:4; Numbers 19:6). Its presence here reinforces that everything about the table belonged to the realm of the sanctuary. The poles meant that the table, like the ark, travelled on human shoulders rather than in a cart.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "תּוֹלַעַת שָׁנִי (tola‘at shani) — scarlet",
+          "explanation": "Literally “worm of scarlet,” because the crimson dye came from an insect gathered from oak trees. The phrase appears in the tabernacle fabrics (Exodus 26:1) and in cleansing rites (Leviticus 14:4). Isaiah uses scarlet as a picture of sin’s stain that God can make white (Isaiah 1:18).",
+          "scriptureReferences": [
+            "Exodus 26:1",
+            "Leviticus 14:4",
+            "Isaiah 1:18"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 4:9",
+      "bibleText": "And they shall take a cloth of blue, and cover the candlestick of the light, and his lamps, and his tongs, and his snuffdishes, and all the oil vessels thereof, wherewith they minister unto it:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 25:31-39",
+        "Exodus 27:20-21",
+        "Leviticus 24:2-4",
+        "John 8:12",
+        "Revelation 1:12-13"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The lampstand is called by its full title, “the candlestick of the light,” a reminder of its single purpose. Hammered from one talent of pure gold, with six branches and seven lamps, it gave the only light in the Holy Place (Exodus 25:31-39). The priests cover it with a blue cloth together with “his lamps, and his tongs, and his snuffdishes, and all the oil vessels thereof.” The list is careful. The small tools for trimming wicks and the trays for catching the burnt ends were as holy as the lampstand, because they served it, and none of them could be handled loosely by the bearers.\n\nThe phrase “wherewith they minister unto it” sums up the tools by their use. The lamps had to be tended morning and evening so that they burned “continually” before the Lord (Exodus 27:20-21; Leviticus 24:2-4). On the march the lamps were presumably extinguished, but the equipment to light them again travelled with the lampstand, ready for the next camp.\n\nLight in the sanctuary pointed beyond itself. Jesus declared, “I am the light of the world” (John 8:12), and in Revelation John sees the risen Christ walking among golden lampstands that represent His churches (Revelation 1:12-13, 20). The sanctuary’s light was kept by priestly care; the light of the gospel is kept burning by Christ’s ministry among His people.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מְנֹרַת הַמָּאוֹר (menorat hamma’or) — the candlestick of the light",
+          "explanation": "Menorah means lampstand; the KJV’s “candlestick” reflects older English usage, since it held oil lamps, not candles. Ma’or is a light-giver, the same word used for the sun and moon as lights in the firmament (Genesis 1:14-16). The full title occurs also in Exodus 35:14. The lampstand was the light-bearer of God’s house.",
+          "scriptureReferences": [
+            "Genesis 1:14-16",
+            "Exodus 35:14",
+            "Exodus 25:31"
+          ]
+        },
+        {
+          "term": "מַחְתֹּת (machtot) — snuffdishes",
+          "explanation": "Shallow pans or trays. The same word is translated “censers” in verse 14 and Numbers 16:6, and “firepans” in Exodus 27:3, so its exact use depended on the object it served. With the lampstand it probably held the trimmed wick ends removed by the tongs (Exodus 25:38).",
+          "scriptureReferences": [
+            "Exodus 25:38",
+            "Numbers 16:6",
+            "Exodus 27:3"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 4:10",
+      "bibleText": "And they shall put it and all the vessels thereof within a covering of badgers' skins, and shall put it upon a bar.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 13:23",
+        "Exodus 25:31-36",
+        "Numbers 4:12",
+        "Exodus 37:17-24"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The lampstand had no rings or poles of its own, so a different method is required. The priests place it with all its utensils “within a covering of badgers’ skins” and set the bundle “upon a bar.” The same word describes the pole on which two of the spies carried the cluster of grapes from Eshcol (13:23). Here it may be a carrying frame, a pole with a flat platform, or a stout beam borne between two men. The lampstand had branches and delicate cups that could not be slung on a single pole without damage, so some kind of support was needed.\n\nThe detail shows that God’s instructions were practical as well as holy. Each object was packed according to its shape and weight, and the bearers were never left to work out for themselves how to carry something they could not see or touch.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מוֹט (mot) — a bar",
+          "explanation": "A pole or carrying frame. It is used for the pole on which the spies carried the grapes (Numbers 13:23), and elsewhere for a yoke bar (Nahum 1:13). In 1 Chronicles 15:15 a related form describes the poles on which the Levites carried the ark. The word stresses carrying by men, not by animals or wagons.",
+          "scriptureReferences": [
+            "Numbers 13:23",
+            "Nahum 1:13",
+            "1 Chronicles 15:15"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 4:11",
+      "bibleText": "And upon the golden altar they shall spread a cloth of blue, and cover it with a covering of badgers' skins, and shall put to the staves thereof:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 30:1-10",
+        "Psalm 141:2",
+        "Luke 1:9-10",
+        "Revelation 8:3-4",
+        "Hebrews 7:25"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“The golden altar” is the altar of incense, which stood just before the veil in the Holy Place (Exodus 30:1-6). On it the priests burned sweet incense every morning and evening when they tended the lamps (Exodus 30:7-8). It is covered like the lampstand, with blue and then skins, but unlike the lampstand it had rings and poles, so “the staves thereof” are put in place.\n\nThe incense altar stood nearer to the ark than any other piece of furniture outside the Most Holy Place, and once a year its horns were touched with the blood of the Day of Atonement (Exodus 30:10). Its position and its use made it the place of continual intercession before God. The psalmist prayed, “Let my prayer be set forth before thee as incense” (Psalm 141:2), and when Zacharias ministered at this altar, the people outside were praying at the hour of incense (Luke 1:9-10).\n\nRevelation shows the heavenly reality behind the symbol. An angel stands at the golden altar before the throne and offers much incense “with the prayers of all saints” (Revelation 8:3-4). The prayers of God’s people do not rise unaided; they are joined to the merits of a mediator. Hebrews identifies that mediator as Jesus, who “ever liveth to make intercession” for those who come to God by Him (Hebrews 7:25). The covered altar carried through the wilderness pointed to a ministry that never ceases.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מִזְבַּח הַזָּהָב (mizbach hazzahav) — the golden altar",
+          "explanation": "The altar of incense, made of acacia wood overlaid with pure gold (Exodus 30:3), as distinct from the bronze altar of burnt offering in the court. It is also called “the altar of sweet incense” (Leviticus 4:7). Revelation uses the same description, “the golden altar which was before the throne” (Revelation 8:3).",
+          "scriptureReferences": [
+            "Exodus 30:3",
+            "Leviticus 4:7",
+            "Revelation 8:3"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 4:12",
+      "bibleText": "And they shall take all the instruments of ministry, wherewith they minister in the sanctuary, and put them in a cloth of blue, and cover them with a covering of badgers' skins, and shall put them on a bar:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 31:10",
+        "Exodus 39:41",
+        "Numbers 3:31",
+        "2 Timothy 2:21"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "With the main pieces wrapped, the priests gather the remaining “instruments of ministry, wherewith they minister in the sanctuary.” These are the smaller utensils of the Holy Place not already packed with their furniture. They too are wrapped in blue and skins and placed on a carrying frame like the lampstand. The phrase may also include the specially made garments of service (Exodus 31:10; 39:41), though the word usually points to equipment.\n\nNothing used in God’s service is treated as an afterthought. A small dish or a spare utensil belonged to the sanctuary as fully as the ark did, and it received the same protection from casual handling. Paul applies a similar principle to believers, who are vessels “sanctified, and meet for the master’s use” (2 Timothy 2:21).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "כְּלֵי הַשָּׁרֵת (kele hasharet) — instruments of ministry",
+          "explanation": "Kele means vessels or utensils; sharet is a verb used for honourable service, especially by priests and Levites before God (Numbers 3:6; Deuteronomy 10:8). The same phrase describes the temple utensils carried away to Babylon (2 Kings 25:14). The term marks these items as belonging to sacred ministry.",
+          "scriptureReferences": [
+            "Numbers 3:6",
+            "Deuteronomy 10:8",
+            "2 Kings 25:14"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 4:13",
+      "bibleText": "And they shall take away the ashes from the altar, and spread a purple cloth thereon:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Leviticus 6:10-13",
+        "Exodus 27:1-8",
+        "Leviticus 1:16",
+        "Hebrews 13:10-12",
+        "Judges 8:26"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Packing moves from the tent into the court, to the bronze altar of burnt offering. First the priests “take away the ashes from the altar.” The verb comes from a word for fat, and the reference is to the fat-soaked ashes left by the burnt offerings. Leviticus describes how these ashes were carried outside the camp to a clean place (Leviticus 6:10-11). Before the altar could move, it had to be cleansed of the residue of sacrifice.\n\nThe altar is then covered with “a purple cloth.” The bronze altar alone received purple; the furniture inside the tent received blue. The colours seem to mark the degrees of holiness, with blue reserved for the furniture of the tent and purple for the great altar of the court. Purple was also a colour of royalty (Judges 8:26), fitting for the place where the King’s offerings were consumed.\n\nThe text says nothing about the fire. Leviticus 6:13 required that the fire on the altar never go out, but Numbers gives no instruction for carrying it on the march. Later Jewish tradition supplied answers, but the text itself is silent, and it is wise not to fill the silence with certainty.\n\nThe altar of burnt offering was where Israel saw sin dealt with by substitution. Hebrews says believers “have an altar” of which those who serve the earthly tabernacle may not eat, and identifies it with Christ, who suffered outside the gate to sanctify the people with His own blood (Hebrews 13:10-12).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וְדִשְּׁנוּ (vedishshenu) — they shall take away the ashes",
+          "explanation": "The verb is related to deshen, “fatness” or “fat ashes,” the greasy residue of burnt offerings (Leviticus 1:16; 6:10). In some forms the root means to make fat or prosper (Psalm 23:5, “anointest”), but here it means to clear away the fatty ashes. Context, not the root alone, decides the sense.",
+          "scriptureReferences": [
+            "Leviticus 1:16",
+            "Leviticus 6:10",
+            "Psalm 23:5"
+          ]
+        },
+        {
+          "term": "אַרְגָּמָן (’argaman) — purple",
+          "explanation": "A costly red-purple dye, used with blue and scarlet in the tabernacle fabrics (Exodus 26:1) and worn by kings (Judges 8:26). Its use here alone, for the bronze altar, distinguishes the altar of the court from the furniture within the tent. Purple was also the robe mockingly placed on Jesus as king (Mark 15:17).",
+          "scriptureReferences": [
+            "Exodus 26:1",
+            "Judges 8:26",
+            "Mark 15:17"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 4:14",
+      "bibleText": "And they shall put upon it all the vessels thereof, wherewith they minister about it, even the censers, the fleshhooks, and the shovels, and the basons, all the vessels of the altar; and they shall spread upon it a covering of badgers' skins, and put to the staves of it.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 27:3",
+        "Exodus 38:3",
+        "Leviticus 17:11",
+        "1 John 1:7"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The altar’s bronze utensils are laid on top of the purple cloth: “the censers, the fleshhooks, and the shovels, and the basons.” Each had a part in the sacrificial work. The censers or firepans carried coals; the fleshhooks, a kind of fork, arranged the pieces of the offering on the fire; the shovels cleared ashes; and the basins received the blood that was thrown against the altar (Exodus 27:3). Everything needed to resume sacrifice at the next camp travelled with the altar itself.\n\nThe outer skin covering goes over all of it, and the poles are inserted. The altar thus travelled as one bundle, the place of sacrifice and its tools together. The basins in particular recall the centre of Israel’s worship: life given for life, blood applied for atonement (Leviticus 17:11). The camp carried its means of forgiveness wherever it went, a pattern fulfilled in Christ, whose blood “cleanseth us from all sin” (1 John 1:7).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מִזְרָקֹת (mizraqot) — basons",
+          "explanation": "Bowls for receiving and throwing blood, from the verb zaraq, “to toss” or “to sprinkle,” used when the priests applied blood to the altar (Leviticus 1:5). The same word names the silver bowls the tribal leaders presented (Numbers 7:13). Amos uses it for bowls of wine drunk by careless rulers (Amos 6:6).",
+          "scriptureReferences": [
+            "Leviticus 1:5",
+            "Numbers 7:13",
+            "Amos 6:6"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 4:15",
+      "bibleText": "And when Aaron and his sons have made an end of covering the sanctuary, and all the vessels of the sanctuary, as the camp is to set forward; after that, the sons of Kohath shall come to bear it: but they shall not touch any holy thing, lest they die. These things are the burden of the sons of Kohath in the tabernacle of the congregation.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "2 Samuel 6:6-7",
+        "1 Chronicles 15:2",
+        "1 Chronicles 15:13-15",
+        "Leviticus 10:1-3",
+        "Hebrews 12:28-29"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Only “when Aaron and his sons have made an end of covering the sanctuary, and all the vessels of the sanctuary” may the Kohathites come in. The order is fixed: priests first, bearers after. The Kohathites lift what the priests have wrapped, and they carry it by the poles and frames the priests have set in place. Then comes the warning that frames the whole chapter: “but they shall not touch any holy thing, lest they die.”\n\nThe statement is not a threat invented to frighten. It describes what holiness is. The furniture had been anointed and set apart for God (Exodus 30:26-29), and contact with it by those not consecrated as priests violated the boundary between the holy and the common. Israel had already seen what happened when priests themselves approached God carelessly (Leviticus 10:1-3). The Kohathites were Levites, cousins of the priests, yet that kinship did not entitle them to handle what only priests could handle.\n\nIsrael’s later history shows how real the warning was. When David moved the ark on a new cart, as the Philistines had done, the oxen stumbled and Uzzah put out his hand to steady it; he died there by the ark (2 Samuel 6:3, 6-7). David later recognised the cause: “None ought to carry the ark of God but the Levites” (1 Chronicles 15:2), and the second attempt followed the pattern of this chapter, with the ark carried on poles on the Levites’ shoulders (1 Chronicles 15:13-15). Good intentions could not replace obedience to what God had specified.\n\nThe verse closes by naming this the “burden of the sons of Kohath.” Their burden was heavy in more than one sense. They carried gold-covered furniture over long distances, and they carried it under a solemn responsibility. Yet it was an honour, and God surrounded it with protection. The Christian is reminded that God is still holy (1 Peter 1:15-16; Hebrews 12:28-29), even though access to Him is now opened through Christ, and that reverence is the right response to His nearness.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וְלֹא־יִגְּעוּ אֶל־הַקֹּדֶשׁ וָמֵתוּ (velo’-yigge‘u ’el-haqqodesh vametu) — they shall not touch any holy thing, lest they die",
+          "explanation": "Naga‘, “to touch,” appears in other holiness warnings: at Sinai no one was to touch the mountain (Exodus 19:12), and whatever touched the altar became holy (Exodus 29:37). Qodesh here is collective for the sacred objects. The final verb, “and they will die,” states the consequence plainly. Haggai 2:12-13 shows how seriously touch was regarded in questions of holiness and defilement.",
+          "scriptureReferences": [
+            "Exodus 19:12",
+            "Exodus 29:37",
+            "Haggai 2:12-13"
+          ]
+        },
+        {
+          "term": "מַשָּׂא (massa’) — burden",
+          "explanation": "A load carried, from the verb nasa’, “to lift” or “to bear.” It recurs through this chapter for the work of all three families (Numbers 4:19, 24, 27, 31, 47, 49). Elsewhere it can describe a heavy responsibility, as when Moses complained that the burden of the people was too heavy (Numbers 11:11, 17).",
+          "scriptureReferences": [
+            "Numbers 4:24",
+            "Numbers 11:11",
+            "Numbers 11:17"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 4:16",
+      "bibleText": "And to the office of Eleazar the son of Aaron the priest pertaineth the oil for the light, and the sweet incense, and the daily meat offering, and the anointing oil, and the oversight of all the tabernacle, and of all that therein is, in the sanctuary, and in the vessels thereof.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 3:32",
+        "Exodus 27:20",
+        "Exodus 30:22-38",
+        "Numbers 20:25-28",
+        "1 Peter 2:25"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Aaron’s son Eleazar receives a distinct charge. He is responsible for four items that belong to the daily ministry: “the oil for the light, and the sweet incense, and the daily meat offering, and the anointing oil.” The oil kept the lampstand burning (Exodus 27:20); the incense was burned on the golden altar (Exodus 30:34-38); the “daily meat offering” was the regular grain offering presented with the burnt offerings or offered by the priests themselves (Leviticus 6:20-23); and the anointing oil had consecrated the priests and the sanctuary (Exodus 30:22-33). These were the substances of continual worship, and they travelled under priestly custody, probably carried by Eleazar himself.\n\nMore widely, Eleazar has “the oversight of all the tabernacle, and of all that therein is.” Already he was chief over the leaders of the Levites (3:32). Now his authority is set out in practical terms: if anything holy went missing, was mishandled, or was packed wrongly, Eleazar would answer for it. He later succeeded his father as high priest (20:25-28), and the faithfulness learned in these duties prepared him for that office.\n\nThe Greek translation renders “oversight” with episkopē, the word family used in the New Testament for the office of an overseer (1 Timothy 3:1) and for Christ Himself as “the Shepherd and Bishop of your souls” (1 Peter 2:25). Eleazar’s responsibility over holy things foreshadows the care of those who oversee the church, and more fully the care of Christ, who watches over everything that belongs to His Father’s house (Hebrews 3:6).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "פְּקֻדַּת (pequddat) — the oversight",
+          "explanation": "From paqad, the verb used throughout Numbers for numbering or mustering (Numbers 1:3). The noun means a charge, office, or supervisory responsibility, as in Numbers 3:32 of Eleazar’s supervision of the Levites. Psalm 109:8 uses it for an office that another takes, a verse Peter applies to Judas’s place among the apostles (Acts 1:20).",
+          "scriptureReferences": [
+            "Numbers 3:32",
+            "Psalm 109:8",
+            "Acts 1:20"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 4:17",
+      "bibleText": "And the LORD spake unto Moses and unto Aaron, saying,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 4:1",
+        "Numbers 18:1",
+        "Leviticus 10:8-11"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "A new speech formula interrupts the instructions. The Lord again addresses “Moses and… Aaron” together, as in verse 1. The repetition signals that what follows is not a mere technical detail. Before moving on to the Gershonites, God pauses to impress on Moses and Aaron their responsibility for the Kohathites’ safety. The same holiness that required careful packing now requires careful supervision, and the speech of verses 18-20 is addressed to the leaders who must enforce it.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אֶל־מֹשֶׁה וְאֶל־אַהֲרֹן (’el-Mosheh ve’el-’Aharon) — unto Moses and unto Aaron",
+          "explanation": "The joint address places Aaron alongside Moses as accountable for the instruction. In Numbers 18:1 the Lord tells Aaron directly that he and his sons will “bear the iniquity of the sanctuary,” a responsibility already anticipated here. Leviticus 10:8-11 also speaks to Aaron about distinguishing holy and common.",
+          "scriptureReferences": [
+            "Numbers 18:1",
+            "Leviticus 10:8-11"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 4:18",
+      "bibleText": "Cut ye not off the tribe of the families of the Kohathites from among the Levites:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Ezekiel 3:17-18",
+        "Hebrews 13:17",
+        "Numbers 16:8-10",
+        "Numbers 18:3",
+        "Acts 20:28"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“Cut ye not off the tribe of the families of the Kohathites from among the Levites.” The command is addressed to Moses and Aaron, not to the Kohathites, and it puts the burden of protection on the leaders. If the priests were careless in covering the holy things, or lax in controlling access, the Kohathites would pay with their lives, and the guilt would rest on those who should have guarded them.\n\nThe verb is the one used for being “cut off” from God’s people, a judgment that could wipe out a whole family line. The Kohathites were especially exposed because they stood so close to the most holy objects. A single act of curiosity or carelessness could bring disaster. God’s instruction therefore turns the priests into protectors of their kinsmen.\n\nThe principle runs through Scripture. Leaders are accountable for those in their care. Ezekiel was made a watchman who would answer for the blood of those he failed to warn (Ezekiel 3:17-18), and Hebrews describes church leaders as those who “watch for your souls, as they that must give account” (Hebrews 13:17). Spiritual oversight is not a privilege to enjoy but a duty to keep others alive.\n\nThe warning also anticipates tragedy. Korah, a Kohathite, would later resent the limits placed on his clan and demand the priesthood (16:8-10). The boundaries designed to protect Kohath became, in his eyes, an insult. Those boundaries were God’s mercy, and rejecting them led to the very destruction they were meant to prevent.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אַל־תַּכְרִיתוּ (’al-takhritu) — cut ye not off",
+          "explanation": "A causative form of karat, “to cut,” meaning “do not cause to be cut off.” The simple form is used for the penalty of being “cut off from among his people” (Leviticus 7:20; Numbers 9:13). Here the leaders are warned not to bring that fate on the Kohathites by negligence. Joshua 7:9 uses the causative form of enemies cutting off Israel’s name.",
+          "scriptureReferences": [
+            "Leviticus 7:20",
+            "Numbers 9:13",
+            "Joshua 7:9"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 4:19",
+      "bibleText": "But thus do unto them, that they may live, and not die, when they approach unto the most holy things: Aaron and his sons shall go in, and appoint them every one to his service and to his burden:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Hebrews 4:14-16",
+        "Numbers 18:3-5",
+        "Deuteronomy 30:19",
+        "John 10:10",
+        "1 John 5:11-12"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The purpose of the boundaries is stated plainly: “that they may live, and not die, when they approach unto the most holy things.” The prohibitions are not designed to exclude the Kohathites from service but to make their service safe. God wants them near His holy things, carrying them, and He wants them alive. The rules are an expression of mercy.\n\nThe method follows: “Aaron and his sons shall go in, and appoint them every one to his service and to his burden.” The priests must enter first, finish the covering, and then direct each man to a specific task. No Kohathite was to wander in, pick up whatever looked lightest, or decide his own role. Assigned work protected him from stepping where he should not.\n\nThis verse shows how God’s holiness and His love work together. The holy cannot be approached carelessly, yet God provides a way for people to come near and live. That provision came through priests who stood between the holy things and the bearers. The New Testament sees the fulfilment in Christ, the High Priest who passed into the heavens and through whom believers may now “come boldly unto the throne of grace” (Hebrews 4:14-16). The goal remains the same as in the wilderness: that God’s people may live and not die in His presence (John 10:10; 1 John 5:11-12).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וִחְיוּ וְלֹא יָמֻתוּ (vichyu velo’ yamutu) — that they may live, and not die",
+          "explanation": "A pairing of positive and negative that emphasises the aim of God’s instruction. Jacob used the same expression when he sent his sons to Egypt for grain (Genesis 42:2), and Moses set life and death before Israel as a choice (Deuteronomy 30:19). In each case the words reveal God’s will for His people’s life.",
+          "scriptureReferences": [
+            "Genesis 42:2",
+            "Deuteronomy 30:19",
+            "Ezekiel 18:32"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 4:20",
+      "bibleText": "But they shall not go in to see when the holy things are covered, lest they die.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "1 Samuel 6:19-20",
+        "Exodus 33:20",
+        "2 Corinthians 4:6",
+        "2 Corinthians 3:18",
+        "Hebrews 9:24"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The final warning moves from touch to sight: “they shall not go in to see when the holy things are covered, lest they die.” The Kohathites were not merely forbidden to handle the holy things; they were not to look at them while the priests were wrapping them. The phrase “when the holy things are covered” may also be read “even for a moment,” since the Hebrew uses an idiom that means “as a swallowing,” a gulp’s worth of time. Even a quick glance was forbidden.\n\nIsrael would learn how serious this was. When the ark returned from Philistia, men of Beth-shemesh looked into it, and many died (1 Samuel 6:19-20). Their question afterward, “Who is able to stand before this holy LORD God?”, is the question this chapter answers in advance. No one stands before Him unless He provides the way.\n\nThe contrast with the New Testament is deliberate and striking. Under the old order, the holy things were wrapped and hidden even from those who carried them. Through Christ, the glory of God is revealed “in the face of Jesus Christ” (2 Corinthians 4:6), and believers, “beholding as in a glass the glory of the Lord, are changed into the same image” (2 Corinthians 3:18). Yet this is not a licence for familiarity. The access believers now enjoy rests entirely on the mediation of the One who entered heaven itself “to appear in the presence of God for us” (Hebrews 9:24). The vision once forbidden is now given, and it is given through Him alone.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "כְּבַלַּע (keballa‘) — when the holy things are covered",
+          "explanation": "Literally “as a swallowing.” Many translations take it as “even for a moment,” the time of a gulp. Job 7:19 uses a related form, “till I swallow down my spittle,” for a brief pause. The verb bala‘ elsewhere describes the earth swallowing Korah and his household (Numbers 16:32), a grim echo for a clan that would produce Korah.",
+          "scriptureReferences": [
+            "Job 7:19",
+            "Numbers 16:32"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 4:21",
+      "bibleText": "And the LORD spake unto Moses, saying,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 3:21-26",
+        "Numbers 3:5",
+        "Numbers 4:1"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The instructions turn to the second Levite family. This time the Lord speaks to Moses alone, as He did when the chapter’s structure was first laid out in chapter 3. The tension of verses 17-20 eases. The Gershonites handled the tabernacle’s fabrics, which were holy but not “most holy,” and no warning of death is attached to their duties. Different levels of holiness called for different measures of caution.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיְדַבֵּר יְהוָה אֶל־מֹשֶׁה (vaydabber YHWH ’el-Mosheh) — and the LORD spake unto Moses",
+          "explanation": "The shortest form of the speech heading in Numbers, used when the instruction is addressed to Moses alone (Numbers 1:1; 3:5). Its return here marks a new section and a shift from the priest-centred warnings about Kohath.",
+          "scriptureReferences": [
+            "Numbers 1:1",
+            "Numbers 3:5"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 4:22",
+      "bibleText": "Take also the sum of the sons of Gershon, throughout the houses of their fathers, by their families;",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 3:21-22",
+        "Genesis 46:11",
+        "Exodus 6:16-17",
+        "1 Chronicles 6:16-17"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“Take also the sum of the sons of Gershon.” The little word “also” links this census to the Kohathite count, making clear that the same method applies. Gershon was Levi’s firstborn (Genesis 46:11; Exodus 6:16), and in chapter 3 his family was listed first. Here he is second because the order follows the work of moving camp, not birth.\n\nThe count again runs “throughout the houses of their fathers, by their families.” Gershon had two clans, the Libnites and the Shimites (3:21), and 7,500 males from a month old (3:22). Now the question is how many of those men can bear loads.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "גֵּרְשׁוֹן (Gershon) — Gershon",
+          "explanation": "Levi’s eldest son. The name sounds like the verb garash, “to drive out,” and like ger, “sojourner”; Moses named his own son Gershom because he was “a stranger in a strange land” (Exodus 2:22). Any wordplay should not be pressed, but it suits a family whose work was to carry the house of God through a land not yet their own.",
+          "scriptureReferences": [
+            "Exodus 2:22",
+            "Genesis 46:11",
+            "Exodus 6:17"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 4:23",
+      "bibleText": "From thirty years old and upward until fifty years old shalt thou number them; all that enter in to perform the service, to do the work in the tabernacle of the congregation.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 4:3",
+        "Numbers 8:24-25",
+        "1 Timothy 1:18"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The age range repeats exactly: “from thirty years old and upward until fifty years old.” The Gershonites receive the same terms of service as the Kohathites. The verse then describes their duty with a striking phrase, literally “to serve the service” or “to war the warfare.” The doubled expression combines the military word “host” from verse 3 with the verb for working.\n\nThe repetition is part of the chapter’s point. Whether they carried the ark or a bundle of curtains, every Levite enlisted on the same terms, for the same years, in the same campaign. No family had a shorter term or an easier enrolment.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "לִצְבֹּא צָבָא (litsbo’ tsava’) — to perform the service",
+          "explanation": "Literally “to serve a host” or “to wage a campaign,” using the verb and noun of the same root together. Numbers 8:24 uses the same pairing for the Levites, and Numbers 31:7 uses the verb for Israel’s war against Midian. The language makes sanctuary duty a disciplined enlistment.",
+          "scriptureReferences": [
+            "Numbers 8:24",
+            "Numbers 31:7",
+            "Exodus 38:8"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 4:24",
+      "bibleText": "This is the service of the families of the Gershonites, to serve, and for burdens:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 7:7",
+        "Numbers 4:15",
+        "Numbers 4:47",
+        "Galatians 6:2"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“This is the service of the families of the Gershonites, to serve, and for burdens.” Two words sum up their duty: “serve” and “burdens.” The first includes the work of taking down, folding, loading, and setting up the tabernacle’s fabrics. The second names the carrying itself. The Gershonites did not bear their loads on their shoulders; Moses later gave them two wagons and four oxen “according to their service” (7:7). Their load was bulky rather than sacred in the highest degree, so wagons were allowed.\n\nThe same two terms, service and burden, describe all three families in this chapter. They were not graded titles but shared vocabulary. The Gershonite who loaded curtains onto a cart and the Kohathite who shouldered the ark were both rendering service and bearing burdens for God.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "עֲבֹדָה (‘avodah) — service",
+          "explanation": "From ‘avad, “to work” or “to serve.” The noun describes Israel’s hard labour in Egypt (Exodus 1:14), the work of the tabernacle (Exodus 39:32), and the worship of God (Joshua 22:27). Its range fits the Levites’ work, which was both physical labour and worship.",
+          "scriptureReferences": [
+            "Exodus 1:14",
+            "Exodus 39:32",
+            "Joshua 22:27"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 4:25",
+      "bibleText": "And they shall bear the curtains of the tabernacle, and the tabernacle of the congregation, his covering, and the covering of the badgers' skins that is above upon it, and the hanging for the door of the tabernacle of the congregation,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 26:1-14",
+        "Exodus 26:36",
+        "Isaiah 53:2",
+        "John 1:14"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The Gershonite inventory begins with the tabernacle’s layers of fabric, listed from the inside outward. First come “the curtains of the tabernacle,” the ten linen curtains embroidered with cherubim that formed the inner ceiling and walls (Exodus 26:1-6). Then “the tabernacle of the congregation,” here referring to the tent of eleven goat-hair curtains spread over them (Exodus 26:7-13). Then “his covering,” the layer of rams’ skins dyed red, and “the covering of the badgers’ skins that is above upon it,” the weatherproof outermost layer (Exodus 26:14). Finally, “the hanging for the door,” the embroidered screen at the tent’s entrance (Exodus 26:36).\n\nThe list does not include the inner veil, which the priests used to cover the ark (v. 5). The Gershonites handled every fabric of the tent except the one that separated the holy from the most holy.\n\nThe layers themselves carry meaning. The inner linen, with its cherubim and its blue, purple, and scarlet, could be seen only by the priests who ministered inside; the outer layers looked plain to anyone in the camp. The beauty of God’s dwelling lay within. Isaiah described the coming Servant as having “no form nor comeliness” to the casual observer (Isaiah 53:2), and John testified that those who knew Him “beheld his glory” (John 1:14). The outward plainness and inward glory of the tabernacle suggest the same pattern.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "יְרִיעֹת (yeri‘ot) — curtains",
+          "explanation": "Long strips of woven fabric, used for the tabernacle’s linen and goat-hair layers (Exodus 26:1, 7). The word also describes tent curtains in poetry, as in Isaiah’s call to “stretch forth the curtains of thine habitations” (Isaiah 54:2) and the psalmist’s picture of God stretching out the heavens “like a curtain” (Psalm 104:2).",
+          "scriptureReferences": [
+            "Exodus 26:1",
+            "Isaiah 54:2",
+            "Psalm 104:2"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 4:26",
+      "bibleText": "And the hangings of the court, and the hanging for the door of the gate of the court, which is by the tabernacle and by the altar round about, and their cords, and all the instruments of their service, and all that is made for them: so shall they serve.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 27:9-16",
+        "Exodus 35:17-18",
+        "Numbers 3:26",
+        "Numbers 4:32"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The Gershonites also took charge of the court enclosure: “the hangings of the court” that formed its linen walls (Exodus 27:9-15), and “the hanging for the door of the gate of the court,” the embroidered screen on the east side (Exodus 27:16). The phrase “which is by the tabernacle and by the altar round about” locates the court as the area enclosing both the tent and the bronze altar. To these the verse adds “their cords, and all the instruments of their service, and all that is made for them.”\n\nThe cords mentioned here were probably those attached to the fabrics, while the Merarites took the cords that belonged to the pillars and pegs (v. 32). The division shows how carefully the work was distributed. Everything was assigned, and nothing could be left behind because two groups each assumed the other would take it. The verse ends, “so shall they serve,” a simple command that turns an inventory into obedience.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "קַלְעֵי הֶחָצֵר (qal‘e hechatser) — the hangings of the court",
+          "explanation": "Qela‘im are the long linen screens that formed the walls of the courtyard (Exodus 27:9), distinct from the yeri‘ot of the tent itself. Chatser means an enclosed court or yard, used later for the courts of the temple, which the psalmist longed to enter (Psalm 84:2, 10).",
+          "scriptureReferences": [
+            "Exodus 27:9",
+            "Psalm 84:2",
+            "Psalm 84:10"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 4:27",
+      "bibleText": "At the appointment of Aaron and his sons shall be all the service of the sons of the Gershonites, in all their burdens, and in all their service: and ye shall appoint unto them in charge all their burdens.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 3:6-9",
+        "Numbers 4:19",
+        "1 Corinthians 14:33",
+        "1 Corinthians 14:40"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“At the appointment of Aaron and his sons shall be all the service of the sons of the Gershonites.” The phrase is literally “at the mouth of Aaron and his sons,” meaning by their command. Although the Gershonites did not handle the most holy things, they were still not left to organise themselves. Every task, “in all their burdens, and in all their service,” came under priestly direction.\n\nThe last clause, “ye shall appoint unto them in charge all their burdens,” stresses that the loads were to be assigned. The Gershonites would not choose which curtains to carry or which wagon to drive; they would receive their charge. This prevented confusion and disputes, and it ensured that the tabernacle could be dismantled and rebuilt quickly. When the cloud moved, an orderly system meant that the people were never delayed by quarrels over who should carry what.\n\nPaul’s instruction that in the church “all things be done decently and in order” (1 Corinthians 14:40) rests on the same conviction. God is not the author of confusion (1 Corinthians 14:33), and service rendered under appointed leadership honours Him.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "עַל־פִּי (‘al-pi) — at the appointment of",
+          "explanation": "Literally “at the mouth of,” meaning at someone’s command or word. The camp moved “at the commandment of the LORD” by the same idiom (Numbers 9:18, 20). Genesis 45:21 uses it for Pharaoh’s command. It stresses that the Gershonites’ work came by spoken direction, ultimately from God through the priests.",
+          "scriptureReferences": [
+            "Numbers 9:18",
+            "Numbers 9:20",
+            "Genesis 45:21"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 4:28",
+      "bibleText": "This is the service of the families of the sons of Gershon in the tabernacle of the congregation: and their charge shall be under the hand of Ithamar the son of Aaron the priest.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 38:21",
+        "Numbers 4:33",
+        "Numbers 7:8",
+        "Matthew 25:21",
+        "1 Corinthians 4:2"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The Gershonites are placed “under the hand of Ithamar the son of Aaron the priest.” Eleazar oversaw the Kohathites and the most holy things (v. 16); Ithamar, Aaron’s youngest surviving son, now receives responsibility for the Gershonites and, as verse 33 will show, the Merarites. Between them, the two brothers covered the entire sanctuary.\n\nIthamar was well suited to the task. During the building of the tabernacle he had supervised the inventory of materials used in its construction (Exodus 38:21). The man who had recorded what went into the sanctuary was now responsible for seeing it taken down, moved, and set up again with nothing lost.\n\nThe verse also explains the word “charge,” which here means the duty of guarding. The Gershonites were not only porters but keepers of the fabrics entrusted to them, responsible for their safety on the road (3:25). Faithfulness in such work is what Jesus commends in His parables: “Well done, thou good and faithful servant: thou hast been faithful over a few things” (Matthew 25:21).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מִשְׁמֶרֶת (mishmeret) — charge",
+          "explanation": "From shamar, “to keep” or “guard.” The noun means a duty to be kept or a watch to be maintained, used repeatedly of the Levites keeping the charge of the sanctuary (Numbers 3:7-8; 18:3). It can also describe keeping God’s commandments (Genesis 26:5). The Gershonites guarded as well as carried.",
+          "scriptureReferences": [
+            "Numbers 3:7-8",
+            "Numbers 18:3",
+            "Genesis 26:5"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 4:29",
+      "bibleText": "As for the sons of Merari, thou shalt number them after their families, by the house of their fathers;",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 3:33-35",
+        "Genesis 46:11",
+        "Exodus 6:19"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The third family, the sons of Merari, is introduced with the familiar census instruction: “thou shalt number them after their families, by the house of their fathers.” Merari was Levi’s third son, and his descendants formed two clans, the Mahlites and the Mushites, with 6,200 males from a month old (3:33-34). Their camp lay on the north side of the tabernacle, under the leadership of Zuriel (3:35). The census now determines how many of them could carry the heaviest part of the sanctuary.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מְרָרִי (Merari) — Merari",
+          "explanation": "Levi’s third son (Genesis 46:11). The name resembles the word mar, “bitter,” used of the bitter waters at Marah (Exodus 15:23), but the text makes nothing of it. The family’s two clans, Mahli and Mushi, are listed in Exodus 6:19.",
+          "scriptureReferences": [
+            "Genesis 46:11",
+            "Exodus 6:19",
+            "Exodus 15:23"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 4:30",
+      "bibleText": "From thirty years old and upward even unto fifty years old shalt thou number them, every one that entereth into the service, to do the work of the tabernacle of the congregation.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 4:3",
+        "Numbers 4:23",
+        "1 Corinthians 12:22-23"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "For the third time the age range is set out, “from thirty years old and upward even unto fifty years old,” and the service is described in the same terms as for the Kohathites and Gershonites. The Merarites would carry the heaviest load of all, yet they were enlisted on exactly the same conditions. The repetition guards against any notion that the work of hauling boards and sockets was inferior to carrying the ark. God’s terms of service were the same for all three families.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "לַעֲבֹד אֶת־עֲבֹדַת (la‘avod ’et-‘avodat) — to do the work of",
+          "explanation": "Literally “to serve the service of,” pairing verb and noun from the same root for emphasis, a pattern repeated in Numbers 3:7-8 and 8:11. The doubled form appears in Exodus 12:25 of keeping the Passover service.",
+          "scriptureReferences": [
+            "Numbers 3:7-8",
+            "Numbers 8:11",
+            "Exodus 12:25"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 4:31",
+      "bibleText": "And this is the charge of their burden, according to all their service in the tabernacle of the congregation; the boards of the tabernacle, and the bars thereof, and the pillars thereof, and sockets thereof,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 26:15-29",
+        "Exodus 38:25-28",
+        "Exodus 30:11-16",
+        "1 Peter 1:18-19",
+        "Numbers 7:8"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The Merarites’ charge is the tabernacle’s skeleton: “the boards of the tabernacle, and the bars thereof, and the pillars thereof, and sockets thereof.” These were the solid frames of acacia wood overlaid with gold that formed the tent’s walls (Exodus 26:15-25), the crossbars that held the frames together (Exodus 26:26-29), the pillars that supported the veil and the entrance screen (Exodus 26:32, 37), and the heavy bases in which the frames and pillars stood.\n\nThe sockets were made of silver, and they carry a remarkable history. Exodus records that the silver for them came from the half-shekel ransom collected from every man counted in the census, money called “atonement money” (Exodus 30:11-16; 38:25-28). Each socket weighed a talent of silver (Exodus 38:27). The whole tabernacle literally stood on the price of Israel’s redemption. The Merarites carried, on their wagons, the foundation of the sanctuary laid in ransom.\n\nThe Christian reader thinks of Peter’s words: “Ye were not redeemed with corruptible things, as silver and gold… but with the precious blood of Christ” (1 Peter 1:18-19). Israel’s sanctuary rested on silver given for their lives; the church rests on the redemption Christ purchased, and “other foundation can no man lay” (1 Corinthians 3:11).\n\nBecause these were the heaviest items, Moses gave the Merarites four wagons and eight oxen, twice what the Gershonites received (7:8). Even so, the loading and unloading of a hundred sockets and dozens of gold-covered frames called for strength and teamwork.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אֲדָנִים (’adanim) — sockets",
+          "explanation": "Bases or pedestals into which the frames and pillars were set (Exodus 26:19). The same word is used of the foundations of the earth in God’s questions to Job (Job 38:6) and of the bases of the pillars in Solomon’s Song (Song of Solomon 5:15). The tabernacle sockets were cast from the redemption silver (Exodus 38:27).",
+          "scriptureReferences": [
+            "Exodus 26:19",
+            "Job 38:6",
+            "Exodus 38:27"
+          ]
+        },
+        {
+          "term": "קְרָשִׁים (qerashim) — boards",
+          "explanation": "The upright frames of the tabernacle walls, each ten cubits high and a cubit and a half wide, made of acacia wood and overlaid with gold (Exodus 26:15-16, 29). Ezekiel uses the singular of a ship’s deck (Ezekiel 27:6). Whether solid planks or open frames, they formed the tent’s structure.",
+          "scriptureReferences": [
+            "Exodus 26:15-16",
+            "Exodus 26:29",
+            "Ezekiel 27:6"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 4:32",
+      "bibleText": "And the pillars of the court round about, and their sockets, and their pins, and their cords, with all their instruments, and with all their service: and by name ye shall reckon the instruments of the charge of their burden.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 27:10-19",
+        "Exodus 38:20",
+        "Matthew 10:30",
+        "1 Corinthians 12:22",
+        "Isaiah 22:23"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The list continues outside the tent: “the pillars of the court round about, and their sockets, and their pins, and their cords.” The court’s sixty pillars stood in bronze sockets and were held upright by pegs and ropes (Exodus 27:10-19; 38:20). The Merarites also took “all their instruments” and everything connected with their service.\n\nThen comes a notable instruction: “by name ye shall reckon the instruments of the charge of their burden.” Each item was to be listed and assigned to a specific man. Tent pins and cords are small, easily lost in the bustle of breaking camp, and yet each was named and given to someone responsible for it. The command reflects careful administration, but it also says something about God. Nothing that belonged to His dwelling was too small to count. A missing peg could leave a pillar unsteady, and a lost cord could weaken a wall.\n\nJesus spoke in a similar spirit when He said the very hairs of His disciples’ heads are numbered (Matthew 10:30), and Paul insisted that the members of the body that seem weaker are necessary (1 Corinthians 12:22). In God’s house the humble peg is not overlooked, and neither is the person assigned to carry it. Isaiah used the image of a tent peg to describe a leader made secure in God’s service (Isaiah 22:23), and Zechariah applied it to the coming ruler from Judah (Zechariah 10:4).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "בְשֵׁמֹת תִּפְקְדוּ (veshemot tifqedu) — by name ye shall reckon",
+          "explanation": "Literally “by names you shall assign.” Paqad, the census verb, here means to appoint or allocate, and “by names” means item by item, perhaps also man by man. God calls the stars “by their names” (Isaiah 40:26), and the good shepherd calls His sheep by name (John 10:3). Exodus 31:2 shows God calling Bezaleel “by name” to build the tabernacle.",
+          "scriptureReferences": [
+            "Isaiah 40:26",
+            "John 10:3",
+            "Exodus 31:2"
+          ]
+        },
+        {
+          "term": "יְתֵדֹת (yetedot) — pins",
+          "explanation": "Tent pegs, made of bronze for the tabernacle and its court (Exodus 27:19). A yated was what Jael used against Sisera (Judges 4:21), and the word becomes a picture of security and leadership in Isaiah 22:23 and Zechariah 10:4.",
+          "scriptureReferences": [
+            "Exodus 27:19",
+            "Judges 4:21",
+            "Zechariah 10:4"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 4:33",
+      "bibleText": "This is the service of the families of the sons of Merari, according to all their service, in the tabernacle of the congregation, under the hand of Ithamar the son of Aaron the priest.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 4:28",
+        "Numbers 7:8",
+        "1 Chronicles 24:3-4",
+        "Exodus 38:21"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The Merarite section closes with a summary like the one for the Gershonites (v. 28): their service is performed “in the tabernacle of the congregation, under the hand of Ithamar the son of Aaron the priest.” Ithamar now has charge of two families, the fabrics and the framework, while Eleazar keeps the most holy things. Ithamar’s line continued in the priesthood for generations; in David’s day it still formed one of the two priestly houses (1 Chronicles 24:3-4).\n\nThe repeated phrase “according to all their service” reminds the reader that the Merarites’ work was not confined to the road. They raised the frames, set the sockets, drove the pegs, and tightened the cords at every stop. The tabernacle stood because of their labour, and its stability on the ground depended on their care.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "בְּיַד אִיתָמָר (beyad ’Itamar) — under the hand of Ithamar",
+          "explanation": "“By the hand of” means under someone’s authority or direction. The same expression describes Ithamar’s supervision of the tabernacle inventory in Exodus 38:21 and the Merarites’ service in Numbers 7:8. The phrase stresses delegated responsibility within God’s order.",
+          "scriptureReferences": [
+            "Exodus 38:21",
+            "Numbers 7:8"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 4:34",
+      "bibleText": "And Moses and Aaron and the chief of the congregation numbered the sons of the Kohathites after their families, and after the house of their fathers,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 1:4-16",
+        "Numbers 1:44",
+        "Numbers 3:12",
+        "Numbers 4:2"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The second half of the chapter reports that the commands were carried out. “Moses and Aaron and the chief of the congregation numbered the sons of the Kohathites.” The tribal leaders who had helped with the military census (1:4-16, 44) now join in counting the Levites. Their participation gave the whole nation a share in the arrangement and made the figures a matter of public record. The Levites were Israel’s representatives before God in place of the firstborn (3:12), so it was fitting that Israel’s leaders witnessed their enrolment.\n\nThe Kohathites come first again, in the same order as the instructions. Obedience follows command point by point.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "נְשִׂיאֵי הָעֵדָה (nesi’e ha‘edah) — the chief of the congregation",
+          "explanation": "Nasi’ means a leader or prince, literally one “lifted up.” The tribal heads bear this title throughout Numbers (Numbers 1:16; 7:2). Exodus 16:22 shows them reporting to Moses, and the same rank later joins Korah’s revolt (Numbers 16:2).",
+          "scriptureReferences": [
+            "Numbers 1:16",
+            "Exodus 16:22",
+            "Numbers 16:2"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 4:35",
+      "bibleText": "From thirty years old and upward even unto fifty years old, every one that entereth into the service, for the work in the tabernacle of the congregation:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 4:3",
+        "Numbers 8:24-25",
+        "Luke 16:10"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The age range from verse 3 is repeated word for word in the report. The census takers did not adjust the terms as they went; they counted exactly the men God had specified, those “from thirty years old and upward even unto fifty years old,” each one “that entereth into the service.” The faithfulness of the record lies in its sameness.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "כָּל־הַבָּא לַצָּבָא (kol-habba’ latstsava’) — every one that entereth into the service",
+          "explanation": "Literally “everyone coming to the host,” the enlistment formula of verse 3. The participle “coming” describes those eligible to report for duty. Numbers 8:24 applies the same phrase to the Levites’ wider service.",
+          "scriptureReferences": [
+            "Numbers 4:3",
+            "Numbers 8:24"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 4:36",
+      "bibleText": "And those that were numbered of them by their families were two thousand seven hundred and fifty.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 3:28",
+        "Numbers 7:9",
+        "Numbers 10:21"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The result: “two thousand seven hundred and fifty.” Out of 8,600 Kohathite males counted from one month old (3:28), roughly a third were in the working age group. That proportion is about what one would expect in a normal population with many children and some older men.\n\nThe figure was enough for the task. The holy furniture was heavy, especially the ark, the table, and the altars, and it had to be carried on shoulders over long marches. With 2,750 men, the Kohathites could rotate bearers and share the load. God’s assignment was matched by His provision of workers.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "פְקֻדֵיהֶם (fequdehem) — those that were numbered of them",
+          "explanation": "A passive form of paqad, “those mustered” or “those counted,” used throughout Numbers for census results (Numbers 1:21; 2:4). Exodus 38:25-26 uses it of those counted when the ransom silver was collected.",
+          "scriptureReferences": [
+            "Numbers 1:21",
+            "Numbers 2:4",
+            "Exodus 38:25-26"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 4:37",
+      "bibleText": "These were they that were numbered of the families of the Kohathites, all that might do service in the tabernacle of the congregation, which Moses and Aaron did number according to the commandment of the LORD by the hand of Moses.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 4:34",
+        "Numbers 9:23",
+        "2 Samuel 24:1-10",
+        "Exodus 39:42-43"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "A closing formula seals the Kohathite count. “These were they that were numbered of the families of the Kohathites, all that might do service,” counted by Moses and Aaron “according to the commandment of the LORD by the hand of Moses.” The phrase “by the hand of Moses” names Moses as the channel through whom God’s command came. The census was not an exercise of royal power, as David’s later census would be (2 Samuel 24:1-10), but an act of obedience to a direct instruction.\n\nThe summary is shaped with care, beginning and ending with Moses and Aaron and placing the total at the centre. The structure gives the report a sense of completeness, as though to say that this part of God’s order is now in place.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "בְּיַד־מֹשֶׁה (beyad-Mosheh) — by the hand of Moses",
+          "explanation": "An idiom meaning “through Moses” or “by Moses’ agency.” It recurs in Numbers for commands God gave through him (Numbers 9:23; 10:13) and later describes the law given through him (Nehemiah 8:14). Moses was the mediator of the old covenant, as Christ is of the new (Hebrews 8:6).",
+          "scriptureReferences": [
+            "Numbers 9:23",
+            "Nehemiah 8:14",
+            "Hebrews 8:6"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 4:38",
+      "bibleText": "And those that were numbered of the sons of Gershon, throughout their families, and by the house of their fathers,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 4:22",
+        "Numbers 3:21",
+        "1 Chronicles 23:7"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The Gershonite report begins. Unlike verse 34, it does not repeat the names of those doing the counting; the reader is expected to assume the same team. The count again proceeds “throughout their families, and by the house of their fathers,” the two clans of Libni and Shimei, each organised by its households.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "בֵּית אֲבֹתָם (beit ’avotam) — the house of their fathers",
+          "explanation": "The ancestral household, a subdivision of the clan. Israel’s censuses were organised through these units (Numbers 1:2), and the Levite courses were later arranged by them (1 Chronicles 23:24).",
+          "scriptureReferences": [
+            "Numbers 1:2",
+            "1 Chronicles 23:24"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 4:39",
+      "bibleText": "From thirty years old and upward even unto fifty years old, every one that entereth into the service, for the work in the tabernacle of the congregation,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 4:23",
+        "Numbers 4:35",
+        "Romans 2:11"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The age limits are stated once more. In the report section the identical wording appears for all three families (vv. 35, 39, 43), echoing the identical wording in the instructions (vv. 3, 23, 30). Six times the chapter repeats the range, so the reader cannot miss that every Levite worker was enlisted on the same terms, by the same standard.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "לַעֲבֹדָה בְּאֹהֶל מוֹעֵד (la‘avodah be’ohel mo‘ed) — for the work in the tabernacle of the congregation",
+          "explanation": "Ohel mo‘ed means “tent of meeting,” the place where God met with Moses and Israel (Exodus 29:42-43). The KJV renders it “tabernacle of the congregation.” The Levites’ service was always defined by its relation to this meeting place.",
+          "scriptureReferences": [
+            "Exodus 29:42-43",
+            "Exodus 33:7"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 4:40",
+      "bibleText": "Even those that were numbered of them, throughout their families, by the house of their fathers, were two thousand and six hundred and thirty.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 3:22",
+        "Numbers 7:7",
+        "Numbers 1:46"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The Gershonites number “two thousand and six hundred and thirty.” From 7,500 males (3:22), that is a little over a third, a slightly higher proportion than among the Kohathites. The Gershonites had wagons for their loads (7:7), so their work, though heavy, did not depend entirely on manpower.\n\nThe precise figures in this chapter, with tens and units rather than the round hundreds of the tribal census in chapter 1, suggest a careful count of a smaller group. Each total represents men who could be assigned a task and held responsible for it.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אַלְפַּיִם וְשֵׁשׁ מֵאוֹת וּשְׁלֹשִׁים (’alpayim veshesh me’ot ushloshim) — two thousand and six hundred and thirty",
+          "explanation": "Alpayim is the dual form of ’elef, “thousand,” meaning “two thousand.” The total includes a tens figure, unlike the tribal totals in Numbers 1, which are rounded to fifties or hundreds (Numbers 1:21, 23). Numbers 3:22 gives the full Gershonite count as 7,500.",
+          "scriptureReferences": [
+            "Numbers 1:21",
+            "Numbers 1:23",
+            "Numbers 3:22"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 4:41",
+      "bibleText": "These are they that were numbered of the families of the sons of Gershon, of all that might do service in the tabernacle of the congregation, whom Moses and Aaron did number according to the commandment of the LORD.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 4:37",
+        "Numbers 4:45",
+        "Numbers 1:54"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The Gershonite summary mirrors the Kohathite one in verse 37, with one difference: it omits “by the hand of Moses.” The variation is small and probably stylistic, but the essentials remain. These are the men “that might do service,” and they were numbered by Moses and Aaron “according to the commandment of the LORD.” Divine command, not human calculation, stands behind every figure.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "עַל־פִּי יְהוָה (‘al-pi YHWH) — according to the commandment of the LORD",
+          "explanation": "Literally “at the mouth of the LORD.” The phrase governs the march and encampment of Israel (Numbers 9:18, 23), and it describes how Moses recorded the stages of the wilderness journey (Numbers 33:2). It marks obedience to spoken divine direction.",
+          "scriptureReferences": [
+            "Numbers 9:18",
+            "Numbers 9:23",
+            "Numbers 33:2"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 4:42",
+      "bibleText": "And those that were numbered of the families of the sons of Merari, throughout their families, by the house of their fathers,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 4:29",
+        "Numbers 3:33",
+        "1 Chronicles 6:19"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The Merarite report opens in the same form as the Gershonite one (v. 38), counting “throughout their families, by the house of their fathers.” The two clans of Mahli and Mushi (3:33) are numbered by household, so that every man who would haul frames and sockets belonged to a known family line and answered to it.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מִשְׁפְּחֹת (mishpechot) — families",
+          "explanation": "The clan, the unit between the tribe and the father’s house. Merari had two such clans (Numbers 3:33). The same word appears in God’s promise that all the families of the earth would be blessed through Abraham (Genesis 12:3).",
+          "scriptureReferences": [
+            "Numbers 3:33",
+            "Genesis 12:3"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 4:43",
+      "bibleText": "From thirty years old and upward even unto fifty years old, every one that entereth into the service, for the work in the tabernacle of the congregation,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 4:30",
+        "Numbers 4:35",
+        "Colossians 3:23-24"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The fixed formula of age and service appears for the last time in the family reports. By now the repetition has done its work. The Merarites, who carried what seemed the least sacred items, were enrolled with the same words as the Kohathites who bore the ark. The standard did not bend for status, and the honour of service was not graded by the cargo.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מִבֶּן שְׁלֹשִׁים שָׁנָה (mibben sheloshim shanah) — from thirty years old",
+          "explanation": "Literally “from a son of thirty years,” the Hebrew way of expressing age. The same idiom gives Joseph’s age when he stood before Pharaoh (Genesis 41:46) and David’s when he began to reign (2 Samuel 5:4).",
+          "scriptureReferences": [
+            "Genesis 41:46",
+            "2 Samuel 5:4"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 4:44",
+      "bibleText": "Even those that were numbered of them after their families, were three thousand and two hundred.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 3:34",
+        "Numbers 7:8",
+        "2 Corinthians 9:8",
+        "Philippians 4:19"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The Merarites number “three thousand and two hundred,” the largest of the three working groups. That figure is surprising when set against chapter 3. Merari was the smallest Levite family, with only 6,200 males (3:34), yet more than half of them fell within the working age range, compared with about a third for Kohath and Gershon.\n\nThe text gives no explanation, and it is best not to invent one. What can be said is that the family with the heaviest load, the frames, bars, pillars, and silver sockets, had the largest workforce. Whether by the natural spread of ages or by providential arrangement, the Lord who assigned the burden also supplied the hands to carry it. Paul’s assurance that God makes all grace abound “that ye… may abound to every good work” (2 Corinthians 9:8) expresses the same principle in the life of the church.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "שְׁלֹשֶׁת אֲלָפִים וּמָאתָיִם (sheloshet ’alafim umatayim) — three thousand and two hundred",
+          "explanation": "Matayim is the dual of me’ah, “hundred,” meaning “two hundred.” The figure is the largest of the three Levite workforce totals, compared with 2,750 and 2,630 (Numbers 4:36, 40). Numbers 3:34 gives the full Merarite count.",
+          "scriptureReferences": [
+            "Numbers 4:36",
+            "Numbers 4:40",
+            "Numbers 3:34"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 4:45",
+      "bibleText": "These be those that were numbered of the families of the sons of Merari, whom Moses and Aaron numbered according to the word of the LORD by the hand of Moses.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 4:37",
+        "Numbers 4:41",
+        "Deuteronomy 8:3"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The Merarite summary returns to the fuller formula, “according to the word of the LORD by the hand of Moses,” matching the Kohathite summary in verse 37. Here the KJV says “word” rather than “commandment,” but the Hebrew is the same idiom, “at the mouth of the LORD.” The three family reports end, as they began, with the authority of God’s spoken instruction.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "פִּי יְהוָה (pi YHWH) — the word of the LORD",
+          "explanation": "Literally “the mouth of the LORD,” a vivid way of speaking about God’s spoken command. Deuteronomy 8:3 declares that man lives by every word that proceeds “out of the mouth of the LORD,” a verse Jesus quoted in the wilderness (Matthew 4:4).",
+          "scriptureReferences": [
+            "Deuteronomy 8:3",
+            "Matthew 4:4"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 4:46",
+      "bibleText": "All those that were numbered of the Levites, whom Moses and Aaron and the chief of Israel numbered, after their families, and after the house of their fathers,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 4:34",
+        "Numbers 1:44",
+        "Numbers 3:39"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The chapter’s final paragraph gathers the three reports into one. “All those that were numbered of the Levites, whom Moses and Aaron and the chief of Israel numbered.” The summary names the same counters as verse 34, although here the leaders are called “the chief of Israel” rather than “of the congregation.” The change of title broadens the scene: the whole nation, through its leaders, acknowledged the Levite workforce that would carry its sanctuary.\n\nThe count again follows “their families” and “the house of their fathers.” The Levites were not an anonymous labour pool but a structured body of households.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "נְשִׂיאֵי יִשְׂרָאֵל (nesi’e Yisra’el) — the chief of Israel",
+          "explanation": "The same leaders called “chief of the congregation” in verse 34, here described by the nation’s name. Numbers 1:44 calls them “the princes of Israel,” and Numbers 7:2 uses the title when they bring their gifts for the tabernacle.",
+          "scriptureReferences": [
+            "Numbers 1:44",
+            "Numbers 7:2"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 4:47",
+      "bibleText": "From thirty years old and upward even unto fifty years old, every one that came to do the service of the ministry, and the service of the burden in the tabernacle of the congregation,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "1 Chronicles 23:26-32",
+        "1 Chronicles 25:1",
+        "Colossians 3:23",
+        "Romans 12:1"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The summary describes the Levites’ work in a fuller phrase than anywhere else in the chapter: “to do the service of the ministry, and the service of the burden.” The Hebrew literally reads “to serve the service of service and the service of burden.” Two kinds of work seem to be distinguished. The “service of burden” is plainly the carrying of the tabernacle. The “service of the ministry” is less certain. It may refer to the work of taking down and setting up the sanctuary, or to the regular duties at the tent when the camp was at rest. Later generations, after the ark found a permanent home, assigned the Levites to music, gatekeeping, and assisting in worship (1 Chronicles 23:26-32; 25:1), so the phrase may anticipate a wider ministry once the carrying ended.\n\nWhatever the precise boundary between the two, both are called “service,” and both were rendered to God. No division existed between sacred work and physical labour. Hauling a frame was as much an act of worship as tending the lamps. Paul expresses the same conviction when he urges believers to do all things heartily, “as to the Lord, and not unto men” (Colossians 3:23), and to present their bodies as “a living sacrifice,” which is their “reasonable service” (Romans 12:1).\n\nThe repetition of the age range one last time, “from thirty years old and upward even unto fifty years old,” closes the frame. These were the men in their strength, offering their best years to the work of God.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "עֲבֹדַת עֲבֹדָה וַעֲבֹדַת מַשָּׂא (‘avodat ‘avodah va‘avodat massa’) — the service of the ministry, and the service of the burden",
+          "explanation": "A deliberately layered expression. ‘Avodat ‘avodah may mean “the work of service,” the hands-on labour of setting up and maintaining the sanctuary, while ‘avodat massa’ is the work of carrying. 1 Chronicles 23:28 describes later Levite service as helping the priests “for the work of the service of the house of God,” a similar doubled phrase.",
+          "scriptureReferences": [
+            "1 Chronicles 23:28",
+            "Numbers 4:24"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 4:48",
+      "bibleText": "Even those that were numbered of them, were eight thousand and five hundred and fourscore.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 3:39",
+        "Numbers 1:46",
+        "Numbers 2:2",
+        "Matthew 9:37"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The total: “eight thousand and five hundred and fourscore,” that is, 8,580. The figure is exactly the sum of the three families: 2,750 Kohathites, 2,630 Gershonites, and 3,200 Merarites. Out of 22,000 Levite males counted from a month old (3:39), about two in five were in the working age range.\n\nThe number puts the task in perspective. Israel’s fighting men numbered over six hundred thousand (1:46), yet fewer than nine thousand were needed to move the house of God. A relatively small company carried the sanctuary for the whole nation. Their work was done on behalf of all Israel, and the welfare of the entire camp depended on their faithfulness, since God’s dwelling among His people was the centre around which every tribe pitched (2:2). Jesus spoke of a similar pattern when He said, “The harvest truly is plenteous, but the labourers are few” (Matthew 9:37).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "שְׁמֹנַת אֲלָפִים וַחֲמֵשׁ מֵאוֹת וּשְׁמֹנִים (shemonat ’alafim vachamesh me’ot ushmonim) — eight thousand and five hundred and fourscore",
+          "explanation": "The KJV’s “fourscore” translates shemonim, “eighty.” The total is the precise sum of the figures in Numbers 4:36, 40, and 44, which confirms that the chapter’s numbers form a single, consistent record. The whole tribe’s count from one month old appears in Numbers 3:39.",
+          "scriptureReferences": [
+            "Numbers 4:36",
+            "Numbers 4:44",
+            "Numbers 3:39"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 4:49",
+      "bibleText": "According to the commandment of the LORD they were numbered by the hand of Moses, every one according to his service, and according to his burden: thus were they numbered of him, as the LORD commanded Moses.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 10:17-21",
+        "1 Corinthians 12:11",
+        "1 Corinthians 12:18",
+        "Hebrews 8:1-2",
+        "John 1:14"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The chapter ends with a verse that circles back on itself, opening and closing with the Lord’s command to Moses. At its centre stands the heart of the matter: “every one according to his service, and according to his burden.” Each Levite was counted not as a number in a total but as a man with a specific assignment. The census was the means; the assignment was the goal.\n\nThe arrangement set out in this chapter would be tested within weeks. When the cloud lifted from the tabernacle in the second month, the Gershonites and Merarites set out with the dismantled structure, and the Kohathites followed with the holy things, so that the tabernacle was standing ready when the sacred furniture arrived (10:11, 17, 21). The detailed instructions made that movement possible. A sanctuary that might otherwise have been a source of chaos and danger became a portable house of God that travelled with His people toward the promised land.\n\nThe New Testament presents the church as a body in which “God set the members every one of them… as it hath pleased him” (1 Corinthians 12:18). The Spirit distributes gifts “to every man severally as he will” (1 Corinthians 12:11), and no member can say to another, “I have no need of thee” (1 Corinthians 12:21). The Levites with their different burdens, under one Lord and one plan, offer an early picture of that diversity in unity.\n\nThe repeated phrase “as the LORD commanded Moses” sounds the chapter’s final note. Obedience, not innovation, defined Israel’s worship. The same God who once gave detailed instructions for carrying His earthly dwelling has now given His Son as the true tabernacle (John 1:14) and High Priest (Hebrews 8:1-2), and He still assigns each of His servants a place and a burden in His work.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אִישׁ אִישׁ עַל־עֲבֹדָתוֹ וְעַל־מַשָּׂאוֹ (’ish ’ish ‘al-‘avodato ve‘al-massa’o) — every one according to his service, and according to his burden",
+          "explanation": "The doubled ’ish ’ish, “man man,” is a Hebrew way of saying “each individual.” It stresses personal assignment rather than collective duty. The same idiom appears in verse 19 for the priests’ allotment of tasks and in legal formulas such as Leviticus 17:3, “what man soever.” Paul expresses a related idea: “every man shall bear his own burden” (Galatians 6:5).",
+          "scriptureReferences": [
+            "Numbers 4:19",
+            "Leviticus 17:3",
+            "Galatians 6:5"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    }
+  ],
+  "symbols": [],
+  "charts": [],
+  "images": [],
+  "crossReferences": [
+    "Exodus 25:10-40",
+    "Numbers 7:6-9",
+    "Numbers 10:17-21",
+    "2 Samuel 6:6-7",
+    "1 Chronicles 15:2",
+    "Hebrews 9:1-12",
+    "1 Corinthians 12:4-7"
+  ],
+  "relatedConnections": [
+    {
+      "sourceText": "Numbers 4:5",
+      "relatedText": "Hebrews 10:19-22",
+      "sources": []
+    },
+    {
+      "sourceText": "Numbers 4:15",
+      "relatedText": "1 Chronicles 15:12-15",
+      "sources": []
+    },
+    {
+      "sourceText": "Numbers 4:49",
+      "relatedText": "1 Corinthians 12:18-22",
+      "sources": []
+    }
+  ],
+  "teachingNotes": {
+    "openingQuestion": "If God lives among His people, what does it take for sinful people to live safely near Him?",
+    "mainPoint": "The Holy One dwells among Israel, and He shelters His servants from death by priestly mediation, clear boundaries, and assigned work, so that every Levite, whether bearing the ark or a tent peg, serves Him in the place He appoints.",
+    "keyVerses": [
+      "Numbers 4:5",
+      "Numbers 4:15",
+      "Numbers 4:19",
+      "Numbers 4:49"
+    ],
+    "importantTerms": [
+      "most holy things",
+      "covering vail",
+      "service",
+      "burden",
+      "charge",
+      "by the hand of Moses"
+    ],
+    "discussionQuestions": [
+      "Why must Aaron and his sons, and not the Kohathites, cover the furniture before it is moved?",
+      "What does verse 19, “that they may live, and not die,” reveal about the purpose behind God’s warnings?",
+      "How does the assignment of tent pegs and cords “by name” (v. 32) shape the way we value unseen work in the church?",
+      "Compare the hidden ark of verse 5 with Hebrews 10:19-22. What has changed for the worshipper, and what has not?",
+      "How did David’s experience with the ark in 2 Samuel 6 and 1 Chronicles 15 show the importance of this chapter?"
+    ],
+    "commonMisunderstandings": [
+      "The danger to the Kohathites was not divine spite; the boundaries were given so that they might live, and the priests were held responsible for protecting them.",
+      "The Gershonites and Merarites were not lesser servants; the same words for service and burden describe all three families, and the heaviest load fell to the Merarites.",
+      "The chapter’s detail is not a dead inventory; it teaches that God is holy, that access to Him is by His provision, and that ordinary labour can be sacred service."
+    ],
+    "emphasis": "Hold together God’s holiness and His care: the same instructions that guard the most holy things also guard the lives of those who carry them, and both point to Christ, the High Priest who brings us near without destroying us.",
+    "closingAppeal": "Come near to God through Jesus, the High Priest who has opened the way, and take up with reverence and joy whatever burden He assigns you in His work."
+  },
+  "evangelisticNotes": {
+    "mainDoctrinalTheme": "God is holy, and sinners can approach Him safely only through the mediation He provides, fulfilled in Christ’s priestly ministry for us in the heavenly sanctuary.",
+    "keyBibleTexts": [
+      "Numbers 4:19",
+      "Hebrews 4:14-16",
+      "Hebrews 10:19-22",
+      "Isaiah 6:3-7"
+    ],
+    "flow": [
+      "God came to live among Israel in a sanctuary at the centre of the camp.",
+      "His holiness was so real that even the Levites could not touch or look on the most holy things and live.",
+      "God appointed priests to cover the holy things and stand between the people and death.",
+      "Jesus is the greater High Priest who, through His own flesh and blood, opens the way into God’s presence.",
+      "All who come to God through Him may draw near with confidence and serve Him in the work He assigns."
+    ],
+    "simpleIllustrations": [
+      "A power line can light a whole town, yet touching it bare would kill; the insulation does not weaken the current but makes it safe to use. The priestly coverings protected the bearers in a similar way.",
+      "A soldier on parade carries a flag he did not make and may not alter; his honour is to bear it faithfully where he is sent, as the Levites bore the holy things."
+    ],
+    "appealQuestion": "Will you come to God through Jesus, who makes it possible for you to live and not die in His presence, and accept the place of service He gives you?",
+    "cautions": [
+      "Do not present God as arbitrary or eager to strike; the text frames the boundaries as protection “that they may live.”",
+      "Do not turn every fabric colour into a hidden code; draw lessons where Scripture itself gives the pattern, such as the veil and the priesthood in Hebrews.",
+      "Do not use the chapter to rank believers by importance; it gives different tasks to equals under one Lord."
+    ],
+    "sources": []
+  },
+  "reflectionQuestions": [
+    "Do I approach God with the reverence His holiness deserves, or have I grown careless with sacred things?",
+    "Am I resting on Christ’s mediation, or trying to come near to God on my own terms?",
+    "What burden has God assigned to me, and am I carrying it faithfully even when it seems small?",
+    "Where am I tempted to envy someone else’s task in God’s work instead of doing my own?",
+    "How can I help protect others, as the priests protected the Kohathites, from spiritual harm?"
+  ],
+  "sources": []
+}

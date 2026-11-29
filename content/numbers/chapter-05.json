@@ -1,0 +1,1800 @@
+{
+  "chapterNumber": 5,
+  "title": "A Clean Camp Around God’s Dwelling",
+  "summary": "God removes defilement from the camp, requires confession with restitution for wrongs, and takes into His own hands the case of a wife suspected in secret.",
+  "historicalContext": "Israel is still encamped at Sinai in the second year after the Exodus. The tribes have been numbered and arranged around the tabernacle, and the Levites have received their duties for carrying it (chs. 1–4). Before the march begins (10:11), the Lord gives laws that guard the purity of this camp, because He lives at its center. Each law supplements earlier legislation: exclusion of the unclean extends Leviticus 13–15, the reparation law adds confession and a provision for a victim without kin to Leviticus 6:1–7, and the jealousy procedure deals with a case no human court could settle. In the surrounding world, accused wives could be thrown into a river to see whether the gods would save them. Israel’s law instead brings the woman to the sanctuary, where the Lord who sees in secret promises to give the verdict Himself and so shields the innocent from suspicion and violence.",
+  "literaryContext": "Chapters 1–4 are positive in tone: where each tribe camps and what each Levite carries. Chapters 5–6 turn to what could threaten that ordered camp, and they close with the priestly blessing (6:22–27), which places the Lord’s name on a people kept clean. Chapter 5 holds three laws, each introduced by “the LORD spake unto Moses” (vv. 1, 5, 11). Shared vocabulary binds them. Defilement links the first and third laws, while “trespass” (ma‘al), a breach of faith, links the second and third: unfaithfulness toward God through wronging a neighbor, and unfaithfulness toward a husband. The movement runs from bodily impurity, to deliberate sin against a neighbor, to hidden sin within a marriage. The third law is the longest and is built with care, alternating between the possibilities of guilt and innocence so that the outcome is never presumed before God speaks.",
+  "themes": [
+    "God dwelling in the midst of His people",
+    "Holiness guarded at the center of the camp",
+    "Sin against a neighbor as sin against God",
+    "Confession joined to full restitution",
+    "Hidden sin known and judged by God",
+    "Protection of the innocent from unfounded suspicion"
+  ],
+  "outline": [
+    {
+      "range": "5:1-4",
+      "title": "The Unclean Put Outside the Camp",
+      "summary": "Those with skin disease, bodily discharges, or corpse defilement are sent outside so that the camp where the Lord dwells is not defiled, and Israel obeys."
+    },
+    {
+      "range": "5:5-10",
+      "title": "Confession and Restitution",
+      "summary": "A wrong against a neighbor is a breach of faith with the Lord; the offender confesses, repays in full with a fifth added, and brings a ram of atonement."
+    },
+    {
+      "range": "5:11-18",
+      "title": "A Wife Brought Before the Lord",
+      "summary": "When a husband suspects secret adultery without witnesses, he brings his wife and a plain barley offering to the priest, who prepares holy water and sets her before the Lord."
+    },
+    {
+      "range": "5:19-28",
+      "title": "The Oath and the Bitter Water",
+      "summary": "The woman accepts a conditional oath, the curses are washed into the water, and she drinks; God alone brings the curse on the guilty or clears and blesses the innocent."
+    },
+    {
+      "range": "5:29-31",
+      "title": "The Law of Jealousies Summarized",
+      "summary": "The closing summary restates the two cases, frees the husband who brings the matter to God, and leaves the guilty to bear her own iniquity."
+    }
+  ],
+  "verses": [
+    {
+      "verse": "Numbers 5:1",
+      "bibleText": "And the LORD spake unto Moses, saying,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 1:1",
+        "Numbers 5:5",
+        "Numbers 5:11",
+        "Exodus 25:22"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And the LORD spake unto Moses, saying” opens the first of three laws in this chapter, and the same words return at verses 5 and 11. The repetition marks the units and reminds Israel where each rule comes from. Moses does not devise sanitary measures or courtroom procedures by his own wisdom. The voice that arranged the tribes around the tabernacle now speaks about what must be kept out of that arrangement.\n\nThe setting matters. Chapters 1–4 have numbered the people, placed them on four sides of the sanctuary, and assigned the Levites to carry it. A camp ordered so carefully still needs guarding. God turns from the layout of the camp to its condition, and His first concern is that nothing should defile the place where He lives among them (v. 3).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיְדַבֵּר יְהוָה (vaydabber YHWH) — and the LORD spake",
+          "explanation": "The Piel of dabar, “to speak,” with the covenant name of God. This formula introduces new sections of law throughout Leviticus and Numbers (Leviticus 4:1; Numbers 6:1). Its frequency stresses that Israel’s laws of purity and justice rest on divine speech, given from the tent of meeting where the Lord had promised to meet Moses.",
+          "scriptureReferences": [
+            "Leviticus 4:1",
+            "Numbers 6:1",
+            "Exodus 25:22"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 5:2",
+      "bibleText": "Command the children of Israel, that they put out of the camp every leper, and every one that hath an issue, and whosoever is defiled by the dead:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Leviticus 13:46",
+        "Leviticus 15:2-3",
+        "Numbers 19:11-13",
+        "Mark 1:40-42",
+        "Mark 5:25-29"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Three conditions are named, the most serious kinds of ritual impurity from human sources. “Every leper” refers to the skin diseases described in Leviticus 13–14, a broader category than modern leprosy. “Every one that hath an issue” covers abnormal bodily discharges treated in Leviticus 15. “Whosoever is defiled by the dead” means anyone who has touched or been near a corpse, a defilement whose cleansing Numbers 19 will set out. All three lasted at least seven days and could be passed to others by contact.\n\nLeviticus already required the person with skin disease to live alone outside the camp (Leviticus 13:46). It did not demand the same for discharges or corpse contact. Numbers raises the standard. Israel is now a holy war camp preparing to march with the Lord at its head, and the nearer God’s presence, the stricter the boundaries. Some have read the command chiefly as quarantine, and protection from contagion may well be part of its wisdom, since God’s laws regularly served health. Yet corpse defilement is not contagious in a medical sense, and the reason actually given is God’s dwelling (v. 3). The rule teaches holiness first.\n\nNone of these conditions was a sin. A mother who washed her dead child, a son who buried his father, a man with an infection, became unclean without wrongdoing. Uncleanness marked the realm of decay and death, the opposite of the living God, and it had to be kept apart from His dwelling until it was cleansed. Separation was temporary for most and came with a path back through washing and offerings.\n\nThe Hebrew for “the dead” here is nefesh, the word often translated “soul.” In this verse it plainly means a corpse. Scripture uses the word for the whole living person and even for a dead body, not for an immortal part that departs at death. The defilement attached to the body itself, a reminder that death is an enemy and not a doorway (1 Corinthians 15:26).\n\nAgainst this background the Gospels become striking. Jesus touched a leper, was touched by a woman with an issue of blood, and took the dead by the hand (Mark 1:41; 5:27-29, 41). Instead of being defiled, He made them clean and alive.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "צָרוּעַ (tsarua‘) — leper",
+          "explanation": "A passive participle from tsara‘, describing a person afflicted with tsara‘at, the scaly or eruptive skin conditions examined by the priest in Leviticus 13. The term also covers mould in garments and houses (Leviticus 13:47; 14:34), which shows it is broader than Hansen’s disease. The afflicted person lived apart and cried “Unclean” (Leviticus 13:45-46).",
+          "scriptureReferences": [
+            "Leviticus 13:45-46",
+            "Leviticus 14:34"
+          ]
+        },
+        {
+          "term": "טָמֵא לָנָפֶשׁ (tame’ lanafesh) — defiled by the dead",
+          "explanation": "Literally “unclean for a nefesh.” Nefesh usually denotes a living being or person (Genesis 2:7), but in contexts of defilement it can denote a dead body (Numbers 6:6; 9:6). The usage shows that nefesh names the person as a whole, living or dead, rather than a separable immortal soul. Cleansing required the water of purification on the third and seventh days (Numbers 19:12).",
+          "scriptureReferences": [
+            "Genesis 2:7",
+            "Numbers 6:6",
+            "Numbers 9:6",
+            "Numbers 19:12"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 5:3",
+      "bibleText": "Both male and female shall ye put out, without the camp shall ye put them; that they defile not their camps, in the midst whereof I dwell.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 25:8",
+        "Leviticus 26:11-12",
+        "Numbers 35:34",
+        "2 Corinthians 6:16",
+        "Hebrews 13:12-13"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“Both male and female shall ye put out.” The law applies without distinction. Some discharges belonged only to women (Leviticus 15:19-30), and the plain statement makes sure no one reads the rule as falling more lightly on one sex. The same even-handedness appears in the next law, “man or woman” (v. 6), and in the Nazirite vow (6:2).\n\nThe reason follows: “that they defile not their camps, in the midst whereof I dwell.” Here is the heart of the chapter. The camp was not merely a place where Israel lived; it was the place where the Lord had chosen to live. Holiness radiated outward in rings, from the Most Holy Place to the court, to the Levites’ tents, to the tribes, and the camp itself formed the outermost ring. Uncleanness brought near the sanctuary was dangerous because it set death beside the living God (Leviticus 15:31). Removing the unclean was an act of protection for the whole people.\n\nThe verb “dwell” is the root from which the word “tabernacle” (mishkan) comes. God’s promise to make His dwelling among Israel (Exodus 25:8; Leviticus 26:11-12) is the great privilege that makes these demands necessary. Later Scripture applies the same principle to the land, which Israel must not pollute because the Lord dwells in it (35:34).\n\nThe New Testament gathers the promise into Christ. The Word “dwelt among us,” literally pitched His tent (John 1:14), and Paul quotes Leviticus to tell believers that they are now the temple of the living God and must cleanse themselves from all defilement (2 Corinthians 6:16–7:1). The boundary is no longer a line of tents. It runs through the heart and conduct of a people in whom God lives by His Spirit. Hebrews adds a turn: Jesus Himself suffered “without the gate,” and believers go out to Him “without the camp,” bearing His reproach (Hebrews 13:12-13). The One who was put outside became the means of cleansing for all who were.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "שֹׁכֵן (shokhen) — I dwell",
+          "explanation": "A participle of shakan, “to settle, dwell,” describing continuing presence. The noun mishkan, “tabernacle,” comes from the same root (Exodus 25:9), and later Jewish usage formed the word Shekinah for God’s dwelling glory. The promise “I will dwell among the children of Israel” (Exodus 29:45) is the reason the camp must stay clean.",
+          "scriptureReferences": [
+            "Exodus 25:9",
+            "Exodus 29:45"
+          ]
+        },
+        {
+          "term": "זָכָר וּנְקֵבָה (zakhar uneqevah) — male and female",
+          "explanation": "The same pair used in the creation account, “male and female created he them” (Genesis 1:27). Here it makes the law inclusive, so that both sexes bear the same responsibility to keep the camp clean. The pairing anticipates “man or woman” in verse 6 and Numbers 6:2.",
+          "scriptureReferences": [
+            "Genesis 1:27",
+            "Numbers 6:2"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 5:4",
+      "bibleText": "And the children of Israel did so, and put them out without the camp: as the LORD spake unto Moses, so did the children of Israel.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 1:54",
+        "Numbers 2:34",
+        "Leviticus 13:46",
+        "1 John 1:7"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And the children of Israel did so.” The verse records prompt and complete obedience, and the double statement, “as the LORD spake unto Moses, so did the children of Israel,” echoes the refrains that close the census and camp chapters (1:54; 2:34). In these early chapters Israel does what it is told. That record makes the later murmuring and rebellion (chs. 11–14) all the more sobering.\n\nObedience here cost something. Families had to send out relatives, and some who went outside had done nothing wrong. The people accepted that God’s presence was worth the inconvenience. A congregation that values God’s nearness will likewise take seriously what He calls unclean, while remembering that the gospel’s answer to uncleanness is not permanent exclusion but cleansing through Christ (1 John 1:7).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "כֵּן עָשׂוּ (ken ‘asu) — so did they",
+          "explanation": "A compact formula of compliance, “thus they did,” repeated across the opening chapters of Numbers (Numbers 1:54; 2:34). It recalls the building of the tabernacle, where Israel made everything “as the LORD had commanded Moses” (Exodus 39:42-43), and presents the wilderness generation at its best before the failures that follow.",
+          "scriptureReferences": [
+            "Numbers 1:54",
+            "Exodus 39:42-43"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 5:5",
+      "bibleText": "And the LORD spake unto Moses, saying,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 5:1",
+        "Leviticus 6:1",
+        "Psalm 15:1-3"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The second law begins with the same formula as the first. Its placement is deliberate. Verses 1–4 dealt with defilement that comes from the body, through disease, discharge, or death. Verses 5–10 move to defilement of a different kind, the deliberate wrong one person does to another. If physical impurity could not be tolerated beside God’s dwelling, neither could hidden injustice among His people.\n\nThe instruction again passes through Moses to “the children of Israel” (v. 6). These are laws for the whole community, not a manual for priests alone. Every Israelite was responsible for keeping the camp fit for the Lord’s presence.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "לֵאמֹר (le’mor) — saying",
+          "explanation": "An infinitive of ’amar, “to say,” that functions like a colon introducing quoted speech. It closes every occurrence of the formula in this chapter (Numbers 5:1, 11) and signals that what follows is the very content of the Lord’s word, to be relayed by Moses without alteration (Deuteronomy 4:2).",
+          "scriptureReferences": [
+            "Numbers 5:11",
+            "Deuteronomy 4:2"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 5:6",
+      "bibleText": "Speak unto the children of Israel, When a man or woman shall commit any sin that men commit, to do a trespass against the LORD, and that person be guilty;",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Leviticus 6:2-3",
+        "Leviticus 19:12",
+        "Psalm 51:4",
+        "Matthew 5:23-24"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“When a man or woman shall commit any sin that men commit.” The phrase can mean any of the sins common to human beings, but the next verse shows the sin is one done against another person: restitution goes to “him against whom he hath trespassed” (v. 7). Leviticus 6:2-3 gives examples: lying about a deposit, robbery, extortion, keeping lost property, and swearing falsely to cover the deed. The wrong is typically fraud sealed by a false oath in God’s name.\n\nThe decisive phrase is “to do a trespass against the LORD.” A wrong done to a neighbor is at the same time a breach of faith with God. The offender may think only of the person cheated, yet the Lord counts it as an offense against Himself, both because the false oath abused His name (Leviticus 19:12) and because every Israelite belonged to Him. One cannot sin against a fellow human without sinning against God, though one can sin against God without directly harming a neighbor. David’s confession after wronging Uriah and Bathsheba, “against thee, thee only, have I sinned” (Psalm 51:4), voices the same conviction.\n\n“And that person be guilty.” The verb can also mean to realize or feel one’s guilt. The law pictures an offender whose conscience has been awakened and who comes forward on his own before being caught. That is why the penalty that follows is mild compared with a convicted thief’s double or fourfold repayment (Exodus 22:1-4). God makes the way back easier for the one who turns of his own accord.\n\nThe law also names “man or woman.” Women in Israel could hold property, make agreements, and commit fraud, and they could equally confess and be restored. Responsibility and access to atonement were shared. Jesus taught the same link between worship and wronged neighbors when He told His hearers to leave their gift at the altar and first be reconciled to a brother (Matthew 5:23-24).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "לִמְעֹל מַעַל (lim‘ol ma‘al) — to do a trespass",
+          "explanation": "The verb and its cognate noun together, “to commit a breach of faith.” Ma‘al describes treachery against a sacred trust, such as Achan taking devoted things (Joshua 7:1) or Uzziah intruding into the priest’s office (2 Chronicles 26:16-18). Here it shows that defrauding a neighbor violates God’s holy claim. The same word describes the unfaithful wife in verse 12, binding the two laws together.",
+          "scriptureReferences": [
+            "Joshua 7:1",
+            "2 Chronicles 26:16-18",
+            "Numbers 5:12"
+          ]
+        },
+        {
+          "term": "וְאָשְׁמָה (ve’ashmah) — and be guilty",
+          "explanation": "From ’asham, which can mean to be guilty, to incur liability, or to feel the weight of guilt. In Leviticus 5:17 and 6:4 the sense includes the offender’s awareness of what he has done. The same root gives the noun for the reparation or guilt offering (Leviticus 5:15), so the word moves from the wrong, to the guilt, to the remedy.",
+          "scriptureReferences": [
+            "Leviticus 5:17",
+            "Leviticus 6:4",
+            "Leviticus 5:15"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 5:7",
+      "bibleText": "Then they shall confess their sin which they have done: and he shall recompense his trespass with the principal thereof, and add unto it the fifth part thereof, and give it unto him against whom he hath trespassed.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Leviticus 6:4-5",
+        "Proverbs 28:13",
+        "Psalm 32:5",
+        "Luke 19:8-9",
+        "1 John 1:9"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Two things are required, confession and repayment. “Then they shall confess their sin which they have done.” Leviticus 6 described the restitution and offering but did not mention confession in that passage; Numbers makes it explicit. The offender must name the wrong openly, not merely slip the money back. Confession turns hidden guilt into acknowledged guilt, and Scripture consistently ties it to God’s mercy: “He that covereth his sins shall not prosper: but whoso confesseth and forsaketh them shall have mercy” (Proverbs 28:13).\n\nConfession also explains why atonement was available here. Deliberate, defiant sins had no sacrifice (15:30-31). Fraud was deliberate, yet the sinner who confessed and repaid could bring a ram, and the priest made atonement for him. Repentance moved the case from the category of high-handed rebellion into the reach of God’s provision. David found the same: “I acknowledged my sin unto thee … and thou forgavest” (Psalm 32:5).\n\n“He shall recompense his trespass with the principal thereof, and add unto it the fifth part.” The Hebrew says he shall return his guilt “with its head,” the full original amount, plus twenty percent. The victim was not to lose anything, and the added fifth acknowledged that the injured party had suffered loss of use, trouble, and wrong. Forgiveness from God did not cancel the debt to the neighbor.\n\nZacchaeus is the clearest New Testament example. Meeting Jesus, he volunteered to restore fourfold whatever he had taken by false accusation, and Jesus said, “This day is salvation come to this house” (Luke 19:8-9). His repayment did not purchase salvation; it showed that salvation had arrived. Grace that forgives also changes the forgiven person into one who wants to make wrongs right, as far as it lies in his power.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וְהִתְוַדּוּ (vehitvaddu) — then they shall confess",
+          "explanation": "The Hithpael of yadah, “to acknowledge,” used for confessing sin openly (Leviticus 5:5; 16:21). The same root can mean to praise; both senses declare the truth about God and oneself. On the Day of Atonement the high priest confessed Israel’s sins over the live goat (Leviticus 16:21), and Nehemiah’s generation stood to confess their sins (Nehemiah 9:2).",
+          "scriptureReferences": [
+            "Leviticus 5:5",
+            "Leviticus 16:21",
+            "Nehemiah 9:2"
+          ]
+        },
+        {
+          "term": "בְּרֹאשׁוֹ … חֲמִישִׁתוֹ (bero’sho … chamishito) — the principal … the fifth part",
+          "explanation": "Ro’sh, “head,” is used here as a financial term for the capital sum. Chamishit, “a fifth,” is the same addition required when a person redeemed something devoted to the Lord or ate holy food by mistake (Leviticus 22:14; 27:13). It is the fixed surcharge for voluntary restoration, smaller than the penalties imposed on a thief who is caught (Exodus 22:4).",
+          "scriptureReferences": [
+            "Leviticus 22:14",
+            "Leviticus 27:13",
+            "Exodus 22:4"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 5:8",
+      "bibleText": "But if the man have no kinsman to recompense the trespass unto, let the trespass be recompensed unto the LORD, even to the priest; beside the ram of the atonement, whereby an atonement shall be made for him.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Leviticus 6:6-7",
+        "Leviticus 25:25",
+        "Job 19:25",
+        "Isaiah 41:14",
+        "Hebrews 2:14-17"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "This verse adds a case Leviticus did not address. Suppose the wronged person has died and left no “kinsman” to receive the repayment. The debt does not lapse. “Let the trespass be recompensed unto the LORD, even to the priest.” Since every wrong against a neighbor was also a trespass against God (v. 6), the Lord stands in as the injured party of last resort, and His representative at the sanctuary receives the payment. No offender could reason that the victim’s death had settled the account.\n\nThe kinsman is the go’el, the near relative responsible for redeeming family land, buying back a relative sold into servitude, and avenging blood (Leviticus 25:25, 47-49; Numbers 35:19). Since nearly every Israelite had such a relative, the man without one may have been a resident foreigner with no family in Israel. The law protects the most isolated. Their rights did not vanish with them.\n\n“Beside the ram of the atonement, whereby an atonement shall be made for him.” Restitution settled the human side; the ram settled the account with God. Leviticus 6:6-7 calls it a trespass or reparation offering and promises that the sinner “shall be forgiven.” Both were needed. Money could compensate a loss, but only a sacrifice could cover guilt before the Lord.\n\nThe word go’el later becomes a title of God Himself: “I know that my redeemer liveth” (Job 19:25), and Isaiah repeatedly calls the Lord Israel’s Redeemer (Isaiah 41:14). The Kinsman who receives what is owed when no human relative remains is the same One who, in Christ, takes on our flesh to become our near Relative and pays a debt we could never repay (Hebrews 2:14-17). The ram of atonement points to the Lamb by whose sacrifice the guilty are forgiven.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "גֹּאֵל (go’el) — kinsman",
+          "explanation": "A participle of ga’al, “to redeem, act as next of kin.” The go’el bought back family property and persons (Leviticus 25:25; Ruth 4:4-6) and pursued justice for a slain relative (Numbers 35:19). The title is applied to the Lord as Redeemer of His people (Isaiah 43:14), a role fulfilled in Christ.",
+          "scriptureReferences": [
+            "Leviticus 25:25",
+            "Ruth 4:4-6",
+            "Numbers 35:19",
+            "Isaiah 43:14"
+          ]
+        },
+        {
+          "term": "אֵיל הַכִּפֻּרִים (’el hakkippurim) — the ram of the atonement",
+          "explanation": "Kippurim, a plural noun from kipper, “to make atonement,” is the word in Yom Kippurim, the Day of Atonement (Leviticus 23:27). The ram here is the reparation offering of Leviticus 5:15 and 6:6, whose blood made atonement so that the offender was forgiven. The sacrifice dealt with guilt before God that money could not remove.",
+          "scriptureReferences": [
+            "Leviticus 23:27",
+            "Leviticus 6:6-7"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 5:9",
+      "bibleText": "And every offering of all the holy things of the children of Israel, which they bring unto the priest, shall be his.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Leviticus 7:14",
+        "Numbers 18:8",
+        "Numbers 18:20",
+        "1 Corinthians 9:13-14"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Having said that unclaimed restitution goes to the priest, the law states the general rule behind it. “Every offering of all the holy things … which they bring unto the priest, shall be his.” The word “offering” is terumah, a contribution lifted off from a larger amount and set apart for sacred use. Elsewhere it includes the priest’s portions of sacrifices (Leviticus 7:14, 32), firstfruits of dough (15:19-21), and portions of spoil (31:29).\n\nThe principle protects both priest and people. The priests had no tribal inheritance (18:20), and God provided for them through what Israel dedicated. What came to the sanctuary was not to be diverted. The priest who received it held it as the Lord’s servant. Paul applies the same pattern to gospel ministry: those who serve at the altar share in the altar, and the Lord has ordained that those who preach the gospel should live of the gospel (1 Corinthians 9:13-14).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "תְּרוּמָה (terumah) — offering",
+          "explanation": "From rum, “to be high,” in the causative sense “to lift off, set apart.” Terumah denotes a portion removed from a whole and dedicated, such as the materials for the tabernacle (Exodus 25:2) or the Levites’ tithe of the tithe (Numbers 18:26). The older translation “heave offering” misleads if taken as a waving motion; the sense is a contribution.",
+          "scriptureReferences": [
+            "Exodus 25:2",
+            "Numbers 18:26"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 5:10",
+      "bibleText": "And every man's hallowed things shall be his: whatsoever any man giveth the priest, it shall be his.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "1 Samuel 2:12-17",
+        "2 Corinthians 9:7",
+        "2 Corinthians 8:20-21",
+        "Acts 5:4"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The verse balances two statements. “Every man’s hallowed things shall be his”: what a worshiper set apart remained his to give, and no priest could demand a particular gift from a particular Israelite. “Whatsoever any man giveth the priest, it shall be his”: once given, it belonged to the priest who received it. Giving was the responsibility of the owner, and receiving was the right of the minister, but neither could override the other.\n\nThe arrangement guarded against two abuses. Priests could not extort offerings, as Eli’s sons later did when they seized meat before the fat was burned (1 Samuel 2:12-17). Worshipers could not reclaim what they had dedicated. Within these bounds the Lord’s claim stood first, and the rest was left to willing hearts.\n\nThe New Testament keeps both sides. Giving should be purposeful and free, “not grudgingly, or of necessity: for God loveth a cheerful giver” (2 Corinthians 9:7). Yet what is offered to God must be handled with integrity by those who receive it, as Paul took care to do with the collection for Jerusalem (2 Corinthians 8:20-21). Ananias and Sapphira show that the sin lies not in keeping one’s own property but in lying about what has been given (Acts 5:4).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "קֳדָשָׁיו (qodashav) — his hallowed things",
+          "explanation": "The plural of qodesh, “holiness, holy thing,” with a possessive suffix. It refers to gifts an Israelite consecrated for sacred use, such as vowed offerings or dedicated property (Leviticus 22:2-3; 27:14). Until presented, such things stayed at the owner’s disposal, which matches Peter’s words that Ananias’s land remained his own (Acts 5:4).",
+          "scriptureReferences": [
+            "Leviticus 22:2-3",
+            "Leviticus 27:14",
+            "Acts 5:4"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 5:11",
+      "bibleText": "And the LORD spake unto Moses, saying,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 5:1",
+        "Numbers 5:5",
+        "Deuteronomy 17:8-9"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The third and longest law opens with the familiar formula. Its subject, a wife suspected of adultery, can unsettle modern readers, and it should be read with care. The phrase “the LORD spake” matters more here than anywhere else in the chapter, because this is the one case in Israel’s law where the Lord promises to render the verdict Himself at His sanctuary. No judge, elder, or crowd decides the outcome.\n\nThe two earlier laws prepare for it. Verses 1–4 spoke of defilement, and verses 5–10 of a breach of faith. Both ideas return in verses 12–13, now within a marriage, where unfaithfulness to a spouse and defilement of the body meet.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "יְהוָה (YHWH) — the LORD",
+          "explanation": "The covenant name of Israel’s God, revealed to Moses at the bush (Exodus 3:14-15). Throughout this law the decisive actions belong to Him: the woman stands “before the LORD” (Numbers 5:16), and only “the LORD” can make her a curse (v. 21). The name signals a personal Judge who knows the facts, not an impersonal force in the water.",
+          "scriptureReferences": [
+            "Exodus 3:14-15",
+            "Numbers 5:16",
+            "Numbers 5:21"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 5:12",
+      "bibleText": "Speak unto the children of Israel, and say unto them, If any man's wife go aside, and commit a trespass against him,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Proverbs 7:25",
+        "Exodus 20:14",
+        "Malachi 2:14",
+        "Jeremiah 3:20",
+        "Proverbs 6:34"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“If any man’s wife go aside, and commit a trespass against him.” The verb “go aside” means to turn off the right path, the word Proverbs uses when it warns a young man not to turn aside to the immoral woman’s ways (Proverbs 7:25). “Commit a trespass” is the same expression used in verse 6 for a breach of faith against the Lord. Adultery is treachery against a covenant partner, and Scripture repeatedly uses the marriage covenant to picture Israel’s covenant with God (Jeremiah 3:20; Malachi 2:14).\n\nThe law does not use the ordinary word for adultery found in the seventh commandment (Exodus 20:14). That word belongs to cases where the guilt can be proved and the penalty is death for both parties (Leviticus 20:10). Here the guilt is unknown. The case is removed from the human court’s reach before it is even described, a first hint that this procedure exists to keep a suspected wife from being condemned on suspicion.\n\nThe address is to “the children of Israel” as a whole. Marriage was not a private affair to be settled by a husband’s anger behind closed doors. The community, the priest, and the sanctuary are drawn in, and the Lord Himself becomes the court. In a society where a husband held great power and a jealous man might act violently against his wife (Proverbs 6:34), that framework was a safeguard.\n\nThe spiritual meaning of the language would not be lost on Israel. The God who forbade His people to go aside after other gods called Himself a jealous God, and idolatry is described as unfaithfulness to Him (Exodus 34:14-16). The faithfulness He asks of a wife mirrors the faithfulness He asks of His people, and the faithfulness He shows to them sets the standard for husbands as well (Ephesians 5:25).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "תִשְׂטֶה (tisteh) — go aside",
+          "explanation": "From satah, “to turn aside, deviate,” found only a handful of times and mostly in this chapter (Numbers 5:19, 20, 29). Proverbs uses it of turning from the path of wisdom toward an adulteress: “Let not thine heart decline to her ways” (Proverbs 7:25) and “turn from it” (Proverbs 4:15). The picture is of leaving the way of covenant faithfulness.",
+          "scriptureReferences": [
+            "Numbers 5:29",
+            "Proverbs 7:25",
+            "Proverbs 4:15"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 5:13",
+      "bibleText": "And a man lie with her carnally, and it be hid from the eyes of her husband, and be kept close, and she be defiled, and there be no witness against her, neither she be taken with the manner;",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 17:6",
+        "Leviticus 18:20",
+        "Ecclesiastes 12:14",
+        "Hebrews 4:13",
+        "Psalm 90:8"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The verse piles up phrases of concealment. The act is “hid from the eyes of her husband,” it is “kept close,” “there be no witness against her,” and she is not “taken with the manner,” that is, not caught in the act. In the middle stands the possibility, “and she be defiled.” The structure makes the point: whatever happened, no human being can establish it.\n\nThat matters legally. Israel’s law required at least two witnesses for a death sentence (Deuteronomy 17:6; 19:15). Without witnesses, no court could convict, and a husband who took matters into his own hands would be guilty of murder. The law also allowed for the opposite danger, that a guilty person might escape all accountability because no one saw. The procedure that follows answers both problems by referring the case to the One who does see.\n\nThe word “defiled” recalls verses 1–4. Adultery made a person unclean in a sense that washing could not fix, because it was a moral defilement involving the wrong partner (Leviticus 18:20). The marriage bed was meant to be held in honor (Hebrews 13:4), and its violation stained both the individuals and the camp around God’s dwelling.\n\nThe verse carries a truth that reaches beyond Israel’s camp. Sins done in secret are not secret to God. “For God shall bring every work into judgment, with every secret thing” (Ecclesiastes 12:14). Nothing is hidden from His eyes, and all things are open to Him with whom we have to do (Hebrews 4:13). This can be a terror to the one who hides sin and a comfort to the one falsely suspected, for the same all-seeing God both exposes the guilty and clears the innocent.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וְעֵד אֵין בָּהּ (ve‘ed ’en bah) — and there be no witness against her",
+          "explanation": "‘Ed is a witness who testifies in a legal case. Mosaic law required two or three witnesses for any conviction, especially in capital cases (Deuteronomy 19:15; Numbers 35:30). The absence of a witness removes the case from human jurisdiction. Jesus and Paul both uphold the same rule of evidence (Matthew 18:16; 2 Corinthians 13:1).",
+          "scriptureReferences": [
+            "Deuteronomy 19:15",
+            "Numbers 35:30",
+            "Matthew 18:16"
+          ]
+        },
+        {
+          "term": "נִטְמָאָה (nitme’ah) — she be defiled",
+          "explanation": "The Niphal of tame’, “to be or become unclean.” The verb appears repeatedly in this law (Numbers 5:14, 20, 27-29) and describes sexual sin as defilement, as Leviticus does when it forbids lying with a neighbor’s wife “to defile thyself with her” (Leviticus 18:20). Moral and ritual categories overlap here.",
+          "scriptureReferences": [
+            "Numbers 5:14",
+            "Leviticus 18:20"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 5:14",
+      "bibleText": "And the spirit of jealousy come upon him, and he be jealous of his wife, and she be defiled: or if the spirit of jealousy come upon him, and he be jealous of his wife, and she be not defiled:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Proverbs 6:34",
+        "Proverbs 27:4",
+        "Song of Solomon 8:6",
+        "1 Corinthians 13:5",
+        "Romans 2:16"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Two possibilities are set side by side with the same words. The spirit of jealousy comes on the husband “and she be defiled,” or the spirit of jealousy comes on him “and she be not defiled.” The law takes seriously that the husband may be wrong. His suspicion proves nothing. A wife whose husband is consumed with jealousy may be entirely innocent, and the law gives her innocence equal weight with her possible guilt.\n\n“The spirit of jealousy” describes an overpowering feeling. The word ruach can mean wind or breath and, as here, a mood or impulse that takes hold of a person. Proverbs knows how dangerous it is: “jealousy is the rage of a man: therefore he will not spare in the day of vengeance” (Proverbs 6:34), and “who is able to stand before envy?” (Proverbs 27:4). A jealous man in an ancient household could do great harm, divorcing his wife in disgrace, spreading accusations, or turning to violence.\n\nThe law channels that dangerous emotion into a fixed, public, sacred procedure. The husband may not punish his wife. He may not bring her before the elders and demand her death. He may only bring her before the Lord, and once he does, the matter leaves his hands. The process both restrains him and tests him, for if he is merely suspicious and his wife is cleared, his suspicion is publicly disproved.\n\nThe procedure that follows is unique to Israel’s theocracy, when the Lord’s presence dwelt visibly at the tabernacle and He undertook to judge this case directly. It is not a pattern for Christian marriages or for church discipline. Believers today are called to love that “thinketh no evil” (1 Corinthians 13:5), to honest speech with one another, and to leave what cannot be proved to God, who “will judge the secrets of men by Jesus Christ” (Romans 2:16).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "רוּחַ קִנְאָה (ruach qin’ah) — the spirit of jealousy",
+          "explanation": "Ruach is breath or wind, and by extension a disposition that takes hold of someone (Hosea 4:12, “the spirit of whoredoms”). Qin’ah is intense zeal or jealousy, a passion for exclusive possession. It is used of God’s rightful jealousy for His people (Exodus 20:5; Deuteronomy 4:24) and of a husband’s fury (Proverbs 6:34). The emotion can be righteous or destructive, which is why this law places it under God’s control.",
+          "scriptureReferences": [
+            "Hosea 4:12",
+            "Exodus 20:5",
+            "Deuteronomy 4:24",
+            "Proverbs 6:34"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 5:15",
+      "bibleText": "Then shall the man bring his wife unto the priest, and he shall bring her offering for her, the tenth part of an ephah of barley meal; he shall pour no oil upon it, nor put frankincense thereon; for it is an offering of jealousy, an offering of memorial, bringing iniquity to remembrance.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Leviticus 2:1-2",
+        "Leviticus 5:11",
+        "1 Kings 17:18",
+        "Ezekiel 29:16",
+        "Hebrews 8:12"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“Then shall the man bring his wife unto the priest.” The husband initiates, but he cannot act alone. He must go to the sanctuary, and he must bring an offering “for her,” on her behalf. The suspicion is his, yet the cost of bringing the case before God falls on him.\n\nThe offering is strikingly plain: “the tenth part of an ephah of barley meal,” about two quarts of coarse flour. Ordinary grain offerings used fine wheat flour with oil and frankincense (Leviticus 2:1). Barley was cheaper, the food of the poor and of animals (1 Kings 4:28). Oil, associated with gladness, and frankincense, which gave a pleasing aroma, are both withheld. The same omissions mark the poor man’s sin offering of flour (Leviticus 5:11). This is a somber occasion with no joy in it, whatever the outcome.\n\nThe offering is called “an offering of jealousy, an offering of memorial, bringing iniquity to remembrance.” The plural “jealousies” suggests the gravity and intensity of the situation. “Memorial” means it brings something before God for His attention. In happier contexts a memorial portion asks God to remember the worshiper favorably (Leviticus 2:2). Here it calls the Lord to consider a possible iniquity and to act, either to expose it or to show that there is none.\n\nTo “bring iniquity to remembrance” is a sober phrase. The widow of Zarephath feared that Elijah had come “to call my sin to remembrance” (1 Kings 17:18), and Ezekiel speaks of Egypt as a reminder of Israel’s iniquity (Ezekiel 29:16). Sin unconfessed is not forgotten by God until it is dealt with. Only through atonement can He say, “their sins and iniquities will I remember no more” (Hebrews 8:12). The gospel offers a better remembrance: guilty sinners may ask the Lord to remember them for mercy, as the dying thief did (Luke 23:42).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מִנְחַת קְנָאֹת (minchat qena’ot) — an offering of jealousy",
+          "explanation": "Minchah is the grain offering, originally any gift or tribute (Genesis 4:3; Leviticus 2:1). Qena’ot is the plural of qin’ah, “jealousy,” possibly an intensive plural, “great jealousy.” The offering is named after the occasion that prompted it, the husband’s jealousy, rather than after the woman’s guilt, which is still unknown.",
+          "scriptureReferences": [
+            "Genesis 4:3",
+            "Leviticus 2:1"
+          ]
+        },
+        {
+          "term": "מַזְכֶּרֶת עָוֹן (mazkeret ‘avon) — bringing iniquity to remembrance",
+          "explanation": "Mazkeret is a participle from zakhar, “to remember,” in the causative sense “causing to remember.” ‘Avon denotes iniquity together with its guilt and consequences (Genesis 4:13). The phrase asks God to take note of whatever iniquity exists. Ezekiel uses a related expression of Israel’s misplaced trust in Egypt, which brought their iniquity to mind (Ezekiel 29:16).",
+          "scriptureReferences": [
+            "Genesis 4:13",
+            "Ezekiel 29:16"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 5:16",
+      "bibleText": "And the priest shall bring her near, and set her before the LORD:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 3:6",
+        "1 Samuel 16:7",
+        "Psalm 26:1-2",
+        "Psalm 139:23"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And the priest shall bring her near, and set her before the LORD.” The two verbs describe the formal presentation of a person at the sanctuary, the same pair used when the Levites were brought near and set before Aaron (3:6). The woman stands in the tabernacle court, facing the altar and the tent where the Lord dwells. Her case is now before the highest court in Israel, and the Judge is God Himself.\n\nThat she can be brought near at all is significant. Verses 1–4 sent the unclean outside the camp. She is not treated as unclean or guilty in advance; she comes as one whose standing is undecided. To be set “before the LORD” could be frightening for a guilty woman, but for an innocent one it was the safest place she could stand. The God who “seeth not as man seeth” (1 Samuel 16:7) would hear her case without the bias of an angry husband or a gossiping village.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וְהֶעֱמִדָהּ לִפְנֵי יְהוָה (vehe‘emidah lifne YHWH) — and set her before the LORD",
+          "explanation": "The Hiphil of ‘amad, “to cause to stand,” with “before the LORD,” a phrase for presence at the sanctuary (Leviticus 14:11). It is used of formal presentation for consecration (Numbers 8:13) and of standing for judgment (Numbers 27:2). The woman is placed under the direct gaze of God.",
+          "scriptureReferences": [
+            "Leviticus 14:11",
+            "Numbers 8:13",
+            "Numbers 27:2"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 5:17",
+      "bibleText": "And the priest shall take holy water in an earthen vessel; and of the dust that is in the floor of the tabernacle the priest shall take, and put it into the water:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 30:18-21",
+        "Leviticus 14:5",
+        "Exodus 32:20",
+        "Genesis 3:19"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The priest prepares the water. “Holy water” appears only here in Scripture. It was most likely drawn from the bronze laver in the court, where the priests washed before ministering (Exodus 30:18-21), and so it was holy by its association with the sanctuary. It has no likeness to the sacramental holy water of later church tradition, which is believed to carry blessing in itself.\n\nThe vessel is “earthen,” a common clay pot. Such pots were used in cleansing rites for skin disease (Leviticus 14:5) and had to be broken if they became defiled (Leviticus 6:28; 11:33). The cheap vessel fits the plain barley offering. The whole procedure is stripped of ornament and dignity.\n\n“Of the dust that is in the floor of the tabernacle the priest shall take, and put it into the water.” The tabernacle stood on bare ground, and the dust from inside its precincts was holy ground. The point is holiness, not dirt. A drink of water with a pinch of earth harms no one. If anything happened to the woman, it would not be because of what she drank but because the holy God had acted. This is the decisive difference from the ordeals of surrounding nations, in which an accused wife might be thrown into a river and saved only if she survived. Israel’s procedure set no natural danger before the woman, and an innocent wife had nothing to fear from the cup.\n\nDust also carries overtones in Scripture. Humanity was formed from dust and returns to it (Genesis 3:19), and the serpent was condemned to eat dust (Genesis 3:14). Moses ground the golden calf to powder, scattered it on water, and made Israel drink it (Exodus 32:20), a scene of judgment on spiritual adultery. The symbolism is sobering, yet the verse keeps the focus on the sanctuary: the dust came from the place where the Lord dwelt.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מַיִם קְדֹשִׁים (mayim qedoshim) — holy water",
+          "explanation": "A unique phrase in the Old Testament. Qadosh, “holy,” marks the water as belonging to the sanctuary sphere, most likely from the laver (Exodus 30:18). Its holiness came from God’s presence, not from any blessing on the water itself. The water of purification in Numbers 19:9 is a different preparation made with the ashes of the red heifer.",
+          "scriptureReferences": [
+            "Exodus 30:18",
+            "Numbers 19:9"
+          ]
+        },
+        {
+          "term": "עָפָר (‘afar) — dust",
+          "explanation": "Fine dry earth or loose soil. It is the material of human formation (Genesis 2:7) and the destination of the body in death (Genesis 3:19). Taken from the tabernacle floor, it was holy dust, from ground set apart by God’s presence, much as the ground at the burning bush was holy (Exodus 3:5).",
+          "scriptureReferences": [
+            "Genesis 2:7",
+            "Genesis 3:19",
+            "Exodus 3:5"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 5:18",
+      "bibleText": "And the priest shall set the woman before the LORD, and uncover the woman's head, and put the offering of memorial in her hands, which is the jealousy offering: and the priest shall have in his hand the bitter water that causeth the curse:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Leviticus 10:6",
+        "Leviticus 13:45",
+        "Jeremiah 2:19",
+        "Luke 7:37-50"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The priest sets the woman before the Lord a second time, and three actions follow. He “uncover[s] the woman’s head,” or more precisely loosens her hair. Elsewhere this act marks mourning or disgrace; priests were forbidden to do it (Leviticus 10:6; 21:10), and the person with skin disease had to let the hair hang loose (Leviticus 13:45). For a married woman to stand with hair unbound in public was a mark of shame. The gesture placed her in a posture of humility before God and gave a guilty woman every reason to confess.\n\nNext he places “the offering of memorial in her hands.” She holds the barley offering throughout the oath. The offering is brought for her and now rests with her, as though she herself presents her case to God.\n\nMeanwhile the priest holds “the bitter water that causeth the curse.” The plain water of verse 17 has a new name. It is bitter, not necessarily in taste, but in its potential effect on the guilty. It is the water that “causeth the curse” because the curse about to be spoken will be written and washed into it (v. 23). The two figures face each other, the woman with the offering and the priest with the water, waiting for the oath that will decide what the water means for her.\n\nThe scene is hard to read, and the humiliation was real. Yet even here the law shields the woman. The ritual was public, overseen by a priest, carried out at the sanctuary, and limited to God’s verdict. The alternative in that world was private rage or a trial in which the wife stood at a severe disadvantage. Centuries later another woman stood with her hair loosed, weeping at Jesus’ feet, while a man silently judged her. Jesus did not test her; He forgave her (Luke 7:37-50).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וּפָרַע (ufara‘) — and uncover",
+          "explanation": "From para‘, “to let loose, unbind,” used of hair let down in mourning or uncleanness (Leviticus 10:6; 13:45). The same verb describes Israel “naked” or unrestrained at the golden calf (Exodus 32:25). Here the loosened hair signals that the woman stands in a condition of disgrace and grief until the Lord resolves her case.",
+          "scriptureReferences": [
+            "Leviticus 10:6",
+            "Leviticus 13:45",
+            "Exodus 32:25"
+          ]
+        },
+        {
+          "term": "מֵי הַמָּרִים הַמְאָרְרִים (me hammarim hamme’arerim) — the bitter water that causeth the curse",
+          "explanation": "Marim, “bitterness,” is a plural noun from marar, “to be bitter,” used of bitter experiences and grief (Ruth 1:20). Me’arerim is a Piel participle of ’arar, “to curse,” in the sense “bringing a curse.” The phrase describes what the water would do to the guilty, not its taste. Jeremiah uses bitterness for the result of forsaking the Lord (Jeremiah 2:19).",
+          "scriptureReferences": [
+            "Ruth 1:20",
+            "Jeremiah 2:19"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 5:19",
+      "bibleText": "And the priest shall charge her by an oath, and say unto the woman, If no man have lain with thee, and if thou hast not gone aside to uncleanness with another instead of thy husband, be thou free from this bitter water that causeth the curse:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Ezekiel 23:5",
+        "Romans 7:2",
+        "Psalm 26:1",
+        "Job 23:3-7"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The oath begins with innocence. Before any curse is spoken, the priest says, “If no man have lain with thee, and if thou hast not gone aside to uncleanness with another instead of thy husband, be thou free from this bitter water that causeth the curse.” The order is telling. Verses 12–14 raised guilt first; the oath reverses the sequence and puts the woman’s possible innocence at the front. Her clearing is the first outcome the priest pronounces.\n\n“Instead of thy husband” translates a Hebrew phrase meaning “under thy husband,” that is, while married to him and under his authority as head of the household. Ezekiel uses the same expression for Israel “when she was mine” (Ezekiel 23:5), and Paul speaks of the woman “which hath an husband” as bound to him while he lives (Romans 7:2). The oath concerns only the period of the marriage. Past history before the wedding was not in question.\n\n“Be thou free” means to be innocent, clear, and therefore untouched. The word is the same one used in verse 28, when the innocent wife is declared free, and in verse 31, where the husband is free from iniquity. The innocent wife had nothing to fear from what she was about to drink. God’s holiness, which consumes what is defiled, does no harm to what is clean.\n\nThe Psalms give voice to the confidence of a falsely accused person who appeals to God’s judgment: “Judge me, O LORD; for I have walked in mine integrity” (Psalm 26:1). For such a person the sanctuary is a refuge. Job, wrongly suspected by his friends, longed for a hearing before God (Job 23:3-7). The suspected wife in Israel was given exactly that, a hearing in which God Himself would say whether she was clean.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "תַּחַת אִישֵׁךְ (tachat ’ishekh) — instead of thy husband",
+          "explanation": "Literally “under thy husband.” Tachat means “under, beneath,” and in this setting describes the wife as married to and under the authority of her husband (Numbers 5:20, 29). Ezekiel 23:5 uses the same idiom for Oholah’s unfaithfulness while she was the Lord’s. The phrase limits the inquiry to the marriage itself.",
+          "scriptureReferences": [
+            "Numbers 5:29",
+            "Ezekiel 23:5"
+          ]
+        },
+        {
+          "term": "הִנָּקִי (hinnaqi) — be thou free",
+          "explanation": "The Niphal imperative of naqah, “to be clean, innocent, exempt.” The verb can mean free from punishment (Exodus 21:19) or free from an obligation (Genesis 24:8). David prays to be cleansed from secret faults with the related form (Psalm 19:12). Here it pronounces the innocent wife clear of the curse.",
+          "scriptureReferences": [
+            "Exodus 21:19",
+            "Genesis 24:8",
+            "Psalm 19:12"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 5:20",
+      "bibleText": "But if thou hast gone aside to another instead of thy husband, and if thou be defiled, and some man have lain with thee beside thine husband:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 5:13",
+        "Leviticus 18:20",
+        "Proverbs 28:13"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Now the second possibility is put into words: “But if thou hast gone aside to another instead of thy husband, and if thou be defiled, and some man have lain with thee beside thine husband.” The sentence is left hanging; the consequence follows in verse 21. The three clauses restate the facts plainly, without euphemism in the Hebrew, so that the woman knows exactly what she is swearing about.\n\nThe priest speaks these words to her face. A guilty woman could not misunderstand the charge, and she had every opportunity to confess before saying “Amen.” The law does not say what would happen if she confessed, but Scripture’s general pattern is that confession opens the door to mercy (v. 7; Proverbs 28:13). The oath was meant to bring the truth to light, either through her own admission or through God’s verdict.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מִבַּלְעֲדֵי אִישֵׁךְ (mibbal‘ade ’ishekh) — beside thine husband",
+          "explanation": "Bal‘ade means “apart from, except,” and with the prefix mi- “other than.” The phrase is the counterpart of “under thy husband” in Numbers 5:19: intercourse with anyone other than the husband. The same preposition appears in Genesis 41:44, “without thee shall no man lift up his hand,” marking exclusion.",
+          "scriptureReferences": [
+            "Numbers 5:19",
+            "Genesis 41:44"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 5:21",
+      "bibleText": "Then the priest shall charge the woman with an oath of cursing, and the priest shall say unto the woman, The LORD make thee a curse and an oath among thy people, when the LORD doth make thy thigh to rot, and thy belly to swell;",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Jeremiah 29:22",
+        "Genesis 46:26",
+        "Deuteronomy 28:37",
+        "1 Corinthians 6:18"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“Then the priest shall charge the woman with an oath of cursing.” A narrative note interrupts the oath to mark its turning point, and then the curse is spoken: “The LORD make thee a curse and an oath among thy people, when the LORD doth make thy thigh to rot, and thy belly to swell.”\n\nTwice in one sentence the subject is the Lord. He makes her a curse; He makes her thigh fall away. The water is the occasion, but the agent is God. That is why the procedure cannot be called magic. Magic tries to bend unseen powers to human will through formulas and substances. Here a holy God is asked to judge truly, and He alone determines the result. Nothing in the dust or water could produce the effects described.\n\n“A curse and an oath among thy people” means she would become a byword. When people swore oaths or called down curses, they would use her name: may the Lord do to you as He did to her. Jeremiah describes the same fate for Zedekiah and Ahab, whose names became a curse formula among the exiles (Jeremiah 29:22). The penalty is public shame, not execution. No human hand was to strike her.\n\nThe physical effects are described in terms whose exact meaning is uncertain. “Thigh” is used as a polite term for the reproductive organs (Genesis 46:26, where descendants “came out of his loins,” literally thigh). “To rot” is literally “to fall,” perhaps a collapse or wasting, possibly miscarriage or barrenness. A “swelling” belly may describe a condition that mimics pregnancy but yields none. Whatever the precise symptoms, the outcome is clear from verse 28: the guilty woman would lose the ability to bear children, the very blessing an Israelite wife longed for.\n\nThe punishment fits the sin. The body used to break faith with her husband would bear the consequence. Paul echoes the principle when he says that sexual sin is sin against one’s own body (1 Corinthians 6:18). God’s judgments are not arbitrary but correspond to the wrong.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "לְאָלָה וְלִשְׁבֻעָה (le’alah velishvu‘ah) — a curse and an oath",
+          "explanation": "’Alah is a conditional curse invoked by an oath, and shevu‘ah is the oath itself (Genesis 26:28). Together they describe a person whose fate becomes the model for future imprecations. Isaiah warns that the rebels’ name would be left “for a curse” to God’s chosen (Isaiah 65:15), and Jeremiah describes Zedekiah’s name used the same way (Jeremiah 29:22).",
+          "scriptureReferences": [
+            "Genesis 26:28",
+            "Isaiah 65:15",
+            "Jeremiah 29:22"
+          ]
+        },
+        {
+          "term": "יְרֵכֵךְ נֹפֶלֶת (yerekhekh nofelet) — thy thigh to rot",
+          "explanation": "Yarekh is the thigh or loins, used for the seat of procreation (Genesis 24:2; 46:26). Nofelet is a participle of nafal, “to fall.” The phrase literally says “your thigh falling,” possibly describing wasting, prolapse, or miscarriage; a related noun nefel means a stillborn child (Psalm 58:8). The KJV “rot” is an interpretation of an uncertain medical term.",
+          "scriptureReferences": [
+            "Genesis 24:2",
+            "Genesis 46:26",
+            "Psalm 58:8"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 5:22",
+      "bibleText": "And this water that causeth the curse shall go into thy bowels, to make thy belly to swell, and thy thigh to rot: And the woman shall say, Amen, amen.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 27:15-26",
+        "Nehemiah 8:6",
+        "John 3:3",
+        "Revelation 3:14"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The priest finishes the curse: “this water that causeth the curse shall go into thy bowels, to make thy belly to swell, and thy thigh to rot.” The repetition presses the consequences home. The water enters the body, and if she is guilty, the curse goes with it.\n\nThen comes the woman’s only spoken part: “Amen, amen.” She must consent. No one can say the word for her. By saying it she accepts the oath as true and calls on God to act according to the facts. An innocent woman could say it with confidence, knowing the Lord would clear her; a guilty woman would be calling judgment on herself with her own lips. The doubled word adds solemnity, much as the people answered the curses at Mount Ebal with “Amen” (Deuteronomy 27:15-26) and Ezra’s congregation responded “Amen, Amen” to the reading of the law (Nehemiah 8:6).\n\nThe moment holds a lesson for every worshiper. To say “Amen” before God is to put oneself under the truth. Jesus often introduced His most solemn sayings with the same doubled word, “Verily, verily” (John 3:3), staking His authority on what followed. He is Himself called “the Amen, the faithful and true witness” (Revelation 3:14), the One whose word never fails.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אָמֵן אָמֵן (’amen ’amen) — Amen, amen",
+          "explanation": "From ’aman, “to be firm, reliable.” Amen affirms that a statement is true and binding, “so be it” (Deuteronomy 27:15; Jeremiah 11:5). Doubled, it intensifies the assent (Psalm 41:13). The Greek of the Gospels keeps the Hebrew word in Jesus’ formula “Verily, verily,” where it opens rather than closes a solemn statement (John 1:51).",
+          "scriptureReferences": [
+            "Deuteronomy 27:15",
+            "Jeremiah 11:5",
+            "Psalm 41:13",
+            "John 1:51"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 5:23",
+      "bibleText": "And the priest shall write these curses in a book, and he shall blot them out with the bitter water:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Jeremiah 51:60-64",
+        "Exodus 32:32-33",
+        "Isaiah 43:25",
+        "Colossians 2:14",
+        "Galatians 3:13"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And the priest shall write these curses in a book, and he shall blot them out with the bitter water.” The priest writes the words of the curse on a scroll, then washes the ink off into the water. The spoken oath becomes a written record, and the written words are then transferred into what the woman will drink. In visible form, she takes into herself the very words she has accepted.\n\nWriting gave the oath permanence and formality. It was a legal record before God. Ancient ink was made from soot and gum and could be washed off a smooth writing surface, so the action was practical as well as symbolic. Jeremiah later used a written scroll in a symbolic act of judgment, binding a stone to it and casting it into the Euphrates (Jeremiah 51:60-64).\n\nThe verb “blot out” is worth noticing. Elsewhere it describes the blotting out of names from God’s book (Exodus 32:32-33) and, in mercy, the blotting out of sins: “I, even I, am he that blotteth out thy transgressions” (Isaiah 43:25). In this ritual the blotting does not remove the curse but places it in the water, ready to act if she is guilty. The contrast points ahead. Christ blotted out “the handwriting of ordinances that was against us,” nailing it to His cross (Colossians 2:14), and for the repentant the record of sin is erased at last (Acts 3:19). The curse written for the guilty finds its answer in the One who “redeemed us from the curse of the law, being made a curse for us” (Galatians 3:13).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וּמָחָה (umachah) — and he shall blot them out",
+          "explanation": "From machah, “to wipe, erase.” The verb describes wiping a dish clean (2 Kings 21:13), erasing names from a register (Exodus 32:33), and God’s forgiveness, which blots out transgressions (Psalm 51:1; Isaiah 43:25). Here the ink of the written curse is wiped into the water, transferring the words rather than cancelling them.",
+          "scriptureReferences": [
+            "2 Kings 21:13",
+            "Exodus 32:33",
+            "Psalm 51:1"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 5:24",
+      "bibleText": "And he shall cause the woman to drink the bitter water that causeth the curse: and the water that causeth the curse shall enter into her, and become bitter.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Psalm 75:8",
+        "Jeremiah 25:15",
+        "Matthew 26:39",
+        "Psalm 116:13"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And he shall cause the woman to drink the bitter water.” The act is stated here in advance of its actual timing, since verse 26 shows that she drank after the grain offering was burned. Hebrew narrative often announces the main action and then fills in the order of the steps.\n\n“The water that causeth the curse shall enter into her, and become bitter.” The final phrase can be read as “for bitterness,” bringing bitter suffering. For the innocent, the water stays what it was, harmless water from the sanctuary. For the guilty, it becomes the means through which God’s curse takes effect. The same cup carries opposite results depending on the truth.\n\nScripture often uses the cup as a picture of God’s judgment. The wicked drink the cup of His wrath (Psalm 75:8; Jeremiah 25:15). In Gethsemane Jesus asked that the cup might pass from Him, then drank it in submission to His Father (Matthew 26:39). He who was innocent took the bitter cup that belonged to the guilty, so that those who trust Him might receive the cup of salvation (Psalm 116:13).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וְהִשְׁקָה (vehishqah) — and he shall cause to drink",
+          "explanation": "The Hiphil of shaqah, “to give drink.” It is used of watering flocks (Genesis 29:2) and, in judgment, of making people drink the cup of wrath (Jeremiah 25:15, 17). Moses made the people drink the water mixed with the calf’s powder (Exodus 32:20). The priest administers the water; the woman does not mix or choose it.",
+          "scriptureReferences": [
+            "Genesis 29:2",
+            "Jeremiah 25:17",
+            "Exodus 32:20"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 5:25",
+      "bibleText": "Then the priest shall take the jealousy offering out of the woman's hand, and shall wave the offering before the LORD, and offer it upon the altar:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Leviticus 7:30",
+        "Leviticus 23:11",
+        "Leviticus 2:8-9"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The priest now takes the grain offering from the woman’s hands, where it has rested throughout the oath. He “shall wave the offering before the LORD,” presenting it toward the sanctuary in a gesture of dedication, and then “offer it upon the altar.” The movement shifts the focus from the woman back to God. The offering brought on her behalf is formally handed over to the Lord.\n\nThe careful sequence of priestly actions slows the ritual. Each step gave the woman time to consider her position before she drank. A guilty woman could still speak; an innocent woman could take courage as her offering went up before the Lord. The waving is the same gesture used for the priest’s portions in other offerings (Leviticus 7:30; 23:11), marking the barley as belonging to God before part of it is burned.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וְהֵנִיף (veheniph) — and shall wave",
+          "explanation": "The Hiphil of nuf, “to move to and fro, elevate.” It describes presenting an offering before the Lord, the tenufah or wave offering (Leviticus 7:30; 8:27). The Levites themselves were presented as a tenufah (Numbers 8:11). The action dedicates the item to God before it is burned or given to the priest.",
+          "scriptureReferences": [
+            "Leviticus 7:30",
+            "Leviticus 8:27",
+            "Numbers 8:11"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 5:26",
+      "bibleText": "And the priest shall take an handful of the offering, even the memorial thereof, and burn it upon the altar, and afterward shall cause the woman to drink the water.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Leviticus 2:2-3",
+        "Genesis 8:1",
+        "Exodus 2:24",
+        "Acts 10:4"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“The priest shall take an handful of the offering, even the memorial thereof, and burn it upon the altar.” As with other grain offerings, only a handful went up in smoke; the rest became the priest’s (Leviticus 2:2-3; 6:15-16). The burned handful is called the “memorial,” the portion that brings the offerer before God’s attention. In this case it calls on the Lord to remember the matter and to judge it rightly.\n\n“And afterward shall cause the woman to drink the water.” Now the order of verse 24 is clarified: the offering first, then the drinking. The case has been laid before God on the altar before the woman takes the cup. The sequence keeps the emphasis where the whole chapter places it. Everything depends on the Lord who has received the memorial, not on any power in the water.\n\nThe memorial portion carries a wider promise. God remembers. He remembered Noah (Genesis 8:1), Rachel (Genesis 30:22), and His covenant with Abraham when Israel groaned in Egypt (Exodus 2:24). Divine remembrance means action. For the guilty woman His remembrance would bring her sin to light; for the innocent it would bring vindication and the blessing of children. The prayers and alms of Cornelius came up “for a memorial before God” (Acts 10:4), and the Lord answered with the gospel.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אַזְכָּרָתָהּ (’azkaratah) — the memorial thereof",
+          "explanation": "’Azkarah, from zakhar, “to remember,” is the technical term for the token portion of a grain offering burned on the altar (Leviticus 2:2, 9, 16). It is also used of the frankincense placed on the showbread (Leviticus 24:7). The portion represents the whole offering before God and asks Him to take note of the offerer.",
+          "scriptureReferences": [
+            "Leviticus 2:2",
+            "Leviticus 24:7"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 5:27",
+      "bibleText": "And when he hath made her to drink the water, then it shall come to pass, that, if she be defiled, and have done trespass against her husband, that the water that causeth the curse shall enter into her, and become bitter, and her belly shall swell, and her thigh shall rot: and the woman shall be a curse among her people.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Leviticus 20:10",
+        "Deuteronomy 22:22",
+        "Numbers 32:23",
+        "Galatians 3:13-14"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The outcome for the guilty is now stated as fact. “If she be defiled, and have done trespass against her husband,” the water “shall enter into her, and become bitter, and her belly shall swell, and her thigh shall rot: and the woman shall be a curse among her people.” Each element of the oath in verses 21–22 comes to pass. The woman who swore falsely and said “Amen” receives what she invoked.\n\nThe guilty woman is not executed. The law that required death for proven adultery (Leviticus 20:10; Deuteronomy 22:22) is not applied, because the guilt was never proven by witnesses. Instead she bears a divine judgment in her body and a lasting public shame. Her barrenness would be visible to all, and her name would become a warning. God reserved the penalty to Himself, and no Israelite could add to it.\n\nThe text does not say how quickly the effects appeared. It may have been immediate or gradual; the words are concerned with certainty rather than timing. What is certain is that hidden sin did not remain hidden. “Be sure your sin will find you out” (32:23) applies with special force here, since this woman had escaped human detection entirely, only to meet the judgment of God.\n\nThere is no sign in Scripture that this procedure was often used, and no case of it is recorded. Its very existence may have served chiefly as a deterrent. A wife tempted to unfaithfulness knew that secrecy was no protection, and a husband tempted to rash accusation knew that he would have to submit his suspicion to God and live with the result.\n\nThe verse is a solemn reminder that God’s judgments, though delayed, are real. Yet the Bible’s fuller word to the guilty is not only warning. The same God who judges hidden sin offers forgiveness to those who confess it, and Christ bore the curse so that sinners might be blessed (Galatians 3:13-14).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וְהָיְתָה הָאִשָּׁה לְאָלָה בְּקֶרֶב עַמָּהּ (vehayetah ha’ishah le’alah beqerev ‘ammah) — the woman shall be a curse among her people",
+          "explanation": "The phrase fulfills the oath of Numbers 5:21. To become an ’alah is to become the standard example invoked in curses, a byword and warning. Similar language describes Judah in exile (Jeremiah 42:18; 44:12). The punishment is social and lasting rather than capital.",
+          "scriptureReferences": [
+            "Numbers 5:21",
+            "Jeremiah 42:18",
+            "Jeremiah 44:12"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 5:28",
+      "bibleText": "And if the woman be not defiled, but be clean; then she shall be free, and shall conceive seed.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Psalm 127:3",
+        "Deuteronomy 10:18",
+        "Psalm 103:6",
+        "Isaiah 54:4"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And if the woman be not defiled, but be clean; then she shall be free, and shall conceive seed.” The innocent wife is vindicated, and her vindication is both legal and visible. She is declared “free,” the same word the priest spoke over her in verse 19, so the opening promise of the oath is fulfilled. No charge remains against her.\n\nThe promise “shall conceive seed” makes the verdict public. Where the guilty woman would become barren, the innocent one would bear children. In Israel, where children were a heritage from the Lord (Psalm 127:3), this was a sign of divine favor that all could see. If she had been suspected because of a pregnancy, the child would be recognized as her husband’s. If not, her future fruitfulness would answer every whisper. The procedure did not merely let her go; it restored her honor.\n\nThis outcome reveals the purpose of the law. A husband consumed with jealousy and a community ready to gossip could ruin an innocent woman’s life. The Lord took her case into His own hands and, if she was clean, cleared her name beyond question. Her husband could no longer doubt her, and the marriage could be rebuilt on certainty instead of suspicion. Of all those affected by the ritual, the innocent wife gained most.\n\nGod’s concern for the vulnerable runs throughout His law, which repeatedly guards the widow, the orphan, and the stranger (Deuteronomy 10:18). Here it protects a wife from an accusation she could not otherwise answer. The God who “executeth righteousness and judgment for all that are oppressed” (Psalm 103:6) is the One who vindicates. Christ, too, defended a woman His host was ready to condemn and turned Simon’s attention to his own heart (Luke 7:44-48).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וְנִקְּתָה (veniqqetah) — then she shall be free",
+          "explanation": "The Niphal of naqah, “to be clean, innocent,” matching the imperative in Numbers 5:19. It denotes acquittal and exemption from punishment (Exodus 21:28; Proverbs 6:29, where the adulterer is “not innocent”). The innocent wife is declared clear by the only Judge whose verdict cannot be questioned.",
+          "scriptureReferences": [
+            "Numbers 5:19",
+            "Exodus 21:28",
+            "Proverbs 6:29"
+          ]
+        },
+        {
+          "term": "וְנִזְרְעָה זָרַע (venizre‘ah zara‘) — and shall conceive seed",
+          "explanation": "Literally “she shall be sown with seed,” using the verb zara‘, “to sow,” and its noun. The same construction describes conception in Leviticus 12:2. Fruitfulness is the visible sign of blessing promised to the faithful covenant people (Deuteronomy 7:13-14), and here it publicly confirms the wife’s innocence.",
+          "scriptureReferences": [
+            "Leviticus 12:2",
+            "Deuteronomy 7:13-14"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 5:29",
+      "bibleText": "This is the law of jealousies, when a wife goeth aside to another instead of her husband, and is defiled;",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Leviticus 7:37",
+        "Numbers 6:21",
+        "Numbers 5:19"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“This is the law of jealousies.” A closing summary names the law and restates its occasion, as other laws in Leviticus and Numbers end with “this is the law of” (Leviticus 7:37; Numbers 6:21). The first case is restated: “when a wife goeth aside to another instead of her husband, and is defiled.”\n\nThe summary repeats the phrase “instead of her husband,” literally “under her husband,” the third time it has appeared (vv. 19, 20). The law concerns faithfulness within the marriage covenant. It names the woman’s responsibility plainly, while the next verse turns to the husband’s jealousy, so that both sides of the matter are kept in view.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "תּוֹרַת הַקְּנָאֹת (torat haqqena’ot) — the law of jealousies",
+          "explanation": "Torah means instruction or law, and in summary formulas it names a particular ritual procedure (Leviticus 6:9; 14:2). Qena’ot is the plural of qin’ah, echoing the “offering of jealousies” in Numbers 5:15. The title names the law for the husband’s suspicion, which set it in motion, and not for the wife’s guilt, which may not exist.",
+          "scriptureReferences": [
+            "Leviticus 6:9",
+            "Leviticus 14:2",
+            "Numbers 5:15"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 5:30",
+      "bibleText": "Or when the spirit of jealousy cometh upon him, and he be jealous over his wife, and shall set the woman before the LORD, and the priest shall execute upon her all this law.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 5:14",
+        "Matthew 18:15",
+        "1 Corinthians 4:5",
+        "Ephesians 5:25"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“Or when the spirit of jealousy cometh upon him, and he be jealous over his wife.” The second case is the husband’s jealousy without established fact. The summary puts it on equal footing with the first. A wife’s actual unfaithfulness and a husband’s unproven suspicion are both reasons to bring the matter before God, because both threaten the marriage and the camp’s peace.\n\nThe remedy is the same in either case: he “shall set the woman before the LORD, and the priest shall execute upon her all this law.” Two limits are implied. The husband does not carry out anything himself; the priest administers the law. And the priest must apply “all this law,” not a part of it. He could not abbreviate the protections or add punishments of his own. The innocent wife was entitled to every step, including the oath’s opening declaration of her freedom.\n\nUnder the new covenant there is no sanctuary ritual for suspicion. Husbands and wives are called to love, honesty, and patient trust, and to bring their fears to God in prayer. Where wrong has truly been done, the path is confession, forgiveness, and, when needed, the counsel of the church (Matthew 18:15). The principle of this verse still holds: suspicion must never become a license to punish, and the final verdict on hidden things belongs to God (1 Corinthians 4:5).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וְעָשָׂה לָהּ הַכֹּהֵן אֵת כָּל־הַתּוֹרָה הַזֹּאת (ve‘asah lah hakkohen ’et kol-hattorah hazzo’t) — the priest shall execute upon her all this law",
+          "explanation": "‘Asah, “to do, perform,” with kol, “all,” requires full and exact performance of the procedure. Similar wording enjoins the Nazirite to act “according to the law of his separation” (Numbers 6:21) and Israel to do “all the words of this law” (Deuteronomy 31:12). The phrase guards the procedure from being shortened or altered by the priest.",
+          "scriptureReferences": [
+            "Numbers 6:21",
+            "Deuteronomy 31:12"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 5:31",
+      "bibleText": "Then shall the man be guiltless from iniquity, and this woman shall bear her iniquity.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 19:16-19",
+        "Numbers 30:15",
+        "Leviticus 5:1",
+        "Isaiah 53:6",
+        "Isaiah 53:11"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“Then shall the man be guiltless from iniquity, and this woman shall bear her iniquity.” The final verse settles responsibility. The husband who brings his suspicion to the Lord in this way is “guiltless,” the same word used for the innocent woman’s freedom (vv. 19, 28). His act of bringing her before God is not a false accusation punishable under the law (Deuteronomy 19:16-19). Whatever the outcome, he has acted within God’s provision rather than taking justice into his own hands.\n\nThe statement also carries a second sense. If the wife is guilty and the husband had kept silent, he might share in the defilement of his household or be complicit in hiding it. By submitting the matter to God, he is cleared of that involvement. The law on vows offers a parallel: a husband who failed to act at the proper time would “bear her iniquity” (30:15). Here the husband who acts rightly does not.\n\n“This woman shall bear her iniquity.” To bear iniquity means to carry the guilt and its consequences before God (Leviticus 5:1; 20:17). If she is guilty, the burden rests on her and on no one else. It does not fall on her husband, her family, or the community. Nor does any human executioner carry out a sentence. From the first step to the last, the verdict was God’s to give.\n\nRead as a whole, the law of jealousies is a sober and protective provision. It restrained a husband’s jealousy, kept a woman from being condemned without witnesses, offered public vindication to the innocent, and left the guilty to the judgment of the One who sees in secret. It was given for Israel’s camp, when the Lord dwelt in the sanctuary and undertook to judge such cases directly. It is not a pattern for testing spouses today, and it offers no warrant for any kind of trial by ordeal.\n\nThe chapter ends with iniquity borne, and Scripture points to where that burden finally goes. Isaiah saw a Servant on whom “the LORD hath laid … the iniquity of us all,” who “shall bear their iniquities” (Isaiah 53:6, 11). The guilty woman bore her own; Christ came to bear the iniquity of all who turn to Him, so that no sinner who confesses must carry it alone.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וְנִקָּה הָאִישׁ מֵעָוֹן (veniqqah ha’ish me‘avon) — then shall the man be guiltless from iniquity",
+          "explanation": "The Niphal of naqah, as in Numbers 5:19 and 28, now applied to the husband: he is clear of guilt. ‘Avon is iniquity together with its liability. The husband is exempt from blame for having brought the case, in contrast to a false witness who would suffer the penalty he intended for another (Deuteronomy 19:19).",
+          "scriptureReferences": [
+            "Numbers 5:28",
+            "Deuteronomy 19:19"
+          ]
+        },
+        {
+          "term": "תִּשָּׂא אֶת־עֲוֹנָהּ (tissa’ ’et-‘avonah) — shall bear her iniquity",
+          "explanation": "Nasa’ ‘avon, “to carry iniquity,” means to bear guilt and its consequences (Leviticus 5:17; Ezekiel 18:20). The same phrase is used for substitutionary bearing: the scapegoat bore Israel’s iniquities (Leviticus 16:22), and the Servant bears the iniquities of many (Isaiah 53:12). Here the guilty woman carries her own.",
+          "scriptureReferences": [
+            "Leviticus 5:17",
+            "Ezekiel 18:20",
+            "Leviticus 16:22",
+            "Isaiah 53:12"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    }
+  ],
+  "symbols": [],
+  "charts": [],
+  "images": [],
+  "crossReferences": [
+    "Leviticus 15:31",
+    "Leviticus 6:2-7",
+    "Hebrews 13:4",
+    "Luke 19:8-10",
+    "Mark 1:40-42",
+    "Hebrews 4:13",
+    "2 Corinthians 6:16"
+  ],
+  "relatedConnections": [
+    {
+      "sourceText": "Numbers 5:2-3",
+      "relatedText": "Hebrews 13:12-13",
+      "sources": []
+    },
+    {
+      "sourceText": "Numbers 5:6-7",
+      "relatedText": "Luke 19:8-9",
+      "sources": []
+    },
+    {
+      "sourceText": "Numbers 5:13",
+      "relatedText": "Ecclesiastes 12:14",
+      "sources": []
+    }
+  ],
+  "teachingNotes": {
+    "openingQuestion": "What changes about a community when it truly believes God lives in the middle of it?",
+    "mainPoint": "Because the holy God dwells among His people, defilement must be dealt with, wrongs against neighbors must be confessed and repaired, and hidden sin is left to the judgment of the God who sees what no human witness can.",
+    "keyVerses": [
+      "Numbers 5:3",
+      "Numbers 5:6",
+      "Numbers 5:7",
+      "Numbers 5:31"
+    ],
+    "importantTerms": [
+      "unclean",
+      "trespass",
+      "confession",
+      "restitution",
+      "spirit of jealousy",
+      "bitter water"
+    ],
+    "discussionQuestions": [
+      "Why does verse 3 ground the exclusion of the unclean in God’s presence rather than in public health alone?",
+      "What does verse 6 teach about the link between wronging a neighbor and sinning against the Lord?",
+      "Why are confession and repayment both required, and how does Zacchaeus show the same pattern?",
+      "How did the jealousy procedure protect an innocent wife from a suspicious husband and an all-male court?",
+      "What does Jesus’ touch of lepers, the woman with an issue of blood, and the dead reveal about how God now deals with uncleanness?"
+    ],
+    "commonMisunderstandings": [
+      "The bitter water was not magic or a potion with natural power; the dust and water were harmless, and any outcome came from the Lord whose name was invoked.",
+      "The jealousy law did not give husbands licence to humiliate their wives; it removed the case from human hands, forbade punishment without witnesses, and offered public vindication to the innocent.",
+      "This procedure is not a model for church discipline or marriage today; it belonged to the sanctuary and the theocracy, and believers now bring suspicion and sin to Christ, to honest conversation, and to God’s mercy.",
+      "Ritual uncleanness from disease, discharge, or a corpse was not in itself sin; it signified the gulf between mortality and the holy God."
+    ],
+    "emphasis": "Keep the Lord’s presence at the center: each law protects the camp in which He dwells, and each points to Christ, who touched the unclean, called for restitution as the fruit of salvation, and alone judges the secrets of the heart.",
+    "closingAppeal": "Bring your hidden sins into the light before the God who already sees them, make right what you have taken from others, and leave every suspicion and accusation in His hands."
+  },
+  "evangelisticNotes": {
+    "mainDoctrinalTheme": "The holy God dwells among His people and deals with sin through confession, atonement, and restoration, fulfilled in Christ who cleanses the unclean and judges the hidden things of the heart.",
+    "keyBibleTexts": [
+      "Numbers 5:3",
+      "Numbers 5:6-7",
+      "1 John 1:9",
+      "Luke 19:8-10"
+    ],
+    "flow": [
+      "God chose to live in the middle of His people, and His holiness cannot be ignored.",
+      "Sin against another person is also sin against God and leaves us guilty before Him.",
+      "God provides a way back: honest confession, atonement through a sacrifice, and repair of the harm done.",
+      "Christ is the sacrifice that atones, and He welcomes sinners who come to Him, as Zacchaeus did.",
+      "Nothing is hidden from God, so the safest place for every secret is in His forgiving hands now."
+    ],
+    "simpleIllustrations": [
+      "A man who apologizes for borrowing his neighbor’s car without asking, yet keeps the dent unrepaired, has not finished making things right; Numbers 5 asks for both the confession and the repair.",
+      "A camp gathered around one tent shows a church gathered around Christ: what defiles one family affects the whole community."
+    ],
+    "appealQuestion": "Is there a wrong you have done to someone that you need to confess to God today and then make right with that person?",
+    "cautions": [
+      "Do not present the jealousy ordeal as a pattern for testing spouses or church members; it was a unique provision under God’s direct rule at the sanctuary.",
+      "Do not suggest that restitution earns forgiveness; it is the fruit of repentance and of grace received.",
+      "Do not equate ritual uncleanness with moral guilt or use these verses to shame the sick or the grieving."
+    ],
+    "sources": []
+  },
+  "reflectionQuestions": [
+    "Do I live as though God dwells in the middle of my home and church?",
+    "Is there someone I have wronged whom I still need to repay, not just apologize to?",
+    "When suspicion rises in me, do I bring it to God or let it rule my words and actions?",
+    "What hidden things in my life would I rather confess now than have exposed later?",
+    "How does Christ’s willingness to touch the unclean shape the way I treat people others avoid?"
+  ],
+  "sources": []
+}

@@ -1,0 +1,2789 @@
+{
+  "chapterNumber": 31,
+  "title": "Judgment, Cleansing, and Remembered Mercy",
+  "summary": "Israel confronts Midian after Peor, cleanses the returning force, distributes the spoil, and remembers the Lord’s preservation of its soldiers.",
+  "historicalContext": "Israel remains on the plains of Moab east of the Jordan, near the end of Moses’ life and shortly before the crossing into Canaan. The recent Baal of Peor crisis had joined sexual immorality to idolatry and ended in a plague that killed twenty-four thousand Israelites (Numbers 25:1–9). Midianite leaders, with Balaam’s counsel, had helped bring that disaster upon the camp. The Lord had already directed Moses to act against the Midianites involved (25:16–18). Chapter 31 recounts the resulting expedition, the return of captives and goods, and the priestly rules governing contact with the dead. It concerns this group near Moab; later biblical narratives still know Midianite peoples. Israel’s sanctuary stood at the center of its camp, so even victorious fighters and captured possessions required purification before reentry.",
+  "literaryContext": "After the new generation is counted, Joshua is commissioned, and Israel receives directions for offerings and vows (Numbers 26–30), this chapter returns to the unresolved offense at Peor. It moves in five stages: the command and campaign (31:1–11), Moses’ confrontation with the returning officers (31:12–18), cleansing outside the camp (31:19–24), the count and division of living spoil (31:25–47), and the commanders’ gold memorial (31:48–54). The battle itself occupies little space. Far more attention falls on the moral danger that provoked it and on how a holy community handles death, captives, gain, and gratitude. The repeated figures confirm that the ordered shares were actually delivered. The final memorial looks back to the initial muster: the twelve thousand who went out are counted again, with none missing.",
+  "themes": [
+    "Judgment after covenant betrayal at Peor",
+    "The limits of Israel’s theocratic war",
+    "Cleansing before reentering the sanctuary camp",
+    "Fair division and accountable stewardship",
+    "Support for priestly and Levitical service",
+    "Gratitude for lives preserved"
+  ],
+  "outline": [
+    {
+      "range": "31:1-11",
+      "title": "The Campaign Against Midian",
+      "summary": "The Lord orders a representative force against Midian after Peor; five rulers and Balaam die, and the army takes captives and spoil."
+    },
+    {
+      "range": "31:12-18",
+      "title": "Moses Confronts the Returning Army",
+      "summary": "The army reaches the plains of Moab, and Moses rebukes its officers over the captives in light of Balaam’s counsel."
+    },
+    {
+      "range": "31:19-24",
+      "title": "Purification Outside the Camp",
+      "summary": "Those exposed to death and the goods brought from battle undergo the prescribed cleansing before entering Israel’s sanctuary camp."
+    },
+    {
+      "range": "31:25-47",
+      "title": "The Living Spoil Counted and Shared",
+      "summary": "People and animals are inventoried, divided equally between soldiers and congregation, and assessed for the priest and Levites."
+    },
+    {
+      "range": "31:48-54",
+      "title": "A Gold Memorial Before the Lord",
+      "summary": "After finding no soldier missing, the officers offer worked gold, which Moses and Eleazar place in the tent of meeting."
+    }
+  ],
+  "verses": [
+    {
+      "verse": "Numbers 31:1",
+      "bibleText": "And the LORD spake unto Moses, saying,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 25:16-18",
+        "Numbers 27:12-14",
+        "Deuteronomy 32:48-50"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The opening formula places the coming campaign under a direct word from the Lord. Israel has recently received instructions about its inheritance, offerings, and vows; the story now returns to the unfinished offense at Peor. Midianite leaders had helped draw Israelites into false worship and sexual sin, and a plague had taken twenty-four thousand lives. The command that follows must be read within that particular history, rather than as a standing permission for Israel to attack its neighbors.\n\nMoses receives this word near the end of his life on the plains of Moab. The quiet introductory sentence therefore carries a grave weight: before his death, he must face the consequences of a disaster that struck the people under his care. Scripture neither hides the violence of what follows nor treats it as ordinary national ambition. The narrative repeatedly attributes the initiative and the limits of the campaign to God, while later requiring even the victorious soldiers to undergo cleansing. Israel’s leaders must answer to the Lord who speaks before they act.\n\nThe transition from the offering instructions in chapters 28–30 is abrupt on purpose. Israel cannot prepare for settled worship while leaving the recent breach at Peor unanswered. The Lord’s speech joins these matters under one covenant: the God who appoints daily sacrifices also addresses deception, death, and the danger of renewed idolatry. His authority covers both the regular rhythm of worship and the exceptional crisis that interrupts it. Moses must hear before he can command, just as he did when the sanctuary was first built.\n\nThe command also keeps Israel’s moral memory from being buried beneath its coming inheritance. A promised future does not cancel responsibility for a recent breach. The Lord addresses both before the crossing.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיְדַבֵּר יְהוָה (vayedabber YHWH) — the LORD spake",
+          "explanation": "The familiar heading introduces a specific divine command, carrying the narrative forward from the earlier order concerning Midian. Its use does not turn every later war into an equivalent command.",
+          "scriptureReferences": [
+            "Numbers 25:16-18",
+            "Numbers 31:25"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 31:2",
+      "bibleText": "Avenge the children of Israel of the Midianites: afterward shalt thou be gathered unto thy people.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 25:16-18",
+        "Numbers 27:13",
+        "Romans 12:19-21",
+        "Judges 6:1"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The Lord calls for vengeance on the Midianites because their deliberate deception at Peor brought Israel into covenant infidelity and death. Numbers 25:16–18 had already identified the offense and ordered a response. Here the command is attached to Moses personally: it is one of his last duties before he is “gathered unto thy people.” The phrase points to death and burial among the dead, not to a description of conscious life after death. Moses will soon die outside Canaan, awaiting the resurrection hope that God later makes clear.\n\nThe announced sequence also prevents Moses from arranging his own future around the promise of rest. He has a difficult act of obedience still to perform. The campaign concerns a specific group implicated in Peor, for Midianites appear in later biblical history; it is not a claim that every Midianite everywhere was destroyed. Divine judgment is never a charter for private revenge. The New Testament places vengeance in God’s hands and commands Christ’s followers to overcome evil with good. Ancient Israel’s theocratic commission must be understood within its own covenant setting.\n\nThe promise that Moses will be gathered to his people also puts a limit on his earthly leadership. He cannot secure Israel’s future through his own continued presence. Joshua has already been appointed, and the priestly house will still serve after Moses is gone. His last acts are therefore acts of trust: obeying what is given to him and leaving the next generation under God’s care. The announced death is not a reward for violence; it is the solemn horizon within which Moses completes his commission.\n\nNumbers will later narrate Moses’ death without claiming that his soul has entered a conscious reward. The phrase of gathering belongs to the language of mortality and kinship. The Bible’s fuller hope rests in God’s power to raise the dead, which Christ discloses. Moses’ final service is thus performed under the same human limit faced by the people he leads.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "נְקֹם (neqom) — avenge",
+          "explanation": "The imperative names an act of retribution for a concrete wrong at Peor. In this narrative its authority comes from the Lord’s command, not from human resentment or an unlimited right of retaliation.",
+          "scriptureReferences": [
+            "Numbers 25:17-18",
+            "Deuteronomy 32:35"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 31:3",
+      "bibleText": "And Moses spake unto the people, saying, Arm some of yourselves unto the war, and let them go against the Midianites, and avenge the LORD of Midian.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 25:1-3",
+        "Numbers 31:16",
+        "Romans 12:19",
+        "Ephesians 6:12"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses immediately turns the divine instruction into a public summons. His wording shifts from avenging Israel to avenging “the LORD of Midian.” The two descriptions belong together because the assault at Peor attacked both the people and their loyalty to the God who dwelt among them.\n\nBalaam had failed to curse Israel openly; counsel that enticed the camp to worship Baal proved more dangerous. The coming battle answers that particular covenant betrayal, rather than seeking territory or prestige.\n\nOnly “some of yourselves” are armed. Moses does not mobilize the entire census of fighting men. The chosen force will represent the whole congregation, which later shares in the captured livestock and owes a share to the sanctuary. The text gives no speech urging hatred of an ethnic people; the reason lies in an identified act of treachery. Christians should be especially careful here. Christ sends His people to bear witness, love enemies, and leave ultimate vengeance to God. Their battle against evil is conducted through faithfulness to Him, never by claiming Moses’ exceptional commission as authority for violence.\n\nThe Lord’s cause and the people’s welfare are linked here because Israel’s identity rests on His covenant. At Peor the danger was inward as well as outward: Israelites had to consent to the worship they were offered. That fact prevents the campaign from becoming an excuse for self-righteousness. God had already judged sin inside His own camp. Moses’ summons follows that painful lesson, and the later purification will show that no participant may claim automatic purity because he fought on Israel’s side.\n\nThis distinction between the Lord’s cause and private passion is crucial. Israel could not manufacture a similar commission merely because it felt threatened or insulted. The campaign’s authority rests on a particular divine word concerning a particular offense. Paul’s command to leave vengeance with God preserves that boundary for believers who might otherwise treat injury as a warrant for retaliation.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מִלְחָמָה (milchamah) — war",
+          "explanation": "The ordinary word for armed conflict is here governed by an explicit command concerning Peor. Its presence does not make military action a general model for the church’s mission.",
+          "scriptureReferences": [
+            "Numbers 31:4",
+            "Deuteronomy 20:1"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 31:4",
+      "bibleText": "Of every tribe a thousand, throughout all the tribes of Israel, shall ye send to the war.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 1:3",
+        "Numbers 26:51",
+        "Numbers 31:27",
+        "1 Samuel 30:24-25"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "A thousand men are to come from each tribe. The fixed quota treats the tribes as partners in a common responsibility, though they differ greatly in population. The second census had counted more than six hundred thousand eligible men, so the selected twelve thousand form a limited force. The narrative gives no indication that larger tribes could substitute greater strength for obedience to the stated proportion. Each tribe is visibly present in the undertaking.\n\nEqual representation also prepares for the distribution at the end of the chapter. The soldiers bear the danger, while the congregation bears the larger life of the covenant community and receives an equal half of the living spoil. The sanctuary’s priest and Levites then receive portions from those halves. This order restrains the idea that the victory belongs solely to the men who hold weapons. Their service is real and costly, yet it occurs within a people sustained by God. Israel’s unity is measured by shared duty rather than by competition for honor.\n\nThe equal quotas also keep every tribe’s name attached to the episode. A family from a small tribe could not say the matter belonged only to the largest groups; a large tribe could not claim a greater honor because it had more men. Shared representation will make the officers’ final report a national matter when they discover no soldier missing. This pattern of common responsibility differs from the later church’s calling, yet the principle that God’s people should carry one another’s burdens remains recognizable.\n\nLater, when the officers report that none of their men is missing, this equal muster will make the mercy a shared testimony. No tribe stands outside the final thanksgiving.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מַטֶּה (matteh) — tribe",
+          "explanation": "The word names an ancestral division of Israel. One thousand from each tribe makes the expedition a representative act of the whole nation, whatever the different sizes of the tribes.",
+          "scriptureReferences": [
+            "Numbers 1:4",
+            "Numbers 31:5"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 31:5",
+      "bibleText": "So there were delivered out of the thousands of Israel, a thousand of every tribe, twelve thousand armed for war.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 31:4",
+        "Numbers 31:8",
+        "Numbers 31:49",
+        "Judges 7:2"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The command is carried out: twelve thousand armed men are supplied, a thousand from each tribe. The verb translated “delivered” pictures the force being furnished from Israel’s larger tribal bodies. Numbers does not describe a debate over the order or a scramble for exemptions. Its terse report emphasizes that the people respond to Moses’ summons in the stated form. The number will matter again when the officers count the men after the battle and find none missing.\n\nThe smallness of the force relative to Israel’s census also directs attention away from overwhelming human numbers. Five Midianite rulers are named in verse 8, yet Israel sends a measured contingent rather than an army drawn from every eligible household. Biblical victory accounts repeatedly insist that strength alone cannot secure the Lord’s purpose. The soldiers must act, but their successful return will be received as a gift and marked by thanksgiving. Obedience begins in the ordinary work of furnishing the people whom God has called to the task.\n\nThe terse number conceals twelve separate acts of selection and readiness. Men had to leave their households at a moment when the camp had only recently endured a plague. Their participation therefore involved real uncertainty, even though the narrative later records an extraordinary return. The text does not suggest they already knew the outcome. Trust acts under the word received; gratitude comes afterward, when the officers can count the survivors and see how fully God has preserved them.\n\nThat connection between initial count and final roll call gives the repeated number narrative force. The men are never merely a statistic; the officers know whose absence would have been felt.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "שְׁנֵים־עָשָׂר אֶלֶף (shenem-asar elef) — twelve thousand",
+          "explanation": "The sum confirms the equal tribal quota. The same force is counted again after the campaign, so the number links Israel’s initial obedience with the officers’ later thanksgiving.",
+          "scriptureReferences": [
+            "Numbers 31:4-5",
+            "Numbers 31:49"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 31:6",
+      "bibleText": "And Moses sent them to the war, a thousand of every tribe, them and Phinehas the son of Eleazar the priest, to the war, with the holy instruments, and the trumpets to blow in his hand.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 10:9",
+        "Numbers 25:7-13",
+        "Numbers 31:19",
+        "Joshua 22:13"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses commissions the tribal contingents and sends Phinehas with them. Phinehas had acted decisively when an Israelite man publicly joined a Midianite woman at Peor, and the Lord had made a covenant of peace with his house.\n\nHis presence now joins the campaign to that earlier crisis. Eleazar, the high priest, remains associated with the camp and later receives the returning force. The text never names a military commander for this expedition; Phinehas is identified by his priestly lineage.\n\nHe carries “the holy instruments” and the trumpets. The precise objects called holy instruments are not identified, so the ark should not be asserted as part of the procession. The silver trumpets had already been appointed for sounding an alarm in war, with the promise that Israel would be remembered before the Lord. The scene makes the campaign accountable to divine presence and priestly order, not to magical confidence in sacred objects. Phinehas’s trumpet does not remove the soldiers’ need to obey, nor does victory exempt them from purification when they return.\n\nThe trumpet instruction in Numbers 10 had joined alarm in battle to remembrance before God. Its appearance here makes Phinehas more than a symbol of zeal. He serves within an established priestly pattern, reminding the army that its life depends on the Lord who hears. The holy instruments remain unnamed, which should restrain imaginative claims about hidden objects or techniques of victory. Scripture gives enough to understand the theological point without turning the equipment into an independent source of power.\n\nPhinehas also links two generations of priestly responsibility. Aaron has died, Eleazar serves as high priest, and his son now accompanies the force. The continuity does not make Phinehas infallible; it places him within an office that serves the Lord’s people. The trumpet’s sound directs attention away from individual heroism to the God before whom Israel’s armed men are remembered.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "כְּלֵי הַקֹּדֶשׁ (kele haqqodesh) — holy instruments",
+          "explanation": "The expression designates sacred equipment associated with the priest’s mission, but the objects are not specified. The separately mentioned trumpets recall the prescribed signal during war.",
+          "scriptureReferences": [
+            "Numbers 3:31",
+            "Numbers 10:9"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 31:7",
+      "bibleText": "And they warred against the Midianites, as the LORD commanded Moses; and they slew all the males.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 25:17-18",
+        "Numbers 31:19",
+        "Judges 6:1",
+        "Matthew 5:44"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The actual battle is reported in one compressed sentence. The narrator does not celebrate wounds, tactics, or the destruction itself; the point is that Israel acted “as the LORD commanded Moses.” The phrase “all the males” describes the men of the Midianite force encountered in this campaign. It cannot mean every male Midianite in every region, since Midian remains an identifiable opponent in Judges. The statement belongs to this local conflict and its result.\n\nThe brevity is striking beside the long account of cleansing and allocation that follows. Numbers spends much more space on how Israel handles the consequences of victory than on the fighting.\n\nThat proportion guards readers from making violence the chapter’s central attraction. God’s judgment on the Peor conspiracy is severe, yet even the victorious troops stand before a holy sanctuary with death upon their hands. The war belongs to an exceptional stage of Israel’s history; the risen Christ does not give His church a corresponding order to kill its enemies.\n\nThe later reappearance of Midian in Gideon’s day helps define the scope of the claim. The battle removed the hostile force and rulers involved in this episode, while other Midianite groups continued to exist. That distinction matters for reading the next verses as well: the captives came from the group defeated here, not from every branch of a widespread people. Careful attention to the narrative’s own limits is especially important when a text describes devastating violence.\n\nJudgment in this account is therefore serious, particular, and bounded by the Lord’s word. Those features must be kept together when the chapter is taught to a congregation.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "כָּל־זָכָר (kol-zakhar) — all the males",
+          "explanation": "In context the phrase describes males among the targeted Midianite population. Later Midianite history shows that it should not be stretched to all members of that people everywhere.",
+          "scriptureReferences": [
+            "Numbers 31:8",
+            "Judges 6:1"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 31:8",
+      "bibleText": "And they slew the kings of Midian, beside the rest of them that were slain; namely, Evi, and Rekem, and Zur, and Hur, and Reba, five kings of Midian: Balaam also the son of Beor they slew with the sword.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 23:10",
+        "Numbers 25:15",
+        "Numbers 31:16",
+        "Joshua 13:21-22",
+        "Revelation 2:14"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Five Midianite rulers fall, including Zur, the father of Cozbi, whose public union with an Israelite leader had marked the crisis at Peor. Their names show that the campaign struck the leadership connected with the offense, not an anonymous enemy. Joshua later identifies these men as princes under Sihon’s regional dominion. The list gives the battle a historical location among the political groups east of the Jordan, where Israel is camped before entering Canaan.\n\nBalaam’s death closes a long and tragic sequence. He had spoken God’s blessing over Israel and even wished to die the death of the righteous; nevertheless, he later supplied counsel that helped turn Israel toward Peor. The sword now reaches the man whose words were unable to curse God’s people but whose greed found another route to harm them. Revelation recalls his teaching as a warning to churches about compromise with idolatry and sexual immorality. Spiritual insight without surrendered loyalty cannot secure a faithful end.\n\nZur’s name makes the story of Cozbi more than an isolated act of defiance. A ruler’s household had been implicated in the approach to Israel’s camp, and now that ruler falls among Midian’s leaders. Balaam’s end also measures the distance between a true utterance and a true life. God had used him to pronounce blessing, yet he did not submit his desires to the God whose word he spoke. The New Testament repeatedly warns that religious speech cannot excuse a life turned toward gain.\n\nBalaam’s fall is especially painful because his earlier oracles had contained genuine light. He knew Israel’s God would bless the people and foresaw a ruler rising from Jacob. His death shows that correct speech about God can coexist with a heart governed by reward. The account therefore warns teachers and hearers alike to test the direction of a life, not only the impressiveness of its words.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "בִּלְעָם (Bilam) — Balaam",
+          "explanation": "The prophet’s name here appears at the end of his story. His final association with Midian must be read alongside the later explanation of his counsel at Peor.",
+          "scriptureReferences": [
+            "Numbers 31:16",
+            "Joshua 13:22"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 31:9",
+      "bibleText": "And the children of Israel took all the women of Midian captives, and their little ones, and took the spoil of all their cattle, and all their flocks, and all their goods.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 31:15-18",
+        "Deuteronomy 20:13-14",
+        "Deuteronomy 21:10-14",
+        "Luke 4:18"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Israel’s soldiers take women, children, herds, flocks, and goods after the men are killed. This follows a common ancient pattern of warfare, and the verse records the soldiers’ action before Moses evaluates it.\n\nThe captives include people who had no control over their leaders’ decisions; their presence prevents the account from becoming a simple story of victory. When the party returns, Moses will object sharply to the survival of the adult women because of Peor.\n\nThe captured animals will later be counted and divided, but the first concern here is moral judgment. Human beings appear among the spoil in the language of an ancient war report. That language should not make readers forget their vulnerability. Israel’s law elsewhere requires humane treatment of a woman taken captive and forbids selling her after a broken marriage. The church’s witness under Christ is different from Israel’s military commission: it proclaims liberty to captives and insists on the dignity of those whom war has made powerless.\n\nMoses’ later rebuke shows that the soldiers’ treatment of the captives cannot be judged from this verse alone. The account first tells what happened, then tests it against the purpose of the expedition. This narrative order creates tension: the reader sees a familiar ancient outcome but is made to wait for the leader’s response. It also challenges easy assumptions that military custom equals obedience. Practices accepted by a culture still require moral examination, especially when the most vulnerable bear their cost.\n\nThe later command about the captives should not lead us to imagine that the army already understood its implications. The soldiers may have followed ordinary war practice; Moses judges that practice inadequate for a campaign rooted in Peor. This tension reveals a recurring biblical problem: people can obey the visible part of an instruction while missing the moral purpose that gives it shape.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיִּשְׁבּוּ (vayyishbu) — they took captive",
+          "explanation": "The verb identifies people seized in war. It describes what the soldiers did; the narrative has yet to give Moses’ judgment concerning whom they brought back.",
+          "scriptureReferences": [
+            "Numbers 31:12",
+            "Deuteronomy 21:10"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 31:10",
+      "bibleText": "And they burnt all their cities wherein they dwelt, and all their goodly castles, with fire.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 31:7",
+        "Genesis 25:16",
+        "Judges 6:1",
+        "Matthew 5:9"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The troops burn both settled places and the encampments associated with this Midianite group. “Goodly castles” in the KJV can suggest stone fortresses, but the underlying word can denote tribal camps or tent settlements. Midian’s life included mobile herding as well as more fixed sites. Destroying both kinds of dwelling removes the immediate base from which the Peor conspiracy had been carried out and prevents a quick return by the defeated leaders.\n\nThe verse offers no triumphal description of flames or suffering. It records the thoroughness of the action and then moves to the goods carried away. Later Scripture still knows Midianites, so this burning should not be expanded into a claim that the entire people disappeared. A sober reading also keeps the cost in view: homes and places of livelihood were lost. God’s specific judgment in Israel’s theocratic history does not give present believers authority to sanctify devastation. Christ’s people are called to make peace and to entrust final judgment to Him.\n\nMidian’s settlements were connected to households, animals, exchange, and memory. Burning them was therefore more than the disabling of military sites, even if it also prevented renewed attack. The narrative reports the act without giving voices to those who lost shelter. That silence is a reason for humility, not for inventing a scene. The Lord’s future judgment is certain, but His people today are instructed to seek peace, provide shelter, and refuse to turn an ancient command into a modern weapon.\n\nThe absence of a detailed siege story further shifts the emphasis. The narrator wants the reader to follow the consequences of the action, especially the return of captives and the need for cleansing.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "טִירֹתָם (tirotam) — their encampments",
+          "explanation": "The plural points to tribal settlements or camps alongside the cities. It helps explain why the action affected both fixed habitation and a more mobile Midianite way of life.",
+          "scriptureReferences": [
+            "Genesis 25:16",
+            "Ezekiel 25:4"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 31:11",
+      "bibleText": "And they took all the spoil, and all the prey, both of men and of beasts.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 31:12",
+        "Numbers 31:26-27",
+        "Numbers 31:50",
+        "Joshua 22:8"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The narrative distinguishes the captured goods from the living prey, “both of men and of beasts.” A battle account could end with the defeat of the enemy; Numbers continues because the handling of what has been taken is a major part of its moral and religious concern. People, livestock, and portable possessions are now in Israelite hands. Their disposition cannot be left entirely to the choice of individual fighters.\n\nThe later inventory will count the animals and surviving captives, allocate two equal halves, and set apart portions for those who serve at the sanctuary. Valuable jewelry will be offered separately by the officers. This verse therefore stands at the hinge between battle and accountability. Israel must carry back what it has seized and place it before Moses, Eleazar, and the congregation. Possession after a divinely directed victory still requires obedience, honest accounting, and attention to the Lord’s claim. The same principle exposes the danger of using a good outcome to excuse greed.\n\nThe pair of terms for what was carried away helps the later instructions make sense. Goods such as gold can be owned by individual fighters and may become voluntary offerings; living beings are counted and divided under a public command. The distinction is not merely linguistic. It determines who is responsible for each category and which rules apply. A reader who treats all the spoil as one undifferentiated pile will miss the structure of the second half of the chapter.\n\nThe later exact totals make this carrying away a matter open to examination. Before anyone can call the gain a blessing, the community must decide how it is received and shared.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "שָׁלָל (shalal) — spoil",
+          "explanation": "The term can cover goods taken after battle. In this account it is paired with a word for living prey, preparing for separate treatment of property, animals, and captives.",
+          "scriptureReferences": [
+            "Numbers 31:12",
+            "Joshua 22:8"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 31:12",
+      "bibleText": "And they brought the captives, and the prey, and the spoil, unto Moses, and Eleazar the priest, and unto the congregation of the children of Israel, unto the camp at the plains of Moab, which are by Jordan near Jericho.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 22:1",
+        "Numbers 26:3",
+        "Numbers 31:13",
+        "Numbers 31:27"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The expedition returns to the plains of Moab, east of the Jordan opposite Jericho. This geographical reminder matters: Israel is still poised at the entrance to Canaan, and the Peor disaster has not been forgotten.\n\nMoses, Eleazar, and the congregation receive the captives and possessions together. The soldiers do not simply disperse to their tents with private gains. Their return is a public event under the oversight of civil and priestly leadership.\n\nThe sequence “captives, prey, and spoil” separates persons, animals, and goods even while all are brought back from the field. The people and objects will need examination and cleansing before entering the camp where the sanctuary stands. The congregation’s presence also anticipates its share of the captured livestock. What began as a representative war remains a matter for the whole covenant community. Before Israel crosses the Jordan, the Lord teaches it to handle victory under His order as carefully as it handled the summons to fight.\n\nThe phrase “by Jordan near Jericho” fixes the scene at the threshold of a promised inheritance. The contrast is sharp: Israel is about to receive land by God’s promise, yet its camp is still dealing with the stain of idolatry and the consequences of war. Geography thus carries theological force without becoming an allegory. The people can see the land ahead, but their preparation includes repentance, purification, and an orderly accounting of what they have brought back.\n\nJericho across the river is a reminder that the larger journey is not finished. Israel has overcome one immediate threat, yet must still enter the land under Joshua’s leadership.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "עַרְבֹת מוֹאָב (arvot Moav) — plains of Moab",
+          "explanation": "This location is Israel’s staging ground east of Jericho. Naming it again keeps the campaign connected to Peor and to the approaching crossing into Canaan.",
+          "scriptureReferences": [
+            "Numbers 22:1",
+            "Numbers 33:48"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 31:13",
+      "bibleText": "And Moses, and Eleazar the priest, and all the princes of the congregation, went forth to meet them without the camp.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 5:2-4",
+        "Numbers 19:11-12",
+        "Numbers 31:19",
+        "Hebrews 13:12"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses, Eleazar, and the tribal leaders go out to meet the army beyond the camp. The movement is deliberate. Those who have touched the dead, along with captives and equipment from the battle, cannot immediately enter the holy precinct of Israel’s tents. Chapter 19 had already laid down a seven-day cleansing for contact with a corpse; chapter 31 will apply that rule to the returning force. The leaders meet the soldiers where the necessary reckoning can begin.\n\nGoing outside also makes the reception public and personal. Moses does not wait for a distant report, and Eleazar’s presence shows that priestly guidance will be needed. The ensuing rebuke demonstrates that victory alone does not settle whether the soldiers have understood their assignment. God’s dwelling among His people governs the boundary of the camp even after a successful expedition. The meeting is therefore both welcome and examination, a scene where gratitude, grief, and accountability stand together.\n\nMeeting the army beyond the perimeter also protects those already inside. The camp is not a space that victors may enter by status or reputation; God’s presence gives its boundary meaning. The same rule reaches the soldiers, the surviving captives, and objects taken in battle. No group is exempt because of rank. Moses and Eleazar stand at that boundary to carry out leadership that includes both reception and restraint, showing care for the whole community rather than mere celebration of success.\n\nThe leaders’ choice to come out also prevents a triumphal procession from bypassing the sanctuary’s demands. Their presence makes the next questions unavoidable before the army settles in.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מִחוּץ לַמַּחֲנֶה (michuts lammachaneh) — without the camp",
+          "explanation": "The phrase marks the boundary outside Israel’s ordered habitation. Those needing cleansing remain there until the prescribed process is complete.",
+          "scriptureReferences": [
+            "Numbers 5:3",
+            "Numbers 31:24"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 31:14",
+      "bibleText": "And Moses was wroth with the officers of the host, with the captains over thousands, and captains over hundreds, which came from the battle.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 25:1-3",
+        "Numbers 31:15-16",
+        "1 Corinthians 10:8",
+        "Revelation 2:14"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses is angry with the commanders over the way the campaign has been carried out. He addresses captains of thousands and hundreds, the officers responsible for decisions made on the field, rather than directing his anger at ordinary soldiers or the captives. The next question reveals the reason: they have preserved the adult women from the group whose participation in the Peor seduction had brought death into Israel’s camp. A military success has left the central spiritual danger unresolved.\n\nThe narrative allows no easy satisfaction with the victory. Leaders can accomplish an assigned task outwardly and still fail to understand its purpose. Moses’ anger is tied to a specified history, not to contempt for women as a class.\n\nHis further order in verses 17–18 is among the hardest passages in Numbers and requires sober reading. The text neither asks readers to enjoy the violence nor invites present-day imitation. Under Christ, correction of a church’s spiritual compromise is carried out through truth, repentance, and discipline, never armed reprisal.\n\nThe captains had authority over thousands and hundreds, so their choices affected everyone under them and many people they captured. Moses’ direct rebuke shows that responsibility grows with command. A leader may report a successful operation and still have to answer for a serious failure of judgment. The later offering from these same officers will not erase the question raised here; it will show that they continue to submit themselves and their gain to God after correction.\n\nThe officers’ later humility before Moses makes this rebuke part of a continuing relationship of accountability. Correction need not end service when leaders are willing to answer honestly.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיִּקְצֹף (vayyiqtsof) — was wroth",
+          "explanation": "The verb expresses Moses’ anger at the officers’ decision. The following words specify its object, so it should not be taken as a free-standing judgment on all Midianite women.",
+          "scriptureReferences": [
+            "Numbers 31:15",
+            "Exodus 16:20"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 31:15",
+      "bibleText": "And Moses said unto them, Have ye saved all the women alive?",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 25:1-3",
+        "Numbers 25:9",
+        "Numbers 31:16",
+        "Revelation 2:14"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses’ question strikes at the officers’ central mistake. They have spared all the women and apparently regarded that choice as an ordinary consequence of victory.\n\nYet this was no ordinary encounter with a distant enemy. At Peor, women from the hostile group had been used to draw Israelite men into sexual sin and the worship of Baal. The question exposes the difference between carrying out a battle and understanding why it was commanded.\n\nThe wording is severe, and the following verses will make it more severe still. It must be heard as a rebuke tied to the known Peor plot, not as a general suspicion of women or foreigners. Israel itself had borne judgment for its participation: twenty-four thousand died in the plague. Moses’ concern is that the same lure might be brought back into the camp. Christian communities likewise must take moral compromise seriously, but their means of correction are governed by the teaching and example of Christ, who calls sinners to repentance.\n\nPeor had revealed how religious compromise could enter through intimate relationships. The danger was not that a foreign woman was inherently unclean; Israel’s Scriptures include faithful women from outside the nation. The danger here was an organized invitation to abandon the Lord. Moses asks about the specific captives because of that history. This distinction guards against turning his rebuke into prejudice and keeps the focus on idolatry and covenant betrayal.\n\nThe question also shows how quickly a community can forget the manner in which it was harmed. The danger at Peor did not arrive as an openly hostile army. It came through appealing relationships that turned worship toward another god. If the officers judged only by battlefield standards, they would miss the earlier form of attack. The episode asks for discernment about compromise, not suspicion toward women in general. Israel’s own men had entered the sin willingly, and their deaths in the plague were not forgotten. That earlier judgment makes the question more searching: will the army now carry the same temptation back as an ordinary prize of victory? Moses presses the officers to remember what the campaign was meant to address. The question reaches the purpose of obedience, beyond the outward report that an enemy force has been defeated.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הַחִיִּיתֶם (hachiyyitem) — have ye saved alive",
+          "explanation": "The question concerns the officers’ decision to preserve the women as captives. Its force becomes clear only from the explanation about Peor in the following verse.",
+          "scriptureReferences": [
+            "Numbers 31:9",
+            "Numbers 31:16"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 31:16",
+      "bibleText": "Behold, these caused the children of Israel, through the counsel of Balaam, to commit trespass against the LORD in the matter of Peor, and there was a plague among the congregation of the LORD.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 25:1-9",
+        "Numbers 31:8",
+        "2 Peter 2:15",
+        "Revelation 2:14"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Here the hidden link between Balaam and Peor is made explicit. Unable to reverse God’s blessing by prophetic speech, Balaam advised a course that would lead Israelites to break faith with the Lord themselves. The women named in Moses’ rebuke were involved in that scheme. Numbers 25 recounts the resulting idolatry, sexual sin, and plague; Numbers 31 identifies the counsel behind it. Balaam’s appearance among the dead in verse 8 is therefore central to the account.\n\nThe word “trespass” describes a breach of covenant loyalty. Israel was not a passive victim: its own members chose to join the worship of Baal and suffered judgment. Yet those who deliberately engineered the temptation also bear responsibility. Revelation 2:14 recalls Balaam’s teaching when warning a church against eating things offered to idols and sexual immorality. The enduring lesson is about the danger of an invitation that makes disobedience seem compatible with God’s blessing. Christ calls His people to remain faithful where desire, gain, and false worship meet.\n\nThe episode is especially sobering because Balaam had earlier declared that God would not curse Israel. His counsel exploited a different weakness: if Israelites embraced another god, they would bring judgment upon themselves. The later warning to the church in Revelation follows this logic. A community may resist an open attack yet drift through practices that make false worship attractive. Faithfulness therefore requires discernment about invitations that promise pleasure or advantage while asking for divided loyalty.\n\nThe word for breach of faith belongs to the vocabulary of covenant loyalty. Israel’s sin was more than a lapse in appetite; joining Baal’s worship turned from the Lord who had redeemed them. Balaam’s counsel mattered because it aimed at that relationship. The New Testament warning is likewise addressed to a people called to belong wholly to Christ amid a culture offering other forms of allegiance.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מַעַל (maal) — trespass",
+          "explanation": "The noun denotes a breach of trust or faithfulness. Here it identifies Israel’s covenant disloyalty at Peor, which Balaam’s counsel helped provoke.",
+          "scriptureReferences": [
+            "Numbers 5:6",
+            "Joshua 7:1"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 31:17",
+      "bibleText": "Now therefore kill every male among the little ones, and kill every woman that hath known man by lying with him.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 25:16-18",
+        "Numbers 31:18",
+        "Deuteronomy 29:29",
+        "Matthew 5:44",
+        "Romans 12:19"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses orders the death of the male children and the women who have had sexual relations. The command is among Scripture’s most disturbing records. The narrative connects the adult women to the Peor conspiracy, but it does not say that every individual woman had personally participated. Nor does it explain the guilt of the boys. The order belongs to a specific ancient judgment on a hostile community; it cannot be softened by pretending the children are not children.\n\nSeveral limits must be kept clear. This is Moses’ direction within Israel’s theocratic campaign, following a divine charge to avenge Peor; it is no pattern for Christian warfare or for treating people of another faith. The surviving girls in the next verse also show that this was not a blanket command to destroy every Midianite. Readers may feel the moral weight without claiming to know every reason behind the judgment. The New Testament directs Christ’s followers to love enemies, refuse private vengeance, and entrust final judgment to God. His authority over life never becomes ours to assume.\n\nThe severity of this order should never be used to accuse grieving readers of insufficient faith. Scripture itself often places divine judgment beside lament, and the death of children is no minor detail. The text gives the command in the setting of Peor and the survival of Israel before its entrance into Canaan; it does not supply a full account of each child’s life. Where explanation ends, reverence and moral seriousness remain. Jesus’ command to love enemies governs the practice of His disciples now.\n\nThe contrast with Christ’s kingdom must be stated without implying that the God of the Old Testament has changed character. Scripture presents one holy Lord who judges evil and also calls His people to mercy. What changes is the covenant role given to His people: Israel here receives a limited judicial commission as a nation, while the church receives a mission of witness to all nations. Final judgment belongs to Christ. No modern group may claim this verse as a license to kill children or enemies.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "כָּל־זָכָר בַּטָּף (kol-zakhar battaph) — every male among the little ones",
+          "explanation": "The phrase explicitly includes boys among the captives. Its plain force should be acknowledged rather than hidden under a general term for combatants.",
+          "scriptureReferences": [
+            "Numbers 31:9",
+            "Numbers 31:18"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 31:18",
+      "bibleText": "But all the women children, that have not known a man by lying with him, keep alive for yourselves.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 31:19",
+        "Numbers 31:35",
+        "Deuteronomy 21:10-14",
+        "Matthew 18:10"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The girls who have not known a man are spared. This distinction marks a limit within the harsh command, though it does not erase the grief and displacement of the survivors.\n\nThe text gives no details about their future households. Later Israelite law regulates the treatment of women taken in war, requiring a period of mourning and forbidding sale if a marriage ends. Those provisions do not make captivity painless, but they show that a captive’s vulnerability cannot be treated as permission for unrestrained exploitation.\n\nThe phrase “for yourselves” reflects an ancient social world in which captives could be absorbed into families and labor arrangements. It must not be made into a claim that the girls were sexually available to the soldiers. The following verse requires their purification before entry into camp, and the later count includes them among the people whose disposition is publicly regulated. Christ’s command to love the vulnerable presses readers to attend to these young survivors as persons, even where the ancient account speaks in the language of war.\n\nThe preservation of these girls should be distinguished from a claim that their capture was a blessing to them. They had lost kin and home in a campaign they did not choose. The subsequent requirement to purify them and include them in an official count shows that they were not simply released at the battlefield. Their future in Israel is left mostly undescribed. That silence invites careful speech and a refusal to use the spared lives as an easy answer to every question raised by the preceding verse.\n\nThe text’s distinction by sexual experience also reflects its concern to prevent a renewal of the Peor seduction. It does not tell us that every older captive had joined that plot, nor does it describe a hearing for each person. Those limits in the record should restrain confident claims about individual guilt. The surviving girls are not a rhetorical solution to the loss of their families. Their vulnerability calls for a reading attentive to the protections for captives elsewhere in the law and to Christ’s concern for the powerless.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הַטַּף בַּנָּשִׁים (hattaph bannashim) — the women children",
+          "explanation": "The expression singles out female children among the young captives. The subsequent count in verse 35 concerns these survivors, not the entire population of Midian.",
+          "scriptureReferences": [
+            "Numbers 31:17",
+            "Numbers 31:35"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 31:19",
+      "bibleText": "And do ye abide without the camp seven days: whosoever hath killed any person, and whosoever hath touched any slain, purify both yourselves and your captives on the third day, and on the seventh day.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 5:2-3",
+        "Numbers 19:11-12",
+        "Numbers 31:24",
+        "Hebrews 9:13-14"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "After the orders concerning captives, Moses turns immediately to cleansing. Anyone who killed a person or touched a body must remain outside the camp for seven days. The same procedure applies to the captives, who also may have been exposed to the dead. Sprinkling on the third and seventh days follows the law of the red heifer in chapter 19. Military success has not made contact with death compatible with the sanctuary at Israel’s center.\n\nRitual impurity from a corpse is distinct from personal guilt for murder. The law applies to soldiers who obeyed the campaign command, showing that authorized action can still require cleansing before worship. The boundary also protects the community from treating violence as spiritually ordinary. Israel’s holy God is the giver of life; death cannot simply be carried into His dwelling without acknowledgment. Hebrews uses the cleansing rites as a point of comparison for the deeper cleansing Christ supplies to the conscience. The soldiers must wait, submit to the appointed process, and enter only when clean.\n\nThe seven-day interval gives time to make a real transition from the realm of battle to the ordered life around the sanctuary. The third-day and seventh-day sprinklings are fixed points within that interval, not optional acts of personal feeling. Captives undergo the same temporal passage, though the account does not describe their grief. The rite reminds Israel that death has consequences even when its soldiers have acted under a command, and that access to God’s dwelling comes by His provision.\n\nThe purification of captives makes the rule wider than a judgment on the fighters. Exposure to death, rather than nationality, governs the rite. This matters in a chapter where enemies have been defeated: even those who survive from Midian are brought under the same process before entering Israel’s camp. The sanctuary boundary is not drawn by a simple distinction between victor and captive, but by the Lord’s order regarding impurity.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "תִּתְחַטְּאוּ (titchatteu) — purify yourselves",
+          "explanation": "The verb describes the required rite after contact with death. Here it includes both the returning fighters and their captives and follows the third- and seventh-day sequence.",
+          "scriptureReferences": [
+            "Numbers 19:12",
+            "Numbers 31:23"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 31:20",
+      "bibleText": "And purify all your raiment, and all that is made of skins, and all work of goats' hair, and all things made of wood.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Leviticus 11:32",
+        "Numbers 19:18-19",
+        "Numbers 31:23",
+        "Exodus 26:7"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The cleansing extends from people to their belongings: clothing, skin articles, goats’ hair work, and wooden objects. These are the ordinary materials of a traveling camp, including garments, containers, coverings, and tent fabrics. Contact with death does not stay neatly confined to the person who fought. Objects carried through the battle also must be addressed before they enter the camp. The instruction complements the rites for persons in the preceding verse.\n\nIts range displays the practical shape of holiness in Israel. Priestly law concerns the things people touch, wear, and bring home. No claim is made that every object is morally evil. The problem is ceremonial contamination in a community where the Lord has chosen to dwell. Eleazar will next distinguish objects that can withstand fire from those cleansed by water. The material details keep the spiritual lesson from becoming vague: a people living near God must take care over the consequences of its actions, even when those consequences cling to familiar possessions.\n\nThe range of materials also shows how thoroughly the camp’s ordinary life could be affected by a single expedition. A leather container, a goats’ hair covering, and a wooden tool each belonged to daily use, yet each had to be considered before being brought inside. Holiness in Numbers is spatial and practical. It does not float above bodies and belongings. The commands train Israel to recognize that what happens beyond the camp can alter what it carries into the place of worship.\n\nThe later list of metals will supply a different procedure for goods that can bear fire. Here the emphasis falls on materials that would be handled, worn, or slept beneath. Together the lists leave little room for a careless return to ordinary life. The community must reckon with the traces of death in the very objects it intends to keep and use.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "בֶּגֶד (beged) — raiment",
+          "explanation": "The noun covers garments or cloth. In this list it is one material among several that may have accompanied the soldiers and requires cleansing after contact with the dead.",
+          "scriptureReferences": [
+            "Numbers 19:19",
+            "Numbers 31:24"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 31:21",
+      "bibleText": "And Eleazar the priest said unto the men of war which went to the battle, This is the ordinance of the law which the LORD commanded Moses;",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 19:2",
+        "Numbers 27:19-21",
+        "Numbers 31:13",
+        "Joshua 22:31"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Eleazar addresses the soldiers as priest and interprets the ordinance the Lord had given through Moses. Moses has announced the seven-day separation; Eleazar now explains how different captured materials are to be purified.\n\nHis voice is fitting at this point, for the priesthood guards the sanctuary’s holiness and must instruct Israel in matters of clean and unclean. The words do not present a new private rule invented by Eleazar. He expressly roots the directions in the Lord’s command to Moses.\n\nEleazar’s public role also prepares Israel for life after Moses, whose approaching death was announced at the start of the chapter. The community must receive God’s law through appointed leaders rather than depend on one man’s constant presence.\n\nThe chapter has already shown Phinehas acting with the expedition and Eleazar receiving it at camp; priestly service encompasses both the moment of danger and the slow work of restoration afterward. Holy instruction remains necessary when the visible crisis has passed.\n\nEleazar’s instruction comes as the narrative shifts from Moses’ confrontation with the officers to the disciplined restoration of the camp. Priesthood is shown here in teaching and supervision, not only in sacrifice. The men who went to war must listen to a priest about materials, water, and fire. That dependence may seem less dramatic than the battle, but it is essential if Israel is to live near the Lord. A community needs faithful interpreters of God’s revealed commands after the crisis as much as during it. The command’s source is stated in the very sentence Eleazar speaks: the Lord gave it through Moses. That acknowledgment guards against a priestly claim to independent authority. Eleazar is neither improvising a cleansing rule nor replacing Moses before his death. He serves by transmitting and applying the law already received. In the next chapter, the people will face another complex decision about land and loyalty; this scene prepares them to recognize that faithful guidance may come through several appointed servants rather than through one voice alone. The movement from Moses to Eleazar also anticipates the people’s coming life under Joshua. God’s word will remain available when the original leader is gone, and the community will still need priests who teach its implications faithfully. The authority of the instruction lies in the Lord who gave it, while the human servants must explain and practice it. This makes the cleansing law an act of continuity rather than a departure from Moses’ commission.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "חֻקַּת הַתּוֹרָה (chuqqat hattorah) — ordinance of the law",
+          "explanation": "This expression marks a binding instruction concerning purification. It links Eleazar’s directions with the earlier ordinance for cleansing after contact with death.",
+          "scriptureReferences": [
+            "Numbers 19:2",
+            "Numbers 31:23"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 31:22",
+      "bibleText": "Only the gold, and the silver, the brass, the iron, the tin, and the lead,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 31:20",
+        "Numbers 31:23",
+        "Numbers 31:50-51",
+        "1 Chronicles 26:26-27"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Eleazar lists six metals, beginning with gold and silver and moving through bronze, iron, tin, and lead. The list identifies the kinds of captured objects that can survive fire. These substances could appear as ornaments, utensils, tools, and fittings. Their value does not exempt them from the purification required of everything brought from the battlefield. Even precious gold remains subject to the same concern for holiness as an ordinary implement.\n\nThe verse is preparatory: the actual treatment comes in verse 23. Its patient inventory also counters an impulse to rush valuable spoil into private use. Israel had just suffered at Peor when desire outran covenant loyalty; now even desirable objects must pass through the Lord’s appointed process. The distinction between durable metals and perishable materials is practical, not a spiritual ranking of substances. God’s law reaches tangible possessions without declaring material goods intrinsically corrupt. Later, the commanders will present worked gold to the sanctuary as a grateful offering after it has been received under this discipline.\n\nThe sequence of metals also prepares the contrast in the following verse. Gold and lead differ in worth, yet both endure heat and so belong to the same procedural group. The rule is based on what the item can withstand, not on its market price or the prestige of its owner. In Israel’s sacred order, even a costly ornament must submit to purification before it can become a grateful gift. This anticipates the gold brought by the officers at the chapter’s close.\n\nGold will return at the close of the chapter as the material of the officers’ gift. This creates a quiet connection between purification and thanksgiving: valuable things must first be received in a holy way before they are placed before the Lord. The list also refuses to idealize wealth. Gold can serve worship, yet its brightness does not cleanse itself. A possession may be useful and costly while still needing to be handled under God’s instruction. The same is true of gifts offered in gratitude after a dangerous success.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "זָהָב (zahav) — gold",
+          "explanation": "Gold heads the list of metals because it can withstand the prescribed fire and because worked gold later becomes part of the officers’ offering.",
+          "scriptureReferences": [
+            "Numbers 31:23",
+            "Numbers 31:50"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 31:23",
+      "bibleText": "Every thing that may abide the fire, ye shall make it go through the fire, and it shall be clean: nevertheless it shall be purified with the water of separation: and all that abideth not the fire ye shall make go through the water.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 19:9",
+        "Numbers 19:17-19",
+        "Numbers 31:22",
+        "Hebrews 9:13-14"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Objects able to endure fire must pass through it; they must also be cleansed with the “water of separation,” the special water associated with the red heifer rite. Fire alone is therefore not the whole ceremony. Things that would be damaged by heat are passed through water. Eleazar’s distinction is suited to the material being handled, while both routes acknowledge that the objects have come from a scene of death and must be purified before ordinary use within Israel.\n\nThe double treatment of metal is a safeguard against treating purification as a mere change of ownership. The sanctuary camp cannot receive polluted goods simply because Israel won them. Yet this verse is a ritual instruction, not a timeless command that every believer purify household possessions by flame. Hebrews points beyond such external cleansing to Christ, whose blood cleanses the conscience for service to the living God. The older rite gives concrete form to the truth that what enters a holy community cannot be taken for granted.\n\nThe red-heifer water had already been prepared for a community exposed to death during wilderness travel. Its use after this campaign connects a sudden military event to an established provision of mercy. Fire and washing attend to the object’s material, while the water of separation marks the required ritual cleansing. The procedures are concrete and limited; they do not claim to remove a guilty conscience. Hebrews speaks of Christ doing what such outward rites could only anticipate, opening a cleansed way to serve God.\n\nFire can endure as a biblical image of testing, but this passage describes an actual purification procedure for metal objects. It should not be turned into a hidden prophecy about each piece of spoil. The water of separation points back to the red-heifer ordinance, which was provided for the uncleanness caused by death in Israel’s camp. Such provisions preserved fellowship with a God who chose to dwell among mortal people. Hebrews then directs believers to the effective cleansing of Christ, whose sacrifice reaches the inner person.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מֵי נִדָּה (me niddah) — water of separation",
+          "explanation": "The expression identifies the water used in the prescribed cleansing from corpse impurity. Here it accompanies fire for durable goods rather than being replaced by it.",
+          "scriptureReferences": [
+            "Numbers 19:9",
+            "Numbers 31:19"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 31:24",
+      "bibleText": "And ye shall wash your clothes on the seventh day, and ye shall be clean, and afterward ye shall come into the camp.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 19:19",
+        "Numbers 31:19",
+        "Hebrews 10:19-22",
+        "Hebrews 13:12"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "On the seventh day the soldiers wash their clothes, complete the appointed purification, and may enter the camp. The sequence ends where the return began: outside the tents of Israel, near a sanctuary guarded from death’s contamination.\n\nThe waiting period could not be shortened by the army’s success or by Moses’ approval of the battle. The Lord’s ordered presence governs how the victors come home.\n\nThe final words, “ye shall be clean,” offer restoration rather than permanent exclusion. People who have handled death can return to the community after the prescribed rite. That rhythm anticipates the larger hope of Scripture: God does not intend His people to remain outside His presence. Christ suffered outside the gate and opened the way for His people to draw near through His own sacrifice. Numbers does not identify the washing itself with that final work; it teaches, in its own setting, that cleansing and access are gifts received on God’s terms.\n\nEntering the camp after seven days is a restoration to shared life, meals, and worship under the Lord’s presence. The wording is quiet after the violence of the battle, yet it supplies an important ending to the purification section. The soldiers cannot remain forever defined by contact with the dead, and the camp cannot simply forget it. Cleansing marks both realities. God gives a path back without pretending that the encounter with death left no trace.\n\nThe washing of clothes on the seventh day shows that completion involves visible action as well as elapsed time. The soldiers had waited outside, been sprinkled, and now launder what they wore. Their return is therefore neither an automatic privilege of the victorious nor a permanent banishment because they touched the dead. The prescribed path restores them to the people. Christian access to God rests on Christ’s once-for-all sacrifice, yet the old pattern still teaches the seriousness of sin and death before a holy Lord.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וּטְהַרְתֶּם (utehartem) — ye shall be clean",
+          "explanation": "The promised clean status follows the full seven-day rite and washing of garments. It permits the returning fighters to reenter the ordered camp.",
+          "scriptureReferences": [
+            "Numbers 19:19",
+            "Numbers 31:13"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 31:25",
+      "bibleText": "And the LORD spake unto Moses, saying,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 31:1",
+        "Numbers 31:19-24",
+        "Numbers 31:26-30",
+        "1 Corinthians 14:40"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "A fresh divine speech turns from purification to the distribution of the living spoil. The campaign began with the Lord’s word, and the allotment now begins the same way. Israel is not left to decide by force, seniority, or private appetite who receives what the army has brought back. The section that follows is longer than the battle report because orderly handling of the aftermath is central to the chapter.\n\nThe timing is significant. The returning troops have been told to cleanse themselves and their belongings before entering camp; the narrative now addresses what is to be done with the animals and surviving captives. God’s ownership of Israel’s victory reaches into the arithmetic of shares and the support of those who tend the sanctuary. Moses again acts as recipient and transmitter of the command, even though his death draws near. Faithful leadership attends to unglamorous administration as well as to moments of crisis.\n\nThe repeated divine speech also frames the financial and human accounting as part of obedience, not an administrative appendix. The Lord’s concern extends to who receives the animals, who supports the Levites, and how the captured people are assigned.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיְדַבֵּר יְהוָה (vayedabber YHWH) — the LORD spake",
+          "explanation": "The repeated speech heading introduces a new stage of the same episode. The Lord who ordered the campaign also specifies how its living spoil is to be handled.",
+          "scriptureReferences": [
+            "Numbers 31:1",
+            "Numbers 31:26"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 31:26",
+      "bibleText": "Take the sum of the prey that was taken, both of man and of beast, thou, and Eleazar the priest, and the chief fathers of the congregation:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 1:2",
+        "Numbers 31:27",
+        "Numbers 31:32-35",
+        "Numbers 31:50"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses, Eleazar, and the chief fathers are to take an inventory of the captured people and animals. The threefold oversight gives the reckoning public weight: civil leader, priest, and representatives of the congregation all have a place. The Hebrew idiom behind “take the sum” resembles the language used in Israel’s censuses. Here it measures what has been seized, a sobering reminder that the arithmetic includes vulnerable human beings as well as livestock.\n\nThe account later gives exact figures and portions, showing that nothing in this category is meant to vanish into unexamined private possession. The jewelry and other portable goods are handled separately. Counting precedes division and tribute, because fair distribution requires knowing what is actually present. Yet the numbers cannot express the grief of the captives. The reader must hold together the administrative precision of the text and the human cost behind it. God’s people should pursue honest stewardship without letting a ledger replace concern for persons.\n\nChief fathers are named in the command even though the later transfer is narrated chiefly through Moses and Eleazar. Their inclusion makes the count a matter for the representative community.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "שְׂא אֵת רֹאשׁ (se et-rosh) — take the sum",
+          "explanation": "Literally an idiom of lifting the head for a count, used elsewhere for censuses. Here the count concerns living spoil under shared public oversight.",
+          "scriptureReferences": [
+            "Numbers 1:2",
+            "Numbers 31:49"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 31:27",
+      "bibleText": "And divide the prey into two parts; between them that took the war upon them, who went out to battle, and between all the congregation:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 31:4-5",
+        "Numbers 31:28-30",
+        "1 Samuel 30:24-25",
+        "Joshua 22:8"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The living spoil is divided equally between those who fought and the congregation that remained in camp. The soldiers carried the immediate danger and will receive half.\n\nThe whole people also suffered from Peor and shared the covenant responsibility represented by the campaign. Their half reflects that wider stake. A similar principle later appears when David rules that those who guarded the baggage share with those who went into battle.\n\nEqual halves do not mean identical work. The law recognizes distinct service without allowing the armed men to claim everything for themselves. It also prevents those who stayed behind from dismissing the cost borne by the fighters. Both shares remain under God’s claim, and each will yield a contribution for sanctuary service, though at different rates. The arrangement makes victory a matter of communal stewardship. The Lord’s gifts call for justice among participants and care for people whose work is easily overlooked.\n\nThe division has a later echo in David’s decision after recovering captives and goods from Amalekites. Those who stayed with supplies shared with those who fought. In Numbers the rule is given directly by the Lord for this particular expedition, yet the underlying concern is similarly communal. Visible danger is not the only kind of contribution to a people’s life. Families, guards, and sanctuary servants sustain the community while an armed group goes out, and the outcome is shared accordingly.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וְחָצִיתָ (vechatsita) — divide into two parts",
+          "explanation": "The verb orders an equal division of the captured persons and animals. It assigns a public share to the congregation as well as to the soldiers.",
+          "scriptureReferences": [
+            "Numbers 31:36",
+            "Numbers 31:42"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 31:28",
+      "bibleText": "And levy a tribute unto the LORD of the men of war which went out to battle: one soul of five hundred, both of the persons, and of the beeves, and of the asses, and of the sheep:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 31:29",
+        "Numbers 31:37-40",
+        "Numbers 18:8",
+        "1 Chronicles 26:27"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "From the warriors’ half, one in five hundred of the surviving persons and of each animal group is set apart as tribute to the Lord. The rate is one fifth of one percent, applied consistently to cattle, donkeys, and flocks as well as to the people counted. This is a fixed levy rather than a spontaneous gift; the officers’ voluntary offering of gold will come later. A victorious army is required to acknowledge that its gain is not independent of God.\n\nThe inclusion of persons is difficult for modern readers and should remain visible. The text speaks from a world in which captives could be assigned within households and sanctuary support structures; it does not describe their wishes or later lives.\n\nThe contribution is given to Eleazar in the next verse, linking the assessed share to priestly service. The exact fraction disciplines the soldiers’ possession and prevents an arbitrary demand. More broadly, gratitude to God takes material form, though this ancient wartime assessment is not a rule for calculating Christian giving.\n\nThe four categories reveal that this tribute was comprehensive within the living spoil. It did not touch the gold jewelry as part of the same formula, which helps explain the officers’ later voluntary gift. The instruction is precise enough that its implementation can be checked against the figures in verses 37–40. A fixed rate prevents the strong from keeping everything and the leaders from claiming an unlimited portion in God’s name. The Lord’s claim is real, but it is also bounded by the stated command.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מֶכֶס (mekes) — tribute",
+          "explanation": "The noun denotes the fixed portion assessed from the warriors’ half. Its rate is stated here and then verified category by category in verses 37–40.",
+          "scriptureReferences": [
+            "Numbers 31:37",
+            "Numbers 31:41"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 31:29",
+      "bibleText": "Take it of their half, and give it unto Eleazar the priest, for an heave offering of the LORD.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 18:8-11",
+        "Numbers 31:28",
+        "Numbers 31:41",
+        "Numbers 31:50"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The warriors’ assessed portion is handed to Eleazar the priest as an offering to the Lord. The phrase “heave offering” describes a contribution set apart from a larger whole; the text does not require imagining every animal or person physically lifted in a ceremony. Eleazar receives it in his priestly office, so the tribute is connected with sanctuary service rather than with Moses’ household or the army officers’ private reward.\n\nThis distinction is important because the chapter will later record an additional, voluntary offering of gold. The fixed share here is part of the commanded division; the gold arises from the officers’ gratitude after the final muster. Israel thus acknowledges God both through a required order and through a free response. The priestly portion also belongs within the larger pattern of Numbers 18, where the Lord provides for those who minister at His dwelling. The living captives included in this contribution remain morally difficult to modern readers; the text specifies their allotment but does not tell their individual stories.\n\nThe recipient matters as much as the fraction. By handing the tribute to Eleazar, Israel connects its material response to the ministry of the sanctuary. The priest is not described as the owner of victory; he receives what has been set apart for the Lord. The verse also prepares the contrast with the Levites’ larger share from the congregation’s half. Distinct offices receive distinct provisions under one divine instruction, and Moses remains accountable for delivering each portion to its proper place.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "תְּרוּמָה (terumah) — heave offering",
+          "explanation": "The term refers to a contribution removed from a larger amount and given for sacred service. Here it names the warriors’ prescribed tribute delivered to Eleazar.",
+          "scriptureReferences": [
+            "Numbers 15:20",
+            "Numbers 18:24"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 31:30",
+      "bibleText": "And of the children of Israel's half, thou shalt take one portion of fifty, of the persons, of the beeves, of the asses, and of the flocks, of all manner of beasts, and give them unto the Levites, which keep the charge of the tabernacle of the LORD.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 1:53",
+        "Numbers 18:21",
+        "Numbers 31:47",
+        "1 Corinthians 9:13-14"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The congregation’s half yields one in fifty of each category for the Levites. That is two percent, ten times the rate taken from the warriors’ half for Eleazar.\n\nThe Levites are numerous and bear the continuing responsibility of guarding and serving the tabernacle, while Eleazar represents the priestly house. The different rates correspond to different recipients and to the division already ordered; the verse does not invite a competition over whose ministry matters more.\n\nPeople as well as animals are included, and the language must be read honestly. The surviving girls are counted within an ancient system of captive labor and household incorporation; Scripture here gives no personal account of their experience. The Levites’ charge, however, is unmistakable. They serve at the center of Israel’s camp where God dwells, and the wider congregation supports that work from what it has received. Later teaching continues the principle that those who minister in the gospel should be supported, though this wartime levy is no direct model for Christian treatment of people or property.\n\nThe repeated reference to guarding the tabernacle recalls the camp arrangements near the beginning of Numbers. The Levites stand between ordinary tribal space and the sanctuary, carrying out tasks that protect the whole congregation. Their work continues even when others gain attention through battle. The prescribed share gives material recognition to that less visible service. The principle of supporting ministry remains, while the inclusion of captive persons belongs to the ancient wartime setting and must not be transferred into church practice.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "שֹׁמְרֵי מִשְׁמֶרֶת (shomere mishmeret) — keep the charge",
+          "explanation": "The phrase identifies the Levites by their assigned guardianship of the tabernacle. Their portion supports ongoing service rather than rewarding participation in the battle.",
+          "scriptureReferences": [
+            "Numbers 3:7-8",
+            "Numbers 31:47"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 31:31",
+      "bibleText": "And Moses and Eleazar the priest did as the LORD commanded Moses.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 31:25-30",
+        "Numbers 31:41",
+        "Numbers 31:47",
+        "Exodus 39:42-43"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses and Eleazar carry out the Lord’s instruction. The statement is brief, yet it governs the long series of figures that follows. The count, equal division, and distinct contributions are not presented as merely proposed ideals; the leaders implement them. Moses’ obedience has been tested at every stage of this episode, from sending the representative force to receiving its captives and now distributing what remains.\n\nEleazar shares this administrative task as the priest who has already spoken about purification. The chapter gives no scene of bargaining for a larger priestly portion or of soldiers hiding the living spoil. The repeated formula “as the LORD commanded Moses” underlines accountability amid a morally heavy and materially complex aftermath. Christian stewardship also requires more than approving a sound principle. Fairness becomes visible when records are kept, shares are given, and entrusted resources actually reach those for whom they were designated.\n\nThis verse is a hinge between legislation and record. After it, the figures demonstrate what Moses and Eleazar did, category by category.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "כַּאֲשֶׁר צִוָּה יְהוָה (kaasher tsivvah YHWH) — as the LORD commanded",
+          "explanation": "The compliance formula shows that the following distribution implements the instruction already given. It recurs when the priestly and Levitical portions are delivered.",
+          "scriptureReferences": [
+            "Numbers 31:41",
+            "Numbers 31:47"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 31:32",
+      "bibleText": "And the booty, being the rest of the prey which the men of war had caught, was six hundred thousand and seventy thousand and five thousand sheep,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 31:27",
+        "Numbers 31:36-37",
+        "Numbers 32:1",
+        "1 Samuel 30:24-25"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The inventory begins with 675,000 sheep or small flock animals. This is the largest category by far, reflecting the wealth of a pastoral people. The phrase “rest of the prey” concerns what remained to be counted after the expedition; the text does not detail any losses, consumption, or changes between capture and inventory. The animals now pass from the battlefield into a publicly recorded division.\n\nLarge numbers can make the passage seem like mere bookkeeping, but the record serves a moral purpose. Half of the flocks will go to those who fought and half to the congregation; from each half a share will sustain sanctuary service. No household gets to infer ownership simply from having driven an animal home. The count also foreshadows the abundance that will affect Israel’s choices in the next chapter, when some tribes seek grazing land east of Jordan. Prosperity after judgment poses its own test: whether the people will hold wealth under God’s command.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "צֹאן (tson) — sheep",
+          "explanation": "The flock term can include sheep and goats. Its large total forms the first category in the inventory and is divided evenly before the stated tribute is taken.",
+          "scriptureReferences": [
+            "Numbers 31:36",
+            "Genesis 30:32"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 31:33",
+      "bibleText": "And threescore and twelve thousand beeves,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 31:26-28",
+        "Numbers 31:38",
+        "Numbers 31:44",
+        "Numbers 18:21"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Seventy-two thousand cattle form the second category in the inventory. The figure is much smaller than the flock total, but cattle still represent substantial food, labor, and wealth for Israel on the edge of settled life.\n\nThis line has no independent command attached to it; its significance emerges from the ordered account begun in verse 26. Each category must be known before the halves and sacred portions can be verified.\n\nLater the warriors receive thirty-six thousand cattle, with seventy-two assigned as their one-in-five-hundred tribute. The community receives the other thirty-six thousand, from which the Levites’ one-in-fifty share is taken. The arithmetic makes the command testable. It also reminds readers that offerings to God are drawn from real resources, not from an undefined surplus. Israel’s possession is neither erased nor absolute: families receive provision, while those who guard the sanctuary receive support from the people’s gain. The later half and tribute can be checked against this initial total, making the record open to the congregation.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "בָּקָר (baqar) — cattle",
+          "explanation": "The term denotes the large domestic herd animals counted separately from flocks and donkeys. Its total can be checked against the equal halves and the prescribed contributions.",
+          "scriptureReferences": [
+            "Numbers 31:38",
+            "Numbers 31:44"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 31:34",
+      "bibleText": "And threescore and one thousand asses,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 31:27-30",
+        "Numbers 31:39",
+        "Numbers 31:45",
+        "Exodus 20:17"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The inventory next records sixty-one thousand donkeys. These animals were valuable for transport and daily labor, especially to a people preparing to move across the Jordan. The line’s plainness is part of the chapter’s method: each kind of living spoil is named, counted, divided, and assessed. Details that a victory song might omit become essential when a community must distribute goods fairly.\n\nThe figure splits into two groups of thirty thousand five hundred. From the warriors’ portion, sixty-one are due as the Lord’s tribute; from the congregation’s portion, the Levites receive one in fifty. This exact correspondence shows that the stated rules govern even a category less prominent than sheep or cattle. Israel’s leaders are accountable for the smaller entries as well as the largest. Faithfulness in material matters often appears through such patient attention to what might otherwise be overlooked. Their working value gives a practical reason for recording them separately and sharing them under the stated rule.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "חֲמֹרִים (chamorim) — asses",
+          "explanation": "The plural denotes donkeys, a separate class of working animals in the count. Its exact half and tribute later confirm the same rule used for the other livestock.",
+          "scriptureReferences": [
+            "Numbers 31:39",
+            "Numbers 31:45"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 31:35",
+      "bibleText": "And thirty and two thousand persons in all, of women that had not known man by lying with him.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 31:18",
+        "Numbers 31:40",
+        "Deuteronomy 21:10-14",
+        "Matthew 25:35-36"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The list ends with thirty-two thousand surviving female captives described as having had no sexual relations. Their number is divided in the same formal account as the livestock, a feature of ancient war that must not be concealed. These are human beings whose families and homes have been shattered, not units of wealth in any moral sense. The narrative gives their collective number and status but remains silent about their names, voices, and later lives.\n\nThe qualification recalls Moses’ order in verse 18 and distinguishes these survivors from those killed after the battle. Their inclusion in the division also makes their custody a public matter under Israel’s leaders.\n\nOther laws place restraints on the treatment of a woman taken in war, yet they do not remove the pain of captivity. In reading this verse, Christians must resist using its ancient accounting to diminish the worth of any person. The Lord who counts His people calls His followers to see captives and strangers with compassion.\n\nThe large number can numb the imagination. Yet each person included in it had a life before the campaign and would have a life after the count. The text does not permit the reader to recover those stories, so the proper response is restraint rather than invention. The repeated qualification about sexual history is part of the ancient rule distinguishing those spared in verse 18. It should not become a measure of a woman’s worth in the church, where all bear God’s image.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "נֶפֶשׁ אָדָם (nefesh adam) — persons",
+          "explanation": "The expression counts human lives in the inventory. Its use here should retain that human sense even though the ancient account lists captives beside animals.",
+          "scriptureReferences": [
+            "Numbers 31:40",
+            "Genesis 46:27"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 31:36",
+      "bibleText": "And the half, which was the portion of them that went out to war, was in number three hundred thousand and seven and thirty thousand and five hundred sheep:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 31:27",
+        "Numbers 31:32",
+        "Numbers 31:37",
+        "Numbers 31:50"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The soldiers’ half begins with 337,500 flock animals, exactly half of the total in verse 32.\n\nThe figure is stated before the tribute is removed, so the reader can see the sequence: first an equal division between army and congregation, then the share dedicated to the Lord. A large flock would provide food and resources for families whose men had gone to battle, but the gain is measured under public command.\n\nNumbers devotes careful space to this arithmetic because the victory was never merely the soldiers’ private acquisition. The people who remained at camp also have a claim, and those who serve at the sanctuary receive a defined contribution. The exact half keeps officers from favoring their own units. In a chapter filled with death and displacement, numerical order cannot resolve every moral question, yet it can restrain greed and make leaders answerable for what they distribute. The later gold offering will show gratitude beyond this required share.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מַחֲצִית (machatsit) — half",
+          "explanation": "The term identifies one of two equal portions. Its use here begins the verification that the warriors received precisely half of the counted living spoil.",
+          "scriptureReferences": [
+            "Numbers 31:27",
+            "Numbers 31:42"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 31:37",
+      "bibleText": "And the LORD'S tribute of the sheep was six hundred and threescore and fifteen.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 31:28-29",
+        "Numbers 31:36",
+        "Numbers 31:41",
+        "Numbers 18:8"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Of the warriors’ 337,500 flock animals, 675 are designated as the Lord’s tribute. The number is exactly one in five hundred, the rate commanded in verse 28. The verse turns an instruction into a checkable result. Nothing suggests that an officer could substitute an impressive but arbitrary donation for the specified share. The first levy is recorded with particular clarity because sheep were by far the largest category in the captured herds.\n\nThe designation “the LORD’S tribute” does not imply that God needs animals. Eleazar receives the contribution for priestly service, and the sanctuary order rests on the Lord’s claim over Israel’s resources. The arithmetic teaches that worship and stewardship have a public, accountable shape. The figure also marks a boundary: the rest of the soldiers’ allotment remains theirs after the contribution. Giving to God does not erase the legitimate provision of those who labored, just as their labor does not erase His prior claim.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מֶכֶס יְהוָה (mekes YHWH) — the LORD’S tribute",
+          "explanation": "This label names the assessed portion set apart from the warriors’ share. The stated number verifies the one-in-five-hundred rate for the flock.",
+          "scriptureReferences": [
+            "Numbers 31:28",
+            "Numbers 31:41"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 31:38",
+      "bibleText": "And the beeves were thirty and six thousand; of which the LORD'S tribute was threescore and twelve.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 31:28",
+        "Numbers 31:33",
+        "Numbers 31:41",
+        "Numbers 31:44"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The cattle are divided into thirty-six thousand for the warriors, with seventy-two assigned to the Lord’s tribute. Both figures follow directly from the command: half of seventy-two thousand, then one in five hundred of that half. The pattern is repeated in a new category so that the reader can verify consistent practice rather than assume that the rule was applied only to the largest flock.\n\nCattle would have practical value for food, breeding, and work as Israel approached the land. Yet usefulness and value do not place them beyond the Lord’s order. The tribute is given to Eleazar, while the congregation’s matching half will be listed separately. In this patient accounting, the narrative shifts attention from the excitement of victory to the responsibility that comes after it. A faithful community handles what it receives with transparent measures, especially when many parties have a rightful interest in the outcome. The figure is a public calculation rather than an estimate of what might be handed over later.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "בָּקָר (baqar) — beeves",
+          "explanation": "The KJV word refers to cattle. Here their half total and the assessed seventy-two confirm the same distribution rule used for the flock.",
+          "scriptureReferences": [
+            "Numbers 31:33",
+            "Numbers 31:44"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 31:39",
+      "bibleText": "And the asses were thirty thousand and five hundred; of which the LORD'S tribute was threescore and one.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 31:28",
+        "Numbers 31:34",
+        "Numbers 31:41",
+        "Numbers 32:1"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The warriors’ portion of donkeys is thirty thousand five hundred, and sixty-one are assigned as tribute. The division again matches the total of verse 34, and the tribute again matches one in five hundred.\n\nDonkeys may seem less ceremonially important than sheep or cattle, yet they are named and measured just as carefully. Transport animals were essential to a camp that would soon move across the Jordan.\n\nThe numerical precision keeps the law from becoming a slogan. What God has commanded applies to every listed category, including a working animal that might easily be treated as an incidental gain. The officers and priest can inspect the figures without guessing how the levy was calculated. The arrangement also protects the warriors’ rightful portion after the tribute is taken. Israel is learning to receive prosperity with discipline, a lesson that will matter as its tribes negotiate land and herds in the following chapter.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "חֲמֹרִים (chamorim) — asses",
+          "explanation": "The donkeys are counted as a distinct class of living spoil. Sixty-one from the warriors’ half is precisely the required one-in-five-hundred portion.",
+          "scriptureReferences": [
+            "Numbers 31:34",
+            "Numbers 31:45"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 31:40",
+      "bibleText": "And the persons were sixteen thousand; of which the LORD'S tribute was thirty and two persons.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 31:18",
+        "Numbers 31:28",
+        "Numbers 31:35",
+        "Deuteronomy 21:10-14",
+        "Matthew 25:35"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The count now turns from animals to the sixteen thousand surviving female captives assigned to the warriors’ half; thirty-two are set apart as the Lord’s tribute. The same arithmetic applies, but human lives must not disappear behind it. These women and girls had endured the destruction of their community and were now subject to Israel’s decisions. The text tells us the number and allotment, not how they experienced the transfer or what happened to each person afterward.\n\nThe public accounting placed their disposition within a commanded order, yet it does not make the ancient practice a model for the church. Scripture later requires care for the stranger and restricts the treatment of war captives. Jesus identifies Himself with the vulnerable and calls His followers to mercy. Reading the verse faithfully requires both acknowledging its place in Israel’s historical judgment and refusing to speak of the captives as though they were no more than inventory. Their humanity is not reduced by the form of the report.\n\nThe thirty-two persons set apart for Eleazar are the most troubling entry in the tribute list. The account gives a rate and a recipient, but it gives no permission to imagine their consent or to claim full knowledge of their later treatment. The law of Israel elsewhere commands care for the stranger and restricts abuses connected with captivity. Those wider texts should be read alongside this one while allowing its harsh ancient setting to remain visible. Christ’s followers must never use the arithmetic to excuse possession of people.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "נְפָשׁוֹת (nefashot) — persons",
+          "explanation": "The plural counts human beings, here the surviving female captives. Although the levy uses the same fraction as for animals, the noun still refers to lives.",
+          "scriptureReferences": [
+            "Numbers 31:35",
+            "Numbers 31:46"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 31:41",
+      "bibleText": "And Moses gave the tribute, which was the LORD'S heave offering, unto Eleazar the priest, as the LORD commanded Moses.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 31:28-29",
+        "Numbers 31:37-40",
+        "Numbers 31:47",
+        "Numbers 18:8"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses hands the assessed tribute to Eleazar, bringing the warriors’ portion to its appointed recipient. The repeated phrase “as the LORD commanded Moses” confirms that the figures in verses 37–40 were not merely calculated on paper. The priest actually receives the contribution. Only after this delivery does the narrative turn to the congregation’s corresponding half and the portion set apart for the Levites.\n\nThe act completes one side of a carefully balanced distribution. The fighters have their share, the Lord’s claim has been honored through priestly service, and the wider community’s claim remains to be administered. Eleazar’s reception also keeps the contribution from becoming the property of a military leader. In a chapter where power has been exercised through weapons, the final handling of gain is placed under the sanctuary’s order. Obedience after victory is as important to the story as obedience before battle.\n\nMoses had earlier received the order in the presence of Eleazar and the chief fathers. The completed transfer confirms that the priestly house did not simply demand spoil after the fact.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיִּתֵּן מֹשֶׁה (vayyitten Mosheh) — Moses gave",
+          "explanation": "The verb reports the actual transfer of the assessed contribution to Eleazar. It closes the account of the soldiers’ tribute before the congregation’s portion is described.",
+          "scriptureReferences": [
+            "Numbers 31:29",
+            "Numbers 31:47"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 31:42",
+      "bibleText": "And of the children of Israel's half, which Moses divided from the men that warred,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 31:27",
+        "Numbers 31:36",
+        "Numbers 31:43-47",
+        "1 Samuel 30:24-25"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The account turns to the half assigned to all Israel, which Moses had separated from the warriors’ portion. The sentence introduces a parenthetical inventory extending through verse 46.\n\nIt is intentionally parallel to the preceding report: the same four categories appear, each in the same quantity as the soldiers’ half. The congregation’s claim is therefore visible in the record rather than tucked into a general statement.\n\nThis share belongs to those who remained in the camp during the expedition, including households that had suffered the plague at Peor and those who kept Israel’s ordinary life and worship going. The law does not devalue the soldiers’ courage; it places their service within a larger people.\n\nMoses administers the division so that no group can seize the result by power or insist that its contribution alone produced the victory. The Lord’s provision is received together, and the Levites will receive their support from this communal half.\n\nThe shift from the warriors to the congregation keeps the narrative from ending at the most visible participants. A battle may be won by a small force while its consequences fall on many families.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "בְּנֵי יִשְׂרָאֵל (bene Yisrael) — children of Israel",
+          "explanation": "Here the expression points to the congregation receiving the half distinct from the fighting men. It emphasizes the public character of the distribution.",
+          "scriptureReferences": [
+            "Numbers 31:27",
+            "Numbers 31:47"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 31:43",
+      "bibleText": "(Now the half that pertained unto the congregation was three hundred thousand and thirty thousand and seven thousand and five hundred sheep,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 31:27",
+        "Numbers 31:32",
+        "Numbers 31:36",
+        "Numbers 31:47"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The congregation receives 337,500 flock animals, the same number listed for the soldiers in verse 36. This repeated figure is the first confirmation that the division was equal in practice, not only in command. The community’s share will be the source of the Levites’ one-in-fifty portion. The amount is large enough to support many households as Israel prepares for life in the land.\n\nThe parenthesis around these figures in the KJV reflects the way verses 43–46 supply the contents of the community’s half before verse 47 reports the transfer to the Levites. The repeated inventory may feel slow, yet it serves accountability. A community can speak of fairness and still leave its members unable to verify the result; here the details are placed in the open. The flocks also remind Israel that abundance following deliverance is not a reason to forget dependence on the Lord or the needs of those who guard His sanctuary.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הַצֹּאן (hattson) — the sheep",
+          "explanation": "This is the congregation’s flock share, matching the soldiers’ half exactly. The repeated number makes the equal division visible before the Levites’ portion is removed.",
+          "scriptureReferences": [
+            "Numbers 31:36",
+            "Numbers 31:47"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 31:44",
+      "bibleText": "And thirty and six thousand beeves,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 31:30",
+        "Numbers 31:33",
+        "Numbers 31:38",
+        "Numbers 31:47"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Thirty-six thousand cattle belong to the congregation’s half. The number mirrors the soldiers’ cattle in verse 38, showing that the rule of equal division continued beyond the largest category. The brief line has meaning because it belongs to the larger sequence of command, count, and delivery. Moses is not merely announcing what is left over after the armed men have chosen their share.\n\nCattle could provide milk, food, breeding stock, and labor in a new land. The gifts that will shape daily livelihood are distributed under the Lord’s word. One in fifty of this half is to go to the Levites, so the community’s provision is joined to support for sanctuary service. The record does not picture worship as separate from work or material life. What feeds households and enables labor is also held within a covenant order that honors those appointed to tend God’s dwelling. That consistency matters for ordinary households as well as for those who received the priestly portion.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "בָּקָר (baqar) — beeves",
+          "explanation": "The cattle total matches the warriors’ corresponding half. Its repetition confirms that the congregation received its full share before the Levitical contribution was assessed.",
+          "scriptureReferences": [
+            "Numbers 31:38",
+            "Numbers 31:47"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 31:45",
+      "bibleText": "And thirty thousand asses and five hundred,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 31:30",
+        "Numbers 31:34",
+        "Numbers 31:39",
+        "Numbers 31:47"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The congregation’s thirty thousand five hundred donkeys complete the three animal categories in its inventory. As with flocks and cattle, the figure matches the warriors’ half.\n\nDonkeys served transport and ordinary work, so they were especially useful to families about to relocate. Their presence in the account reminds readers that the outcome of war affected daily household tasks, not simply ceremonial offerings or military rewards.\n\nThe Levites’ one-in-fifty portion from this category would be 610 donkeys, though the verse does not calculate that figure. The command gives a rate, and the recorded total allows it to be checked. Such specificity resists favoritism when resources are shared across a large congregation. Yet the wider moral setting remains grave: these animals came from a defeated people. Israel’s gain is governed by divine instruction and must never be celebrated in a way that erases the suffering through which it came.\n\nThe repetition of thirty thousand five hundred may feel tedious, but it closes a possible gap in the account. A community should not verify only its most valuable asset while leaving other categories unexamined.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "חֲמֹרִים (chamorim) — asses",
+          "explanation": "The same number of donkeys appears in the soldiers’ half. The matching totals confirm the equal split of this working-animal category.",
+          "scriptureReferences": [
+            "Numbers 31:39",
+            "Numbers 31:47"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 31:46",
+      "bibleText": "And sixteen thousand persons;)",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 31:18",
+        "Numbers 31:35",
+        "Numbers 31:40",
+        "Numbers 31:47",
+        "Deuteronomy 10:18-19"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The parenthetical inventory closes with sixteen thousand persons in the congregation’s half. They are the surviving Midianite girls and women described in verse 35. The matching number in the warriors’ half confirms the equal division, but it also presses the reader to consider the human consequences of treating captives as part of an allotment. The account gives no names, no recorded choices, and no account of families formed or lost after their capture.\n\nFrom this half, one in fifty is assigned to the Levites in verse 47. That means 320 people came under the provision made for sanctuary servants, though the text does not describe their later work or care. The silence should not be filled with confident claims of either safety or abuse in every case. Scripture’s wider call to protect the stranger and the powerless stands beside this ancient record. A Christian reading must preserve the humanity of those whom the arithmetic cannot fully describe.\n\nThe equal human totals are the hardest part of the parallel inventory. A symmetrical account can demonstrate compliance with a rule while leaving profound questions about the people being divided.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "נֶפֶשׁ אָדָם (nefesh adam) — persons",
+          "explanation": "The term again counts the captive survivors as people. Its recurrence in both halves exposes the public division while leaving their individual lives undescribed.",
+          "scriptureReferences": [
+            "Numbers 31:35",
+            "Numbers 31:40"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 31:47",
+      "bibleText": "Even of the children of Israel's half, Moses took one portion of fifty, both of man and of beast, and gave them unto the Levites, which kept the charge of the tabernacle of the LORD; as the LORD commanded Moses.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 18:21",
+        "Numbers 31:30",
+        "Numbers 31:42-46",
+        "1 Corinthians 9:13-14"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses takes one in fifty from the congregation’s share of people and animals and gives that portion to the Levites. The verse completes the distribution prescribed earlier. It also repeats why the Levites receive it: they keep charge of the Lord’s tabernacle. Their work of guarding holy space continued while the soldiers were away and while returning people and possessions underwent cleansing. The sanctuary’s service is sustained by the larger community’s gain.\n\nThe transfer includes captives, a hard fact within the ancient setting that should not be hidden. The text records their assignment without describing personal outcomes. Its main stated purpose is support for the Levites, whose inheritance and labor differed from those of the other tribes. The final clause confirms Moses’ obedience to the Lord’s command. In the New Testament, those who serve the gospel may receive material support, but the church’s ministry never treats human beings as tribute. Christ’s people must honor both faithful service and the dignity of every person.\n\nThe exact Levitical portion can be calculated from the community’s half: 6,750 flock animals, 720 cattle, 610 donkeys, and 320 persons. The verse itself emphasizes the transfer and its purpose rather than listing these derived totals.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הַלְוִיִּם (halviyyim) — the Levites",
+          "explanation": "The Levites receive a designated portion because they guard and serve at the tabernacle. The verse describes the actual transfer from the congregation’s half.",
+          "scriptureReferences": [
+            "Numbers 3:7-8",
+            "Numbers 31:30"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 31:48",
+      "bibleText": "And the officers which were over thousands of the host, the captains of thousands, and captains of hundreds, came near unto Moses:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 31:4-5",
+        "Numbers 31:14",
+        "Numbers 31:49-50",
+        "Exodus 18:21"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "After the compulsory division is finished, the army officers approach Moses with a new matter. Captains of thousands and hundreds speak as representatives of the force that had gone out from all twelve tribes.\n\nThe narrative shifts from an assessed tribute to a voluntary response. The officers have counted their men and will bring gold in gratitude for what they found. Their initiative belongs to the aftermath of victory, after Moses’ rebuke and the ordered purification.\n\nTheir return to Moses is significant. Although he had been angry at their handling of the captives, they do not withdraw from his authority or conceal their report. Leadership in Israel involves receiving correction and then giving an honest account. The chapter began with twelve thousand armed men being supplied from the tribes; it closes with their officers standing before Moses to describe the outcome. What follows is less a celebration of military prowess than an acknowledgment that lives have been preserved.\n\nThe officers’ approach begins the final movement of the chapter. Its focus is no longer the Lord’s compulsory assessment of living spoil but the leaders’ recognition of mercy after a completed muster. This shift matters because gratitude cannot be reduced to paying what is required. A freely brought gift may tell the truth about dependence in a different way. Yet it must also be received and recorded honestly, as Moses and Eleazar do in the following verses.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "פְּקִידֵי הַצָּבָא (peqide hatstsava) — officers of the host",
+          "explanation": "The phrase identifies the appointed leaders responsible for the military units. Their report is made to Moses after the required allotment has been completed.",
+          "scriptureReferences": [
+            "Numbers 31:14",
+            "Numbers 31:49"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 31:49",
+      "bibleText": "And they said unto Moses, Thy servants have taken the sum of the men of war which are under our charge, and there lacketh not one man of us.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 31:5",
+        "Numbers 31:8",
+        "Numbers 31:50",
+        "Psalm 124:1-8"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The officers have mustered the soldiers under their charge and report that not one is missing. The roll call answers the initial count of twelve thousand in verse 5. After a campaign against a confederation with five named rulers, every Israelite fighter has returned. The narrative presents this as a remarkable mercy, which the officers immediately acknowledge by bringing an offering. Their wording, “Thy servants,” also shows respect toward Moses after his earlier rebuke.\n\nThe claim concerns the Israelite force; it cannot be used to diminish the deaths and losses on the other side. Nor is it a promise that faithful people never die in conflict.\n\nIn this particular event, preservation becomes a reason for gratitude rather than boastfulness. The exact count is made by those responsible for the men, not inferred from the sight of a victorious army. God’s care is recognized through sober accounting, and the officers respond with something costly from what they acquired.\n\nThe complete return should be heard against the mortality that has filled Numbers. The wilderness generation died without entering the land, and the plague at Peor had recently taken thousands. These officers now count a force sent into danger and find no loss. Their response does not deny the severity of the campaign or the suffering of the defeated. It does confess that their own lives are not self-secured, and that preservation is reason to stand humbly before God.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "לֹא־נִפְקַד מִמֶּנּוּ אִישׁ (lo-nifqad mimmennu ish) — not one man is missing",
+          "explanation": "The report follows a muster of the soldiers. It describes this particular army’s complete return and supplies the immediate reason for the officers’ grateful offering.",
+          "scriptureReferences": [
+            "Numbers 31:5",
+            "Numbers 31:50"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 31:50",
+      "bibleText": "We have therefore brought an oblation for the LORD, what every man hath gotten, of jewels of gold, chains, and bracelets, rings, earrings, and tablets, to make an atonement for our souls before the LORD.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 30:12-16",
+        "Numbers 31:49",
+        "Numbers 31:54",
+        "Hebrews 9:13-14"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The officers bring gold ornaments they acquired in the campaign: chains, bracelets, rings, earrings, and other worked pieces. Unlike the assessed share of animals and captives, this is an offering they initiate after finding that no soldier is missing. They describe its purpose as making “an atonement for our souls before the LORD.” The wording resembles the census ransom in Exodus 30, where counted lives are acknowledged before God so that no plague follows the numbering.\n\nThe gift should not be confused with Christ’s saving sacrifice or treated as a price paid to purchase forgiveness. In this setting it is a tangible acknowledgment of lives preserved and a plea for God’s favor after the dangers and uncleanness of war. The exact concern behind the officers’ use of “atonement” is not fully explained. Their response is nevertheless clear: rather than credit their survival to skill alone, they bring costly goods to the Lord. Christ’s people thank God for mercy and seek cleansing through His sufficient priestly ministry.\n\nThe varied ornaments show that the offering was gathered from portable wealth, not from the livestock already distributed by the fixed rates. The officers bring what had come into their hands and place it under a different kind of reckoning. In Exodus, atonement money accompanied a census so that counted lives would be remembered before the Lord. The parallel helps explain why a count of surviving soldiers leads to gold here, while the chapter’s silence about the officers’ exact motives calls for restraint.\n\nThe word translated “souls” refers to the lives of the officers and the men they counted. The gold is offered in relation to preserved lives, not as though the metal could replace a person’s obedience or settle every moral question raised by the war. The atonement language is therefore best handled with care. Israel had an established pattern of ransom money at a census, and the officers’ gratitude fits that setting. The New Testament gives the decisive account of redemption in Christ, whose life is the true ransom for sinners.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "לְכַפֵּר עַל־נַפְשֹׁתֵינוּ (lekhapper al-nafshotenu) — to make atonement for our souls",
+          "explanation": "The expression states the officers’ purpose in presenting gold after the complete return of their men. Its context suggests a life-related offering, though it does not specify every concern behind their request.",
+          "scriptureReferences": [
+            "Exodus 30:15-16",
+            "Numbers 31:49"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 31:51",
+      "bibleText": "And Moses and Eleazar the priest took the gold of them, even all wrought jewels.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 31:22-23",
+        "Numbers 31:50",
+        "Numbers 31:52",
+        "Exodus 35:22"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses and Eleazar receive the gold from the officers. The objects are described as worked jewels, confirming that the gift consists of crafted articles rather than raw metal.\n\nEarlier Eleazar had explained how metal from the battlefield must be purified. The narrative now shows the leaders accepting valuable goods for sacred use after the ordered handling of spoil. No individual commander is singled out as the donor; the report treats the offering as a collective act.\n\nMoses’ and Eleazar’s joint reception matters because both civil and priestly authority are present at the point where private plunder becomes a sanctuary gift. The gold is not diverted to the leaders’ households. Its weight will be stated, and its destination will be the tent of meeting. Israel’s gratitude thus becomes visible and accountable, with a record of what was received and where it went. A sincere offering does not lose spiritual value when it is carefully administered; trustworthy stewardship honors the purpose for which it was given.\n\nThe description “wrought jewels” keeps the material character of the gift in view. These were items that had once been worn or used and were now placed into the care of Israel’s leaders for the sanctuary. The act transforms their public meaning from private plunder to a memorial of preservation. It does not transform the violent history by which they were acquired into something painless. The final verses hold gratitude and the campaign’s grave cost together.\n\nThe leaders’ reception is also a safeguard against confusing the officers’ generosity with private patronage. Moses and Eleazar hold the gift for the Lord’s dwelling, where it will become a memorial for the whole people. The text does not describe a ceremony of admiration for the donors. Its interest lies in what was given, how it was counted, and where it was placed. An offering can be generous without turning its giver into the center of worship, and careful stewardship helps preserve that direction.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "כְּלִי מַעֲשֶׂה (keli maaseh) — wrought jewels",
+          "explanation": "The phrase identifies crafted gold objects. It distinguishes the officers’ portable valuables from the living spoil previously divided by fixed fractions.",
+          "scriptureReferences": [
+            "Numbers 31:50",
+            "Exodus 35:22"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 31:52",
+      "bibleText": "And all the gold of the offering that they offered up to the LORD, of the captains of thousands, and of the captains of hundreds, was sixteen thousand seven hundred and fifty shekels.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 31:28-30",
+        "Numbers 31:49-50",
+        "Numbers 31:53-54",
+        "1 Chronicles 26:26-27"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The officers’ gold weighs 16,750 shekels. This substantial total gives a measurable form to their thanks for the complete return of the army. The verse specifies that the contribution came from captains of thousands and hundreds, the men who had counted and reported their troops. It is distinct from the living spoil assessed at one in five hundred and one in fifty, and the next verse confirms that individual soldiers had also taken goods for themselves.\n\nThe large weight should not draw attention only to the wealth of victory. Its place in the story is as an offering brought before God, after a campaign that had involved death, correction, and cleansing. The officers could have used their authority to enrich themselves; instead, they put significant value into the sanctuary’s care. The exact weight gives the community a basis for remembering what was given. Scripture can count a gift without reducing worship to a number, because the figure bears witness to a particular act of gratitude.\n\nThe number is a weight in shekels rather than a count of ornaments, so the verse does not tell how many individual objects were offered. It does show that the gift was far from symbolic in quantity. Its record would let later hearers connect the memorial in the sanctuary with a definite act by the officers. Numbers often uses careful totals to preserve memory, whether counting a generation, assigning sanctuary work, or recording a contribution made after deliverance.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "שְׁקָלִים (sheqalim) — shekels",
+          "explanation": "The shekel is a unit of weight for the gold contribution. Naming the measured amount makes the officers’ voluntary offering part of the public record.",
+          "scriptureReferences": [
+            "Exodus 30:13",
+            "Numbers 31:54"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 31:53",
+      "bibleText": "(For the men of war had taken spoil, every man for himself.)",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 31:11",
+        "Numbers 31:26",
+        "Numbers 31:50",
+        "Numbers 31:54"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The narrator explains that individual soldiers had kept portable spoil, each for himself. This brief parenthesis clarifies that the commanders’ gold offering did not represent every valuable article acquired in the campaign. The earlier division concerned living prey; the personal goods taken by fighters were handled differently. Against that background, the officers’ gift stands out as a free contribution rather than an amount automatically extracted from all soldiers.\n\nPrivate possession and worship are not enemies in the account. The soldiers retain goods, while leaders voluntarily dedicate some of what they obtained. Yet the verse also reminds readers that gain from war is morally weighty. The story has already required purification of objects and public accounting of persons and livestock; no possession is outside God’s sight merely because it entered an individual tent. The closing memorial will testify to the mercy that allowed the army to return, turning attention from the spoils themselves to the Lord who preserved them.\n\nThe personal spoil also explains why the commanders could bring a large gift without the text claiming that every soldier gave all he had gained. Each man’s possessions remained distinct from the officers’ collective offering.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "בָּזְזוּ (bazezu) — had taken spoil",
+          "explanation": "The verb refers to goods seized by individual fighters. It explains why the officers’ collective gold gift is distinct from the required division of living prey.",
+          "scriptureReferences": [
+            "Numbers 31:9",
+            "Joshua 22:8"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 31:54",
+      "bibleText": "And Moses and Eleazar the priest took the gold of the captains of thousands and of hundreds, and brought it into the tabernacle of the congregation, for a memorial for the children of Israel before the LORD.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 30:16",
+        "Numbers 10:10",
+        "Numbers 31:49-50",
+        "Hebrews 8:1-2"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses and Eleazar bring the officers’ gold into the tent of meeting as a memorial before the Lord. The chapter began with a divine command given to Moses before his death; it ends with a tangible remembrance that the armed men returned alive.\n\nThe gold’s precise later use is not stated. Its presence at the sanctuary keeps the event before Israel’s worshiping community rather than allowing the story to conclude with a boast about military success.\n\nA memorial calls people to remember both mercy and responsibility. The gift came after an episode of judgment at Peor, a severe campaign, a rebuke over captives, purification from death, and careful distribution. None of those parts should be erased by the final gratitude. The Lord’s people are sustained by grace and called to obedience; their thanksgiving should tell the truth about what has happened. In Christ, remembrance finds its clearest center in the One who gave Himself for sinners and now ministers for them in the heavenly sanctuary.\n\nThe memorial remains “before the LORD,” the same presence that governed the camp boundary and required cleansing after death. Gold cannot erase Peor or the hardship of the captives; it can testify that the officers did not forget their dependence on God. The closing location also prepares Israel to continue its journey with the sanctuary still at its center. In the gospel, Christ Himself is the decisive ground of access to God, and gratitude takes the form of a life shaped by His mercy.\n\nThe tent of meeting is an apt place for the memorial because God had promised to meet Israel there. The gold does not claim that war is good or that every decision in the expedition was beyond question. It records an answer to mercy received amid a severe judgment. The chapter leaves readers with both discomfort and gratitude: discomfort over the human cost, gratitude for the Lord’s preservation and ordered presence. Faithfulness requires carrying both memories into the next part of Israel’s journey.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "זִכָּרוֹן (zikkaron) — memorial",
+          "explanation": "The word denotes something that calls an event or people to remembrance before God. Here the gold recalls the officers’ acknowledgment of their soldiers’ preservation.",
+          "scriptureReferences": [
+            "Numbers 10:10",
+            "Exodus 30:16"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    }
+  ],
+  "symbols": [],
+  "charts": [],
+  "images": [],
+  "crossReferences": [
+    "Numbers 25:1-18",
+    "Numbers 19:11-19",
+    "Deuteronomy 21:10-14",
+    "1 Samuel 30:24-25",
+    "Romans 12:19-21",
+    "Revelation 2:14",
+    "Hebrews 9:13-14"
+  ],
+  "relatedConnections": [
+    {
+      "sourceText": "Numbers 31:16",
+      "relatedText": "Revelation 2:14",
+      "sources": []
+    },
+    {
+      "sourceText": "Numbers 31:19",
+      "relatedText": "Hebrews 9:13-14",
+      "sources": []
+    },
+    {
+      "sourceText": "Numbers 31:27",
+      "relatedText": "1 Samuel 30:24-25",
+      "sources": []
+    }
+  ],
+  "teachingNotes": {
+    "openingQuestion": "What changes when a community remembers the moral cost of a victory and the people harmed by it?",
+    "mainPoint": "Israel’s response to Peor is a specific judgment under God’s theocratic command; the chapter devotes its greatest attention to holiness, accountable distribution, and gratitude for preservation.",
+    "keyVerses": [
+      "Numbers 31:2",
+      "Numbers 31:16",
+      "Numbers 31:19",
+      "Numbers 31:54"
+    ],
+    "importantTerms": [
+      "vengeance",
+      "Peor",
+      "water of separation",
+      "tribute",
+      "heave offering",
+      "memorial"
+    ],
+    "discussionQuestions": [
+      "How does verse 16 explain why the campaign follows the Peor episode?",
+      "Why must the returning soldiers and captives remain outside the camp for seven days?",
+      "What do the two equal halves and the sanctuary portions reveal about communal responsibility?",
+      "How should we speak honestly about the suffering of captives in verses 17–18 and 35–47?",
+      "Why do the officers’ final count and voluntary gift matter to the chapter’s ending?"
+    ],
+    "commonMisunderstandings": [
+      "The campaign is a specific act in Israel’s theocratic history, not a commission for Christians to use force against religious or moral opponents.",
+      "The text does not say that every Midianite everywhere was killed; later Scripture still mentions Midianites.",
+      "Ritual cleansing after battle does not mean the soldiers were all personally guilty of murder; contact with death required purification."
+    ],
+    "emphasis": "Read the hardest verses without concealing the deaths of children or treating captives as mere numbers. Keep the specific Peor history, the sanctuary’s holiness, and Christ’s command to love enemies in view.",
+    "closingAppeal": "Entrust judgment to God, seek the cleansing Christ provides, and handle every life and possession placed in your care with truth, mercy, and gratitude."
+  },
+  "evangelisticNotes": {
+    "mainDoctrinalTheme": "The holy God judges covenant betrayal, provides cleansing for those who approach Him, and calls His people to remember His mercy through Christ’s sufficient ministry.",
+    "keyBibleTexts": [
+      "Numbers 31:16",
+      "Numbers 31:19",
+      "Romans 12:19",
+      "Hebrews 9:13-14"
+    ],
+    "flow": [
+      "Recall how Balaam’s counsel drew Israel toward Peor and why that betrayal mattered.",
+      "Explain the chapter’s specific ancient judgment without presenting violence as the church’s mission.",
+      "Show that even victorious Israelites needed cleansing before entering the camp where God dwelt.",
+      "Point to Christ, whose sacrifice cleanses the conscience and whose ministry gives access to God.",
+      "Invite grateful obedience that honors both God’s holiness and the dignity of vulnerable people."
+    ],
+    "simpleIllustrations": [
+      "A returning worker may have completed an urgent task yet still needs to wash before entering a clean room; Israel’s soldiers also had to reckon with what they carried home.",
+      "A public ledger can show whether a shared gift reached everyone assigned a portion; the repeated totals in this chapter make the division accountable."
+    ],
+    "appealQuestion": "Will you bring your guilt and gratitude to Christ, trust His cleansing, and let His mercy shape how you treat those in your care?",
+    "cautions": [
+      "Do not present the killing of children or the captivity of women as easy moral details or as patterns for Christian conduct.",
+      "Do not confuse the officers’ gold offering with the sacrifice by which Christ saves sinners.",
+      "Do not let the large spoil totals eclipse the people whose lives were changed by the campaign."
+    ],
+    "sources": []
+  },
+  "reflectionQuestions": [
+    "Do I take seriously the ways desire can lead me from God’s blessing into compromise?",
+    "Am I tempted to claim God’s authority for anger that He has not commanded?",
+    "Where do I need Christ to cleanse my conscience before I draw near to God?",
+    "Do I account fairly for resources entrusted to me and remember people who are easily overlooked?",
+    "How can I express gratitude for mercy without forgetting those who have suffered?"
+  ],
+  "sources": []
+}

@@ -1,0 +1,924 @@
+{
+  "chapterNumber": 30,
+  "title": "Vows, Households, and Accountability",
+  "summary": "The Lord requires truthful vows and defines when a father or husband may disallow a dependent woman’s pledge without leaving her guilty.",
+  "historicalContext": "Israel stands on the plains of Moab, preparing to cross the Jordan. A new generation has been counted, and the laws of Numbers 28–29 have set out the offerings appointed for the whole congregation through the year. Those instructions close by acknowledging voluntary gifts and vowed offerings alongside the required sacrifices. Numbers 30 therefore addresses a familiar practice in worship: people promised gifts, service, or abstinence to the Lord, sometimes after seeking His help. A spoken pledge could affect food, property, labor, and family relationships in a society organized by households and tribes. Fathers bore responsibility for young daughters in their houses, and husbands held legal authority within marriage. The chapter speaks into that arrangement with precise limits on when they may object, while giving widows and divorced women direct responsibility for their own vows.",
+  "literaryContext": "The chapter opens with Moses addressing tribal heads and closes by identifying the rulings as the Lord’s statutes for specific family relationships. Verse 2 states the governing principle: a vow made to the Lord must be honored. The cases then move from a daughter in her father’s house (verses 3–5), to a woman whose existing pledge accompanies her into marriage (verses 6–8), to the independent vow of a widow or divorced woman (verse 9), and finally to a vow made within marriage (verses 10–15). Repeated pairs of hearing and silence, objection and forgiveness, give the law its rhythm. Each decision is tied to the day the responsible person hears the promise. The final warning places guilt on a husband who interferes after that opportunity has passed. Jesus’ teaching about truthful speech and the danger of religious excuses for neglecting family clarifies the enduring moral concerns.",
+  "themes": [
+    "Truthful words before the Lord",
+    "Voluntary devotion and binding obligation",
+    "Household authority with defined limits",
+    "Prompt response and meaningful silence",
+    "God’s release of the guiltless",
+    "Responsibility for another person’s obedience"
+  ],
+  "outline": [
+    {
+      "range": "30:1-2",
+      "title": "The Duty to Keep a Vow",
+      "summary": "Moses delivers the Lord’s command to tribal leaders: a person who binds himself by vow or oath must fulfill his word."
+    },
+    {
+      "range": "30:3-5",
+      "title": "A Daughter’s Vow at Home",
+      "summary": "A young daughter’s vow stands if her father hears and remains silent, while a prompt objection releases her without guilt."
+    },
+    {
+      "range": "30:6-9",
+      "title": "Marriage and Independent Vows",
+      "summary": "A husband’s first response determines the status of an existing vow; a widow or divorced woman answers for her own pledge."
+    },
+    {
+      "range": "30:10-15",
+      "title": "Vows Within Marriage",
+      "summary": "The husband must confirm or disallow a wife’s vow when he hears it, and bears responsibility if he reverses his silent consent later."
+    },
+    {
+      "range": "30:16-16",
+      "title": "The Statutes Summarized",
+      "summary": "The Lord identifies the household relationships to which these rulings apply."
+    }
+  ],
+  "verses": [
+    {
+      "verse": "Numbers 30:1",
+      "bibleText": "And Moses spake unto the heads of the tribes concerning the children of Israel, saying, This is the thing which the LORD hath commanded.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 29:39",
+        "Numbers 1:16",
+        "Deuteronomy 23:21-23",
+        "Matthew 5:37"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses addresses “the heads of the tribes,” the men in Israel charged with carrying decisions into the households and clans of Israel. The preceding chapters have specified offerings for the worship of the whole congregation. The close of chapter 29 also mentions gifts made in fulfillment of individual vows. Now the law turns to those personal promises. A private pledge to God could affect the resources and duties of a household, so its consequences could not be left to impulse or confusion. The tribal leaders must understand and communicate a rule that reaches ordinary speech as well as sanctuary worship.\n\nThe opening also places household authority under divine authority. Fathers and husbands will have a defined role, but their choices are limited by the time at which they hear a vow, and the chapter concludes by assigning guilt to a husband who acts too late. This framework helps explain why the heads of tribes receive the instruction. They must uphold the Lord's word even where the facts arise within a family. In Christ's teaching, truthful speech no longer needs elaborate formulas to become trustworthy; the call for an honest “Yea” carries forward the moral weight of the command (Matthew 5:37).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "רָאשֵׁי הַמַּטּוֹת (rashei hammattot) — heads of the tribes",
+          "explanation": "The expression identifies the recognized tribal leaders who could transmit and administer a command affecting many households. Their position does not create the rule; Moses tells them what the Lord has commanded. The same leaders serve as representatives in matters concerning the people as a whole.",
+          "scriptureReferences": [
+            "Numbers 1:16",
+            "Numbers 10:4"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 30:2",
+      "bibleText": "If a man vow a vow unto the LORD, or swear an oath to bind his soul with a bond; he shall not break his word, he shall do according to all that proceedeth out of his mouth.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Leviticus 19:12",
+        "Deuteronomy 23:21-23",
+        "Ecclesiastes 5:4-5",
+        "Matthew 5:33-37"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The first rule concerns a man who voluntarily makes a vow to the Lord or swears an oath that binds him to a course of action. A vow might promise an offering, service, or abstinence. Jacob pledged worship and a tithe after God's promise at Bethel; Hannah later promised to dedicate her hoped-for son. An oath is a solemn appeal to God as witness. These are not words forced upon the speaker by the law. Once spoken, however, they become an obligation before the One to whom they were addressed.\n\n“He shall not break his word” links holiness to ordinary speech. In the Hebrew, breaking such a word is described as treating it as profane. The danger is therefore greater than embarrassment or a lost reputation. A person who invokes the Lord and then discards the pledge handles God's name lightly. Ecclesiastes warns that it is better to refrain from vowing than to make a promise and fail to pay it. Numbers says positively what faithfulness requires: do what has come from the mouth.\n\nThe promise is voluntary, whereas obedience to God’s commandments is already owed. No Israelite needed to invent a special pledge to earn divine favor. That difference is vital: a vow cannot purchase grace, and the Lord who receives faithful offerings first delivers His people and gives them His covenant word.\n\nThe command does not make every rash or sinful promise righteous. God's law does not authorize wrongdoing simply because someone swore to do it; Jephthah's tragic pledge shows the peril of speaking beyond wisdom. It does forbid using a change of mood as permission to abandon a lawful commitment. Jesus calls His disciples toward speech so consistently truthful that added oaths need not prop it up (Matthew 5:33–37). His own faithfulness to the Father's will shows the integrity toward which grace trains His people. Before pledging money, time, abstinence, or service, a believer should count the cost and speak with care.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "נֶדֶר (neder) — vow",
+          "explanation": "A neder is a solemn promise made to God, sometimes in response to a request for His help. Its voluntary origin does not make fulfillment optional after it has been spoken. Jacob’s pledge and Hannah’s promise illustrate different kinds of vowed commitment.",
+          "scriptureReferences": [
+            "Genesis 28:20-22",
+            "1 Samuel 1:11"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 30:3",
+      "bibleText": "If a woman also vow a vow unto the LORD, and bind herself by a bond, being in her father's house in her youth;",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 30:4-5",
+        "Numbers 30:9",
+        "1 Samuel 1:11",
+        "Ephesians 6:1-3"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The law now considers a young woman “in her father's house.” She may make a vow “unto the LORD” and bind herself by a pledge. Her worship is real and personal: the text attributes the vow to her own speech and directs it to God. The issue raised is how a new obligation she chooses fits within a household in which her father has recognized authority and responsibility. She might pledge a gift, a period of abstinence, or some other act that would touch the family's resources or work. The qualification “in her youth” and the location “in her father's house” define this case. It is not a statement about every woman at every stage of life.\n\nThis rule belongs to the social life of ancient Israel, where the household was a basic unit of property, labor, and worship. Its moral concern extends beyond that arrangement: devotion to God should be truthful and considerate of obligations to others. Yet the passage also refuses to reduce a daughter's prayer to a father's preference. Her vow begins as a serious pledge before the Lord, and only the exception God specifies can disannul it. The Lord's care for her conscience becomes especially clear when verse 5 promises forgiveness after a valid objection.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "בִּנְעֻרֶיהָ (binureha) — in her youth",
+          "explanation": "The phrase marks the daughter’s stage of life in her father’s household. Together with the household setting it limits the case under discussion; it does not define the legal standing of every woman. The closing summary repeats the qualification.",
+          "scriptureReferences": [
+            "Numbers 30:16",
+            "Genesis 24:16"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 30:4",
+      "bibleText": "And her father hear her vow, and her bond wherewith she hath bound her soul, and her father shall hold his peace at her: then all her vows shall stand, and every bond wherewith she hath bound her soul shall stand.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 30:5",
+        "Numbers 30:14",
+        "Ecclesiastes 5:4",
+        "Matthew 5:37"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The father has heard his daughter's vow and “shall hold his peace at her.” Hearing makes his silence meaningful. He cannot claim afterward that he never consented while having allowed her to proceed under the obligation. The law therefore protects the vow from being undone by a later change of mind. Its repeated language, “all her vows shall stand” and “every bond ... shall stand,” leaves no room to accept only the convenient parts after the moment for objection has passed.\n\nThis is a striking use of silence. Elsewhere in Scripture, silence can express uncertainty or fear; here it functions as a definite response because the father knows the promise and has a limited opportunity to object. The daughter may then rely on that response. If her commitment concerns a gift or a period of self-denial, she need not live under the threat that approval will be withdrawn once she has begun. The Lord holds household authority to a standard of timely, intelligible conduct.\n\nThe provision also guards worship from becoming a contest of private intentions. God hears what was spoken; the father hears it too. What counts is the response he makes at the time, not a later claim about what he secretly wished. In that respect, the law places weight on responsible listening as well as responsible speaking. Parents and others who have authority over dependents can cause harm by leaving expectations unclear. Christ's call to let one's “Yea” be “Yea” belongs to the same moral world: a trustworthy household does not make another person guess whether a serious promise is supported.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וְהֶחֱרִישׁ (vehecherish) — and he holds his peace",
+          "explanation": "In this setting the verb describes a father’s silence after he has heard the vow. The silence counts as assent because the law gives him that first opportunity to object. The same principle governs a husband’s response in the later cases.",
+          "scriptureReferences": [
+            "Numbers 30:7",
+            "Numbers 30:14"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 30:5",
+      "bibleText": "But if her father disallow her in the day that he heareth; not any of her vows, or of her bonds wherewith she hath bound her soul, shall stand: and the LORD shall forgive her, because her father disallowed her.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 30:2",
+        "Numbers 30:15",
+        "Leviticus 5:4-6",
+        "Psalm 103:13-14"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The other outcome is a father's objection “in the day that he heareth.” The time limit matters. He may disallow the vow when it first becomes known to him; he may not wait until the daughter has acted on his silence and then cancel it for convenience. If he objects in time, none of the vows or bonds in question stand. The rule covers the obligation fully, sparing her from a partial burden whose boundaries would remain uncertain.\n\n“The LORD shall forgive her” speaks directly to the daughter's standing before God. She had sincerely made a promise to Him, yet His own law releases her when the responsible household authority promptly forbids it. Her inability to complete what she promised is not held against her. The wording gives a divine assurance rather than merely a father's permission. It also limits the father's role: he cannot make God forgive on his own terms, and he cannot undo a vow after the permitted occasion has passed.\n\nThere is also a practical kindness in the immediate decision. It prevents the daughter from spending months attempting a pledge that the household will finally refuse to support. A clear answer at the beginning protects her actions and her conscience together.\n\nThe case should not be used to make broken promises trivial. Verse 2 has already stated the general duty to fulfill one's word. This carefully bounded exception shows that God knows the obligations and dependencies of household life. He does not demand that the young woman carry guilt for an outcome she is not allowed to control. Later, verse 15 will place accountability on a husband who interferes after consenting. The same Lord who values truthful pledges also judges the conduct of those whose decisions affect another person's obedience. In Christ, those whose consciences have been burdened by circumstances beyond their control may seek the mercy of a God who distinguishes willing disobedience from a lawful release.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וְסָלַח (vesalach) — and he will forgive",
+          "explanation": "The verb names the Lord’s release of the daughter when her father validly disallows her pledge. It does not mean that her vow was insignificant. The same assurance is repeated for a wife whose husband objects at the permitted time.",
+          "scriptureReferences": [
+            "Numbers 30:8",
+            "Numbers 30:12"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 30:6",
+      "bibleText": "And if she had at all an husband, when she vowed, or uttered ought out of her lips, wherewith she bound her soul;",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 30:7-8",
+        "1 Samuel 1:11",
+        "Judges 11:30-35",
+        "1 Corinthians 7:5"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Marriage introduces a change in the circumstances of a vow. The wording can describe a woman who enters marriage while a pledge already rests upon her; the next two verses concern the husband's response when he learns of it. A promise made earlier could now affect a shared household. Scripture does not identify the promised act, and the law does not assume that the woman spoke deceitfully. It makes provision for commitments whose practical setting has changed.\n\nThis case reminds readers that zeal can outrun understanding. Hannah's dedication of Samuel shows a costly vow fulfilled with integrity; Jephthah's vow shows how speech made without wisdom can bring grief. Neither story supplies the precise law here, but both show why vows deserve thought before they are spoken. Marriage itself brings duties of mutual care that a private promise should not casually override. Paul later counsels married believers to practice temporary abstinence by mutual consent (1 Corinthians 7:5). That counsel speaks from a different covenant setting, yet it likewise takes seriously both personal devotion and obligations within marriage.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מִבְטָא שְׂפָתֶיהָ (mivta sefateha) — utterance of her lips",
+          "explanation": "The expression identifies words by which she bound herself. The related term can describe hasty speech, yet this case does not prove that every such vow was foolish; a later marriage may reveal consequences she had not foreseen. Its binding character depends on the rules that follow.",
+          "scriptureReferences": [
+            "Numbers 30:8",
+            "Psalm 106:33"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 30:7",
+      "bibleText": "And her husband heard it, and held his peace at her in the day that he heard it: then her vows shall stand, and her bonds wherewith she bound her soul shall stand.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 30:4",
+        "Numbers 30:8",
+        "Numbers 30:14-15",
+        "Ephesians 5:21"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The husband hears of the existing vow and says nothing “in the day that he heard it.” As with a father's silence in verse 4, his inaction at the appointed moment establishes the promise. It is then her vow to fulfill, even though marriage has changed the household in which it will be carried out. The law treats her words as binding unless the precise exception is used. Silence is not a reserve power that can later be converted into a veto.\n\nThe repetition of “her vows” and “her bonds” matters. The wife remains the one who made the pledge to the Lord; her husband neither becomes its speaker nor may silently appropriate it as his own project. His role is to respond to its effect on the household when it first comes to his attention. If he approves by silence, integrity requires that he make room for what he has allowed. The text protects her from being blamed for a broken pledge caused by later interference from him.\n\nPromises can expose tensions between private devotion and shared life. Here the answer is timely knowledge and accountable response, rather than secret resentment or delayed control. Christian households may ask how a commitment of time, money, or abstinence will affect everyone concerned. Paul calls husbands and wives to mutual consideration and submission in the fear of Christ (Ephesians 5:21). That New Testament ethic does not turn this ancient case law into an unlimited modern veto. It does press both spouses toward candor, keeping faith with God, and honoring responsibilities they share.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וְקָמוּ (veqamu) — and they shall stand",
+          "explanation": "The verb indicates that her vows remain valid after the husband hears and does not object. It marks a settled obligation, rather than merely a hope that she may fulfill it if circumstances allow. The same wording applies to a widow’s or divorced woman’s vow.",
+          "scriptureReferences": [
+            "Numbers 30:9",
+            "Numbers 30:11"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 30:8",
+      "bibleText": "But if her husband disallowed her on the day that he heard it; then he shall make her vow which she vowed, and that which she uttered with her lips, wherewith she bound her soul, of none effect: and the LORD shall forgive her.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 30:5",
+        "Numbers 30:15",
+        "Ecclesiastes 5:4-5",
+        "1 John 1:9"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The husband may instead object when he first hears the vow. Then he makes the pledge “of none effect,” and the Lord forgives the woman. The result parallels the father's prompt objection in verse 5. The law recognizes that an earlier promise can conflict with obligations in a marriage, while refusing to leave the woman under guilt for a course her household authority has forbidden. His decision is real, but its timing is tightly defined.\n\nThe reference to what she “uttered with her lips” keeps the issue in view: she made a genuine commitment. God's forgiveness is therefore central, not an afterthought attached to a family rule. He releases her from the duty to perform this vow because His own command permits its timely annulment. The release does not pronounce her devotion worthless, nor does it imply that every promise can be dissolved by claiming inconvenience. It answers a particular conflict under the ancient household order.\n\nThe Lord’s promise of forgiveness is more certain than any human reassurance. The decision may disappoint her, but the loss of the pledged act does not put her outside His care.\n\nScripture's wider teaching still calls for careful speech. One cannot invoke this provision to excuse a knowingly false oath, a promise made to manipulate another person, or an obligation already established by silence. Verse 15 will assign responsibility when a husband tries to nullify a vow after that opportunity has passed. This limit places the burden of decision on the one allowed to object. The wife is not expected to bear a spiritual debt for his timely refusal. Such precision shows the Lord's concern for a conscience caught between a sincere pledge and a changed circumstance; His mercy does not erase the moral seriousness of words, but gives a lawful path through that conflict.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וְהֵפֵר (vehefer) — and he makes void",
+          "explanation": "The verb describes nullifying an obligation that would otherwise stand. Here the husband’s action has effect only when he responds on the day he learns of the vow. Its use later in the chapter makes the difference between timely and late interference important.",
+          "scriptureReferences": [
+            "Numbers 30:12",
+            "Numbers 30:15"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 30:9",
+      "bibleText": "But every vow of a widow, and of her that is divorced, wherewith they have bound their souls, shall stand against her.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 30:2",
+        "Deuteronomy 24:17",
+        "Luke 2:36-38",
+        "1 Timothy 5:3"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "A widow or divorced woman is treated in a separate sentence because the household relation governing the preceding cases no longer applies. “Every vow” by which she has bound herself stands against her. The phrase is comprehensive: her promise is her own responsibility before God. The law does not require a male relative to ratify it simply because she is a woman. That explicit recognition prevents the earlier exceptions from being stretched over all women. Widowhood and divorce could leave a woman economically vulnerable in Israel. The text does not romanticize that situation or suggest that independence meant ease.\n\nGod's concern for widows appears throughout Scripture, where exploitation of them is condemned and their care is commanded. Here they are also addressed as moral agents whose own commitments matter. The church is called both to honor widows and to help those in need (1 Timothy 5:3), while recognizing their capacity for faithful service. Anna's long worship and prayer in the temple offers a later picture of a widow whose devotion is neither derivative nor hidden (Luke 2:36–38). The legal point remains plain: a solemn word spoken to God carries responsibility, regardless of the speaker's former marriage.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אַלְמָנָה (almanah) — widow",
+          "explanation": "The word identifies a woman whose husband has died. Here her vow stands because she is no longer under a husband’s authority in the case described. Elsewhere the law attends closely to her need for justice and material protection.",
+          "scriptureReferences": [
+            "Deuteronomy 24:17",
+            "Psalm 68:5"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 30:10",
+      "bibleText": "And if she vowed in her husband's house, or bound her soul by a bond with an oath;",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 30:6-8",
+        "Numbers 30:11-12",
+        "Leviticus 19:12",
+        "Ephesians 5:25"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The law returns to a woman who makes a vow “in her husband's house.” This is a distinct case from a pledge already resting on her when marriage begins in verses 6–8. Now the promise is spoken within the marriage, or she binds herself “with an oath.” The setting may affect household goods, shared labor, or the couple's life together. The text leaves the content open because it is establishing a rule for the form and timing of response, not listing every possible promise.\n\nThe household language belongs to Israel's legal setting. It should be read alongside the time limit on the husband's power and the accountability placed upon him in verse 15. In the New Testament, the marriage relation is illuminated by Christ's self-giving love, which calls spouses to care for one another rather than use authority as a shelter for selfishness (Ephesians 5:25). A promise made to God is therefore neither a tool for evading family duties nor a possession another person may manipulate. It calls for reverent speech, honest discussion, and faithful action within the responsibilities God has already given.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "שְׁבוּעָה (shevuah) — oath",
+          "explanation": "An oath is a solemn sworn declaration, here attached to a binding pledge. Its seriousness comes from calling on God as witness to what is said. Scripture therefore warns against false swearing and careless use of the divine name.",
+          "scriptureReferences": [
+            "Leviticus 19:12",
+            "Deuteronomy 6:13"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 30:11",
+      "bibleText": "And her husband heard it, and held his peace at her, and disallowed her not: then all her vows shall stand, and every bond wherewith she bound her soul shall stand.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 30:4",
+        "Numbers 30:7",
+        "Numbers 30:14",
+        "Ephesians 4:25"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "In the married-household case, the husband's informed silence confirms the wife's vow. The text piles up conditions: he hears it, holds his peace, and does not disallow it. There is no hint that an unspoken private reservation can undo what his conduct has established. “All her vows shall stand” gives the same result reached for the daughter in verse 4 and for the newly married woman in verse 7. The repetition makes the principle unmistakable across changing household situations.\n\nThe moral force reaches beyond the ancient procedure. God expects people to take known commitments seriously, including those made by someone whose choices affect them. A person who withholds objection until another has spent resources or begun difficult obedience cannot pretend the delay is morally neutral. The Lord sees both the spoken vow and the hearing that follows. In Christ, marriage is called toward mutual care and truthful speech; love does not use silence as a trap. The chapter's repeated formula trains its hearers to be clear at the time clarity is needed.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "לֹא הֵנִיא (lo heni) — he did not disallow",
+          "explanation": "The negative phrase adds to the report that the husband was silent. He has neither voiced nor exercised an objection when the vow came to his attention. The law consequently treats her pledge as standing, a result restated in verse 14.",
+          "scriptureReferences": [
+            "Numbers 30:12",
+            "Numbers 30:14"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 30:12",
+      "bibleText": "But if her husband hath utterly made them void on the day he heard them; then whatsoever proceeded out of her lips concerning her vows, or concerning the bond of her soul, shall not stand: her husband hath made them void; and the LORD shall forgive her.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 30:8",
+        "Numbers 30:14-15",
+        "Leviticus 5:4-6",
+        "Psalm 32:5"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "If the husband instead “hath utterly made them void on the day he heard them,” the wife's vows and bonds do not stand. The repeated reference to what came from her lips recognizes that the promise had truly been spoken; it is the Lord's specified procedure, not the absence of a vow, that changes its effect. His timely refusal reaches the obligation as a whole. She need not continue trying to fulfill fragments of a pledge that has been lawfully annulled.\n\nAgain the final assurance is “the LORD shall forgive her.” The wife may have entered the vow in devotion, and its failure to be performed could trouble her conscience. The law answers that concern from God's side. He releases her when her husband acts within the permitted time. Forgiveness here is tied to this defined case; it cannot be turned into a general permission to abandon inconvenient commitments. It also does not make the husband a judge of her worthiness before God. The authority he exercises is limited to the vow's standing in their household.\n\nThis provision can be read alongside the law for inadvertent, rash speech in Leviticus 5:4–6, where guilt is brought into the open and atonement is provided. Both texts assume that spoken obligations matter to God, while each addresses a different situation. Numbers 30 is particularly concerned that a woman not carry guilt because another person promptly forbade fulfillment. The Lord takes responsibility for the release He promises. His mercy is not uncertain, and no one should load onto her the debt from which He has freed her.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הָפֵר (hafer) — make void",
+          "explanation": "The verb denotes annulment of a vow that would otherwise remain in force. The repeated form in this sentence stresses the decisive action, while “on the day he heard” confines it to the permitted occasion. Verse 15 warns against an attempt made afterward.",
+          "scriptureReferences": [
+            "Numbers 30:13",
+            "Numbers 30:15"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 30:13",
+      "bibleText": "Every vow, and every binding oath to afflict the soul, her husband may establish it, or her husband may make it void.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Leviticus 16:29",
+        "Numbers 30:14",
+        "Psalm 35:13",
+        "1 Corinthians 7:5"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The summary widens the rule to “every vow” and “every binding oath to afflict the soul.” Self-denial might include fasting or another abstinence undertaken for devotion. The text does not specify exactly what was denied, so it is unwise to identify every such pledge with a particular practice. It does make clear that even a vow involving the woman's own body and appetite can affect married life and is covered by the same rule of timely confirmation or annulment.\n\nThe husband may “establish” or “make ... void” such a vow. These alternatives are governed by the surrounding verses: establishment can occur through informed silence, while annulment requires objection when he hears it. Verse 13 does not grant a standing right to reverse a confirmed pledge whenever he wishes. Its purpose is to include self-denial in the defined procedure. Because vows are addressed to the Lord, neither spouse should regard the choice as a casual domestic preference. The husband must answer for what he permits or prevents; the wife must keep a promise that has been allowed to stand.\n\nBecause this provision concerns voluntary denial, it does not give a husband power to cancel duties God has laid on all His people. The day of communal self-humbling was commanded by the Lord. A household decision about a private vow cannot set that command aside. The distinction between what God requires and what a worshiper freely adds guards both obedience and liberty.\n\nIsrael knew a commanded season of humbling the soul on the Day of Atonement (Leviticus 16:29). This verse concerns a voluntary binding oath, so it should not be confused with setting aside God's command for the whole congregation. Paul later counsels a husband and wife to agree about a temporary season devoted to prayer, then resume ordinary marital life (1 Corinthians 7:5). His counsel underlines the relational wisdom behind discussing self-denial. Devotion to God need not become indifference to the person with whom one shares a life.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "לְעַנֹּת נָפֶשׁ (leannot nefesh) — to afflict the soul",
+          "explanation": "The expression refers to self-denial, commonly associated with humbling oneself before God. The specific abstinence is not named here; fasting is one biblical example. In this verse it belongs to a voluntary oath, whereas the Day of Atonement command applied to the whole congregation.",
+          "scriptureReferences": [
+            "Leviticus 16:29",
+            "Psalm 35:13"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 30:14",
+      "bibleText": "But if her husband altogether hold his peace at her from day to day; then he establisheth all her vows, or all her bonds, which are upon her: he confirmeth them, because he held his peace at her in the day that he heard them.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 30:4",
+        "Numbers 30:11",
+        "Numbers 30:15",
+        "Matthew 5:37"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The husband may hold his peace “from day to day,” but continued silence does not extend his period for objection. The sentence itself gives the reason: he confirmed the vows because he was silent “in the day that he heard them.” That first day, once he knew what had been promised, was decisive. The later days reveal the settled consequence of his initial response. The law will not let delay become a device for keeping the wife's commitment permanently uncertain. The verbs “establisheth” and “confirmeth” describe the legal force of his silence. He may never say, “I agree,” yet he has permitted her vow to stand.\n\nThis example has a broader lesson in keeping faith. People often assume silence leaves all options open; here God says that silence, after informed hearing, carries responsibility. The lesson is especially important when another person's conscience is involved. A father, spouse, leader, or friend should not allow someone to take costly action under an apparent agreement and then claim a private right to reverse course. Christ taught transparent speech: “let your communication be, Yea, yea; Nay, nay” (Matthew 5:37). The ancient timing rule is specific, but the integrity it protects remains a fitting mark of those who follow Him.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מִיּוֹם אֶל־יוֹם (miyyom el-yom) — from day to day",
+          "explanation": "The phrase emphasizes the passing of time while the husband remains silent. It does not create a fresh opportunity to object on each day. The stated ground of confirmation is his silence on the day he first heard the vow.",
+          "scriptureReferences": [
+            "Numbers 30:5",
+            "Numbers 30:15"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 30:15",
+      "bibleText": "But if he shall any ways make them void after that he hath heard them; then he shall bear her iniquity.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 30:12",
+        "Numbers 30:14",
+        "Leviticus 5:4-6",
+        "Matthew 12:36"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The final warning concerns a husband who tries to make the vow void “after that he hath heard” it. In light of verse 14, the point is a later reversal after his informed silence has already established the pledge. He had a real opportunity to object; allowing it to pass changed his responsibility. If he now prevents his wife from carrying out what she promised, “he shall bear her iniquity.” The burden is placed on the one whose late action has caused the breach.\n\nThe phrase does not say that a husband's power transfers a wife's moral guilt to him at will, nor does it remove God's command to take vows seriously. It identifies the consequence of interference after the authorized time has expired. The wife was required to fulfill an established promise, but the person who now blocks her cannot make her alone answer for that failure. Earlier verses promised her forgiveness when a father or husband objected promptly. Here the husband receives no such assurance; the law turns its attention to his culpability.\n\nThe warning also prevents a common evasion: allowing another person to make a promise, then claiming that only the speaker can be blamed when fulfillment becomes costly. The Lord looks at the whole sequence of actions. One person spoke; another heard and consented by silence; the later obstruction belongs to the one who caused it.\n\nThe warning is unusually direct within a chapter often read only as a grant of male authority. Authority is bound to accountability before the Lord. The husband cannot hide behind household standing to override a commitment he allowed to stand. Leviticus 5:4–6 shows that rash or broken oaths call for confession and atonement; the exact practical remedy in this later case is not specified here. What is plain is the moral direction of the judgment. God sees when one person's change of mind obstructs another person's faithfulness. Christ, who calls His people to truthful speech, also summons those with influence to bear responsibility for the effects of their decisions.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וְנָשָׂא אֶת־עֲוֹנָהּ (venasa et-avonah) — he shall bear her iniquity",
+          "explanation": "The clause assigns liability to the husband who interferes after the permitted time. “Bear” expresses responsibility for the wrongdoing or its consequence. The context contrasts his late reversal with the Lord’s assurance of forgiveness when an objection is timely.",
+          "scriptureReferences": [
+            "Numbers 30:5",
+            "Numbers 30:8"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 30:16",
+      "bibleText": "These are the statutes, which the LORD commanded Moses, between a man and his wife, between the father and his daughter, being yet in her youth in her father's house.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 29:39",
+        "Numbers 30:9",
+        "Mark 7:9-13",
+        "Matthew 5:33-37"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The closing sentence identifies these commands as “statutes” given by the Lord to Moses. It names the two household relationships treated at length: a man and his wife, and a father and his young daughter in his house. The widow and divorced woman of verse 9 do not appear in the summary because no such father or husband governs the vow in the case stated there. The conclusion therefore helps readers see the chapter's clear practical limits. It is a set of rulings for particular relationships, not a claim that every woman's promise needs another person's permission. The repeated phrase “between” suggests why the laws are so exact. A vow stands at the meeting point of a person's word to God and the obligations of a household.\n\nThe chapter follows the calendar of communal offerings in Numbers 28–29. Israel's worship included both sacrifices appointed for all and commitments freely made by individuals. The Lord cared about integrity in both. In the New Testament, Jesus warns against using religious speech to evade ordinary obligations to family (Mark 7:9–13). He also calls for plain truthfulness rather than multiplying oaths (Matthew 5:33–37). Those teachings bring the ancient case law into focus: devotion to God is never a license for careless promises, manipulation of another person's conscience, or neglect of duties already entrusted to us.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "חֻקִּים (chuqqim) — statutes",
+          "explanation": "The noun identifies fixed requirements given through Moses. Here the closing formula gathers the preceding cases into a defined rule for family relations and vows. Its scope is stated in the sentence itself rather than left to unlimited extension.",
+          "scriptureReferences": [
+            "Leviticus 18:5",
+            "Numbers 30:1"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    }
+  ],
+  "symbols": [],
+  "charts": [],
+  "images": [],
+  "crossReferences": [
+    "Leviticus 5:4-6",
+    "Leviticus 27:1-8",
+    "Deuteronomy 23:21-23",
+    "Ecclesiastes 5:4-6",
+    "Matthew 5:33-37",
+    "Mark 7:9-13",
+    "1 Corinthians 7:5"
+  ],
+  "relatedConnections": [
+    {
+      "sourceText": "Numbers 30:2",
+      "relatedText": "Matthew 5:33-37",
+      "sources": []
+    },
+    {
+      "sourceText": "Numbers 30:5",
+      "relatedText": "Leviticus 5:4-6",
+      "sources": []
+    },
+    {
+      "sourceText": "Numbers 30:13",
+      "relatedText": "1 Corinthians 7:5",
+      "sources": []
+    }
+  ],
+  "teachingNotes": {
+    "openingQuestion": "When does a spoken promise become a matter of faithfulness before God?",
+    "mainPoint": "The Lord takes voluntary promises seriously, gives a narrow and timely way to resolve household conflicts, and holds each person accountable for the effect of his or her response.",
+    "keyVerses": [
+      "Numbers 30:2",
+      "Numbers 30:5",
+      "Numbers 30:9",
+      "Numbers 30:15"
+    ],
+    "importantTerms": [
+      "vow",
+      "binding oath",
+      "shall stand",
+      "hold his peace",
+      "forgive",
+      "bear her iniquity"
+    ],
+    "discussionQuestions": [
+      "How does verse 2 distinguish a voluntary vow from an ordinary passing wish?",
+      "Why does the father’s or husband’s first response matter throughout the chapter?",
+      "What does verse 9 show about the scope of the household exceptions?",
+      "How does verse 15 limit the authority described earlier?",
+      "How do Jesus’ words in Matthew 5:33–37 direct Christians to speak today?"
+    ],
+    "commonMisunderstandings": [
+      "The chapter does not require anyone to make a vow; it requires faithful fulfillment after a lawful vow is made.",
+      "The father’s or husband’s authority is limited to a prompt objection after hearing; silence confirms the pledge.",
+      "The promise of forgiveness concerns the woman released under the stated rule, rather than a general permission to break promises."
+    ],
+    "emphasis": "Keep the spoken vow and the listener’s response in view together. God cares about the woman’s conscience and holds the person with authority responsible for delayed interference.",
+    "closingAppeal": "Ask Christ to make your speech truthful and your promises wise; where another person depends on your answer, respond with clarity and care."
+  },
+  "evangelisticNotes": {
+    "mainDoctrinalTheme": "The God who hears our words also provides forgiveness and calls us, through Christ, to truthful speech and faithful love.",
+    "keyBibleTexts": [
+      "Numbers 30:2",
+      "Numbers 30:5",
+      "Matthew 5:37",
+      "1 John 1:9"
+    ],
+    "flow": [
+      "God is truthful and hears the promises His people make to Him.",
+      "A voluntary vow becomes a real obligation, so careless speech can burden the conscience and harm others.",
+      "God’s law gives release in defined cases and refuses to charge a dependent woman for a vow lawfully disallowed.",
+      "Jesus calls His followers to plain, dependable speech; His grace forgives confessed sin and forms faithful lives.",
+      "Invite a response of honest trust in Christ, including repair of promises that can still be rightly fulfilled."
+    ],
+    "simpleIllustrations": [
+      "A promise to bring a needed meal changes another person’s plans; silence when you know it cannot be done can cause more harm than an early, truthful answer.",
+      "A signed pledge may be made in a moment, yet its cost appears over time; wise love asks what the promise will require before giving one’s word."
+    ],
+    "appealQuestion": "Will you bring your words and burdens to Christ, receive His forgiveness, and let Him teach you to speak truthfully and keep faith?",
+    "cautions": [
+      "Do not portray vows as a way to earn salvation or make God answer a prayer.",
+      "Do not use the ancient household rule as permission for coercion or delayed control.",
+      "Do not claim the chapter excuses a promise to do what God forbids."
+    ],
+    "sources": []
+  },
+  "reflectionQuestions": [
+    "Do I make promises to God or others that I have not considered carefully?",
+    "Where have I allowed silence to imply agreement while intending to object later?",
+    "Am I carrying guilt for an obligation that God has lawfully released?",
+    "How have my decisions helped or hindered someone else’s faithfulness?",
+    "Will I ask Christ to make my ordinary yes and no more trustworthy?"
+  ],
+  "sources": []
+}

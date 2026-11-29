@@ -1,0 +1,2921 @@
+{
+  "chapterNumber": 1,
+  "title": "Israel Mustered Around God’s Dwelling",
+  "summary": "At Sinai the Lord orders a muster of Israel’s fighting men by tribe, names twelve leaders, totals 603,550, and sets Levi apart to guard the tabernacle.",
+  "historicalContext": "Numbers opens almost thirteen months after the Exodus. Israel has camped at Sinai since the third month of the first year (Exodus 19:1), received the covenant and the law, survived the golden calf, and on the first day of the first month of the second year raised the tabernacle (Exodus 40:17). One month later, on the first day of the second month, the Lord speaks from that tent and orders a registration of every male twenty years old and upward who could bear arms. The work is finished before the twentieth day, when the cloud lifts and the march toward Canaan begins (10:11). Ancient peoples commonly mustered troops by kinship units before a campaign, and Israel’s organization by tribe, clan, and father’s house follows that pattern. The total of 603,550 matches the earlier count for the sanctuary ransom money (Exodus 38:26), and a second census forty years later (Numbers 26) will measure what the wilderness cost.",
+  "literaryContext": "The Hebrew title of the book, “In the wilderness,” comes from its first verse, while the Greek title, from which “Numbers” derives, comes from the two censuses that frame it (chapters 1 and 26). Chapter 1 begins the book’s first major section (1:1–10:10), nineteen days of preparation at Sinai in which the people are counted, arranged around the tabernacle (chapter 2), and the Levites are numbered and assigned their work (chapters 3–4). A divine command (vv. 1–4) and a roster of twelve leaders (vv. 5–16) lead into a report of obedience (vv. 17–19), twelve parallel tribal entries (vv. 20–43), and a summary that echoes the opening words (vv. 44–46). A closing paragraph on Levi (vv. 47–54) explains the one tribe missing from the count and prepares for the camp plan that follows. The formula “as the LORD commanded Moses” (vv. 19, 54) marks the obedience with which the book begins and which later chapters will test.",
+  "themes": [
+    "God dwelling at the center of His people",
+    "A redeemed people organized for the journey",
+    "Each person known and registered by name",
+    "The promise of a multitude fulfilled",
+    "Holiness guarded by appointed service",
+    "Obedience as the response to God’s word"
+  ],
+  "outline": [
+    {
+      "range": "1:1-4",
+      "title": "The Command to Number Israel",
+      "summary": "Speaking from the tent of meeting, the Lord orders Moses and Aaron to register every man of twenty and upward able to go to war, with one leader from each tribe."
+    },
+    {
+      "range": "1:5-16",
+      "title": "Twelve Leaders Named",
+      "summary": "The heads of the twelve tribes are listed by name and father, called from the congregation as princes and heads of Israel’s thousands."
+    },
+    {
+      "range": "1:17-19",
+      "title": "The Census Begun at Once",
+      "summary": "On the same day Moses and Aaron gather the congregation, and each man declares his lineage as the Lord commanded."
+    },
+    {
+      "range": "1:20-46",
+      "title": "The Tribal Totals and the Sum",
+      "summary": "Twelve parallel entries report the fighting men of each tribe, from Reuben the firstborn to Naphtali, with a grand total of 603,550."
+    },
+    {
+      "range": "1:47-54",
+      "title": "Levi Set Apart for the Tabernacle",
+      "summary": "The Levites are left out of the muster, appointed to carry, guard, and camp around the tabernacle of testimony, and Israel obeys."
+    }
+  ],
+  "verses": [
+    {
+      "verse": "Numbers 1:1",
+      "bibleText": "And the LORD spake unto Moses in the wilderness of Sinai, in the tabernacle of the congregation, on the first day of the second month, in the second year after they were come out of the land of Egypt, saying,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 40:17",
+        "Exodus 19:1",
+        "Exodus 25:22",
+        "Numbers 10:11",
+        "John 1:14"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The book opens with God speaking. “And the LORD spake unto Moses” is the most frequent narrative formula in Numbers, and it sets the tone for everything that follows: Israel’s organization, its laws, and its journey all begin with a word from the Lord. Until now the great revelations had come from the summit of Sinai, where the people dared not approach (Exodus 19:12, 20). Here the place of speaking is “the tabernacle of the congregation,” the tent where God had promised to meet with Moses (Exodus 25:22). The God of the mountain has come down to live in a tent among His people, and He now speaks from their midst.\n\nThe setting is “the wilderness of Sinai,” and the Hebrew title of the book, “In the wilderness,” is taken from this phrase. The wilderness in Scripture is a place of testing and provision, of manna and murmuring, where Israel learned that man lives by every word from the mouth of God (Deuteronomy 8:2-3). Numbers will record nearly forty years of that schooling, and its opening words already name the classroom.\n\nThe date is precise: “the first day of the second month, in the second year after they were come out of the land of Egypt.” Israel had arrived at Sinai in the third month of the first year (Exodus 19:1), and the tabernacle had been raised exactly one month earlier, on the first day of the first month (Exodus 40:17). The events of Numbers 7 and 9 belong to that intervening month, which is why the narrative later steps back in time. Within twenty days the cloud will lift and the march will begin (10:11). The careful reckoning anchors the account in real history and measures every date from the Exodus. Israel’s calendar begins with redemption.\n\nThat order matters for the whole chapter. God does not muster an army in order to earn His favor; He organizes a people He has already brought out of bondage. The census, the camp, and the march flow from deliverance already accomplished, much as the believer’s orderly service flows from a salvation already received (Ephesians 2:8-10). The God who speaks from the tent is the same God who would later pitch His tent among us in the person of His Son (John 1:14).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "בְּמִדְבַּר (bemidbar) — in the wilderness",
+          "explanation": "The fifth word of the Hebrew text and the name by which the book has long been known among Jewish readers. Midbar describes open, thinly watered land beyond settled farmland, often suited to grazing (Psalm 65:12), and not only barren sand. It is the setting of Israel’s testing and of God’s care (Deuteronomy 8:2), and the prophets later recall the wilderness as the place of Israel’s first love (Jeremiah 2:2; Hosea 2:14).",
+          "scriptureReferences": [
+            "Psalm 65:12",
+            "Deuteronomy 8:2",
+            "Jeremiah 2:2",
+            "Hosea 2:14"
+          ]
+        },
+        {
+          "term": "אֹהֶל מוֹעֵד (’ohel mo‘ed) — the tabernacle of the congregation",
+          "explanation": "Literally “tent of meeting.” Mo‘ed comes from a verb meaning to appoint or to meet by arrangement, and the tent is named for the encounters God promised there: “there I will meet with thee” (Exodus 25:22; 29:42-43). The KJV rendering “congregation” reflects the people’s gathering, but the main sense is the appointed meeting between God and Moses on Israel’s behalf.",
+          "scriptureReferences": [
+            "Exodus 25:22",
+            "Exodus 29:42-43"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 1:2",
+      "bibleText": "Take ye the sum of all the congregation of the children of Israel, after their families, by the house of their fathers, with the number of their names, every male by their polls;",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 30:12-16",
+        "Joshua 7:14-18",
+        "John 10:3",
+        "2 Timothy 2:19"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“Take ye the sum” renders a Hebrew idiom, “lift up the head,” used for taking an inventory or reckoning a total. The command is addressed in the plural, to Moses and Aaron together (v. 3), and it covers “all the congregation of the children of Israel.” The scope is then narrowed in stages: by families, by fathers’ houses, by the number of names, and finally to “every male by their polls.” The count moves from the whole nation down to the individual.\n\nThe structure reflects Israel’s social order. A tribe descended from one of Jacob’s sons was divided into clans, here called “families,” and each clan into fathers’ houses, extended households under a living head (compare Joshua 7:14-18). The census works through this existing framework, which also explains how it could be finished in under three weeks: each household and clan could report its members to the tribal leaders at the same time. The phrase “with the number of their names” shows that the count was a register of named persons, drawn from family records, rather than a crowd estimate.\n\nAn earlier counting had taken place at Sinai to collect the half-shekel ransom for the tabernacle’s silver (Exodus 30:12-16; 38:25-26). That registration served the sanctuary; this one prepares for the march and for war. The Lord Himself commands it, so it carries none of the pride that would later stain David’s census (2 Samuel 24:1-10).\n\nTo be numbered “by name” is a quiet gift. Every Israelite man had a place in a family, a clan, a tribe, and a nation that God had redeemed. The same concern for individuals runs through Scripture: the Shepherd “calleth his own sheep by name” (John 10:3), and “the Lord knoweth them that are his” (2 Timothy 2:19). God’s people are never an anonymous mass to Him.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "שְׂאוּ אֶת־רֹאשׁ (se’u ’et-rosh) — take ye the sum",
+          "explanation": "Literally “lift the head.” The idiom means to reckon a total, and it is used for numbering the spoil of Midian, which had no heads to lift (Numbers 31:26). It does not describe a physical head count, and the same phrase appears in the earlier census for the sanctuary money (Exodus 30:12). Elsewhere “lifting the head” can mean restoring someone to honor (Genesis 40:13), but that sense should not be read into this administrative use.",
+          "scriptureReferences": [
+            "Numbers 31:26",
+            "Exodus 30:12",
+            "Genesis 40:13"
+          ]
+        },
+        {
+          "term": "לְגֻלְגְּלֹתָם (legulgelotam) — by their polls",
+          "explanation": "From gulgoleth, “skull,” used here for “head” in the sense of each individual person, as in the daily manna portion of an omer “for every man” (Exodus 16:16). The KJV’s “polls” is an old English word for heads. The Aramaic form of the same word gives the Gospels the name Golgotha, “the place of a skull” (Matthew 27:33).",
+          "scriptureReferences": [
+            "Exodus 16:16",
+            "Exodus 38:26",
+            "Matthew 27:33"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 1:3",
+      "bibleText": "From twenty years old and upward, all that are able to go forth to war in Israel: thou and Aaron shall number them by their armies.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 30:14",
+        "2 Chronicles 25:5",
+        "Deuteronomy 20:2-4",
+        "Ephesians 6:10-12",
+        "2 Timothy 2:3-4"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Two limits define who is counted: age, “from twenty years old and upward,” and capacity, “all that are able to go forth to war in Israel.” Twenty was the age at which an Israelite man paid the sanctuary half shekel (Exodus 30:14) and the age later used for military rolls (2 Chronicles 25:5). No upper limit is given. The phrase “able to go forth to war” suggests that those too old or infirm to bear arms would not be listed, though the text leaves the judgment to the tribal heads.\n\nThe purpose is plainly military. “By their armies” means company by company, organized for service. Israel had already fought once, against Amalek (Exodus 17:8-16), and the road to Canaan would bring more battles. The presence of God at the center of the camp did not make preparation unnecessary. He would fight for Israel, and He would do so through a people who were organized, ready, and obedient.\n\nThe verb translated “number” carries more than arithmetic. It can mean to muster, to inspect, or to appoint someone to a task (it is used in verse 50 for appointing the Levites). To be numbered in this sense was to be enrolled for service. The census registered Israel’s men and assigned them to their place in the Lord’s host.\n\nAaron shares the work with Moses. The high priest’s presence reminds the reader that Israel’s wars were to be fought under God’s direction, with the priests encouraging the army before battle (Deuteronomy 20:2-4). The struggle ahead was not merely political. The New Testament takes up the same picture for the church, whose members are enrolled as soldiers in a conflict “not against flesh and blood” (Ephesians 6:12; 2 Timothy 2:3-4). The Lord who musters His people also arms them and leads them.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "תִּפְקְדוּ (tifqedu) — ye shall number",
+          "explanation": "From paqad, a verb with a wide range: to visit, to attend to, to muster, to appoint. In census passages it means to register and enroll (Numbers 26:2), but in verse 50 the same verb is rendered “appoint,” and elsewhere it describes God “visiting” His people in mercy (Genesis 50:24). Context decides the sense; here it is the mustering of men for service.",
+          "scriptureReferences": [
+            "Numbers 26:2",
+            "Numbers 1:50",
+            "Genesis 50:24"
+          ]
+        },
+        {
+          "term": "צָבָא (tsava’) — war, armies",
+          "explanation": "The noun for a host or army, and also for military service. It appears twice here, in “go forth to war” and “by their armies.” The same word gives the divine title “LORD of hosts” (1 Samuel 17:45), and in Numbers 4:3 it describes the Levites’ service at the tabernacle, showing that sacred duty could be described in military terms.",
+          "scriptureReferences": [
+            "1 Samuel 17:45",
+            "Numbers 4:3",
+            "Exodus 12:41"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 1:4",
+      "bibleText": "And with you there shall be a man of every tribe; every one head of the house of his fathers.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 18:21-22",
+        "Numbers 7:2",
+        "Numbers 11:16-17",
+        "Acts 6:3"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses and Aaron are not to work alone. “There shall be a man of every tribe,” each one “head of the house of his fathers,” to stand with them. The arrangement recalls Jethro’s counsel to share the burden of leadership with able men (Exodus 18:21-22), and it gives every tribe a representative voice in the registration. The census would not be imposed from above by Levites on the other tribes; each tribe’s own leader would vouch for its roll.\n\nThe Hebrew is emphatic: “a man, a man for the tribe.” The repetition stresses that no tribe would be left without its own man. These leaders reappear as the princes who present gifts at the dedication of the altar (7:2) and as the commanders of the tribal companies on the march (10:14-27). The heads chosen to count the people are the same heads who will lead them.\n\nShared responsibility is a pattern God repeats. Moses would later receive seventy elders to bear the load with him (11:16-17), and the apostles appointed helpers so that the word of God would not be neglected (Acts 6:3). Leadership among God’s people works through many hands under one Lord.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מַטֶּה (matteh) — tribe",
+          "explanation": "One of two Hebrew words for “tribe,” matteh also means a staff or rod, the emblem a leader carried. The connection becomes vivid in Numbers 17, where the head of each tribe brings his rod and Aaron’s rod buds (17:2-8). Shevet, the other word for tribe, likewise means rod or sceptre (Genesis 49:10).",
+          "scriptureReferences": [
+            "Numbers 17:2-8",
+            "Genesis 49:10"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 1:5",
+      "bibleText": "And these are the names of the men that shall stand with you: of the tribe of Reuben; Elizur the son of Shedeur.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 29:32",
+        "Deuteronomy 32:4",
+        "Exodus 6:3",
+        "Numbers 2:10"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The roster of leaders begins: “these are the names of the men that shall stand with you.” The same twelve names return in chapters 2, 7, and 10, so the reader meets them here as the people who will shape the first stage of the journey. To “stand with” a superior means to serve alongside him, and these men are enlisted as helpers in God’s work, not as rivals to Moses.\n\nReuben comes first because he was Jacob’s firstborn, the son Leah named in hope that her husband would love her (Genesis 29:32). His leader is Elizur the son of Shedeur. Elizur means “my God is a rock,” a confession that echoes through the song of Moses, where God is called the Rock whose work is perfect (Deuteronomy 32:4). Many of the names in this list contain El, a word for God, and some contain Shaddai, “the Almighty,” the name by which God had revealed Himself to the patriarchs (Exodus 6:3). In families who had lived as slaves in Egypt, such names bear witness that the God of Abraham was not forgotten.\n\nReuben’s tribe would later produce Dathan and Abiram, who joined Korah’s rebellion (16:1), but the first Reubenite named in Numbers bears a name of steadfast trust.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אֱלִיצוּר (’Elitsur) — Elizur",
+          "explanation": "Probably “my God is a rock.” Tsur, “rock,” is a favorite image for God’s steadfastness and protection, appearing repeatedly in the song of Moses (Deuteronomy 32:4, 15, 18) and in the Psalms (Psalm 18:2). Names compounded with tsur cluster in this list (Zurishaddai, Pedahzur), perhaps reflecting a family piety that looked to God as a sure refuge during the bondage in Egypt.",
+          "scriptureReferences": [
+            "Deuteronomy 32:4",
+            "Psalm 18:2"
+          ]
+        },
+        {
+          "term": "רְאוּבֵן (Re’uven) — Reuben",
+          "explanation": "Leah explained the name with the words “Surely the LORD hath looked upon my affliction” (Genesis 29:32). The form suggests “See, a son!” (re’u ven). Genesis connects the name to God’s seeing the unloved wife, so the tribe’s name carries a memory of divine compassion.",
+          "scriptureReferences": [
+            "Genesis 29:32",
+            "Genesis 35:23"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 1:6",
+      "bibleText": "Of Simeon; Shelumiel the son of Zurishaddai.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 34:25-30",
+        "Genesis 49:5-7",
+        "Numbers 2:12",
+        "Numbers 7:36"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Simeon, Leah’s second son, is represented by Shelumiel the son of Zurishaddai. Shelumiel probably means “at peace with God,” and Zurishaddai “my rock is the Almighty.” The father’s name joins two titles of God, the Rock and Shaddai, into one confession of trust.\n\nThe peaceful name stands in contrast to the tribe’s violent beginning. Simeon and Levi had slaughtered the men of Shechem (Genesis 34:25-30), and Jacob’s dying words scattered both tribes in Israel (Genesis 49:5-7). Simeon would camp beside Reuben on the south side of the tabernacle (2:12), and Shelumiel would bring the tribe’s gift on the fifth day of the altar’s dedication (7:36).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "צוּרִישַׁדָּי (Tsurishaddai) — Zurishaddai",
+          "explanation": "“My rock is Shaddai.” Shaddai, rendered “Almighty” in the KJV, is the name God used when He made promises of fruitfulness to Abraham and Jacob (Genesis 17:1; 35:11). A father who gave his son this name in Egypt was confessing that the God of the promises remained his refuge.",
+          "scriptureReferences": [
+            "Genesis 17:1",
+            "Genesis 35:11"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 1:7",
+      "bibleText": "Of Judah; Nahshon the son of Amminadab.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 6:23",
+        "Ruth 4:20-22",
+        "Matthew 1:4",
+        "Numbers 2:3",
+        "Revelation 5:5"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Judah’s leader is Nahshon the son of Amminadab, and his family links several strands of Israel’s story. His sister Elisheba was Aaron’s wife (Exodus 6:23), so the prince of Judah was the high priest’s brother-in-law. Nahshon himself stands in the royal line: he was the father of Salmon, the ancestor of Boaz, Jesse, and David (Ruth 4:20-22). Both Matthew and Luke include him in the genealogy of Jesus (Matthew 1:4; Luke 3:32).\n\nJudah’s position in the list is third, following its birth order among Leah’s sons, but its role in Numbers is first. Judah would camp on the east, facing the tabernacle’s entrance, and lead the march (2:3; 10:14), and Nahshon would be the first prince to bring his offering at the dedication (7:12). The tribe of whom Jacob said “the sceptre shall not depart from Judah” (Genesis 49:10) already takes the lead.\n\nThe name of an otherwise little-known leader in a wilderness roster thus becomes a link in the chain that leads to the Lion of the tribe of Judah (Revelation 5:5). God was working out His purpose through ordinary family records long before the Messiah came.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "נַחְשׁוֹן בֶּן־עַמִּינָדָב (Nachshon ben-‘Amminadav) — Nahshon the son of Amminadab",
+          "explanation": "Amminadab likely means “my kinsman is generous” or “my people are willing,” using the root found in the freewill offerings of Exodus 35:29. Nahshon’s own name is of uncertain meaning; it resembles the word for serpent, but that likeness should not be pressed. The pair appear in the genealogies of David and of Christ (Ruth 4:19-20; Luke 3:32-33).",
+          "scriptureReferences": [
+            "Exodus 35:29",
+            "Ruth 4:19-20",
+            "Luke 3:32-33"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 1:8",
+      "bibleText": "Of Issachar; Nethaneel the son of Zuar.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 30:17-18",
+        "Numbers 2:5",
+        "Numbers 7:18",
+        "John 1:47-49"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Issachar, Leah’s fifth son, is led by Nethaneel the son of Zuar. Nethaneel, “God has given,” became a common name in later Israel, borne by priests and Levites in Chronicles and Nehemiah. In the Gospel of John it appears in its Greek form as Nathanael, the guileless Israelite whom Jesus saw under the fig tree (John 1:47-49).\n\nIssachar would camp on the east beside Judah (2:5) and bring its gift on the second day of the dedication (7:18).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "נְתַנְאֵל (Netan’el) — Nethaneel",
+          "explanation": "“God has given,” from natan, “to give.” The name treats a child as a gift from God, a thought found in Hannah’s prayer (1 Samuel 1:27) and in the Psalms (Psalm 127:3). The New Testament Nathanael carries the same name (John 1:45).",
+          "scriptureReferences": [
+            "1 Samuel 1:27",
+            "Psalm 127:3",
+            "John 1:45"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 1:9",
+      "bibleText": "Of Zebulun; Eliab the son of Helon.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 30:19-20",
+        "Numbers 2:7",
+        "Numbers 7:24",
+        "Exodus 4:22"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Zebulun, the last of Leah’s six sons, is led by Eliab the son of Helon. Eliab means “my God is father,” a name that expresses kinship with God at a time when Israel was learning to call itself the Lord’s firstborn son (Exodus 4:22). He should not be confused with Eliab the Reubenite, father of Dathan and Abiram (16:1), or with David’s eldest brother (1 Samuel 16:6).\n\nWith Issachar, Zebulun would camp under Judah’s standard on the east (2:7), so the three leaders of the eastern camp were all sons of Leah. Eliab brought Zebulun’s gift on the third day of the dedication (7:24).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אֱלִיאָב (’Eli’av) — Eliab",
+          "explanation": "“My God is father.” Personal names built on ’av, “father,” express a close family bond with God. The idea is developed in the Old Testament’s description of Israel as God’s son (Hosea 11:1) and of God as Father to His people (Isaiah 63:16).",
+          "scriptureReferences": [
+            "Hosea 11:1",
+            "Isaiah 63:16"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 1:10",
+      "bibleText": "Of the children of Joseph: of Ephraim; Elishama the son of Ammihud: of Manasseh; Gamaliel the son of Pedahzur.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 48:5",
+        "Genesis 48:14-20",
+        "1 Chronicles 7:26-27",
+        "1 Chronicles 5:1-2",
+        "Acts 5:34"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Joseph receives two leaders. “Of the children of Joseph” introduces both Ephraim and Manasseh, because Jacob had adopted Joseph’s sons as his own: “as Reuben and Simeon, they shall be mine” (Genesis 48:5). Joseph thus received the double portion that belonged to a firstborn (1 Chronicles 5:1-2), and the nation, even with Levi set apart, still numbered twelve tribes for the census.\n\nEphraim is named before Manasseh though he was the younger, following Jacob’s deliberate crossing of his hands when he blessed the boys (Genesis 48:14, 19). His leader, Elishama the son of Ammihud, “God has heard,” was the grandfather of Joshua, for the genealogy runs Ammihud, Elishama, Nun, Joshua (1 Chronicles 7:26-27). The man who would lead Israel into Canaan was growing up in this prince’s household.\n\nManasseh’s leader is Gamaliel the son of Pedahzur. Gamaliel, “God is my reward,” is the name later borne by the respected Pharisee who counselled the Sanhedrin to leave the apostles alone and under whom Paul was trained (Acts 5:34; 22:3). Pedahzur, “the Rock has redeemed,” is a fitting name in a generation just ransomed from Egypt.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אֱלִישָׁמָע (’Elishama‘) — Elishama",
+          "explanation": "“God has heard,” from shama‘, “to hear.” The name recalls God’s hearing of Israel’s groaning in Egypt (Exodus 2:24). Several later Israelites bore it, including a son of David (2 Samuel 5:16) and a scribe in Jeremiah’s day (Jeremiah 36:12).",
+          "scriptureReferences": [
+            "Exodus 2:24",
+            "2 Samuel 5:16",
+            "Jeremiah 36:12"
+          ]
+        },
+        {
+          "term": "גַּמְלִיאֵל בֶּן־פְּדָהצוּר (Gamli’el ben-Pedahtsur) — Gamaliel the son of Pedahzur",
+          "explanation": "Gamaliel likely means “God is my recompense,” from gamal, “to deal fully with, repay” (Psalm 116:7). Pedahzur means “the Rock has ransomed,” using padah, the verb for redeeming the firstborn and for God’s ransom of Israel from Egypt (Deuteronomy 7:8; Numbers 3:46).",
+          "scriptureReferences": [
+            "Psalm 116:7",
+            "Deuteronomy 7:8",
+            "Numbers 3:46"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 1:11",
+      "bibleText": "Of Benjamin; Abidan the son of Gideoni.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 35:16-18",
+        "Numbers 2:22",
+        "Numbers 7:60",
+        "Philippians 3:5"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Benjamin, Rachel’s second son and the youngest of the twelve, is led by Abidan the son of Gideoni. Abidan means “my father is judge,” or “my father has judged,” and the name affirms God as the one who vindicates His own.\n\nBenjamin closes the group of Rachel’s descendants and would camp on the west with Ephraim and Manasseh, the three Rachel tribes together behind the tabernacle (2:22). Abidan presented the tribe’s offering on the ninth day (7:60). From this small tribe would come Ehud the deliverer (Judges 3:15), Saul the first king, and the apostle Paul (Philippians 3:5).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אֲבִידָן (’Avidan) — Abidan",
+          "explanation": "“My father is judge,” from din, “to judge, vindicate.” The same verb lies behind the name Dan, explained by Rachel with the words “God hath judged me” (Genesis 30:6). To judge in this sense often means to defend the cause of the weak (Psalm 54:1).",
+          "scriptureReferences": [
+            "Genesis 30:6",
+            "Psalm 54:1"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 1:12",
+      "bibleText": "Of Dan; Ahiezer the son of Ammishaddai.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 30:5-6",
+        "Exodus 31:6",
+        "Numbers 10:25",
+        "Judges 18:30-31"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The list now turns to the sons of the handmaids, beginning with Dan, Bilhah’s firstborn. Its leader is Ahiezer the son of Ammishaddai. Ahiezer means “my brother is help,” and Ammishaddai “my kinsman is the Almighty.” Both names express confidence in God as a near relative and helper.\n\nDan would become a large tribe and command the northern camp, marching last as the rearguard of the whole host (2:25, 31; 10:25). Ahiezer brought the tribe’s gift on the tenth day of the dedication (7:66). Dan had already contributed one of the master craftsmen of the tabernacle, Aholiab the son of Ahisamach (Exodus 31:6), so this tribe had a hand in the very sanctuary around which Israel now camped.\n\nThe tribe’s later history would be troubled. In the days of the judges the Danites set up a carved image in their northern city (Judges 18:30-31), a sad decline from the faith confessed in its prince’s name.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אֲחִיעֶזֶר (’Achi‘ezer) — Ahiezer",
+          "explanation": "“My brother is help.” ‘Ezer, “help,” is often used of God’s aid to His people (Psalm 121:1-2), and it appears in the name Eliezer and in the stone Ebenezer, “stone of help” (1 Samuel 7:12). Calling God “my brother” expresses close kinship and reliance.",
+          "scriptureReferences": [
+            "Psalm 121:1-2",
+            "1 Samuel 7:12"
+          ]
+        },
+        {
+          "term": "עַמִּישַׁדָּי (‘Ammishaddai) — Ammishaddai",
+          "explanation": "“My kinsman is Shaddai” or “Shaddai is my people.” ‘Am can mean a people or a paternal relative. Shaddai, “the Almighty,” was the name under which God revealed Himself to the patriarchs (Exodus 6:3), and its presence in this and other names in the list suggests families who held on to the patriarchal faith.",
+          "scriptureReferences": [
+            "Exodus 6:3",
+            "Genesis 28:3"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 1:13",
+      "bibleText": "Of Asher; Pagiel the son of Ocran.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 30:12-13",
+        "Numbers 2:27",
+        "Numbers 7:72"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Asher, the second son of Leah’s maid Zilpah, is led by Pagiel the son of Ocran. Pagiel probably means “met by God” or “fortune from God,” from a verb meaning to meet or encounter.\n\nLittle else is recorded of him beyond his place at the head of his tribe, his position in Dan’s northern camp (2:27), and his offering on the eleventh day of the altar’s dedication (7:72). Scripture often preserves the names of faithful servants whose deeds it does not narrate, and the mention is honor enough: the Lord knew him and gave him a share in leading Israel out of Sinai.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "פַּגְעִיאֵל (Pag‘i’el) — Pagiel",
+          "explanation": "From paga‘, “to meet, encounter,” used when Jacob was “met” by the angels of God at Mahanaim (Genesis 32:1). The name may mean “the one God met” or “my meeting is God.” The meaning of the father’s name, Ocran, is uncertain.",
+          "scriptureReferences": [
+            "Genesis 32:1",
+            "Genesis 28:11"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 1:14",
+      "bibleText": "Of Gad; Eliasaph the son of Deuel.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 30:10-11",
+        "Numbers 2:14",
+        "Numbers 32:33",
+        "1 Chronicles 12:8"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Gad, Zilpah’s firstborn, is led by Eliasaph the son of Deuel. Eliasaph means “God has added,” a name that suits the theme of increase running through this census. In 2:14 the father’s name appears as Reuel, while 1:14, 7:42, and 10:20 read Deuel. The Hebrew letters for d and r look very much alike, and a copying slip in one place is the simplest explanation. The variation does not touch the identity of the man.\n\nGad would camp on the south with Reuben and Simeon (2:14). The tribe later received land east of the Jordan alongside Reuben (32:33), and its warriors were remembered as men “whose faces were like the faces of lions” (1 Chronicles 12:8).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אֶלְיָסָף בֶּן־דְּעוּאֵל (’Elyasaf ben-De‘u’el) — Eliasaph the son of Deuel",
+          "explanation": "Eliasaph is from yasaf, “to add,” the verb Rachel used when she named Joseph: “The LORD shall add to me another son” (Genesis 30:24). Deuel may mean “knowledge of God” or “known by God.” The parallel form Reuel (Numbers 2:14) likely arose from the close resemblance of dalet and resh; the same name Reuel belongs elsewhere to Moses’ father-in-law (Exodus 2:18).",
+          "scriptureReferences": [
+            "Genesis 30:24",
+            "Numbers 2:14",
+            "Exodus 2:18"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 1:15",
+      "bibleText": "Of Naphtali; Ahira the son of Enan.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 30:7-8",
+        "Numbers 2:29",
+        "Numbers 7:78",
+        "Matthew 4:13-16"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Naphtali, Bilhah’s second son, completes the roster with Ahira the son of Enan. The meaning of Ahira is uncertain; it may mean “my brother is a friend.” Enan may be connected with ‘ayin, “spring” or “eye.”\n\nNaphtali would camp in the north with Dan and Asher (2:29) and present its offering on the twelfth and last day (7:78). Its land in Galilee would one day see the ministry of Jesus, fulfilling Isaiah’s promise of a great light to the people who sat in darkness (Isaiah 9:1-2; Matthew 4:13-16).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אֲחִירַע (’Achira‘) — Ahira",
+          "explanation": "Possibly “my brother is a friend,” taking the second element from rea‘, “friend, companion” (Exodus 33:11). A reading “brother of evil” is unlikely for a personal name. Like Ahiezer, the name uses ’ach, “brother,” to express kinship with God or with the clan (Proverbs 18:24).",
+          "scriptureReferences": [
+            "Exodus 33:11",
+            "Proverbs 18:24"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 1:16",
+      "bibleText": "These were the renowned of the congregation, princes of the tribes of their fathers, heads of thousands in Israel.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 18:25",
+        "Numbers 16:2",
+        "Numbers 7:2",
+        "1 Timothy 3:1-7"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Verse 16 sums up who these twelve were. They were “the renowned of the congregation,” “princes of the tribes of their fathers,” and “heads of thousands in Israel.” Each title describes a different side of their standing. They were called out of the assembly, they held the rank of tribal chief, and they presided over the larger units within each tribe.\n\n“Renowned” translates a phrase meaning “those called of the congregation,” men summoned to serve because they were already recognized. The same expression describes the leaders who later joined Korah’s rebellion, “famous in the congregation, men of renown” (16:2). Prominence is no guarantee of faithfulness, and the second half of Numbers shows how much depended on the character of those who led.\n\nThe word “prince” (nasi’) refers to one lifted up, a chief raised above his people. It appears often in Numbers for the tribal leaders, and Ezekiel later uses it for the ruler of the restored people (Ezekiel 34:24).\n\n“Heads of thousands” uses ’elef, which can mean the number thousand but also a clan or a military unit drawn from a clan (Judges 6:15; 1 Samuel 10:19). Here it most naturally describes the subdivisions of the tribes, the kind of organization Jethro had proposed with captains over thousands, hundreds, fifties, and tens (Exodus 18:25). The leaders of the census were the men already responsible for those groups.\n\nGod raises up leaders from among His people and gives them names He knows. The New Testament lays the same weight on the character of those who lead, requiring that they be blameless and of good report (1 Timothy 3:1-7).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "קְרוּאֵי הָעֵדָה (qeru’e ha‘edah) — the renowned of the congregation",
+          "explanation": "Literally “the called ones of the congregation,” from qara’, “to call, summon.” The written text reads qeri’e and the traditional reading qeru’e; the sense is the same. The phrase appears again in Numbers 26:9 for Dathan and Abiram, men of standing who nevertheless rebelled.",
+          "scriptureReferences": [
+            "Numbers 26:9",
+            "Numbers 16:2"
+          ]
+        },
+        {
+          "term": "נְשִׂיאֵי (nesi’e) — princes",
+          "explanation": "From nasi’, a leader, literally one “lifted up,” from nasa’, “to lift.” The term is frequent in Numbers for the tribal chiefs (7:2; 34:18) and is used of Abraham by the Hittites, “a mighty prince among us” (Genesis 23:6). It denotes recognized authority within the tribal order rather than royalty.",
+          "scriptureReferences": [
+            "Numbers 7:2",
+            "Numbers 34:18",
+            "Genesis 23:6"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 1:17",
+      "bibleText": "And Moses and Aaron took these men which are expressed by their names:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "1 Chronicles 16:41",
+        "2 Chronicles 31:19",
+        "Numbers 1:5",
+        "Ezra 8:20"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And Moses and Aaron took these men which are expressed by their names.” The narrative turns from command to action. The twelve did not volunteer themselves or campaign for office; they were designated by God and then formally taken into the work by Moses and Aaron.\n\nThe phrase “expressed by their names” means that they had been specified, singled out by name. The same expression is used for those chosen to give thanks in David’s day (1 Chronicles 16:41) and for the men “expressed by name” who distributed relief in Hezekiah’s reign (2 Chronicles 31:19). It belongs to the language of official appointment. These leaders were acknowledged publicly so that the people knew whose authority stood behind the register of their tribe.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "נִקְּבוּ בְּשֵׁמוֹת (niqqevu beshemot) — expressed by their names",
+          "explanation": "From naqav, a verb that can mean to pierce, to mark out, or to designate. In this setting it means to name officially, as when Jacob asked Laban to “appoint” his wages (Genesis 30:28). The same phrase marks appointed officials in the post-exilic community (Ezra 8:20).",
+          "scriptureReferences": [
+            "Genesis 30:28",
+            "Ezra 8:20",
+            "1 Chronicles 12:31"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 1:18",
+      "bibleText": "And they assembled all the congregation together on the first day of the second month, and they declared their pedigrees after their families, by the house of their fathers, according to the number of the names, from twenty years old and upward, by their polls.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Ezra 2:62",
+        "Psalm 87:6",
+        "Matthew 1:1-6",
+        "Numbers 26:52-56"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The census begins the same day the command was given: “on the first day of the second month.” Moses and Aaron do not set a later date or appoint a committee to study the matter. Prompt obedience marks the first chapters of Numbers, and it makes the delays and refusals of the later chapters all the more striking.\n\nThe means of registration is described in a single Hebrew verb: “they declared their pedigrees after their families.” Each man had his descent recognized and recorded, family by family, house by house. This was not simply a tally of bodies. It was a registration of lineage, establishing that each man belonged to Israel through one of Jacob’s sons and therefore had a place among the tribes and, later, a share in the inheritance (26:52-56).\n\nSuch records mattered for centuries. After the exile, priests who could not find their genealogical records were excluded from the priesthood until their standing could be confirmed (Ezra 2:62). The careful listing of names and families preserved the identity of the people through whom the promised Seed would come, and the Gospels open by tracing Jesus’ own lineage through these same houses (Matthew 1:1-6).\n\n“All the congregation” here refers to those eligible for the count, the men of twenty and upward, gathered through their family heads. The gathering itself was a public affirmation that Israel, freed from slavery, was a single people with a common history and a common Lord. The Psalmist pictures God Himself keeping such a register: “The LORD shall count, when he writeth up the people, that this man was born there” (Psalm 87:6).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיִּתְיַלְדוּ (vayyityaledu) — and they declared their pedigrees",
+          "explanation": "A reflexive form of yalad, “to bear, beget,” found only here in the Old Testament. It means roughly “they had themselves registered by birth.” Each man was entered according to his descent, drawing on the family records called toledot, “generations” (Genesis 5:1; Numbers 1:20).",
+          "scriptureReferences": [
+            "Genesis 5:1",
+            "Numbers 1:20"
+          ]
+        },
+        {
+          "term": "וַיַּקְהִילוּ (vayyaqhilu) — and they assembled",
+          "explanation": "From qahal, “assembly.” The same root is used for the gathering of Israel at Sinai to hear the law, “the day of the assembly” (Deuteronomy 9:10). The Greek Old Testament often renders qahal with ekklesia, the word the New Testament uses for the church (Acts 7:38).",
+          "scriptureReferences": [
+            "Deuteronomy 9:10",
+            "Acts 7:38"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 1:19",
+      "bibleText": "As the LORD commanded Moses, so he numbered them in the wilderness of Sinai.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 1:54",
+        "Exodus 30:12",
+        "2 Samuel 24:1-3",
+        "John 14:15"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“As the LORD commanded Moses, so he numbered them in the wilderness of Sinai.” This compliance formula is the first of many in Numbers, and chapter 1 ends with a fuller form of it (v. 54). The chapter thus moves from what God said to what Moses did, with nothing added and nothing left out.\n\nThe statement is particularly important for a census. Numbering the people could be an act of pride or self-reliance, as David’s later census showed. Joab protested that one (2 Samuel 24:3), and it brought a plague on Israel. Exodus had already warned that a census should be accompanied by a ransom “that there be no plague among them” (Exodus 30:12). Here there is no hint of such danger. The count is God’s idea, carried out God’s way, and its purpose is to prepare His people for the journey He has planned.\n\nThe difference between the two censuses is instructive. The same outward act can be obedience or presumption depending on whether it springs from God’s word or from human ambition. Jesus summed up the principle when He said that those who love Him keep His commandments (John 14:15). Obedience is measured by the source of the action as well as its form.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "כַּאֲשֶׁר צִוָּה יְהוָה אֶת־מֹשֶׁה (ka’asher tsivvah YHWH ’et-Mosheh) — as the LORD commanded Moses",
+          "explanation": "A recurring refrain in the last chapters of Exodus, where it appears again and again as each part of the tabernacle is finished (Exodus 39:42-43; 40:16). Its use here links the census to the tabernacle’s construction: the same careful obedience that built God’s dwelling now organizes the people around it.",
+          "scriptureReferences": [
+            "Exodus 39:42-43",
+            "Exodus 40:16",
+            "Numbers 2:34"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 1:20",
+      "bibleText": "And the children of Reuben, Israel's eldest son, by their generations, after their families, by the house of their fathers, according to the number of the names, by their polls, every male from twenty years old and upward, all that were able to go forth to war;",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 35:22",
+        "Genesis 49:3-4",
+        "1 Chronicles 5:1-2",
+        "Numbers 2:10"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The tribal reports begin with Reuben, called “Israel’s eldest son.” The reminder of his birthright is pointed. Reuben was the firstborn, yet he lost the rights of the firstborn when he defiled his father’s bed (Genesis 35:22; 49:3-4). The double portion went to Joseph and leadership to Judah (1 Chronicles 5:1-2). Reuben still heads the list, but in the camp he will stand second, behind Judah (2:3, 10).\n\nThis verse also introduces the full formula that will be repeated for each tribe: “by their generations, after their families, by the house of their fathers, according to the number of the names, by their polls, every male from twenty years old and upward, all that were able to go forth to war.” Only Reuben’s and Simeon’s entries include “by their polls”; the later entries shorten the formula slightly. The repetition is intentional. Each tribe receives the same careful attention, and no tribe is passed over with a summary.\n\nTo modern readers such repetition may feel tedious, but in the ancient world it carried weight. A formal record was read aloud, and each tribe heard its own name and number announced in the same solemn terms as its brothers. Every tribe counted equally in the register of God’s people.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "בְּכֹר יִשְׂרָאֵל (bekhor Yisra’el) — Israel’s eldest son",
+          "explanation": "Bekhor, “firstborn,” denotes the son who held a double inheritance and family leadership (Deuteronomy 21:17). Reuben forfeited those rights, and the Chronicler explains that the birthright passed to Joseph’s sons while the chief ruler came from Judah (1 Chronicles 5:1-2). The same title is applied to Israel as a nation (Exodus 4:22), and in the New Testament to Christ, “the firstborn among many brethren” (Romans 8:29).",
+          "scriptureReferences": [
+            "Deuteronomy 21:17",
+            "Exodus 4:22",
+            "Romans 8:29"
+          ]
+        },
+        {
+          "term": "תּוֹלְדֹתָם (toledotam) — their generations",
+          "explanation": "From yalad, “to beget.” Toledot is the heading of the family histories in Genesis (Genesis 2:4; 11:27). In the census it refers to the genealogical records by which each man’s descent was established.",
+          "scriptureReferences": [
+            "Genesis 2:4",
+            "Genesis 11:27"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 1:21",
+      "bibleText": "Those that were numbered of them, even of the tribe of Reuben, were forty and six thousand and five hundred.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 2:10-11",
+        "Numbers 26:7",
+        "Numbers 16:1",
+        "Deuteronomy 33:6"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Reuben numbered 46,500, a middle-sized tribe that would lead the southern camp (2:10-11). By the second census it would fall slightly to 43,730 (26:7).\n\nPart of that loss came from within its own ranks. Dathan and Abiram, sons of Eliab of Reuben, joined Korah’s rebellion and perished with their households (16:1, 31-33). Moses’ blessing later prays “Let Reuben live, and not die; and let not his men be few” (Deuteronomy 33:6), a prayer that recognizes how fragile the tribe’s future would be.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "פְּקֻדֵיהֶם (pequdehem) — those that were numbered of them",
+          "explanation": "A passive participle of paqad, “to muster, enroll.” It recurs as the heading of every tribal total and in the sum (Numbers 1:46). It describes men who have been inspected and enlisted for service, the same term used for the totals in the camp arrangement of chapter 2 (Numbers 2:4).",
+          "scriptureReferences": [
+            "Numbers 1:46",
+            "Numbers 2:4"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 1:22",
+      "bibleText": "Of the children of Simeon, by their generations, after their families, by the house of their fathers, those that were numbered of them, according to the number of the names, by their polls, every male from twenty years old and upward, all that were able to go forth to war;",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 29:33",
+        "Genesis 34:25",
+        "Genesis 49:5-7"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Simeon, Leah’s second son, comes next. His entry is the only one besides Reuben’s that includes “by their polls,” so the opening two reports stand together in their full form.\n\nThe tribe descended from the son whose sword, with Levi’s, had avenged Dinah at Shechem (Genesis 34:25), and Jacob had linked both brothers in a single prophecy of dispersion (Genesis 49:5-7). The census gives no hint yet of how differently the two lines would turn out.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "שִׁמְעוֹן (Shim‘on) — Simeon",
+          "explanation": "Leah named him with the words “the LORD hath heard that I was hated” (Genesis 29:33), from shama‘, “to hear.” The same name appears in the New Testament as Simon and Simeon, borne by Peter and by the righteous man who held the infant Jesus (Luke 2:25).",
+          "scriptureReferences": [
+            "Genesis 29:33",
+            "Luke 2:25"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 1:23",
+      "bibleText": "Those that were numbered of them, even of the tribe of Simeon, were fifty and nine thousand and three hundred.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 26:14",
+        "Numbers 25:14",
+        "Joshua 19:1",
+        "Revelation 7:7"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Simeon numbered 59,300, the third largest tribe at Sinai. Its decline is the most dramatic in Numbers. By the second census it would shrink to 22,200 (26:14), a loss of more than half. The plague at Baal-peor, when Zimri, “a prince of a chief house among the Simeonites,” openly brought a Midianite woman into the camp, likely fell heavily on his tribe (25:9, 14).\n\nJacob’s words had warned that Simeon and Levi would be divided and scattered (Genesis 49:7). For Levi the scattering became an honor, as its cities were spread through Israel for the service of God (Joshua 21:1-3). Simeon’s inheritance was carved out of Judah’s territory and gradually absorbed into it (Joshua 19:1, 9). Moses’ blessing in Deuteronomy 33 does not mention Simeon at all. Yet the tribe is not forgotten in the end; John hears twelve thousand sealed from Simeon among the servants of God (Revelation 7:7).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אֲחַלְּקֵם בְּיַעֲקֹב (’achalleqem beYa‘aqov) — I will divide them in Jacob",
+          "explanation": "Jacob’s judgment on Simeon and Levi (Genesis 49:7). The verb chalaq, “to divide, apportion,” is the same verb used for allotting the land (Joshua 18:2). Both tribes were scattered, but in different ways: Levi through its cities among the tribes (Joshua 21:3), Simeon through its absorption into Judah (Joshua 19:9).",
+          "scriptureReferences": [
+            "Genesis 49:7",
+            "Joshua 18:2",
+            "Joshua 21:3",
+            "Joshua 19:9"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 1:24",
+      "bibleText": "Of the children of Gad, by their generations, after their families, by the house of their fathers, according to the number of the names, from twenty years old and upward, all that were able to go forth to war;",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 30:10-11",
+        "Numbers 1:14",
+        "Numbers 2:14",
+        "Deuteronomy 33:20-21"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Gad appears third in the tribal reports, though in the list of leaders it came eleventh, among the sons of the handmaids (v. 14). The shift fills the place Levi would have occupied as Leah’s third son. It also anticipates the camp of chapter 2, where Gad joins Reuben and Simeon on the south side under Reuben’s standard (2:14). The order of the census already reflects the order of the camp.\n\nGad’s entry is the first in the shortened form of the formula, without “by their polls,” and the rest follow suit.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "גָּד (Gad) — Gad",
+          "explanation": "When Zilpah bore him, Leah said “A troop cometh” (Genesis 30:11, KJV), though the Hebrew ba gad may also be read “good fortune.” Jacob’s blessing plays on the name with gedud, “troop,” and gud, “to raid” (Genesis 49:19).",
+          "scriptureReferences": [
+            "Genesis 30:11",
+            "Genesis 49:19"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 1:25",
+      "bibleText": "Those that were numbered of them, even of the tribe of Gad, were forty and five thousand six hundred and fifty.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 26:18",
+        "Numbers 32:1-6",
+        "Joshua 22:1-4",
+        "1 Chronicles 12:8"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Gad numbered 45,650, the only tribal total in the chapter that is not a round hundred. The odd fifty is a small detail, but it suggests an actual register rather than a symbolic scheme. By the plains of Moab Gad would fall to 40,500 (26:18).\n\nThe tribe’s strength lay in cattle and in fighting men. Gad and Reuben later asked for the pasturelands east of the Jordan, and Moses granted the request only when they promised to cross over armed and fight beside their brothers until Canaan was won (32:1-6, 16-22). Gad kept that pledge (Joshua 22:1-4).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "גְּדוּד (gedud) — a troop",
+          "explanation": "A raiding band or troop of soldiers. Jacob’s blessing plays on the name Gad: “a troop shall overcome him: but he shall overcome at the last” (Genesis 49:19). The word describes marauding bands in 1 Samuel 30:8, and the prediction fits a frontier tribe east of the Jordan, exposed to raiders yet able to strike back.",
+          "scriptureReferences": [
+            "Genesis 49:19",
+            "1 Samuel 30:8"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 1:26",
+      "bibleText": "Of the children of Judah, by their generations, after their families, by the house of their fathers, according to the number of the names, from twenty years old and upward, all that were able to go forth to war;",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 29:35",
+        "Genesis 49:8-10",
+        "Numbers 1:7"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Judah returns to its birth order as Leah’s fourth son. The formula is the same as for the other tribes, with no special title or fanfare, but the total that follows will set Judah apart.\n\nThe tribe that received Jacob’s royal blessing (Genesis 49:8-10) enters the census on the same footing as its brothers. Whatever honor God intended for Judah would come by His appointment, and the register treats it simply as one son of Israel among twelve.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "יְהוּדָה (Yehudah) — Judah",
+          "explanation": "Leah named him with the words “Now will I praise the LORD” (Genesis 29:35), linking the name to yadah, “to praise, give thanks.” Jacob echoed the meaning: “Judah, thou art he whom thy brethren shall praise” (Genesis 49:8). The words “Jew” and “Judea” derive from this name.",
+          "scriptureReferences": [
+            "Genesis 29:35",
+            "Genesis 49:8"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 1:27",
+      "bibleText": "Those that were numbered of them, even of the tribe of Judah, were threescore and fourteen thousand and six hundred.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 26:22",
+        "Numbers 2:3-9",
+        "Genesis 49:10",
+        "Hebrews 7:14"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Judah numbered 74,600, by far the largest tribe, nearly twelve thousand more than Dan, the next largest. At the second census it would grow to 76,500 (26:22), and it remains the largest throughout Numbers. The size fits the leading role assigned to Judah. It camps on the east, the side of honor facing the tabernacle’s entrance, and its camp marches first (2:3-9; 10:14).\n\nThe prominence of Judah is no accident of demography. Jacob had foretold that the sceptre would not depart from Judah until Shiloh came (Genesis 49:10), and the tribe’s numbers in the wilderness are an early sign of that promise taking shape. From Judah came David, and from David’s line came the Messiah. The writer of Hebrews notes that “our Lord sprang out of Juda” (Hebrews 7:14), and Revelation calls the risen Christ “the Lion of the tribe of Juda” (Revelation 5:5).\n\nThe census thus points ahead. A list of soldiers at Sinai carries within it the outline of God’s purpose to bring a King from this tribe, a King whose victory would be won through a cross.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "שֵׁבֶט (shevet) — sceptre",
+          "explanation": "The word means a rod, staff, or sceptre, and also “tribe” (Numbers 32:33). In Jacob’s blessing it is the emblem of rule that would not depart from Judah (Genesis 49:10). Balaam later sees “a Sceptre shall rise out of Israel” alongside the Star out of Jacob (Numbers 24:17), and Hebrews applies royal sceptre language to the Son (Hebrews 1:8).",
+          "scriptureReferences": [
+            "Genesis 49:10",
+            "Numbers 24:17",
+            "Hebrews 1:8"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 1:28",
+      "bibleText": "Of the children of Issachar, by their generations, after their families, by the house of their fathers, according to the number of the names, from twenty years old and upward, all that were able to go forth to war;",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 30:17-18",
+        "Numbers 2:5",
+        "Deuteronomy 33:18"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Issachar, Leah’s fifth son, follows Judah in the census as it will in the camp (2:5). The brothers born after Leah’s long barren period, Issachar and Zebulun, are reported together and would camp together under Judah’s standard.\n\nIssachar’s leader, Nethaneel son of Zuar, was named in verse 8. The tribe’s report repeats the shortened formula word for word, a reminder that every tribe was enrolled by the same rule.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "יִשָּׂשכָר (Yissakhar) — Issachar",
+          "explanation": "Leah linked the name to sakhar, “wages, hire,” saying “God hath given me my hire” (Genesis 30:18). The double s in the Hebrew is read as a single sound by traditional pronunciation. The name recalls the bargain over Reuben’s mandrakes (Genesis 30:16).",
+          "scriptureReferences": [
+            "Genesis 30:18",
+            "Genesis 30:16"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 1:29",
+      "bibleText": "Those that were numbered of them, even of the tribe of Issachar, were fifty and four thousand and four hundred.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 26:25",
+        "Genesis 49:14-15",
+        "Judges 5:15",
+        "1 Chronicles 12:32"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Issachar numbered 54,400, and by the second census it would grow to 64,300 (26:25). Jacob had pictured Issachar as a strong donkey who chose rest and the good land and bowed its shoulder to labor (Genesis 49:14-15). The tribe settled in the fertile Jezreel valley.\n\nIn David’s day its men were remembered as those “that had understanding of the times, to know what Israel ought to do” (1 Chronicles 12:32), and Deborah’s song honors its princes for coming to the battle (Judges 5:15).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "יֹדְעֵי בִינָה לָעִתִּים (yode‘e vinah la‘ittim) — that had understanding of the times",
+          "explanation": "Said of Issachar’s leaders who came to David at Hebron (1 Chronicles 12:32). Binah is discerning insight, and ‘ittim are times or seasons. The phrase describes practical wisdom about the right moment to act, the kind Jesus asked of those who could read the sky but not the signs of the times (Matthew 16:3).",
+          "scriptureReferences": [
+            "1 Chronicles 12:32",
+            "Matthew 16:3"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 1:30",
+      "bibleText": "Of the children of Zebulun, by their generations, after their families, by the house of their fathers, according to the number of the names, from twenty years old and upward, all that were able to go forth to war;",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 30:19-20",
+        "Numbers 1:9",
+        "Numbers 2:7"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Zebulun, Leah’s sixth and last son, completes the group that will camp on the east with Judah (2:7). Its leader, Eliab son of Helon, had already been named in verse 9.\n\nThe three Leah tribes of the eastern camp, Judah, Issachar, and Zebulun, are thus reported in sequence, and together they would form the largest of the four divisions, 186,400 men marching at the head of Israel (2:9).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "זְבֻלוּן (Zevulun) — Zebulun",
+          "explanation": "Leah gave two explanations at his birth: “God hath endued me with a good dowry” (zavad) and “now will my husband dwell with me” (zaval, to honor or dwell) (Genesis 30:20). The second sense appears in the noun zevul, “habitation,” used of God’s dwelling (1 Kings 8:13).",
+          "scriptureReferences": [
+            "Genesis 30:20",
+            "1 Kings 8:13"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 1:31",
+      "bibleText": "Those that were numbered of them, even of the tribe of Zebulun, were fifty and seven thousand and four hundred.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 26:27",
+        "Genesis 49:13",
+        "Judges 5:18",
+        "Isaiah 9:1"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Zebulun numbered 57,400 and would grow modestly to 60,500 (26:27). Jacob had said that Zebulun would dwell at the haven of the sea (Genesis 49:13), and Moses blessed it with the abundance of the seas (Deuteronomy 33:18-19).\n\nIn Deborah’s day Zebulun was praised as a people who risked their lives to the death (Judges 5:18). Its territory in lower Galilee, with Naphtali’s, would one day see the light of Christ’s ministry (Isaiah 9:1).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "חוֹף יַמִּים (chof yammim) — the haven of the sea",
+          "explanation": "Jacob’s words for Zebulun’s future (Genesis 49:13). Chof means a shore or coast. Zebulun’s actual allotment did not reach the Mediterranean (Joshua 19:10-16), so the blessing likely refers to access to trade routes and coastal commerce rather than a strict boundary line.",
+          "scriptureReferences": [
+            "Genesis 49:13",
+            "Joshua 19:10-16"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 1:32",
+      "bibleText": "Of the children of Joseph, namely, of the children of Ephraim, by their generations, after their families, by the house of their fathers, according to the number of the names, from twenty years old and upward, all that were able to go forth to war;",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 48:5",
+        "Genesis 48:19-20",
+        "Numbers 2:18",
+        "Hosea 11:8"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The report for Joseph’s sons begins with a double heading: “Of the children of Joseph, namely, of the children of Ephraim.” Joseph himself has no tribe in his own name; his inheritance is divided between his two sons, each counted as a full tribe (Genesis 48:5). Ephraim, the younger, is listed first, as Jacob had placed his right hand on Ephraim’s head and declared that he would be greater than his brother (Genesis 48:19-20).\n\nThe precedence would prove lasting. Ephraim led the western camp (2:18), produced Joshua, and later gave its name to the whole northern kingdom (Isaiah 7:2). The prophets would use “Ephraim” for the ten tribes in their apostasy and in God’s yearning love for them: “How shall I give thee up, Ephraim?” (Hosea 11:8).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אֶפְרַיִם (’Efrayim) — Ephraim",
+          "explanation": "Joseph explained the name, “For God hath caused me to be fruitful in the land of my affliction” (Genesis 41:52), from parah, “to be fruitful.” The dual-looking ending suggests “doubly fruitful.” The name echoes the creation blessing “be fruitful, and multiply” (Genesis 1:28).",
+          "scriptureReferences": [
+            "Genesis 41:52",
+            "Genesis 1:28"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 1:33",
+      "bibleText": "Those that were numbered of them, even of the tribe of Ephraim, were forty thousand and five hundred.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 26:37",
+        "Genesis 48:19",
+        "Joshua 18:1",
+        "Numbers 2:18-19"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Ephraim numbered 40,500, fewer than Jacob’s blessing might lead a reader to expect, and smaller than six other tribes. By the plains of Moab it would drop further, to 32,500 (26:37), while Manasseh grew past it.\n\nThe numbers are a reminder that Jacob’s blessing, “his younger brother shall be greater than he” (Genesis 48:19), was not fulfilled overnight or by a steady upward line. Ephraim’s greatness unfolded over centuries, through Joshua’s leadership, through Shiloh in its territory as the site of the tabernacle (Joshua 18:1), and through its dominance among the northern tribes. God’s promises often run through seasons of apparent smallness before their fulfillment becomes visible.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "גָּדוֹל מִמֶּנּוּ (gadol mimmennu) — greater than he",
+          "explanation": "Jacob’s words over Ephraim and Manasseh (Genesis 48:19). Joseph protested when his father crossed his hands, but Jacob insisted, “I know it, my son, I know it.” The reversal of the expected order between brothers is a recurring pattern in Genesis, seen in Isaac and Ishmael, Jacob and Esau, and Judah’s twins (Genesis 25:23; 38:29-30).",
+          "scriptureReferences": [
+            "Genesis 48:19",
+            "Genesis 25:23",
+            "Genesis 38:29-30"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 1:34",
+      "bibleText": "Of the children of Manasseh, by their generations, after their families, by the house of their fathers, according to the number of the names, from twenty years old and upward, all that were able to go forth to war;",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 41:51",
+        "Genesis 48:13-14",
+        "Numbers 2:20"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Manasseh, Joseph’s firstborn, follows his younger brother in the census, as Jacob’s blessing had arranged. The heading “of the children of Manasseh” stands on its own, without repeating “of the children of Joseph,” since verse 32 already introduced both sons under their father’s name.\n\nManasseh’s leader, Gamaliel son of Pedahzur, appeared in verse 10. The tribe would camp on the west, between Ephraim and Benjamin (2:20).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מְנַשֶּׁה (Menashsheh) — Manasseh",
+          "explanation": "Joseph explained the name, “For God, said he, hath made me forget all my toil, and all my father’s house” (Genesis 41:51), linking it to nashah, “to forget.” The forgetting is a release from the pain of the past, not a loss of memory; Joseph still longed for his family (Genesis 45:3).",
+          "scriptureReferences": [
+            "Genesis 41:51",
+            "Genesis 45:3"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 1:35",
+      "bibleText": "Those that were numbered of them, even of the tribe of Manasseh, were thirty and two thousand and two hundred.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 26:34",
+        "Numbers 27:1-7",
+        "Judges 6:15",
+        "Deuteronomy 33:17"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Manasseh numbered 32,200, the smallest of all the tribes at Sinai. Forty years later it would stand at 52,700 (26:34), a gain of more than twenty thousand, the largest increase of any tribe. The tribe that began the wilderness as the least would end it as one of the strongest.\n\nThe story of Manasseh in Numbers is full of new beginnings. Its clan of Machir would take Gilead east of the Jordan (32:39-40), and the daughters of Zelophehad, of Manasseh, would bring their case before Moses and secure an inheritance for women without brothers (27:1-7). Generations later, a Manassite named Gideon would protest that his family was “poor in Manasseh” and that he was the least in his father’s house, only to be used by God to deliver Israel (Judges 6:15).\n\nGod is not bound by present size. Moses’ blessing speaks of “the thousands of Manasseh” beside “the ten thousands of Ephraim” (Deuteronomy 33:17), and the census shows the Lord’s freedom to enlarge whomever He will.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אַלְפֵי מְנַשֶּׁה (’alfe Menashsheh) — the thousands of Manasseh",
+          "explanation": "From Moses’ blessing of Joseph (Deuteronomy 33:17), where Ephraim’s “ten thousands” are set beside Manasseh’s “thousands” in poetic parallel. ’Elef can mean a numerical thousand or a clan unit, as in Gideon’s words, “my family [’elef] is poor in Manasseh” (Judges 6:15). Context determines which sense is meant.",
+          "scriptureReferences": [
+            "Deuteronomy 33:17",
+            "Judges 6:15"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 1:36",
+      "bibleText": "Of the children of Benjamin, by their generations, after their families, by the house of their fathers, according to the number of the names, from twenty years old and upward, all that were able to go forth to war;",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 35:16-19",
+        "Genesis 42:4",
+        "Numbers 2:22"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Benjamin, the youngest of Jacob’s sons and the only one born in Canaan, completes the three Rachel tribes. His birth cost his mother her life on the road to Bethlehem (Genesis 35:16-19), and Jacob guarded him jealously after Joseph’s disappearance (Genesis 42:4).\n\nThe once-protected youngest son now has a tribe of men of war, enrolled alongside his brothers under its own prince, Abidan son of Gideoni (v. 11).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "בִּנְיָמִין (Binyamin) — Benjamin",
+          "explanation": "Rachel, dying, named him Ben-oni, “son of my sorrow,” but Jacob renamed him Binyamin, “son of the right hand” (Genesis 35:18). The right hand signified favor and strength (Psalm 110:1). The renaming turned a name of grief into one of honor.",
+          "scriptureReferences": [
+            "Genesis 35:18",
+            "Psalm 110:1"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 1:37",
+      "bibleText": "Those that were numbered of them, even of the tribe of Benjamin, were thirty and five thousand and four hundred.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 26:41",
+        "Genesis 49:27",
+        "1 Samuel 9:1-2",
+        "Romans 11:1"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Benjamin numbered 35,400 and would grow to 45,600 by the second census (26:41). Jacob had compared the tribe to a wolf that devours its prey in the morning and divides the spoil at night (Genesis 49:27), and Benjamin’s warriors lived up to that fierce image, notably its left-handed slingers (Judges 20:16).\n\nThe tribe’s history included near annihilation after the outrage at Gibeah (Judges 20–21), yet it survived to give Israel its first king, Saul (1 Samuel 9:1-2). Centuries later another Saul of Benjamin, the apostle Paul, would count his tribal descent among the credentials he gladly laid aside for the excellency of knowing Christ (Philippians 3:5-8; Romans 11:1).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "זְאֵב יִטְרָף (ze’ev yitraf) — shall ravin as a wolf",
+          "explanation": "Jacob’s image for Benjamin (Genesis 49:27). Taraf means to tear prey, used of beasts that seize and devour (Genesis 37:33). The picture points to Benjamin’s martial vigor, displayed in its warriors and, painfully, in the civil war of Judges 20.",
+          "scriptureReferences": [
+            "Genesis 49:27",
+            "Genesis 37:33"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 1:38",
+      "bibleText": "Of the children of Dan, by their generations, after their families, by the house of their fathers, according to the number of the names, from twenty years old and upward, all that were able to go forth to war;",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 30:5-6",
+        "Genesis 49:16-17",
+        "Numbers 2:25"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Dan, the first son born to Rachel’s maid Bilhah, begins the handmaid tribes in the census. Rachel had hailed his birth as God’s vindication of her cause (Genesis 30:6).\n\nJacob foresaw that “Dan shall judge his people, as one of the tribes of Israel” (Genesis 49:16), a promise that the son of a servant would have full standing among the tribes. The census bears that out: Dan is enrolled with the same formula, and under the same terms, as the sons of Leah and Rachel.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "דָּן יָדִין עַמּוֹ (Dan yadin ‘ammo) — Dan shall judge his people",
+          "explanation": "A wordplay in Jacob’s blessing (Genesis 49:16): the name Dan and the verb din, “to judge,” share the same consonants. To judge here means to govern and defend the tribe’s interests. Samson, of Dan, judged Israel twenty years (Judges 16:31).",
+          "scriptureReferences": [
+            "Genesis 49:16",
+            "Judges 16:31"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 1:39",
+      "bibleText": "Those that were numbered of them, even of the tribe of Dan, were threescore and two thousand and seven hundred.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 26:42-43",
+        "Genesis 46:23",
+        "Numbers 10:25",
+        "Judges 18:30"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Dan numbered 62,700, the second largest tribe after Judah, and it would grow slightly to 64,400 (26:43). The figure is striking because Genesis records only one son of Dan, Hushim (Genesis 46:23), called Shuham in Numbers 26:42, where the whole tribe forms a single clan. From one son came a tribe large enough to lead the northern camp and serve as the rearguard of the march (2:25-31; 10:25).\n\nDan’s later story warns how quickly strength can be misused. The tribe failed to take its allotted land (Judges 1:34), migrated north, and set up an idol served by a renegade Levite (Judges 18:30). In the list of the sealed tribes in Revelation 7, Dan does not appear. Numbers rarely lets size alone count as blessing.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "חֻשִׁים (Chushim) — Hushim",
+          "explanation": "The only son of Dan named in the list of Jacob’s family that went down to Egypt (Genesis 46:23). In the second census he appears as Shuham, with the letters slightly rearranged (Numbers 26:42). That a tribe of over sixty thousand fighting men descended from a single son illustrates the fruitfulness described in Exodus 1:7.",
+          "scriptureReferences": [
+            "Genesis 46:23",
+            "Numbers 26:42",
+            "Exodus 1:7"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 1:40",
+      "bibleText": "Of the children of Asher, by their generations, after their families, by the house of their fathers, according to the number of the names, from twenty years old and upward, all that were able to go forth to war;",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 30:12-13",
+        "Numbers 2:27",
+        "Deuteronomy 33:24"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Asher, Zilpah’s second son, follows Dan, though in birth order Naphtali came before him. The census groups Asher with Dan and Naphtali, the tribes that would share the northern camp under Dan’s standard (2:27).\n\nThe regrouping shows again that the report is arranged with the camp in view, so that the reader can already picture where each tribe will stand.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אָשֵׁר (’Asher) — Asher",
+          "explanation": "Leah named him, saying “Happy am I, for the daughters will call me blessed” (Genesis 30:13), from ’ashar, “to call happy, blessed.” The same root opens the Psalter: “Blessed [’ashre] is the man” (Psalm 1:1).",
+          "scriptureReferences": [
+            "Genesis 30:13",
+            "Psalm 1:1"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 1:41",
+      "bibleText": "Those that were numbered of them, even of the tribe of Asher, were forty and one thousand and five hundred.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 26:47",
+        "Deuteronomy 33:24-25",
+        "Judges 1:31-32",
+        "Luke 2:36-38"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Asher numbered 41,500 and would grow to 53,400 by the end of the wilderness years (26:47). Jacob had promised the tribe rich food, “his bread shall be fat, and he shall yield royal dainties” (Genesis 49:20), and Moses blessed it with oil and strength (Deuteronomy 33:24-25). Its territory along the northern coast was fertile olive country.\n\nAsher’s later record was mixed. It failed to drive out the Canaanites of its coastal cities (Judges 1:31-32) and stayed by the sea when Deborah called the tribes to battle (Judges 5:17). Yet the tribe was not lost. In the temple at Jerusalem, the aged prophetess Anna, “of the tribe of Aser,” gave thanks for the infant Jesus and spoke of Him to all who looked for redemption (Luke 2:36-38).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "שְׁמֵנָה לַחְמוֹ (shemenah lachmo) — his bread shall be fat",
+          "explanation": "Jacob’s blessing on Asher (Genesis 49:20). Shamen means rich or fat, used of fertile land (Numbers 13:20) and of abundant food. The phrase pictures a tribe whose produce would grace a king’s table.",
+          "scriptureReferences": [
+            "Genesis 49:20",
+            "Numbers 13:20"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 1:42",
+      "bibleText": "Of the children of Naphtali, throughout their generations, after their families, by the house of their fathers, according to the number of the names, from twenty years old and upward, all that were able to go forth to war;",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 30:7-8",
+        "Numbers 2:29",
+        "Deuteronomy 33:23"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Naphtali, Bilhah’s second son, closes the tribal reports. The KJV renders the opening phrase slightly differently here, “throughout their generations,” though the Hebrew is the same as in the other entries.\n\nRachel had named Naphtali after her struggle with her sister, and the twelfth report ends the long sequence where the story of Jacob’s rival wives began. The census gathers the sons of all four mothers into a single people, each tribe now with a name, a prince, and a place in the camp.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "נַפְתָּלִי (Naftali) — Naphtali",
+          "explanation": "Rachel explained the name: “With great wrestlings have I wrestled with my sister, and I have prevailed” (Genesis 30:8), from patal, “to twist, wrestle.” The KJV margin reads “wrestlings of God,” a Hebrew way of expressing intensity. Moses later blessed Naphtali as “satisfied with favour, and full with the blessing of the LORD” (Deuteronomy 33:23).",
+          "scriptureReferences": [
+            "Genesis 30:8",
+            "Deuteronomy 33:23"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 1:43",
+      "bibleText": "Those that were numbered of them, even of the tribe of Naphtali, were fifty and three thousand and four hundred.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 26:50",
+        "Judges 4:6",
+        "2 Kings 15:29",
+        "Matthew 4:13-17"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Naphtali numbered 53,400, the sixth largest tribe, and would decline to 45,400 by the second census (26:50). Jacob likened it to a hind let loose that gives goodly words (Genesis 49:21), a picture of freedom and grace. From Kedesh in Naphtali came Barak, who with Deborah led Israel against Sisera (Judges 4:6).\n\nNaphtali’s greatest honor lay far in the future. Its region in upper Galilee was among the first to suffer the Assyrian invasion (2 Kings 15:29), and Isaiah promised that the same land, once brought low, would see a great light (Isaiah 9:1-2). Matthew records that Jesus made His home in Capernaum, “in the borders of Zabulon and Nephthalim,” and began His preaching there (Matthew 4:13-17). The tribe that closes this list of fighting men would one day be the place where the Prince of Peace first announced His kingdom.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "גְּלִיל הַגּוֹיִם (gelil haggoyim) — Galilee of the nations",
+          "explanation": "Isaiah’s name for the northern region that included Naphtali (Isaiah 9:1). Galil means a circuit or district. The region bordered foreign peoples and was the first to be overrun, which made the promise of light especially striking. Matthew quotes the passage to explain why Jesus’ ministry began there (Matthew 4:15).",
+          "scriptureReferences": [
+            "Isaiah 9:1",
+            "Matthew 4:15"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 1:44",
+      "bibleText": "These are those that were numbered, which Moses and Aaron numbered, and the princes of Israel, being twelve men: each one was for the house of his fathers.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 28:21",
+        "Joshua 4:8",
+        "Matthew 19:28",
+        "Revelation 21:12"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The summary opens by naming those responsible for the count: “Moses and Aaron numbered, and the princes of Israel, being twelve men: each one was for the house of his fathers.” The wording deliberately echoes the instructions of verses 3-4. What God commanded at the beginning is now reported as done, by exactly the people He appointed. The chapter’s opening and closing frames match, a literary signal that the census was carried out in full.\n\nThe number twelve is significant. Levi has been set aside, yet there are still twelve princes, because Joseph’s two sons fill the gap. The nation remains a people of twelve tribes, the number that would be carved on the high priest’s breastplate (Exodus 28:21), set in stones at the Jordan (Joshua 4:8), and written on the gates of the holy city (Revelation 21:12). The twelve leaders of the wilderness stand at the start of a pattern that reaches to the twelve apostles and the new Jerusalem.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "שְׁנֵים עָשָׂר אִישׁ (shenem ‘asar ’ish) — twelve men",
+          "explanation": "The phrase recurs when Moses sends twelve men to spy out Canaan, one from each tribe (Deuteronomy 1:23), and when Joshua chooses twelve to carry stones from the Jordan (Joshua 4:2). In each case the twelve represent the whole nation. Jesus’ choice of twelve apostles draws on the same symbolism (Mark 3:14).",
+          "scriptureReferences": [
+            "Deuteronomy 1:23",
+            "Joshua 4:2",
+            "Mark 3:14"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 1:45",
+      "bibleText": "So were all those that were numbered of the children of Israel, by the house of their fathers, from twenty years old and upward, all that were able to go forth to war in Israel;",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 14:29",
+        "Numbers 26:64-65",
+        "1 Corinthians 10:5",
+        "Hebrews 3:17-19",
+        "1 Peter 1:5"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“So were all those that were numbered of the children of Israel.” The summary repeats the key phrases of the command once more: by the house of their fathers, from twenty years old and upward, all able to go forth to war in Israel. Nothing in the original command has been dropped. Israel stands ready, organized and enrolled, for the march to Canaan.\n\nThe solemn completeness of this verse gains a sharp edge when it is read alongside Numbers 14. When the spies returned with an evil report, the Lord declared that “your carcases shall fall in this wilderness; and all that were numbered of you, according to your whole number, from twenty years old and upward” (14:29). The very men counted here, with the same age limit and the same word “numbered,” would die in the desert, except Caleb and Joshua. The second census confirms it: “there was not left a man of them” (26:64-65).\n\nThe New Testament presses the lesson home. Paul writes that with many of them God was not well pleased, “for they were overthrown in the wilderness,” and that these things were written for our admonition (1 Corinthians 10:5, 11). Hebrews asks, “with whom was he grieved forty years? was it not with them that had sinned, whose carcases fell in the wilderness?” and concludes that they could not enter in because of unbelief (Hebrews 3:17-19).\n\nTo be registered among God’s people is a gift, yet it is no substitute for continuing faith. The men of this census had been redeemed from Egypt, sheltered by the blood of the Passover lamb, and given a place in the camp around God’s dwelling. Their failure was not in being counted but in refusing to trust the God who counted them. The same grace that enrolls believers today keeps them, through faith, to the end (1 Peter 1:5).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "כָּל־פְּקוּדֵי (kol-pequde) — all those that were numbered",
+          "explanation": "The same construction appears in the sentence pronounced on the unbelieving generation: “all that were numbered of you” (Numbers 14:29). The word that marked their enrollment for conquest became the measure of their judgment. The new generation is enrolled with the same term at the second census (Numbers 26:51).",
+          "scriptureReferences": [
+            "Numbers 14:29",
+            "Numbers 26:51"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 1:46",
+      "bibleText": "Even all they that were numbered were six hundred thousand and three thousand and five hundred and fifty.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 38:25-26",
+        "Exodus 12:37",
+        "Numbers 2:32",
+        "Genesis 22:17",
+        "Revelation 7:9"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“Even all they that were numbered were six hundred thousand and three thousand and five hundred and fifty.” The grand total of 603,550 is the sum of the twelve tribal figures, and it reappears in the camp arrangement, where the four divisions total the same number (2:32). It matches exactly the count of men who paid the half-shekel ransom for the tabernacle’s silver (Exodus 38:25-26), and it agrees with the round “six hundred thousand on foot” of the Exodus (Exodus 12:37) and Moses’ own reckoning in Numbers 11:21.\n\nThe size of the figure has long raised questions. With women, children, men under twenty, the elderly, the Levites, and the mixed multitude, the whole company would have numbered two million or more. Readers ask how so many could cross the sea, find water and pasture in the Sinai, and camp in formation around one tabernacle. Some have proposed that the word ’elef, ordinarily “thousand,” here means a clan or military unit, which would reduce the totals sharply. The proposal has some support from passages where ’elef does mean a clan (Judges 6:15). Yet the census figures are written with hundreds and in one case fifties, they are added into subtotals and a grand total by ordinary arithmetic (2:9, 16, 24, 31-32), they agree with the silver of the sanctuary ransom, and the related count of 22,273 firstborn is used in a precise calculation of redemption money (3:43-51). The plain reading of the text treats these as real numbers.\n\nThe Bible itself never pretends that Israel’s survival was ordinary. It insists that the people were fed with manna from heaven, given water from the rock, and clothed with garments that did not wear out for forty years (Deuteronomy 8:3-4; 29:5). A multitude of this size could not have lived in the wilderness without such provision, and that is exactly the point the narrative makes. Questions about logistics and archaeology remain open and should be held honestly, but they do not overturn the testimony of the text or the God it describes.\n\nThe number also carries theological weight. Seventy persons had gone down into Egypt (Exodus 1:5), and now Israel had become a great host. God had promised Abraham descendants as the stars of heaven and as the sand on the seashore (Genesis 15:5; 22:17), and Exodus notes that the Israelites “increased abundantly, and multiplied” (Exodus 1:7). The total in this verse is a monument to God’s faithfulness. Yet the next chapters show that numbers alone cannot conquer Canaan. The 603,550 will have to trust the God who multiplied them, and the promise of a people beyond counting finds its fullest form in the great multitude, from every nation, that no man could number (Revelation 7:9).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אֶלֶף (’elef) — thousand",
+          "explanation": "The ordinary Hebrew numeral for a thousand, which can also denote a clan or subdivision of a tribe (Judges 6:15; Micah 5:2, where “thousands of Judah” means its clans). In the census totals, however, ’elef stands alongside hundreds and tens and is summed in larger totals (Numbers 2:32), which favors the numerical sense. The same pattern appears in the count of spoil from Midian, where clans cannot be meant (Numbers 31:32-34).",
+          "scriptureReferences": [
+            "Judges 6:15",
+            "Micah 5:2",
+            "Numbers 2:32",
+            "Numbers 31:32-34"
+          ]
+        },
+        {
+          "term": "שֵׁשׁ־מֵאוֹת אֶלֶף וּשְׁלֹשֶׁת אֲלָפִים וַחֲמֵשׁ מֵאוֹת וַחֲמִשִּׁים (shesh-me’ot ’elef ushloshet ’alafim vachamesh me’ot vachamishshim) — six hundred thousand and three thousand and five hundred and fifty",
+          "explanation": "Hebrew writes compound numbers from the largest unit down, joined by “and,” which the KJV reproduces word for word. The identical figure is given for the men who paid the sanctuary half shekel (Exodus 38:26) and for the total of the four camps (Numbers 2:32). The careful spelling out of each unit, down to the fifty, reads as a recorded total rather than an estimate.",
+          "scriptureReferences": [
+            "Exodus 38:26",
+            "Numbers 2:32"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 1:47",
+      "bibleText": "But the Levites after the tribe of their fathers were not numbered among them.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 32:26-29",
+        "Numbers 3:12-13",
+        "Numbers 3:15",
+        "Numbers 4:3",
+        "1 Peter 2:9"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“But the Levites after the tribe of their fathers were not numbered among them.” This brief statement explains an absence the attentive reader has already noticed: the list of tribes skipped from Simeon to Gad, where Levi, Leah’s third son, would have stood. Levi was not overlooked. It was set apart.\n\nThe Levites had earned a special place at Sinai. When Israel worshipped the golden calf, Moses stood in the camp gate and cried, “Who is on the LORD’s side?” and all the sons of Levi gathered to him (Exodus 32:26-29). The tribe that had once shared Simeon’s violence now turned its zeal toward God’s honor. In addition, God claimed the Levites in place of Israel’s firstborn, whom He had spared in Egypt (Numbers 3:12-13). Their service would be at the sanctuary, not on the battlefield.\n\nThe Levites would be counted, but separately and on different terms: every male from a month old for the redemption of the firstborn (3:15), and those from thirty to fifty for the work of carrying the tabernacle (4:3). God’s people are not all called to the same task, and the exclusion of Levi from the army was a mark of honor. Peter would later describe the whole church as a royal priesthood, set apart to show forth the praises of Him who called them (1 Peter 2:9).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "לֹא הָתְפָּקְדוּ (lo’ hotpaqedu) — were not numbered",
+          "explanation": "An unusual passive-reflexive form of paqad, found in the same phrase about the Levites in Numbers 2:33 and in Numbers 26:62. It indicates that the Levites were not enrolled in the muster of soldiers. The same verb is used when the Levites are later numbered for their own service (Numbers 3:15).",
+          "scriptureReferences": [
+            "Numbers 2:33",
+            "Numbers 26:62",
+            "Numbers 3:15"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 1:48",
+      "bibleText": "For the LORD had spoken unto Moses, saying,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 6:16-20",
+        "Numbers 16:3-11",
+        "Numbers 17:5",
+        "Hebrews 5:4"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“For the LORD had spoken unto Moses, saying.” The exemption of Levi did not originate with Moses. Moses and Aaron were themselves Levites (Exodus 2:1; 6:16-20), and a reader might suspect that they had spared their own tribe from the dangers of war. The narrator rules that out at once: the instruction came from the Lord.\n\nThe verb is best read as pluperfect, “had spoken,” indicating a word already given that explains why Levi was left out of the count just completed. Throughout Numbers, privileges and duties in the sanctuary rest on God’s appointment, never on family ambition, a point Korah would contest and God would vindicate (16:3-11; 17:5).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיְדַבֵּר יְהוָה (vayedabber YHWH) — for the LORD had spoken",
+          "explanation": "The same verb form that opens the book (Numbers 1:1). Hebrew narrative uses it for sequence, but context can give it a past-perfect sense, as here, where it explains what precedes. Hebrews applies the principle that sacred office is received by God’s call, not taken by oneself (Hebrews 5:4).",
+          "scriptureReferences": [
+            "Numbers 1:1",
+            "Hebrews 5:4"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 1:49",
+      "bibleText": "Only thou shalt not number the tribe of Levi, neither take the sum of them among the children of Israel:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 18:20-24",
+        "Deuteronomy 10:8-9",
+        "1 Corinthians 9:13-14",
+        "2 Timothy 2:4"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“Only thou shalt not number the tribe of Levi, neither take the sum of them among the children of Israel.” The command uses the same two verbs as the original instruction, “number” (v. 3) and “take the sum” (v. 2), and negates them both. The prohibition is precise: Levi is not to be counted “among the children of Israel,” that is, as one of the tribes enrolled for war.\n\nThe Levites belong to Israel, but they occupy a different place within it. Later the Lord would explain that Levi would have no territorial inheritance like the other tribes, because “I am thy part and thine inheritance among the children of Israel” (18:20; Deuteronomy 10:9). Their support would come from the tithes of the people (18:21-24). The tribe that did not fight for land would not receive a block of land; its portion was the Lord Himself and the work of His house.\n\nThere is a freedom in this. Those set apart for God’s service are relieved of some burdens so that they may carry others. The New Testament applies a similar principle to those who preach the gospel, who should live of the gospel (1 Corinthians 9:13-14), and Paul reminds Timothy that a soldier of Christ does not entangle himself with the affairs of this life (2 Timothy 2:4).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אַךְ (’akh) — only",
+          "explanation": "A restrictive particle that marks an exception, “only” or “however.” It sets Levi apart from the general command, as it marks the exception in the law of devoted things, where the firstborn of beasts could not be sanctified by vow because it already belonged to the Lord (Leviticus 27:26). It reappears in the limits placed on the Levites’ own service (Numbers 18:3).",
+          "scriptureReferences": [
+            "Leviticus 27:26",
+            "Numbers 18:3"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 1:50",
+      "bibleText": "But thou shalt appoint the Levites over the tabernacle of testimony, and over all the vessels thereof, and over all things that belong to it: they shall bear the tabernacle, and all the vessels thereof; and they shall minister unto it, and shall encamp round about the tabernacle.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 25:16",
+        "Exodus 40:20",
+        "Numbers 3:5-10",
+        "Hebrews 8:1-5"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Instead of the army, the Levites receive the sanctuary. Moses is to “appoint the Levites over the tabernacle of testimony, and over all the vessels thereof, and over all things that belong to it.” The verb “appoint” is the same paqad used for numbering the soldiers (v. 3). The other tribes were mustered for war; Levi is mustered for the service of God’s dwelling.\n\nThe tent is called “the tabernacle of testimony.” The testimony was the pair of stone tables on which God had written the Ten Commandments, placed inside the ark in the Most Holy Place (Exodus 25:16; 31:18; 40:20). The whole structure took its name from the law that lay at its heart. God’s dwelling among His people was centered on His covenant word, the expression of His character and His will for those He had redeemed. The mercy seat covered that law, and blood was sprinkled there on the Day of Atonement (Leviticus 16:14), so that God’s law and God’s mercy met in the same place.\n\nThree duties are named. The Levites “shall bear the tabernacle,” carrying it on the march; they “shall minister unto it,” caring for it in daily service; and they “shall encamp round about the tabernacle,” forming a living boundary between the holy dwelling and the camp. Chapters 3 and 4 will divide these tasks among the clans of Gershon, Kohath, and Merari, under the oversight of Aaron’s sons.\n\nThe earthly tabernacle was a copy and shadow of heavenly things (Hebrews 8:5). The New Testament presents Christ as “a minister of the sanctuary, and of the true tabernacle, which the Lord pitched, and not man” (Hebrews 8:2). What the Levites did in the wilderness with poles and curtains pointed to the greater ministry of the One who now serves in the heavenly sanctuary on behalf of His people. Their careful handling of every vessel reminds believers that the things of God are to be handled with reverence and faithfulness.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מִשְׁכַּן הָעֵדֻת (mishkan ha‘edut) — the tabernacle of testimony",
+          "explanation": "Mishkan, “dwelling,” comes from shakan, “to dwell,” the verb of God’s promise “that I may dwell among them” (Exodus 25:8). ‘Edut, “testimony,” refers to the tables of the law placed in the ark, called “the ark of the testimony” (Exodus 25:22). The name joins God’s presence with His covenant law. John echoes the idea of dwelling when he writes that the Word “dwelt [tabernacled] among us” (John 1:14).",
+          "scriptureReferences": [
+            "Exodus 25:8",
+            "Exodus 25:22",
+            "John 1:14"
+          ]
+        },
+        {
+          "term": "יְשָׁרְתֻהוּ (yesharetuhu) — they shall minister unto it",
+          "explanation": "From sharat, a verb for honored service, used of Joshua as Moses’ minister (Exodus 24:13) and of priests and Levites at the sanctuary (Deuteronomy 10:8). It always carries a sense of dignified, personal attendance. The related Greek leitourgos is applied to Christ as minister of the true sanctuary (Hebrews 8:2).",
+          "scriptureReferences": [
+            "Exodus 24:13",
+            "Deuteronomy 10:8",
+            "Hebrews 8:2"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 1:51",
+      "bibleText": "And when the tabernacle setteth forward, the Levites shall take it down: and when the tabernacle is to be pitched, the Levites shall set it up: and the stranger that cometh nigh shall be put to death.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 3:10",
+        "Numbers 18:7",
+        "2 Samuel 6:6-7",
+        "Hebrews 10:19-22",
+        "Hebrews 12:28-29"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The Levites’ duties follow the rhythm of the journey. “When the tabernacle setteth forward, the Levites shall take it down: and when the tabernacle is to be pitched, the Levites shall set it up.” Every move of the camp began and ended with their work. When the cloud lifted, the Levites dismantled the tent and its furnishings; when the cloud settled, they raised it again (9:17-23). God’s dwelling traveled with His people, and the Levites made that possible.\n\nThen comes the warning: “and the stranger that cometh nigh shall be put to death.” The stranger here is not a foreigner but anyone who was not authorized, including an Israelite of another tribe (compare 3:10; 18:7). To approach the sanctuary to handle or tend it without God’s appointment was to treat His holiness as common. The Levites were responsible to prevent such encroachment.\n\nScripture records what happened when the boundary was ignored. Korah and his company, Levites who grasped at the priesthood, were consumed (16:35, 40). Uzzah, who put out his hand to steady the ark on a cart instead of carrying it as the Levites were commanded, died on the spot (2 Samuel 6:6-7; compare 1 Chronicles 15:13-15). King Uzziah was struck with leprosy when he presumed to burn incense in the temple (2 Chronicles 26:16-21). These were not arbitrary penalties. They expressed the truth that a holy God cannot be approached on human terms.\n\nThe New Testament does not soften that holiness; it reveals a new and living way into it. Through the blood of Jesus, believers may enter the holiest with boldness (Hebrews 10:19-22). The way is open because Christ, our High Priest, has made it so, not because God’s holiness has become any less. “Our God is a consuming fire” (Hebrews 12:29), and the access we enjoy is a gift to be received with reverence and godly fear.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הַזָּר (hazzar) — the stranger",
+          "explanation": "Zar describes someone outside a particular circle. With regard to the sanctuary it means any person not appointed to the duty in question, even an Israelite (Numbers 3:10; 18:4, 7). It is used of those who are not of the priestly family eating holy food (Leviticus 22:10) and of the “strange fire” offered by Nadab and Abihu (Leviticus 10:1).",
+          "scriptureReferences": [
+            "Numbers 3:10",
+            "Numbers 18:4",
+            "Leviticus 22:10",
+            "Leviticus 10:1"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 1:52",
+      "bibleText": "And the children of Israel shall pitch their tents, every man by his own camp, and every man by his own standard, throughout their hosts.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 2:2",
+        "Psalm 20:5",
+        "Isaiah 11:10",
+        "1 Corinthians 14:33"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And the children of Israel shall pitch their tents, every man by his own camp, and every man by his own standard, throughout their hosts.” The census was not an end in itself. It prepares for an ordered camp, which chapter 2 will lay out in detail: four groups of three tribes on the four sides of the tabernacle, each under a leading tribe’s standard.\n\nEach man knew where his tent belonged. He camped with his family, his clan, and his tribe, beside the men with whom he would march and fight. The arrangement prevented confusion, provided mutual protection, and made the move from one site to the next manageable for so great a host.\n\nThe standard was a visible sign, raised so that each group could recognize its place. Psalm 20:5 speaks of setting up banners in the name of God, and the Song of Songs uses the image for love: “his banner over me was love” (Song of Solomon 2:4). Isaiah promised that the root of Jesse would stand “for an ensign of the people” to whom the nations would gather (Isaiah 11:10). Paul draws the principle for the church: “God is not the author of confusion, but of peace,” and all things should be done decently and in order (1 Corinthians 14:33, 40).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "דֶּגֶל (degel) — standard",
+          "explanation": "A banner or flag identifying a military division. In Numbers it denotes the standard of each of the four tribal camps (Numbers 2:3, 10, 18, 25). The related verb means to lift a banner (Psalm 20:5). Each family also had its own “ensign” (’ot) within the camp (Numbers 2:2).",
+          "scriptureReferences": [
+            "Numbers 2:3",
+            "Psalm 20:5",
+            "Numbers 2:2"
+          ]
+        },
+        {
+          "term": "מַחֲנֶה (machaneh) — camp",
+          "explanation": "From chanah, “to encamp.” The word is used for military encampments and also for the company of angels Jacob met, “This is God’s host [machaneh]” (Genesis 32:2). Israel’s camp was to be kept clean because “the LORD thy God walketh in the midst of thy camp” (Deuteronomy 23:14).",
+          "scriptureReferences": [
+            "Genesis 32:2",
+            "Deuteronomy 23:14"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 1:53",
+      "bibleText": "But the Levites shall pitch round about the tabernacle of testimony, that there be no wrath upon the congregation of the children of Israel: and the Levites shall keep the charge of the tabernacle of testimony.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 3:38",
+        "Numbers 16:46-48",
+        "Numbers 18:5",
+        "Romans 5:9",
+        "1 Corinthians 3:16-17"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“But the Levites shall pitch round about the tabernacle of testimony, that there be no wrath upon the congregation of the children of Israel.” Here the purpose of Levi’s position is stated plainly. The Levites camp between the tabernacle and the other tribes as a guard, so that no unauthorized person wanders into the sacred area and brings judgment on the whole people.\n\nThe camp was arranged in rings of increasing holiness. At the center stood the dwelling of God; around it, Moses, Aaron, and the priests at the entrance on the east, with the three Levitical clans on the other sides (3:23-38); and beyond them, the twelve tribes. Each ring guarded the one within. This was not a picture of a distant God but of a near one, whose presence among a sinful people required careful protection for their sake.\n\nThe “wrath” spoken of here is God’s judgment against the violation of His holiness. Numbers records how it broke out when the boundary was crossed: after Korah’s rebellion, a plague began among the people until Aaron ran with his censer and “stood between the dead and the living” (16:46-48). Later the Lord would repeat the purpose of the Levites’ guard: “that there be no wrath any more upon the children of Israel” (18:5). The Levites protected Israel from the consequence of approaching God carelessly.\n\n“And the Levites shall keep the charge of the tabernacle of testimony.” The charge was a watch, a guard duty kept faithfully day and night. In this the Levites foreshadow the work of Christ, who stands between God’s holiness and His people. Through Him believers “shall be saved from wrath” (Romans 5:9). His ministry does not leave sin unaddressed. He bears it, intercedes, and brings His people near to God without destroying them. Paul could also tell the church that it is now the temple of God, and “if any man defile the temple of God, him shall God destroy” (1 Corinthians 3:16-17). Holiness still guards the presence of God, and grace still makes a way to dwell near Him.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "קֶצֶף (qetsef) — wrath",
+          "explanation": "A term for intense anger, used most often of God’s judgment provoked by sin against His holiness (Numbers 16:46; 18:5). It is not uncontrolled rage but a just response to defiance of His will. Joshua 22:20 recalls how “wrath fell on all the congregation” because of Achan’s sin, showing that the danger was corporate.",
+          "scriptureReferences": [
+            "Numbers 16:46",
+            "Numbers 18:5",
+            "Joshua 22:20"
+          ]
+        },
+        {
+          "term": "וְשָׁמְרוּ … אֶת־מִשְׁמֶרֶת (veshameru … ’et-mishmeret) — and shall keep the charge",
+          "explanation": "Literally “they shall guard the guard.” Shamar means to keep or watch, and mishmeret is a post of duty or watch. The pairing recurs in the Levitical regulations (Numbers 3:7-8; 18:3-5). It recalls Adam’s commission to “keep” the garden (Genesis 2:15) and the cherubim who kept the way to the tree of life (Genesis 3:24).",
+          "scriptureReferences": [
+            "Numbers 3:7-8",
+            "Genesis 2:15",
+            "Genesis 3:24"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 1:54",
+      "bibleText": "And the children of Israel did according to all that the LORD commanded Moses, so did they.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 39:42-43",
+        "Numbers 2:34",
+        "Numbers 14:1-4",
+        "James 1:22",
+        "Matthew 7:24-25"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And the children of Israel did according to all that the LORD commanded Moses, so did they.” The chapter closes with a full statement of obedience, framed in the Hebrew by the verb “did” at both ends. The people carried out the census, accepted the leaders God named, and respected the separation of Levi. Nothing was omitted.\n\nThe statement echoes the close of the tabernacle’s construction, where “according to all that the LORD commanded Moses, so the children of Israel made all the work” (Exodus 39:42). Israel at this moment is a people in step with God’s word. The same note will sound at the end of chapter 2 (2:34).\n\nThe reader of Numbers knows that this harmony will not last. Within weeks the people will complain at Taberah (11:1), lust for flesh at Kibroth-hattaavah (11:4), and finally refuse to enter the land (14:1-4). Chapter 1 shows what Israel could be when it listened; later chapters show what it became when it did not. The contrast is a call to the kind of steady obedience that springs from trust.\n\nJames warns believers to be doers of the word and not hearers only (James 1:22), and Jesus called the one who hears His sayings and does them a wise builder whose house stands firm (Matthew 7:24-25). Israel’s first response at Sinai was right. The challenge, then as now, is to keep walking in that response through the wilderness until the journey is complete.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיַּעֲשׂוּ … כֵּן עָשׂוּ (vayya‘asu … ken ‘asu) — did … so did they",
+          "explanation": "The verb ‘asah, “to do, make,” opens and closes the verse, wrapping the statement of obedience in repetition for emphasis. The same pattern marks the Passover obedience in Egypt: “as the LORD had commanded Moses and Aaron, so did they” (Exodus 12:28), and the completion of the tabernacle (Exodus 40:16).",
+          "scriptureReferences": [
+            "Exodus 12:28",
+            "Exodus 40:16"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    }
+  ],
+  "symbols": [],
+  "charts": [],
+  "images": [],
+  "crossReferences": [
+    "Exodus 38:25-26",
+    "Exodus 40:17",
+    "Numbers 26:63-65",
+    "Genesis 15:5",
+    "1 Corinthians 10:1-11",
+    "2 Timothy 2:19",
+    "Revelation 7:4-8"
+  ],
+  "relatedConnections": [
+    {
+      "sourceText": "Numbers 1:46",
+      "relatedText": "Genesis 22:17",
+      "sources": []
+    },
+    {
+      "sourceText": "Numbers 1:45",
+      "relatedText": "Hebrews 3:16-19",
+      "sources": []
+    },
+    {
+      "sourceText": "Numbers 1:53",
+      "relatedText": "Hebrews 10:19-22",
+      "sources": []
+    }
+  ],
+  "teachingNotes": {
+    "openingQuestion": "Why would God fill a whole chapter of Scripture with names, tribes, and totals?",
+    "mainPoint": "God organizes His redeemed people around His own presence, knows each of them by name, equips them for the journey ahead, and guards His holiness so that His dwelling among them brings blessing instead of wrath.",
+    "keyVerses": [
+      "Numbers 1:2",
+      "Numbers 1:46",
+      "Numbers 1:50",
+      "Numbers 1:53"
+    ],
+    "importantTerms": [
+      "tent of meeting",
+      "house of their fathers",
+      "able to go forth to war",
+      "princes of the tribes",
+      "tabernacle of testimony",
+      "standard"
+    ],
+    "discussionQuestions": [
+      "What does the date in verse 1 tell us about what God had already done for Israel before He asked them to organize?",
+      "Why does the census register men by name and lineage instead of simply estimating a crowd?",
+      "How does the total of 603,550 connect with God’s promises to Abraham, and why do the numbers raise questions for readers today?",
+      "Why were the Levites left out of the military count, and what does their camp around the tabernacle teach about holiness and protection?",
+      "Most of the men counted in this chapter died in the wilderness. What warning and hope does that hold for those who belong to God’s people now?"
+    ],
+    "commonMisunderstandings": [
+      "The census was not an act of pride like David’s later numbering; it was commanded by God and carried out exactly as He directed.",
+      "Being counted among Israel did not guarantee entrance into Canaan; the generation numbered here fell in the wilderness through unbelief (14:29; Hebrews 3:19).",
+      "The death penalty for the “stranger” who came near the tabernacle did not target foreigners; it guarded the sanctuary from any unauthorized Israelite, for the protection of the whole camp."
+    ],
+    "emphasis": "Keep the center of the camp in view: the lists and totals serve the God who dwells in the tabernacle, and the chapter moves from counting soldiers to guarding His presence. Present the large numbers honestly, as the plain sense of the text and a sign of God’s faithfulness to Abraham.",
+    "closingAppeal": "The God who called every Israelite by name knows you by name. Take your place among His people, gather around the One who dwells in their midst, and follow Him in obedience all the way to the promised inheritance."
+  },
+  "evangelisticNotes": {
+    "mainDoctrinalTheme": "God dwells among a people He has redeemed, knows each of them personally, and makes a way for sinners to live near His holiness, a way fulfilled in Christ, the true Tabernacle and our High Priest in the heavenly sanctuary.",
+    "keyBibleTexts": [
+      "Numbers 1:53",
+      "Exodus 25:8",
+      "John 1:14",
+      "Hebrews 8:1-2"
+    ],
+    "flow": [
+      "God brought Israel out of Egypt before He asked them to organize; redemption comes first.",
+      "He counted each man by name and family, showing that He knows every person who belongs to Him.",
+      "He placed His dwelling at the center of the camp, yet His holiness required guardians lest wrath break out.",
+      "In Christ, God came to dwell among us, and through His ministry in the heavenly sanctuary we may draw near without being consumed.",
+      "Those whom God redeems are called to follow Him in faith and obedience, unlike the generation that was counted but did not enter."
+    ],
+    "simpleIllustrations": [
+      "A school roll is called before a field trip leaves; every name matters, and the teacher wants each child on the bus and home again.",
+      "A power station is fenced and guarded because the energy that lights a city can kill anyone who touches it carelessly; the fence serves life."
+    ],
+    "appealQuestion": "Will you let God write your name among His people and gather your life around His presence, trusting Christ to bring you safely to the inheritance?",
+    "cautions": [
+      "Do not turn the census into a lesson on church growth statistics; the chapter is about God’s presence and faithfulness, not human success.",
+      "Do not suggest that membership in a people secures salvation; the counted generation perished through unbelief.",
+      "Treat the debate over the large numbers with care and avoid making it the center of the message."
+    ],
+    "sources": []
+  },
+  "reflectionQuestions": [
+    "Do I live as though God knows me by name and has a place for me among His people?",
+    "Is my life arranged around God’s presence, or is He at the edge of my camp?",
+    "Where am I tempted to treat holy things casually, forgetting that God’s nearness is a gift of grace?",
+    "Am I obeying God’s word as promptly as Moses did, or do I delay until obedience fades?",
+    "What would it mean for me to be counted among God’s people and yet fail to enter His rest?"
+  ],
+  "sources": []
+}

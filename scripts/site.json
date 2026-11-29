@@ -1,0 +1,87 @@
+{
+  "key": "numbers",
+  "title": "Numbers Study",
+  "domain": "numbers.mybibleexplorer.com",
+  "totalVerses": 1288,
+  "totalChapters": 36,
+  "books": [
+    {
+      "slug": "numbers",
+      "name": "Numbers",
+      "verseCounts": [
+        54,
+        34,
+        51,
+        49,
+        31,
+        27,
+        89,
+        26,
+        23,
+        36,
+        35,
+        16,
+        33,
+        45,
+        41,
+        50,
+        13,
+        32,
+        22,
+        29,
+        35,
+        41,
+        30,
+        25,
+        18,
+        65,
+        23,
+        31,
+        40,
+        16,
+        54,
+        42,
+        56,
+        29,
+        34,
+        13
+      ]
+    }
+  ],
+  "backgroundSections": [
+    [
+      "mosaic-authorship",
+      "Mosaic Authorship"
+    ],
+    [
+      "the-wilderness-setting",
+      "The Wilderness Setting"
+    ],
+    [
+      "the-structure-of-numbers",
+      "The Structure of Numbers"
+    ],
+    [
+      "forty-years-in-the-wilderness",
+      "Forty Years in the Wilderness"
+    ],
+    [
+      "the-camp-and-the-sanctuary",
+      "The Camp and the Sanctuary"
+    ],
+    [
+      "rebellion-and-judgment",
+      "Rebellion and Judgment"
+    ],
+    [
+      "balaam-and-the-promise",
+      "Balaam and the Promise"
+    ],
+    [
+      "the-book-at-a-glance",
+      "The Book at a Glance"
+    ]
+  ],
+  "timelineSection": "forty-years-in-the-wilderness",
+  "finalSection": "the-book-at-a-glance"
+}

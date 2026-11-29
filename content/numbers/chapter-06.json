@@ -1,0 +1,1548 @@
+{
+  "chapterNumber": 6,
+  "title": "The Nazirite Vow and the Priestly Blessing",
+  "summary": "Any Israelite may vow to live wholly separated to the Lord as a Nazirite, and the priests receive God’s own words for blessing His people.",
+  "historicalContext": "Israel is still encamped at Sinai in the second year after the Exodus, arranged tribe by tribe around the tabernacle where the Lord dwells (chs. 1–4). Chapter 5 has just required that the camp be kept clean because God lives in its midst. Vows were a familiar part of worship across the ancient Near East, usually made in a time of need and discharged with a public offering at a shrine, and Israel’s law regulated them carefully (Leviticus 27; Numbers 30). Vineyards, winepresses, and fermentation cellars were common in Canaan, and wine belonged to everyday meals and festivals, so giving up every grape product was a conspicuous sacrifice. Shaving and offering hair was known in neighbouring religions, often tied to mourning or the cult of the dead, while Israel’s priests were barred from such rites. The priestly blessing was treasured for centuries; two tiny rolled silver amulets from a burial cave above the Hinnom Valley in Jerusalem, dated around the end of the monarchy, preserve its words.",
+  "literaryContext": "Numbers 5–6 gathers laws that guard the holiness of the camp before Israel sets out from Sinai. The Nazirite law shares vocabulary with chapter 5: it concerns “man or woman” (5:6; 6:2), defilement by the dead (5:2; 6:6–9), atonement, and a guilt offering. Where chapter 5 deals with impurity and suspected sin, chapter 6 turns to holiness freely chosen. The repeated nouns built on the root nzr (“separate,” “separation,” “consecration”) bind verses 1–21 together, which move from the terms of the vow (vv. 1–8), to accidental defilement (vv. 9–12), to the ceremony of completion (vv. 13–21). Two speeches of the Lord frame the chapter (vv. 1, 22). The priestly blessing (vv. 22–27) then crowns the whole opening division of the book (1:1–6:27): its three lines grow from three to five to seven Hebrew words, each naming the LORD. Chapter 7 steps back a month to the princes’ gifts, so that the people’s giving answers God’s blessing.",
+  "themes": [
+    "Voluntary consecration open to every Israelite",
+    "Temperance and abstinence as marks of holiness",
+    "Death as defilement and the call to life",
+    "Starting over after an unintended failure",
+    "Sacrifice that completes a life given to God",
+    "The Lord’s name and blessing on His people"
+  ],
+  "outline": [
+    {
+      "range": "6:1-8",
+      "title": "The Vow and Its Three Marks",
+      "summary": "Any man or woman may vow to be separated to the Lord, abstaining from every grape product, leaving the hair uncut, and avoiding contact with the dead."
+    },
+    {
+      "range": "6:9-12",
+      "title": "Defilement and a Fresh Beginning",
+      "summary": "A sudden death nearby defiles the Nazirite, who shaves, brings sin, burnt, and guilt offerings, and begins the vowed period again from the first day."
+    },
+    {
+      "range": "6:13-21",
+      "title": "The Vow Completed",
+      "summary": "At the end of the vow the Nazirite brings a full set of offerings, burns the consecrated hair under the peace offering, and returns to ordinary life."
+    },
+    {
+      "range": "6:22-27",
+      "title": "The Lord Bless Thee",
+      "summary": "God gives Aaron and his sons a threefold blessing of protection, grace, and peace, by which His name is placed upon Israel."
+    }
+  ],
+  "verses": [
+    {
+      "verse": "Numbers 6:1",
+      "bibleText": "And the LORD spake unto Moses, saying,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 5:1",
+        "Leviticus 27:1-2",
+        "Exodus 25:1-2"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And the LORD spake unto Moses, saying” opens a new unit of instruction, as it has done at the head of each law in chapter 5 (5:1, 5, 11). The setting has not changed. Israel is still camped at Sinai, the tribes ranged around the tabernacle, the Levites assigned their tasks, and the camp has just been cleared of defilement so that the holy God may dwell in its midst (5:3).\n\nThe formula reminds the reader where the Nazirite vow came from. Ascetic practices and votive offerings of hair were known among Israel’s neighbours, yet this law is presented as a word from the Lord through Moses, carrying His authority and shaped by His holiness. The same introduction returns in verse 22, so the chapter is framed by two divine speeches: the first concerns one person who chooses to belong wholly to God, and the second concerns a whole people on whom God places His name.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיְדַבֵּר יְהוָה (vaydabber YHWH) — and the LORD spake",
+          "explanation": "The standard heading for divine speech in the legal sections of the Pentateuch, appearing dozens of times in Leviticus and Numbers. It marks what follows as revelation rather than custom or human legislation. The Piel of davar stresses the act of speaking a message, and the repeated “saying” (le’mor) introduces the words Moses is to relay.",
+          "scriptureReferences": [
+            "Leviticus 1:1",
+            "Numbers 1:1"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 6:2",
+      "bibleText": "Speak unto the children of Israel, and say unto them, When either man or woman shall separate themselves to vow a vow of a Nazarite, to separate themselves unto the LORD:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 19:6",
+        "Numbers 30:2-5",
+        "Deuteronomy 23:21-23",
+        "Acts 18:18",
+        "Romans 12:1"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses is to speak this law “unto the children of Israel,” not to the priests alone. The Nazirite vow belongs to the people. The phrase “either man or woman” makes it plainer still. Israel’s priesthood was limited to Aaron’s sons and its sanctuary service to the tribe of Levi, but any Israelite of any tribe and of either sex could take this vow. A woman under the authority of a father or husband needed his consent, as Numbers 30:3–8 later explains, yet the door was open to her as fully as to a man. The God who called the whole nation “a kingdom of priests, and an holy nation” (Exodus 19:6) provided a way for ordinary people to approach a holiness that in some respects matched that of the high priest.\n\nThe KJV “separate themselves to vow a vow” renders a verb that usually describes something extraordinary or wonderful; here it describes a vow out of the ordinary, beyond what the law required. No Israelite had to become a Nazirite. Moses would later say that there is no sin in refraining from vowing, but a vow once spoken must be kept (Deuteronomy 23:21–23). The text gives no motive. A person might take the vow in gratitude for deliverance, in earnest prayer for some need, or simply out of love for God, and the law leaves that freedom intact.\n\nThe order of the phrases matters: the vow is “to separate themselves unto the LORD.” Before the Nazirite separates from anything (v. 3), he or she is separated to Someone. The restrictions that follow are the outward form of a positive dedication. Holiness in Scripture begins with belonging to God and only then shows itself in what a person gives up.\n\nThe word “Nazarite” should not be confused with “Nazarene,” the name given to Jesus because He grew up in Nazareth (Matthew 2:23). The Nazirite tradition does continue into the New Testament, though. Paul cut his hair at Cenchrea because of a vow (Acts 18:18), and the call to present the body “a living sacrifice” (Romans 12:1) carries the spirit of this chapter to every believer.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "נָזִיר (nazir) — Nazarite",
+          "explanation": "A noun from the verb nazar, “to separate, dedicate,” describing a person set apart. The related noun nezer can mean consecration or the crown that signifies it (v. 7). Joseph is called “separate from his brethren” with this same word (Genesis 49:26), and Samson is a “Nazarite unto God” from the womb (Judges 13:5). Lamentations remembers Jerusalem’s Nazirites as purer than snow (Lamentations 4:7). The noun names a status before God, not a monastic order.",
+          "scriptureReferences": [
+            "Genesis 49:26",
+            "Judges 13:5",
+            "Lamentations 4:7"
+          ]
+        },
+        {
+          "term": "כִּי יַפְלִא לִנְדֹּר נֶדֶר (ki yafli lindor neder) — shall separate themselves to vow a vow",
+          "explanation": "Yafli is the Hiphil of pala’, a verb used of what is extraordinary or wonderful (Genesis 18:14). With “to vow a vow” it describes making a special or exceptional vow, as in the dedication of persons in Leviticus 27:2. The form may also be read as a variant of a verb meaning “to set apart.” Either way, the Nazirite vow goes beyond ordinary duty and is entered freely.",
+          "scriptureReferences": [
+            "Genesis 18:14",
+            "Leviticus 27:2"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 6:3",
+      "bibleText": "He shall separate himself from wine and strong drink, and shall drink no vinegar of wine, or vinegar of strong drink, neither shall he drink any liquor of grapes, nor eat moist grapes, or dried.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Leviticus 10:9-10",
+        "Proverbs 20:1",
+        "Jeremiah 35:6",
+        "Luke 1:15",
+        "1 Corinthians 6:19-20"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The first mark of the Nazirite concerns appetite. The list is detailed and thorough: “wine and strong drink,” the “vinegar” made from either, any “liquor of grapes,” and grapes themselves, “moist” or “dried.” Wine was the ordinary product of the vineyard. Strong drink named other intoxicants, whether brewed from grain or fruit or, as some suggest, a stronger drink drawn from grapes. Vinegar was soured wine, cheaply diluted for the poor (Ruth 2:14). The ban then moves beyond anything fermented to fresh juice, fresh grapes, and raisins. Nothing that came from the vine was to touch the Nazirite’s lips.\n\nThe priests offer a point of comparison. They were forbidden wine and strong drink only when they entered the tabernacle to minister, “that ye may put difference between holy and unholy” (Leviticus 10:9–10). The Nazirite’s abstinence was stricter and lasted every day of the vow. What the priest observed during his hours of service, the Nazirite observed throughout life for as long as the vow ran. A mind kept clear of intoxicants was fitted to discern and serve the holy God.\n\nScripture’s wider teaching shows why this principle carries weight. Proverbs calls wine “a mocker” and warns that it bites like a serpent (Proverbs 20:1; 23:29–35), and kings were told to avoid it lest they forget the law and pervert justice (Proverbs 31:4–5). The Rechabites were commended for refusing wine (Jeremiah 35:6–19). When Gabriel announced John the Baptist, he said John would drink “neither wine nor strong drink” and would be “filled with the Holy Ghost” (Luke 1:15). Paul later sets the same two influences against each other: “be not drunk with wine … but be filled with the Spirit” (Ephesians 5:18).\n\nThe ban on fresh grapes and raisins shows that more than sobriety was in view. These foods were wholesome gifts of God, and the vine was a symbol of settled, joyful life in the land (Micah 4:4). The Nazirite gave up even lawful pleasures as a sign that the Lord had claimed the whole person. The Christian, whose body is a temple of the Holy Spirit (1 Corinthians 6:19–20), takes up the abiding principle: whatever clouds the mind or weakens self-control has no place in a life given to God, and every lawful appetite is placed under His rule. Amos later condemned Israel for pressing wine on the Nazirites (Amos 2:12), a picture of a culture that resents those who live consecrated lives.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "יַיִן וְשֵׁכָר (yayin veshekhar) — wine and strong drink",
+          "explanation": "Yayin is the common word for wine from grapes. Shekhar comes from the verb “to be drunk” and covers intoxicating drink generally; it often stands beside yayin as a pair summing up all alcoholic beverages (Isaiah 5:11; 28:7). The Greek of Luke 1:15 simply transliterates shekhar as sikera, showing that Gabriel’s words about John echo this Nazirite law directly.",
+          "scriptureReferences": [
+            "Isaiah 5:11",
+            "Isaiah 28:7",
+            "Luke 1:15"
+          ]
+        },
+        {
+          "term": "מִשְׁרַת עֲנָבִים (mishrat ‘anavim) — liquor of grapes",
+          "explanation": "Mishrah occurs only here and appears to come from a root meaning to soak or steep; it describes a drink made by soaking or pressing grapes, that is, grape juice. Its inclusion shows the vow excluded unfermented as well as fermented products of the vine. Genesis pictures the same freshly pressed juice when the butler squeezes grapes into Pharaoh’s cup.",
+          "scriptureReferences": [
+            "Genesis 40:11"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 6:4",
+      "bibleText": "All the days of his separation shall he eat nothing that is made of the vine tree, from the kernels even to the husk.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Judges 13:14",
+        "Genesis 14:23",
+        "Hebrews 12:1",
+        "1 Corinthians 9:25"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“All the days of his separation” is the first of several time markers that run through the law (vv. 5, 6, 8, 12, 13). The vow had a set length, chosen by the one who made it. The law fixes no minimum or maximum, and Scripture’s best-known Nazirites, Samson and Samuel, were dedicated for life (Judges 13:7; 1 Samuel 1:11), but the ordinary case envisaged here is a vow for a defined season.\n\nVerse 4 restates the ban of verse 3 in summary form and sharpens it: nothing “made of the vine tree, from the kernels even to the husk.” The two rare words describe the smallest and least valuable parts of the grape, its seeds and skins, which might have been eaten in a cake or pressed into a cheap drink. By naming the extremes the text includes everything between them, as when Abram refused “a thread even to a shoelatchet” from the king of Sodom (Genesis 14:23). The angel’s instructions to Samson’s mother repeat the same wording (Judges 13:14).\n\nThe thoroughness teaches something about consecration. A vow to God leaves no room for searching out borderline cases or testing how near the line one may stand. The Nazirite did not ask which grape product was least harmful; the vine as a whole was set aside. Hebrews urges believers to lay aside “every weight” as well as the sin that clings so closely (Hebrews 12:1). Some weights are not sins at all, yet a runner who has fixed his eyes on Jesus willingly leaves them behind.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מֵחַרְצַנִּים וְעַד זָג (mecharttsannim ve‘ad zag) — from the kernels even to the husk",
+          "explanation": "Both nouns occur only here in the Hebrew Bible, so their exact sense is uncertain; most take chartsannim as the grape seeds and zag as the skins, though some reverse them. The phrase works as a merism, naming two extremes to include the whole. Its point is clear even where the details are not: no part of the grape was permitted.",
+          "scriptureReferences": [
+            "Judges 13:14",
+            "Genesis 14:23"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 6:5",
+      "bibleText": "All the days of the vow of his separation there shall no razor come upon his head: until the days be fulfilled, in the which he separateth himself unto the LORD, he shall be holy, and shall let the locks of the hair of his head grow.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Judges 16:17",
+        "1 Samuel 1:11",
+        "Leviticus 21:5",
+        "Leviticus 25:5",
+        "Matthew 5:14-16"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The second mark concerns appearance: “there shall no razor come upon his head.” For the full length of the vow the Nazirite’s hair grew untouched, so that anyone who met him in the camp could see that he was under a vow to the Lord. The first restriction disciplined appetite in private; this one made the consecration public. Israel’s neighbours sometimes shaved or cut their hair in mourning rites for the dead, practices forbidden to Israel’s priests (Leviticus 21:5; Deuteronomy 14:1). The Nazirite’s uncut locks pointed the other way, toward life and holiness.\n\n“He shall be holy” states the meaning of the sign. During the days of his separation the Nazirite belonged to the sphere of the sacred. His hair is called “the consecration of his God” (v. 7), using a word that elsewhere names the holy crown on the high priest’s turban (Exodus 29:6). There is also a link with the land’s rest. In the sabbatical year the vine left unpruned is called a nazir (Leviticus 25:5, 11); the Nazirite’s hair, like that untrimmed vine, was left as God made it during a season set apart for Him.\n\nSamson’s story shows what this sign meant and what it did not. His strength did not lie in his hair as though it were a charm. When he told Delilah the secret of his separation and allowed the sign to be removed, “the LORD was departed from him” (Judges 16:17–20). The hair mattered because it marked a covenant relationship, and abandoning the sign was abandoning that relationship. Hannah’s promise that “there shall no razor come upon his head” dedicated Samuel to the same kind of lifelong service (1 Samuel 1:11).\n\nThe phrase “until the days be fulfilled” looks ahead to the ceremony of verses 13–21, when the hair would be shaved and offered. Consecration was meant to be visible and honest, kept faithfully to its end. Christ calls His followers to the same open confession, a light that is not hidden (Matthew 5:14–16).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "תַּעַר (ta‘ar) — razor",
+          "explanation": "A blade for shaving, also used of a scribe’s penknife (Jeremiah 36:23). The prohibition “no razor shall come upon his head” is repeated almost word for word for Samson and Samuel, showing how central the uncut hair was to the vow. Isaiah uses the razor as a figure for shaming judgment, the opposite of the honour signified here.",
+          "scriptureReferences": [
+            "Judges 13:5",
+            "1 Samuel 1:11",
+            "Isaiah 7:20"
+          ]
+        },
+        {
+          "term": "פֶּרַע שְׂעַר רֹאשׁוֹ (pera‘ se‘ar ro’sho) — the locks of the hair of his head",
+          "explanation": "Pera‘ describes hair left long and loose, uncut and unrestrained. The related verb is used when the high priest is told not to let his hair hang loose in mourning (Leviticus 21:10), and Ezekiel’s priests are to keep their hair trimmed (Ezekiel 44:20). For the Nazirite, by contrast, growing such locks was the visible mark of consecration rather than of grief.",
+          "scriptureReferences": [
+            "Leviticus 21:10",
+            "Ezekiel 44:20"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 6:6",
+      "bibleText": "All the days that he separateth himself unto the LORD he shall come at no dead body.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 19:11",
+        "Leviticus 21:11",
+        "Ecclesiastes 9:5",
+        "Luke 7:14-15",
+        "1 Corinthians 15:26"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The third mark concerns association: “he shall come at no dead body.” Contact with a corpse was the most serious source of ritual impurity in Israel’s law. Anyone who touched a dead person, or even entered the tent where someone had died, was unclean for seven days and needed the water of purification on the third and seventh days (Numbers 19:11–16). For most Israelites this defilement was an unavoidable part of life, since the dead had to be washed and buried. The Nazirite, however, was to keep away from it entirely.\n\nThe reason lies in the meaning of holiness. The Lord is “the living God” (Deuteronomy 5:26), and death is the clearest mark of the curse that came through sin (Genesis 3:19; Romans 5:12). In the symbolic world of the sanctuary, whatever belonged to death had to be kept apart from what belonged to God. A person who had chosen to live “holy unto the LORD” (v. 8) bore witness by this rule that God and death stand on opposite sides.\n\nThe Hebrew behind “dead body” is literally “the nefesh of a dead one.” The word often rendered “soul” here names the dead person, the body lying in the tent. Scripture does not picture the dead as a conscious spirit hovering near the corpse; the person has returned to the dust and rests in death until the resurrection (Ecclesiastes 9:5; John 11:11–14). The defilement came from the body itself, a visible reminder that death is an enemy still to be destroyed (1 Corinthians 15:26).\n\nIn Christ the order of these laws is reversed. Jesus took a dead girl by the hand and touched the bier of a widow’s son, and instead of being defiled He gave life (Luke 7:14–15; 8:54–55). The holiness the Nazirite guarded by keeping away from death, Christ displayed by conquering it.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "נֶפֶשׁ מֵת (nefesh met) — dead body",
+          "explanation": "Literally “the soul [or person] of a dead one.” In laws of defilement nefesh can refer to a corpse (Leviticus 21:11; Numbers 19:13), the same word that elsewhere describes a living creature (Genesis 2:7). The usage shows that nefesh designates the person as a whole, alive or dead, and not an immortal part that survives the body. The high priest was bound by the same prohibition as the Nazirite.",
+          "scriptureReferences": [
+            "Leviticus 21:11",
+            "Numbers 19:13",
+            "Genesis 2:7"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 6:7",
+      "bibleText": "He shall not make himself unclean for his father, or for his mother, for his brother, or for his sister, when they die: because the consecration of his God is upon his head.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Leviticus 21:1-3",
+        "Leviticus 21:11-12",
+        "Exodus 39:30",
+        "Matthew 10:37",
+        "Luke 9:59-60"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Verse 7 presses the rule of verse 6 into the hardest case. The Nazirite was not to make himself unclean “for his father, or for his mother, for his brother, or for his sister, when they die.” Ordinary priests were allowed to become unclean for these close relatives (Leviticus 21:1–3). Only the high priest was forbidden to do so, even for father or mother (Leviticus 21:11). In this respect the lay Nazirite stood on the same level of holiness as the high priest himself.\n\nThe cost was real. Burial followed death quickly, and the family’s duty to wash, mourn, and bury was among the most sacred obligations in Israelite life. A Nazirite whose parent died during the vow could not join in those rites. The command does not despise family love; it shows how seriously the vow placed God first. Jesus spoke in similar terms when He told a would-be disciple, “Let the dead bury their dead” (Luke 9:60), and when He said that whoever loves father or mother more than Him is not worthy of Him (Matthew 10:37).\n\nThe reason is given: “because the consecration of his God is upon his head.” The uncut hair is the nezer, the same word used for the golden crown inscribed “HOLINESS TO THE LORD” on the high priest’s mitre (Exodus 39:30). The Nazirite wore a living crown. Everything about him, appetite, appearance, and associations, was to say that he belonged to God.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "נֵזֶר אֱלֹהָיו עַל־רֹאשׁוֹ (nezer ’elohav ‘al-ro’sho) — the consecration of his God is upon his head",
+          "explanation": "Nezer means separation or consecration and, by extension, the sign of it, a crown or diadem. It names the holy crown of the high priest (Exodus 29:6), the anointing that consecrated him (Leviticus 21:12), and a king’s crown (2 Samuel 1:10). Here it refers to the Nazirite’s hair, which functioned as his crown of dedication to God.",
+          "scriptureReferences": [
+            "Exodus 29:6",
+            "Leviticus 21:12",
+            "2 Samuel 1:10"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 6:8",
+      "bibleText": "All the days of his separation he is holy unto the LORD.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Leviticus 21:6",
+        "Leviticus 20:26",
+        "1 Peter 2:9",
+        "Hebrews 7:26"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“All the days of his separation he is holy unto the LORD.” This short sentence sums up verses 3–7 and states the purpose behind every restriction. The Nazirite was not merely keeping rules about grapes, hair, and corpses. For a fixed period he belonged to the Lord in a special way, and the restrictions were the form that belonging took.\n\nThe phrase “holy unto the LORD” is the language of the sanctuary. It is used of offerings, of the tithe, and of the priests (Leviticus 27:30; 21:6), and it was engraved on the high priest’s crown. To say it of an ordinary Israelite, man or woman, was a striking privilege. Holiness here is a relationship before it is a behaviour: the Nazirite is set apart for God’s possession and use.\n\nThe New Testament speaks of believers in the same way. Peter calls them “an holy priesthood” and “an holy nation” (1 Peter 2:5, 9). Christ Himself was the perfectly consecrated One, “holy, harmless, undefiled, separate from sinners” (Hebrews 7:26). He was not a Nazirite under this law, yet He fulfilled what the vow pictured, a life wholly given to the Father from beginning to end.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "קָדֹשׁ הוּא לַיהוָה (qadosh hu’ laYHWH) — he is holy unto the LORD",
+          "explanation": "Qadosh describes what is set apart to God and so belongs to the sacred sphere. The phrase “holy to the LORD” is applied to sanctuary objects and the priests (Leviticus 21:7; Exodus 28:36). Its use for the Nazirite underlines that a lay person could share a priestly level of consecration for the period of the vow.",
+          "scriptureReferences": [
+            "Leviticus 21:7",
+            "Exodus 28:36"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 6:9",
+      "bibleText": "And if any man die very suddenly by him, and he hath defiled the head of his consecration; then he shall shave his head in the day of his cleansing, on the seventh day shall he shave it.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 19:11-12",
+        "Leviticus 14:9",
+        "Psalm 19:12",
+        "1 John 1:7"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The law now addresses what happens if the vow is broken against the Nazirite’s will: “if any man die very suddenly by him.” The Hebrew doubles the idea of suddenness, picturing a death so abrupt that there was no time to move away. A companion collapses in a field, a relative dies in the house. The Nazirite has not chosen defilement, yet “he hath defiled the head of his consecration.” Holiness in the sanctuary sense could be lost through contact as well as through deliberate wrongdoing.\n\nThe remedy begins with the ordinary cleansing for corpse contact: seven days of uncleanness, with purification on the third and seventh days by the water of the red heifer’s ashes (Numbers 19:11–12). The Nazirite must also shave his head “in the day of his cleansing, on the seventh day.” The hair had been the sign of his separation, and now that sign had been defiled. It could not simply be kept, so it was removed, much as the cleansed leper shaved on the seventh day (Leviticus 14:9).\n\nThe case teaches how seriously God’s holiness was to be regarded, even where no one was morally at fault. Psalm 19:12 prays for cleansing from “secret faults,” the failures we did not see or intend. The law also shows mercy. The Nazirite was not cast off or left in his impurity. A clear path back was provided, with set days and set offerings, so that he could resume what had been interrupted. The gospel offers the same assurance to believers who stumble: there is cleansing and a way to begin again (1 John 1:7–9).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "בְּפֶתַע פִּתְאֹם (befeta‘ pit’om) — very suddenly",
+          "explanation": "Two related words for suddenness are joined to intensify the idea, literally “in an instant, suddenly.” The same pairing describes the speed of judgment in Isaiah 29:5 and Isaiah 30:13. Here it stresses that the defilement came without warning or choice, placing the case among unintentional violations rather than deliberate ones.",
+          "scriptureReferences": [
+            "Isaiah 29:5",
+            "Isaiah 30:13"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 6:10",
+      "bibleText": "And on the eighth day he shall bring two turtles, or two young pigeons, to the priest, to the door of the tabernacle of the congregation:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Leviticus 5:7",
+        "Leviticus 15:14",
+        "Leviticus 12:8",
+        "Hebrews 10:19-22"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "On the eighth day, the first day after his cleansing was complete, the defiled Nazirite was to bring “two turtles, or two young pigeons” to the priest at the door of the tabernacle. The eighth day often marks a new beginning in the law: circumcision (Leviticus 12:3), the consecration of priests (Leviticus 9:1), and the restoration of the cleansed leper and of those healed from discharges (Leviticus 14:10; 15:14).\n\nThe offering of birds was the least costly sacrifice the law allowed, the provision normally made for the poor (Leviticus 5:7; 12:8). An ordinary Israelite defiled by a corpse brought no offering at all; the water of purification sufficed (Numbers 19:19). The Nazirite’s extra offering reflects the higher holiness he had pledged. Yet God set the price low, so that no one need be kept from returning by poverty.\n\nThe Nazirite came himself to “the door of the tabernacle of the congregation,” the place where Israel met the Lord. Restoration was not a private matter settled at home. It brought the worshiper back into the presence of God by way of the altar and the priest, a pattern fulfilled in Christ, through whom we draw near with confidence (Hebrews 10:19–22).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "שְׁתֵּי תֹרִים אוֹ שְׁנֵי בְּנֵי יוֹנָה (shete torim ’o shene bene yonah) — two turtles, or two young pigeons",
+          "explanation": "Torim are turtledoves and bene yonah are young doves or pigeons. They were inexpensive and widely available, the sacrifice permitted when a lamb was beyond a worshiper’s means. Mary and Joseph brought this offering after Jesus’ birth, a sign of their poverty.",
+          "scriptureReferences": [
+            "Leviticus 5:7",
+            "Luke 2:24"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 6:11",
+      "bibleText": "And the priest shall offer the one for a sin offering, and the other for a burnt offering, and make an atonement for him, for that he sinned by the dead, and shall hallow his head that same day.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Leviticus 4:2",
+        "Leviticus 14:31",
+        "Hebrews 9:14",
+        "Mark 7:20-23"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The two birds served two purposes. The priest offered “the one for a sin offering, and the other for a burnt offering.” The sin offering came first. Its blood, applied at the altar, dealt with the defilement the Nazirite’s condition had brought on the sanctuary. The burnt offering followed, wholly consumed on the altar as a sign of renewed dedication. The same order appears when a cleansed leper or a woman after childbirth is restored (Leviticus 12:8; 14:22, 31): cleansing first, then consecration.\n\nThe priest makes “an atonement for him, for that he sinned by the dead.” The verb for sin here can describe missing the mark without any evil intent. The Nazirite had not plotted to break his vow, yet the vow had been broken and God’s holy things had been treated as common. The law counts this as sin in the objective sense, a breach that needed to be put right. Leviticus provides sin offerings for those who “sin through ignorance” (Leviticus 4:2), and Jesus taught that true defilement comes from within the heart (Mark 7:20–23), which makes the outward ceremony a picture pointing to a deeper cleansing.\n\nOn “that same day” the priest was to “hallow his head.” The Nazirite was consecrated afresh. The hair he would now grow was dedicated to God from that moment, and the vow resumed. Atonement and rededication happened together on the eighth day, the day of new beginnings.\n\nThe pattern carries over to every believer. Forgiveness is never an end in itself; it opens the way to renewed devotion. The blood of Christ cleanses the conscience from dead works “to serve the living God” (Hebrews 9:14), and the one who has been washed is free to give himself again to the Lord without lingering shame.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וְכִפֶּר עָלָיו (vekhipper ‘alav) — and make an atonement for him",
+          "explanation": "The Piel of kafar describes the priest’s work of purging and reconciling through sacrificial blood. In sin offerings the blood cleansed the sanctuary from the impurity or guilt associated with the offerer, and the offerer was then forgiven or declared clean (Leviticus 4:20; 12:7). Hebrews explains that this ritual cleansing was a shadow of the purification accomplished by Christ’s own blood.",
+          "scriptureReferences": [
+            "Leviticus 4:20",
+            "Leviticus 12:7",
+            "Hebrews 9:22"
+          ]
+        },
+        {
+          "term": "חָטָא עַל־הַנָּפֶשׁ (chata’ ‘al-hannafesh) — he sinned by the dead",
+          "explanation": "Chata’ basically means to miss the mark (Judges 20:16). It covers wilful rebellion but also unintended violations of God’s holy order, as here. Hannafesh again refers to the dead person (v. 6). The phrase describes an objective breach of the vow, which required the sin offering even though there was no moral intent.",
+          "scriptureReferences": [
+            "Judges 20:16",
+            "Leviticus 5:2"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 6:12",
+      "bibleText": "And he shall consecrate unto the LORD the days of his separation, and shall bring a lamb of the first year for a trespass offering: but the days that were before shall be lost, because his separation was defiled.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Leviticus 5:15-16",
+        "Ecclesiastes 5:4-5",
+        "Ezekiel 18:24",
+        "Isaiah 53:10"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "After cleansing, the Nazirite was to “consecrate unto the LORD the days of his separation,” that is, take up the vow again from the beginning. He also brought “a lamb of the first year for a trespass offering.” The trespass or guilt offering was the remedy for sacrilege, for taking or damaging what belonged to God (Leviticus 5:15–16). The Nazirite’s vowed days and his consecrated hair were the Lord’s property, and the defilement had spoiled them. A lamb, far costlier than the birds, acknowledged that loss.\n\nThe hardest line comes last: “the days that were before shall be lost, because his separation was defiled.” Literally, those days “fall.” A person who had kept a thirty-day vow faithfully for twenty-nine days and was then defiled by a sudden death had to begin again at day one. None of the earlier faithfulness could be carried forward. The vow was a single offering, and it had to be presented whole.\n\nThis rule safeguards the integrity of a promise made to God. A vow is not fulfilled by partial performance, however sincere (Ecclesiastes 5:4–5). Yet the rule also carries grace. The defiled Nazirite was permitted to start over; he was not shut out from the vow forever. Ezekiel teaches that a person’s past righteousness does not cover a later turning to sin, while a sinner who turns is received (Ezekiel 18:24–27), and the gospel holds out the same fresh start to all who return to God.\n\nThe guilt offering points to Christ, whose soul was made “an offering for sin,” the same Hebrew word used here for the trespass offering (Isaiah 53:10). He makes restitution for all that sinners have taken from God, and in Him the believer’s consecration begins again on solid ground.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אָשָׁם (’asham) — trespass offering",
+          "explanation": "The guilt or reparation offering, required when holy things had been misused or another’s rights violated (Leviticus 5:15; 6:5–6). It was often accompanied by restitution. Isaiah uses ’asham of the Servant who gives His life as a guilt offering for others, the clearest Old Testament link between this sacrifice and the death of Christ.",
+          "scriptureReferences": [
+            "Leviticus 5:15",
+            "Isaiah 53:10"
+          ]
+        },
+        {
+          "term": "וְהַיָּמִים הָרִאשֹׁנִים יִפְּלוּ (vehayyamim hari’shonim yippelu) — the days that were before shall be lost",
+          "explanation": "Literally “the former days shall fall.” Nafal, to fall, is used in the sense of becoming void or failing, as when none of Samuel’s words were allowed to “fall to the ground” (1 Samuel 3:19). The same verb was used of the guilty wife’s thigh in Numbers 5:27. The earlier days of the vow are cancelled and do not count.",
+          "scriptureReferences": [
+            "1 Samuel 3:19",
+            "Joshua 21:45"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 6:13",
+      "bibleText": "And this is the law of the Nazarite, when the days of his separation are fulfilled: he shall be brought unto the door of the tabernacle of the congregation:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Acts 21:26",
+        "John 17:4",
+        "2 Timothy 4:7"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Verses 13–21 set out “the law of the Nazarite, when the days of his separation are fulfilled.” Verses 9–12 dealt with a vow broken; this section describes a vow completed. The difference is important. The Nazirite law assumes a temporary vow with a set end, after which the person would return to ordinary life. Samson, Samuel, and John the Baptist were consecrated for life, so they never passed through this ceremony.\n\n“He shall be brought unto the door of the tabernacle of the congregation.” The Hebrew is unusual, reading literally “one shall bring him,” which may imply that someone accompanied the Nazirite, or that the phrase refers to the offerings he brings. Either way, the end of the vow, like its beginning and any interruption, was marked before the Lord at the sanctuary. The Nazirite’s life with God concluded in worship.\n\nCompletion in Scripture is never a matter of simply stopping. Paul could say near the end of his life, “I have finished my course, I have kept the faith” (2 Timothy 4:7), and Jesus spoke of the work the Father had given Him as “finished” (John 17:4). A season given to God ends rightly when it is offered back to Him with thanksgiving.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מְלֹאת יְמֵי נִזְרוֹ (melo’t yeme nizro) — when the days of his separation are fulfilled",
+          "explanation": "Male’, “to be full,” is often used of a set period being completed, such as the days of purification (Leviticus 12:4) or of a pregnancy (Genesis 25:24). The vow had a fixed measure that had to be filled up. Luke uses the parallel Greek idea when Paul joins four men whose days of purification were to be accomplished.",
+          "scriptureReferences": [
+            "Leviticus 12:4",
+            "Genesis 25:24",
+            "Acts 21:26"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 6:14",
+      "bibleText": "And he shall offer his offering unto the LORD, one he lamb of the first year without blemish for a burnt offering, and one ewe lamb of the first year without blemish for a sin offering, and one ram without blemish for peace offerings,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Leviticus 8:2",
+        "Leviticus 3:1",
+        "Malachi 1:8",
+        "1 Peter 1:18-19"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The offerings for completion were generous. The Nazirite brought “one he lamb of the first year without blemish for a burnt offering, and one ewe lamb of the first year without blemish for a sin offering, and one ram without blemish for peace offerings.” Every one of the three main types of animal sacrifice was represented: the burnt offering for dedication, the sin offering for purification, and the peace offering for fellowship and thanksgiving. Together they formed one of the most expensive offering sets required of any individual Israelite.\n\nThe sin offering may seem out of place when the vow has been kept successfully. Some suggest it covered unnoticed failures during the vow. Another explanation looks to the consecration of the priests, where sin offering, burnt offering, and a shared sacrificial meal with a basket of unleavened bread were offered together (Leviticus 8:2, 14–28). The Nazirite’s offerings follow the same pattern, though at the end of his holy service rather than its beginning. In either case, the worshiper could not approach God on the strength of his own faithfulness. Even a completed vow required atonement.\n\nThe repeated words “without blemish” are a reminder that God deserves the best. Malachi rebuked those who brought sick and lame animals (Malachi 1:8). The unblemished victims point forward to Christ, the lamb “without blemish and without spot,” whose sacrifice is the ground of every believer’s acceptance (1 Peter 1:19). A life of devotion, however sincere, rests on His offering and not on its own merit.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "תָּמִים (tamim) — without blemish",
+          "explanation": "Tamim means whole, complete, sound. Used of sacrificial animals, it requires the absence of defects (Leviticus 22:19–21). Used of people, it describes integrity of life, as with Noah and Job (Genesis 6:9). The requirement shows that only what is whole may be offered to the holy God, a standard met fully in Christ.",
+          "scriptureReferences": [
+            "Leviticus 22:19-21",
+            "Genesis 6:9",
+            "Hebrews 9:14"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 6:15",
+      "bibleText": "And a basket of unleavened bread, cakes of fine flour mingled with oil, and wafers of unleavened bread anointed with oil, and their meat offering, and their drink offerings.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Leviticus 7:12",
+        "Leviticus 8:26",
+        "Numbers 15:4-5"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Alongside the animals came “a basket of unleavened bread, cakes of fine flour mingled with oil, and wafers of unleavened bread anointed with oil.” These breads belonged with the peace offering, as they did with the thanksgiving offering of Leviticus 7:12 and the ordination offering of the priests (Leviticus 8:26). Bread without leaven, prepared with oil, was a fitting gift for a festive meal before God.\n\nThe verse adds “their meat offering, and their drink offerings,” the grain and wine that regularly accompanied burnt and peace offerings (Numbers 15:1–10). The wine of the drink offering was poured out to the Lord, not drunk by the Nazirite. Even at the moment his vow was ending, the product of the vine went first to God.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "סַל מַצּוֹת (sal matsot) — a basket of unleavened bread",
+          "explanation": "Sal is a woven basket, and matsot are flat loaves baked without leaven. The same basket accompanies the ordination of Aaron and his sons (Exodus 29:2–3), linking the Nazirite’s closing ceremony with priestly consecration. Unleavened bread was associated with haste at the Passover and with purity in offerings.",
+          "scriptureReferences": [
+            "Exodus 29:2-3",
+            "Leviticus 2:4"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 6:16",
+      "bibleText": "And the priest shall bring them before the LORD, and shall offer his sin offering, and his burnt offering:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Leviticus 9:8-14",
+        "Hebrews 7:27",
+        "Hebrews 8:1-3"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And the priest shall bring them before the LORD.” The Nazirite brought the offerings, but the priest presented them at the altar. Even a person who had reached a level of holiness near that of the high priest still needed a mediator to approach God.\n\nThe priest offered “his sin offering, and his burnt offering.” The order differs from verse 14, where the burnt offering is listed first. In practice purification came before dedication, as it did at the inauguration of the tabernacle (Leviticus 9:8–14). Christ fulfils both roles in His own person, the high priest who offers and the sacrifice offered (Hebrews 7:27).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וְהִקְרִיב הַכֹּהֵן לִפְנֵי יְהוָה (vehiqriv hakkohen lifne YHWH) — the priest shall bring them before the LORD",
+          "explanation": "The Hiphil of qarav, “to bring near,” is the usual verb for presenting an offering, and it is related to qorban, “offering.” The offerer brought his gift to the sanctuary, but only the priest brought it near to the altar and the presence of God.",
+          "scriptureReferences": [
+            "Leviticus 1:5",
+            "Leviticus 9:15"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 6:17",
+      "bibleText": "And he shall offer the ram for a sacrifice of peace offerings unto the LORD, with the basket of unleavened bread: the priest shall offer also his meat offering, and his drink offering.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Leviticus 7:15-16",
+        "Deuteronomy 12:7",
+        "Isaiah 25:6",
+        "1 Corinthians 10:16-17"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The ram came last, offered “for a sacrifice of peace offerings unto the LORD, with the basket of unleavened bread.” The peace offering was the sacrifice of fellowship. Its fat was burned on the altar, the priest received his portion, and the worshiper ate the rest with family and friends in a meal before God (Leviticus 7:15–16; Deuteronomy 12:7). This was the joyful climax of the ceremony. A vow begun in self-denial ended at a table.\n\nOf the different kinds of peace offering, this one belonged to the votive type, given to fulfil a vow (Leviticus 7:16). The grain and drink offerings accompanied it as they did the burnt offering. Such a meal anticipated the gladness Isaiah promised when the Lord would spread a feast for all peoples (Isaiah 25:6), and the fellowship that believers now share with Christ at His table (1 Corinthians 10:16–17).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "זֶבַח שְׁלָמִים (zevach shelamim) — sacrifice of peace offerings",
+          "explanation": "Zevach is a slaughtered sacrifice, usually one eaten in part by the worshipers. Shelamim is related to shalom, wholeness or well-being, though its exact nuance is debated; it may suggest fellowship, completion, or the fulfilment of a vow. Leviticus distinguishes thanksgiving, votive, and freewill forms, and the Nazirite’s is votive.",
+          "scriptureReferences": [
+            "Leviticus 3:1",
+            "Leviticus 7:11-16"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 6:18",
+      "bibleText": "And the Nazarite shall shave the head of his separation at the door of the tabernacle of the congregation, and shall take the hair of the head of his separation, and put it in the fire which is under the sacrifice of the peace offerings.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Acts 21:23-24",
+        "Acts 18:18",
+        "Leviticus 3:5",
+        "Romans 12:1"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The most vivid moment of the ceremony comes next. “The Nazarite shall shave the head of his separation at the door of the tabernacle of the congregation.” This was done publicly at the sanctuary entrance, where the people gathered and where the peace offering had been slaughtered. The hair that had grown for weeks or months as the sign of his consecration was cut off before the Lord.\n\nHe then took the hair “and put it in the fire which is under the sacrifice of the peace offerings.” The hair was not thrown away or kept as a keepsake. It had been holy to God and could not return to common use, so it was given to Him on the altar fire. Of all the person had offered during the vow, this was the one part that literally went up to God as a gift.\n\nThe shaving marked the transition from holy to ordinary status. When a Nazirite was defiled, shaving signified loss (v. 9); here it signifies completion. The same act carries opposite meanings depending on whether the vow has been broken or fulfilled. Ancient peoples offered hair to their gods in rites tied to mourning or the dead, but the Nazirite’s hair was burned under a joyful fellowship offering at the sanctuary of the living God.\n\nThe New Testament shows the custom still alive. In Jerusalem, Paul was urged to join four men who had taken a vow, to purify himself with them and to pay the expenses for shaving their heads (Acts 21:23–26). He did so to show that he did not despise the law’s customs for Jewish believers. Christians are not bound to this ritual, yet its lesson stands. Whatever God has received as holy belongs to Him permanently, and the end of a season of special service is best marked by giving thanks and offering it back to Him.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וְגִלַּח … אֶת־רֹאשׁ נִזְרוֹ (vegillach … ’et-ro’sh nizro) — shall shave the head of his separation",
+          "explanation": "Gillach, the Piel of galach, means to shave completely. It is used of the cleansed leper’s full shaving (Leviticus 14:8–9) and of Delilah’s shaving of Samson (Judges 16:19). “The head of his separation” joins the head to nezer, the consecration it carried. Here the shaving ends the vow in honour instead of disgrace.",
+          "scriptureReferences": [
+            "Leviticus 14:8-9",
+            "Judges 16:19"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 6:19",
+      "bibleText": "And the priest shall take the sodden shoulder of the ram, and one unleavened cake out of the basket, and one unleavened wafer, and shall put them upon the hands of the Nazarite, after the hair of his separation is shaven:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Leviticus 8:27",
+        "Exodus 29:24",
+        "1 Samuel 2:13-15"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "After the shaving, the priest took “the sodden shoulder of the ram, and one unleavened cake out of the basket, and one unleavened wafer” and placed them “upon the hands of the Nazarite.” The shoulder had been boiled, ready for the sacrificial meal, a practice also known at Shiloh (1 Samuel 2:13–15).\n\nThe Hebrew speaks of placing them on the Nazirite’s palms. The same gesture was used when Aaron and his sons were ordained and the offerings were placed on their hands (Leviticus 8:27). Once again the Nazirite ceremony echoes the consecration of the priests. The worshiper held in his own hands the portion that would be waved before the Lord, taking a personal part in the gift.\n\nThe timing is noted carefully: this follows “after the hair of his separation is shaven.” The Nazirite now stood before God as an ordinary Israelite once more, yet with hands full of offerings.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הַזְּרֹעַ בְּשֵׁלָה (hazzeroa‘ beshelah) — the sodden shoulder",
+          "explanation": "Zeroa‘ is the foreleg or shoulder, distinct from the right thigh normally given to the priest (Leviticus 7:32). Beshelah means boiled, from bashal, “to cook.” Deuteronomy assigns the shoulder to the priest from ordinary sacrifices, but here it is an additional portion from the Nazirite’s ram.",
+          "scriptureReferences": [
+            "Deuteronomy 18:3",
+            "Leviticus 7:32"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 6:20",
+      "bibleText": "And the priest shall wave them for a wave offering before the LORD: this is holy for the priest, with the wave breast and heave shoulder: and after that the Nazarite may drink wine.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Leviticus 7:30-34",
+        "Proverbs 23:31-32",
+        "Titus 2:11-12",
+        "1 Thessalonians 5:6-8"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“The priest shall wave them for a wave offering before the LORD.” The wave offering was a ritual gesture of presentation, lifting or moving the portion toward the altar to show that it was given to God, who then gave it to His priest. “This is holy for the priest, with the wave breast and heave shoulder.” In addition to the breast and right thigh he always received from a peace offering (Leviticus 7:30–34), the priest received the boiled shoulder and the two loaves. The Nazirite’s offering was more generous to the priesthood than most.\n\nThe chapter then states simply, “after that the Nazarite may drink wine.” The vow has ended, and the restrictions are lifted. The phrase marks the change in the person’s ritual status and permits a return to ordinary life. It is not a command, nor does it commend drinking. Scripture elsewhere warns sharply against the dangers of wine and strong drink (Proverbs 23:31–32; Isaiah 5:11, 22) and praises those who choose to abstain (Jeremiah 35:6–8).\n\nThe end of the vow therefore does not mean the end of temperance. The Nazirite’s period of special separation was a vivid lesson in self-control, and a wise Israelite would carry that lesson into the rest of life. The Christian who belongs to God every day, not for a limited season, is called to sobriety and watchfulness as an ongoing way of life (1 Thessalonians 5:6–8; Titus 2:11–12). The grace that saves also teaches believers to live soberly.\n\nThe order of the verse is also worth noting. Wine is mentioned only after the offerings and the priest’s portion. God came first in the ending of the vow as He had in its beginning.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "תְּנוּפָה (tenufah) — wave offering",
+          "explanation": "From nuf, “to move back and forth” or “to lift,” tenufah names a portion ritually presented before the Lord and then given to the priests (Exodus 29:26–27). The Levites themselves were presented as a tenufah, given to God for service (Numbers 8:11). The rite expressed a transfer of ownership to God.",
+          "scriptureReferences": [
+            "Exodus 29:26-27",
+            "Numbers 8:11"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 6:21",
+      "bibleText": "This is the law of the Nazarite who hath vowed, and of his offering unto the LORD for his separation, beside that that his hand shall get: according to the vow which he vowed, so he must do after the law of his separation.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Ecclesiastes 5:4-5",
+        "Proverbs 20:25",
+        "Judges 11:35",
+        "Matthew 5:33-37"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Verse 21 closes the Nazirite law with a summary: “This is the law of the Nazarite who hath vowed, and of his offering unto the LORD for his separation.” The prescribed offerings were the minimum. The phrase “beside that that his hand shall get” allows the Nazirite to add further gifts if he could afford them. A person grateful for God’s help during the vow might bring more than the law required.\n\nThe verse ends with a firm reminder: “according to the vow which he vowed, so he must do after the law of his separation.” If, in making the vow, someone had promised extra offerings, those promises became binding. Scripture treats vows with great seriousness. “When thou vowest a vow unto God, defer not to pay it” (Ecclesiastes 5:4). Jephthah’s tragic vow shows the danger of rash words before God (Judges 11:30–35), and Proverbs warns against vowing hastily and reconsidering afterward (Proverbs 20:25).\n\nJesus taught His followers to let their yes mean yes and their no mean no (Matthew 5:33–37). The Nazirite law does not call believers to multiply vows. It teaches that what is promised to God must be kept and that a heart moved to give will gladly do more than the minimum.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מִלְּבַד אֲשֶׁר־תַּשִּׂיג יָדוֹ (millevad ’asher-tassig yado) — beside that that his hand shall get",
+          "explanation": "Literally “apart from what his hand can reach.” The Hiphil of nasag, “to reach, attain,” is used for what a person can afford (Leviticus 5:11; 14:30–32). The phrase allows offerings in proportion to means, beyond the fixed requirements of the law.",
+          "scriptureReferences": [
+            "Leviticus 5:11",
+            "Leviticus 14:30-32"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 6:22",
+      "bibleText": "And the LORD spake unto Moses, saying,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Leviticus 9:22-23",
+        "Deuteronomy 10:8",
+        "Numbers 1:1"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And the LORD spake unto Moses, saying” introduces the second divine speech of the chapter and the climax of the book’s opening division. The camp has been numbered and arranged (chs. 1–2), the Levites assigned (chs. 3–4), the camp cleansed (ch. 5), and the way of voluntary consecration described (6:1–21). Now God speaks words of blessing over the people He has ordered around His dwelling.\n\nThe source of the blessing is the point. Moses does not compose it, and Aaron does not improvise it. The Lord Himself supplies the exact words His priests are to use. Before Israel takes a single step from Sinai, God makes known what He desires for His people, and it is good.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "לֵאמֹר (le’mor) — saying",
+          "explanation": "The infinitive of ’amar, “to say,” functioning like a colon to introduce direct speech. Its repetition in verse 23 creates a chain of transmission: the Lord speaks to Moses, Moses to Aaron and his sons, and they to Israel. The blessing reaches the people exactly as God gave it.",
+          "scriptureReferences": [
+            "Leviticus 6:24-25",
+            "Numbers 5:11-12"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 6:23",
+      "bibleText": "Speak unto Aaron and unto his sons, saying, On this wise ye shall bless the children of Israel, saying unto them,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 10:8",
+        "Leviticus 9:22-23",
+        "Luke 24:50-51",
+        "Acts 3:26"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses is to “speak unto Aaron and unto his sons.” Pronouncing blessing in the Lord’s name belonged to the priesthood. Deuteronomy lists it among the duties of the tribe of Levi: to carry the ark, to stand before the Lord and minister, and “to bless in his name” (Deuteronomy 10:8; 21:5). Aaron had already done so at the inauguration of the tabernacle, when he “lifted up his hand toward the people, and blessed them” and then the glory of the Lord appeared (Leviticus 9:22–23).\n\n“On this wise ye shall bless the children of Israel.” The words “on this wise,” or “thus,” mean that the priests were given a fixed form. The blessing was not left to their mood or eloquence. That protected the people from priests who might bless some and curse others, and it ensured that what they heard was God’s own will toward them. The command is plural, addressed to all the priests, while the blessing itself speaks to Israel in the singular, “thee.” The whole nation is addressed as one, and yet each hearer can receive it personally.\n\n“Saying unto them” implies that the blessing was spoken aloud in the hearing of the congregation. It was meant to be heard, not murmured in secret. Later tradition remembered the priests standing with lifted hands to pronounce it at the close of the daily service.\n\nThe priests were the instruments, but not the source. Verse 27 will make that plain: “I will bless them.” In the New Testament, Christ appears as the true High Priest who blesses His people. Luke ends his Gospel with the risen Jesus lifting up His hands and blessing the disciples as He was parted from them (Luke 24:50–51). Peter adds that God sent His Son “to bless you, in turning away every one of you from his iniquities” (Acts 3:26).",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "כֹּה תְבָרְכוּ (koh tevarekhu) — on this wise ye shall bless",
+          "explanation": "Koh, “thus, in this manner,” introduces exact words, as in the prophetic formula “thus saith the LORD.” Tevarekhu is the Piel of barakh, to bless. With people as object and God as the implied giver, blessing is a petition and pronouncement that God will grant life, fruitfulness, and favor. The priests speak, but the power to fulfil the words rests with the Lord.",
+          "scriptureReferences": [
+            "Deuteronomy 21:5",
+            "Psalm 118:26",
+            "1 Chronicles 23:13"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 6:24",
+      "bibleText": "The LORD bless thee, and keep thee:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 12:2-3",
+        "Psalm 121:5-8",
+        "John 17:11",
+        "Jude 1:24",
+        "Numbers 23:20"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“The LORD bless thee, and keep thee.” The blessing opens with the divine name, YHWH, the covenant name revealed to Moses at the bush and at Sinai (Exodus 3:14–15; 34:5–7). It will appear at the head of each of the three lines. The God who brought Israel out of Egypt and made a covenant with them is the One who blesses. In Hebrew the first line is only three words, and the lines grow to five and then seven, so that the blessing expands as it goes, like widening ripples.\n\n“Bless” is the first and broadest word. From creation onward, God’s blessing brings life and fruitfulness (Genesis 1:22, 28). His blessing on Abraham promised descendants, land, and a blessing that would reach all nations (Genesis 12:2–3). For Israel in the wilderness it meant children, flocks, crops in the land to come, health, and safety (Deuteronomy 28:3–6). Blessing is God’s goodness entering every part of human life. Its opposite is the curse, which shrinks and destroys life, and the rest of Numbers will show God refusing to let anyone curse the people He has blessed (Numbers 23:8, 20).\n\n“Keep” adds the idea of guarding. The verb describes a watchman guarding a city or a shepherd watching sheep. Israel faced a desert full of dangers, enemies on every side, and the constant threat of their own unfaithfulness. The Lord promises to stand guard. Psalm 121 unfolds this line at length: “The LORD is thy keeper … The LORD shall preserve thee from all evil: he shall preserve thy soul” (Psalm 121:5, 7). The keeping is not only from physical harm; it includes preservation from sin and from falling away.\n\nThe singular “thee” means each Israelite could hear these words as addressed personally. The same God who guarded the camp guarded the individual tent. Jesus prayed for His disciples in the same terms: “Holy Father, keep through thine own name those whom thou hast given me” (John 17:11). Jude ends his letter with praise to Him “that is able to keep you from falling” (Jude 1:24). Peter speaks of believers as “kept by the power of God through faith unto salvation” (1 Peter 1:5). The Lord who blesses also guards what He has blessed until the day of final deliverance.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "יְבָרֶכְךָ (yevarekhekha) — bless thee",
+          "explanation": "The Piel of barakh in a jussive sense, “may He bless you.” God’s blessing in the Old Testament is concrete and life-giving: it brings fruitfulness, prosperity, protection, and the enjoyment of God’s presence (Deuteronomy 28:3–6). The Greek Old Testament uses eulogeō, the word behind Paul’s praise to God “who hath blessed us with all spiritual blessings” in Christ.",
+          "scriptureReferences": [
+            "Deuteronomy 28:3-6",
+            "Ephesians 1:3"
+          ]
+        },
+        {
+          "term": "וְיִשְׁמְרֶךָ (veyishmerekha) — and keep thee",
+          "explanation": "Shamar means to guard, watch over, preserve. It describes Adam’s charge to “keep” the garden (Genesis 2:15) and the cherubim who guard the way to the tree of life (Genesis 3:24). Psalm 121 uses the verb six times of God as Israel’s keeper who never sleeps. Here it promises God’s protective care of His people.",
+          "scriptureReferences": [
+            "Genesis 2:15",
+            "Psalm 121:4",
+            "Psalm 91:11"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 6:25",
+      "bibleText": "The LORD make his face shine upon thee, and be gracious unto thee:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Psalm 80:3",
+        "Exodus 34:6",
+        "Psalm 67:1",
+        "2 Corinthians 4:6",
+        "John 1:14"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“The LORD make his face shine upon thee.” The second line moves from God’s gifts to God Himself. In Hebrew thought a person’s face expressed his attitude toward another. A king’s shining face meant favor and life, “In the light of the king’s countenance is life” (Proverbs 16:15), while a hidden or darkened face meant displeasure. To pray that God’s face would shine on His people was to ask for His warm, open favor, His personal delight in them.\n\nThe phrase recalls Sinai, where Moses asked to see God’s glory and was told that no one could see His face and live (Exodus 33:18–20). Yet when Moses came down from the mountain, his own face shone because he had been speaking with God (Exodus 34:29–35). The blessing asks that the brightness of God’s presence would rest on all Israel. Light is a frequent image of God’s saving presence: “The LORD is my light and my salvation” (Psalm 27:1). Psalm 80 turns this line into a repeated prayer for restoration: “cause thy face to shine; and we shall be saved” (Psalm 80:3, 7, 19).\n\n“And be gracious unto thee.” The shining face leads to gracious action. To be gracious is to show undeserved kindness, especially to the needy and the guilty. When the Lord proclaimed His name to Moses, He described Himself as “merciful and gracious, longsuffering, and abundant in goodness and truth” (Exodus 34:6). That proclamation came after Israel’s sin with the golden calf, and the Lord’s grace was His answer to a people who deserved judgment. David, after his great sin, cried, “Have mercy upon me, O God,” using this same verb (Psalm 51:1). Grace in this blessing is not mere friendliness; it is pardon and help for sinners.\n\nThe New Testament shows where God’s face shines most fully. Paul writes that God, who commanded light to shine out of darkness, “hath shined in our hearts, to give the light of the knowledge of the glory of God in the face of Jesus Christ” (2 Corinthians 4:6). In Christ the face of God is turned toward sinners. John says that the Word who became flesh was “full of grace and truth,” and “of his fulness have all we received, and grace for grace” (John 1:14, 16). The second line of the blessing finds its answer in the gospel: the light of God’s face and the grace of God’s heart meet in Jesus.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "יָאֵר יְהוָה פָּנָיו אֵלֶיךָ (ya’er YHWH panav ’eleykha) — the LORD make his face shine upon thee",
+          "explanation": "Ya’er is the Hiphil of ’or, “to give light, cause to shine.” Panim, “face,” stands for the person and his disposition. The expression asks for God’s favorable presence and is echoed often in the Psalms, both as prayer and as praise (Psalm 4:6; 31:16; 67:1). The opposite is God hiding His face, which brings distress and judgment (Deuteronomy 31:17).",
+          "scriptureReferences": [
+            "Psalm 4:6",
+            "Psalm 31:16",
+            "Deuteronomy 31:17"
+          ]
+        },
+        {
+          "term": "וִיחֻנֶּךָּ (vichunnekka) — and be gracious unto thee",
+          "explanation": "From chanan, to show favor or grace, especially undeserved kindness to someone in need. It is the verb of the Lord’s self-description, “I will be gracious to whom I will be gracious” (Exodus 33:19), and of the penitent’s plea for mercy (Psalm 51:1). It implies active help, not merely a favorable feeling.",
+          "scriptureReferences": [
+            "Exodus 33:19",
+            "Psalm 51:1",
+            "Isaiah 30:18"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 6:26",
+      "bibleText": "The LORD lift up his countenance upon thee, and give thee peace.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Psalm 4:6",
+        "Isaiah 26:3",
+        "Romans 5:1",
+        "John 14:27",
+        "Ephesians 2:14"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“The LORD lift up his countenance upon thee.” The third line returns to the face, this time with a different action. To “lift up the face” toward someone was an idiom for paying attention to him, accepting him, and treating him with favor. When the Lord accepted Job’s prayer for his friends, the Hebrew says literally that He “lifted up Job’s face” (Job 42:8–9). Jacob hoped that Esau would “lift up his face,” that is, accept him (Genesis 32:20). The picture is of a king looking up from his throne and turning his face toward a subject who has come to him, ready to hear and to grant his request.\n\nThe contrast is sobering. When God hides His face or turns it against someone, the result is trouble and death (Deuteronomy 31:17–18; Psalm 30:7; 104:29). Cain’s fallen face showed his rejection (Genesis 4:5–6). The blessing asks the opposite: that God would look toward His people with welcome. David took up the words as a prayer amid enemies and discouragement: “LORD, lift thou up the light of thy countenance upon us” (Psalm 4:6).\n\n“And give thee peace.” The final gift sums up all the rest. Peace in Hebrew is far more than the absence of war. Shalom means wholeness, completeness, and well-being in every relationship, with God, with others, within oneself, and with the created world. Leviticus promised peace in the land to an obedient people, with no one to make them afraid (Leviticus 26:6). Isaiah spoke of “perfect peace” for the mind stayed on God (Isaiah 26:3). The peace God gives is His own gift, not something people can produce for themselves.\n\nThe New Testament shows how this peace is secured. The prophet foretold that “the chastisement of our peace was upon him; and with his stripes we are healed” (Isaiah 53:5). Paul writes, “being justified by faith, we have peace with God through our Lord Jesus Christ” (Romans 5:1), and calls Christ Himself “our peace” (Ephesians 2:14). Before His death Jesus said, “Peace I leave with you, my peace I give unto you” (John 14:27). The apostolic letters regularly open with “grace and peace,” gathering up the second and third lines of this blessing and pronouncing them in the name of the Father and of the Son.\n\nThe three lines move in a progression: blessing and keeping, a shining face and grace, an accepting face and peace. Each begins with what God does in His attitude and ends with what He gives. God’s favor is the root, and protection, grace, and peace are the fruit.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "יִשָּׂא יְהוָה פָּנָיו אֵלֶיךָ (yissa’ YHWH panav ’eleykha) — the LORD lift up his countenance upon thee",
+          "explanation": "Nasa’ panim, “to lift the face,” can mean to show favor or accept a person (Genesis 32:20; Job 42:8). In legal settings it can also describe partiality, which judges must avoid (Leviticus 19:15). Here, with God as subject, it is a prayer that He would look with acceptance on His people. A downcast face, by contrast, signals displeasure or shame (Genesis 4:6).",
+          "scriptureReferences": [
+            "Genesis 32:20",
+            "Job 42:8",
+            "Genesis 4:6"
+          ]
+        },
+        {
+          "term": "שָׁלוֹם (shalom) — peace",
+          "explanation": "Shalom denotes wholeness, soundness, prosperity, and harmony. It can describe physical health (Psalm 38:3), safety (Leviticus 26:6), and right relationship between people or with God. The Messiah is the “Prince of Peace” whose peace has no end (Isaiah 9:6–7). In the New Testament Greek eirēnē carries this full Hebrew sense of restored relationship with God.",
+          "scriptureReferences": [
+            "Leviticus 26:6",
+            "Psalm 38:3",
+            "Isaiah 9:6-7"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 6:27",
+      "bibleText": "And they shall put my name upon the children of Israel; and I will bless them.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 28:10",
+        "Daniel 9:19",
+        "2 Corinthians 13:14",
+        "Revelation 22:4",
+        "Acts 15:14"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“And they shall put my name upon the children of Israel; and I will bless them.” The final verse explains what the blessing accomplishes. As the priests speak the threefold name of the LORD over the people, His name is placed upon them. In the ancient world a name stood for the person, his character, his authority, and his ownership. To carry God’s name was to belong to Him, to be identified as His people and placed under His protection.\n\nThe same idea appears throughout the Old Testament. God chose a place “to put his name there” (Deuteronomy 12:5), meaning His sanctuary. Moses promised that if Israel kept God’s covenant, “all people of the earth shall see that thou art called by the name of the LORD; and they shall be afraid of thee” (Deuteronomy 28:10). When Jerusalem fell, Daniel pleaded for the city and people “called by thy name” (Daniel 9:18–19). The name also carried responsibility. The third commandment forbids taking that name in vain (Exodus 20:7), which includes bearing it while living in a way that dishonors it.\n\n“And I will bless them.” The verse ends by stressing that the real giver is God. The priests pronounced the words, but they could not make them effective. The emphatic “I” in Hebrew underlines that God Himself stands behind the blessing. This guards against two errors: treating the priests as possessing power in themselves, and treating the words as a magical formula. Blessing comes from the Lord who keeps His promises. The chiastic structure of the passage reinforces the point: “bless” at the beginning (v. 24) and “bless” at the end (v. 27) surround the giving of His name and His peace.\n\nThe New Testament carries the theme forward. James said that God visited the Gentiles “to take out of them a people for his name” (Acts 15:14). Believers are baptized into the name of the Father, the Son, and the Holy Spirit (Matthew 28:19). Paul’s closing benediction, “The grace of the Lord Jesus Christ, and the love of God, and the communion of the Holy Ghost” (2 Corinthians 13:14), echoes the threefold shape of this blessing. Revelation shows God’s servants with His name written on their foreheads (Revelation 14:1; 22:4), the final fulfilment of this promise when they see His face. What the priests spoke over Israel at Sinai will one day be fully true of all God’s people in His presence.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וְשָׂמוּ אֶת־שְׁמִי (vesamu ’et-shemi) — and they shall put my name",
+          "explanation": "Sim means to place or set. It is the same verb used in verse 26 for “give” peace, linking the gift of peace with the placing of God’s name. Shem, “name,” represents God’s revealed character and presence (Exodus 34:5–7). God “puts His name” on His chosen dwelling (Deuteronomy 12:5) and here on His people, marking them as His own possession.",
+          "scriptureReferences": [
+            "Exodus 34:5-7",
+            "Deuteronomy 12:5",
+            "Jeremiah 14:9"
+          ]
+        },
+        {
+          "term": "וַאֲנִי אֲבָרְכֵם (va’ani ’avarekhem) — and I will bless them",
+          "explanation": "The independent pronoun ’ani, “I,” is emphatic, since the verb already indicates the subject. It stresses that the Lord personally fulfils the blessing spoken by the priests. God had promised Abraham, “I will bless thee” (Genesis 12:2), and He continues that promise to Abraham’s descendants gathered at Sinai.",
+          "scriptureReferences": [
+            "Genesis 12:2",
+            "Psalm 115:12"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    }
+  ],
+  "symbols": [],
+  "charts": [],
+  "images": [],
+  "crossReferences": [
+    "Judges 13:4-5",
+    "1 Samuel 1:11",
+    "Luke 1:15",
+    "Amos 2:11-12",
+    "Acts 21:23-26",
+    "Psalm 67:1-2",
+    "2 Corinthians 13:14"
+  ],
+  "relatedConnections": [
+    {
+      "sourceText": "Numbers 6:3",
+      "relatedText": "Luke 1:15",
+      "sources": []
+    },
+    {
+      "sourceText": "Numbers 6:18",
+      "relatedText": "Acts 21:24",
+      "sources": []
+    },
+    {
+      "sourceText": "Numbers 6:25",
+      "relatedText": "2 Corinthians 4:6",
+      "sources": []
+    }
+  ],
+  "teachingNotes": {
+    "openingQuestion": "What would it look like for an ordinary believer to give a season of life wholly to God?",
+    "mainPoint": "God invites any of His people to a life of willing consecration marked by self-denial and purity, and He answers His people with a blessing in which His own name, grace, and peace rest upon them.",
+    "keyVerses": [
+      "Numbers 6:2",
+      "Numbers 6:8",
+      "Numbers 6:24-26",
+      "Numbers 6:27"
+    ],
+    "importantTerms": [
+      "Nazarite",
+      "separation",
+      "consecration",
+      "trespass offering",
+      "bless",
+      "peace"
+    ],
+    "discussionQuestions": [
+      "Why does the law open the Nazirite vow to “either man or woman” from any tribe, when the priesthood was limited to one family?",
+      "What do the three restrictions of the vow teach about appetite, public witness, and the contrast between holiness and death?",
+      "What does the restart rule of verse 12 show about the seriousness of consecration and the mercy that allows a fresh beginning?",
+      "Why does the Nazirite still bring a sin offering at the successful end of the vow?",
+      "How do the three lines of the priestly blessing find their fullest meaning in Christ and in the apostolic “grace and peace”?"
+    ],
+    "commonMisunderstandings": [
+      "Samson’s strength was not magic stored in his hair; the uncut hair was the sign of his separation to God, and his power departed when he surrendered that sign and the Lord left him.",
+      "“Nazarite” does not mean a person from Nazareth; Jesus was a Nazarene by hometown and was not under a Nazirite vow.",
+      "The permission to drink wine after the vow does not commend alcohol; it marks the end of a ritual period, while Scripture’s wider warnings about strong drink remain.",
+      "The priestly blessing is not a charm that works by its words; the priests speak, but the Lord alone blesses."
+    ],
+    "emphasis": "Hold together the Nazirite’s costly, voluntary holiness and the free grace of the blessing that follows. Consecration is a response to God, and blessing comes from His face turned toward His people, supremely in Christ.",
+    "closingAppeal": "Offer yourself to God as wholly His, lay aside whatever clouds your mind or dulls your devotion, and live under the shining face of the Lord who has put His name upon you."
+  },
+  "evangelisticNotes": {
+    "mainDoctrinalTheme": "Wholehearted consecration and healthful, temperate living as the response of those whom God has blessed with His grace and peace.",
+    "keyBibleTexts": [
+      "Numbers 6:24-26",
+      "Romans 12:1-2",
+      "1 Corinthians 6:19-20",
+      "2 Corinthians 4:6"
+    ],
+    "flow": [
+      "God offered every Israelite, man or woman, a way to belong wholly to Him for a season.",
+      "The Nazirite gave up wine and every grape product, kept the hair uncut, and avoided the dead, showing that holiness touches appetite, appearance, and associations.",
+      "Failure, even accidental, meant starting over with sacrifice, pointing to the need for cleansing that only Christ’s blood provides.",
+      "God then gave words of blessing that place His name on His people and promise His keeping, grace, and peace.",
+      "In Christ the light of God’s face shines on us, and we answer by presenting our bodies as a living sacrifice."
+    ],
+    "simpleIllustrations": [
+      "An athlete in training gives up foods and late nights that are not wrong in themselves because a higher goal claims the body; the Nazirite gave up lawful things because the Lord claimed the whole person.",
+      "A child who looks up and sees a parent’s face turned toward him with pleasure is at peace; the blessing asks that God’s face be turned toward His people like that."
+    ],
+    "appealQuestion": "Will you give yourself to the Lord who has turned His face toward you in Christ, and let Him set you apart, body and mind, for His service?",
+    "cautions": [
+      "Do not present abstinence or self-denial as a way of earning God’s favor; it is the grateful response of a life already blessed.",
+      "Do not turn the Nazirite law into a binding vow for all believers; draw out its principles of temperance and full consecration.",
+      "Do not treat the words of the blessing as a magic formula; the blessing rests on the Lord’s own character and promise."
+    ],
+    "sources": []
+  },
+  "reflectionQuestions": [
+    "What lawful things might I set aside so that my mind and body are more fully available to God?",
+    "Is my consecration to the Lord visible to others, or have I kept it hidden?",
+    "When I fail, even without intending it, do I return to God and begin again, or do I give up?",
+    "Do I believe that the Lord’s face is turned toward me in grace because of Christ?",
+    "How can I carry God’s blessing of peace to the people around me this week?"
+  ],
+  "sources": []
+}

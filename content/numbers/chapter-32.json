@@ -1,0 +1,2155 @@
+{
+  "chapterNumber": 32,
+  "title": "The Inheritance Across the Jordan",
+  "summary": "Reuben and Gad receive eastern lands after pledging to help all Israel take its inheritance, while Manasseh gains northern Gilead.",
+  "historicalContext": "Israel is camped on the plains of Moab opposite Jericho, poised to cross the Jordan after defeating Sihon and Og east of the river (Numbers 21:21-35; 22:1). The land already under Israelite control includes grazing country around Jazer and Gilead, attractive to the livestock-rich households of Reuben and Gad. Yet Canaan west of the Jordan remains the destination promised to the fathers, and its possession will require a united campaign. Moses has lived through the earlier refusal at Kadesh, when fear spread from the spies to the congregation and the adult generation lost its opportunity to enter. His approaching death also makes a durable agreement necessary: Eleazar, Joshua, and the tribal chiefs must be able to hold the petitioners to their word. The final allotment includes a portion for Manasseh, whose clans take northern districts of Gilead and Bashan.",
+  "literaryContext": "Chapter 32 follows the victory over Midian and precedes the itinerary and land instructions of chapters 33-36. Its opening proposal (verses 1-5) creates a problem for the larger narrative: can some Israelites settle before their brothers have inherited Canaan? Moses recalls Kadesh in a severe warning (verses 6-15). The petitioners then promise armed service while their households remain in fortified eastern towns (verses 16-19). Moses recasts their proposal as an obligation before the Lord and Israel, states its consequences, and transfers oversight to the leaders who will cross the river (verses 20-32). The closing record names the territories and settlements of Gad, Reuben, and Manasseh (verses 33-42). Repeated language about passing over, standing before the Lord, and receiving a possession binds geography to covenant loyalty. Joshua 1 and 22 later show the promise being required and fulfilled.",
+  "themes": [
+    "A shared inheritance and shared duty",
+    "The danger of spreading unbelief",
+    "Promises made before the Lord",
+    "Households protected during service",
+    "God's gift and human obedience",
+    "Unity across the Jordan"
+  ],
+  "outline": [
+    {
+      "range": "32:1-5",
+      "title": "An Eastern Inheritance Requested",
+      "summary": "Reuben and Gad seek the conquered grazing lands for their numerous herds."
+    },
+    {
+      "range": "32:6-15",
+      "title": "Moses Recalls Kadesh",
+      "summary": "Moses warns that withdrawal could discourage Israel and renew the old rebellion."
+    },
+    {
+      "range": "32:16-19",
+      "title": "The Tribes Offer to Fight",
+      "summary": "The petitioners propose to protect their households and accompany Israel into Canaan."
+    },
+    {
+      "range": "32:20-32",
+      "title": "A Conditional Pledge Before the Lord",
+      "summary": "Moses binds the eastern grant to armed service and entrusts its enforcement to Israel's leaders."
+    },
+    {
+      "range": "32:33-42",
+      "title": "Eastern Lands Assigned and Settled",
+      "summary": "Gad, Reuben, and Manassite clans receive and rebuild the territories taken from the Amorites."
+    }
+  ],
+  "verses": [
+    {
+      "verse": "Numbers 32:1",
+      "bibleText": "Now the children of Reuben and the children of Gad had a very great multitude of cattle: and when they saw the land of Jazer, and the land of Gilead, that, behold, the place was a place for cattle;",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 21:31-35",
+        "Genesis 13:2-6",
+        "Deuteronomy 3:12-13"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Reuben and Gad enter the account through an ordinary fact of household life: their herds are numerous. The recent victories over Sihon and Og have placed broad tracts east of the Jordan within Israel's reach. Jazer and Gilead offer pasture, and the tribes can see an immediate match between land and livelihood. Their observation is practical, and the narrator does not yet condemn it. Israel's journey, however, has never been governed by pasture alone. The promise to Abraham concerned a people and a land, and the larger congregation still stands on the threshold of Canaan.\n\nThe repeated reference to cattle explains the request that follows without settling its moral meaning. A suitable place can be a providential opportunity or a temptation to stop short of a shared calling. The decisive question will be whether the households who benefit from an eastern grant will continue to act as members of one Israel. Their later pledge shows that a settled home and common service can stand together. The chapter begins, therefore, with a real economic need whose place within God's promise must still be tested.\n\nThe opening also echoes an earlier decision by herdsmen. Lot saw a well-watered region and chose it for his flocks (Genesis 13:10-11). The similarity raises a question about sight and desire, yet Numbers does not require us to equate the tribes with Lot. Their willingness to help Israel will decide how this choice is evaluated. Physical suitability is one factor in discernment, never the whole of it.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מִקְנֶה (miqneh) — livestock",
+          "explanation": "The word describes property held in herds or flocks, not only one kind of animal. Here their abundance makes the eastern pasture attractive; later the families must arrange protection for both people and animals while the armed men cross the river.",
+          "scriptureReferences": [
+            "Numbers 32:16",
+            "Genesis 13:2"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 32:2",
+      "bibleText": "The children of Gad and the children of Reuben came and spake unto Moses, and to Eleazar the priest, and unto the princes of the congregation, saying,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 31:13",
+        "Joshua 22:30",
+        "Numbers 27:2"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The approach is public. The representatives of Gad and Reuben address Moses, Eleazar the priest, and the leaders of the congregation rather than simply occupying the territory they prefer. Their request affects the inheritance of the whole nation, so it belongs before those charged with guiding and representing Israel. Eleazar's presence also places a land question within the life of the covenant community: possession is more than a private exchange between neighboring households.\n\nGad is named first here although Reuben was Jacob's firstborn. The alternating order of the tribal names throughout the chapter keeps either group from becoming its sole subject. Moses' reply will address them together and measure their proposal by its effect on their brothers. The assembled leadership gives space for a fair hearing, though the first form of their request will provoke a severe warning. By the end Moses will hand the same terms to Eleazar, Joshua, and the family heads, ensuring that a promise made before witnesses can be carried forward after his death.\n\nThis procedure follows a pattern already established in Numbers. The daughters of Zelophehad brought a disputed inheritance question before Moses and the leaders, and the matter received a ruling (27:1-7). Here the men of two tribes likewise seek an authorized decision. The difference lies in scale: their proposal can shift the burden of Canaan's conquest onto every other tribe. The gathering of leaders makes that larger consequence impossible to ignore.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "נְשִׂיאִים (nesi'im) — princes",
+          "explanation": "These are recognized leaders of the congregation. Their inclusion makes the petition a matter for Israel's public governance, since assigning land to two tribes could affect every other tribe's labor and inheritance.",
+          "scriptureReferences": [
+            "Numbers 27:2",
+            "Joshua 22:30"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 32:3",
+      "bibleText": "Ataroth, and Dibon, and Jazer, and Nimrah, and Heshbon, and Elealeh, and Shebam, and Nebo, and Beon,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 21:26",
+        "Numbers 32:37",
+        "Joshua 13:15-17"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Nine place names give the petition geographic substance. The tribes are not asking for an undefined stretch of open country. They know particular towns in the conquered lands, from the area around Jazer to Heshbon and its neighboring settlements. Several names recur in the rebuilding list at the chapter's end, while Joshua's allotments later place the same district within the eastern tribal inheritances. The list lets the hearer understand both the attraction and the scale of the request.\n\nHeshbon had been the capital of Sihon, whose defeat opened this country to Israel. A town once associated with an Amorite king may become part of Israel's dwelling, yet that change is neither automatic nor merely a reward for livestock ownership. Moses must first determine whether the petitioners will share the remaining struggle. Even the small variations in place names later in the chapter remind us that these are inhabited districts with histories, boundaries, and loyalties, not symbols to be detached from the narrative's concrete setting.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "חֶשְׁבּוֹן (Heshbon) — Heshbon",
+          "explanation": "The city was Sihon's royal center before Israel took the surrounding territory. Its presence in this list ties the requested grazing region to the victory narrated earlier and to Reuben's later rebuilding of the town.",
+          "scriptureReferences": [
+            "Numbers 21:26",
+            "Numbers 32:37"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 32:4",
+      "bibleText": "Even the country which the LORD smote before the congregation of Israel, is a land for cattle, and thy servants have cattle:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 21:24-25",
+        "Deuteronomy 2:33",
+        "Psalm 44:3"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The speakers acknowledge that the Lord struck down the former rulers of the district before Israel. Their case rests on a victory they did not produce by their own power. The land is fit for herds, and their households possess herds; both statements are true. Yet the first fact in their argument is divine action. An eastern claim can be legitimate only if it remains subject to the Lord who gave victory and to the purposes for which he has led the whole congregation.\n\nThis acknowledgement also sharpens the coming dispute. If the Lord opened this country, the tribes must not treat it as a private windfall severed from the unfinished work west of Jordan. What God has given one part of his people may become a means of strengthening the others. Moses will insist that they fight 'before the LORD,' returning their attention to the Giver named in their own speech. The lesson grows from the text's sequence: recognition of divine provision is sound, but its faithful use must still be shown in action.\n\nThe verb that credits the Lord with striking the land also recalls the preceding victories. Israel did not seek war with Sihon as a route to this settlement; Sihon refused passage and came out to fight (21:21-24). Og likewise confronted them (21:33-35). The petitioners are therefore responding to a changed situation. God's providence has opened a possibility that still requires judgment about the next faithful step. Their speech rightly starts with gratitude, and Moses will ask them to carry that gratitude beyond their own herds.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הִכָּה (hikkah) — smote",
+          "explanation": "The verb attributes the defeat of the former occupants to the Lord. Israel's military participation was real, but the petitioners correctly identify divine victory as the reason these lands are now available.",
+          "scriptureReferences": [
+            "Numbers 21:24",
+            "Deuteronomy 2:33"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 32:5",
+      "bibleText": "Wherefore, said they, if we have found grace in thy sight, let this land be given unto thy servants for a possession, and bring us not over Jordan.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 27:7",
+        "Numbers 32:22",
+        "Joshua 13:8"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The request reaches its point: grant this land as their possession and do not bring them across the Jordan. The deferential opening, 'if we have found grace in thy sight,' seeks Moses' favorable judgment. It does not remove the ambiguity of the closing words. Heard without further explanation, they sound as though the two tribes wish to remain at home while their brothers enter a dangerous campaign. Their meaning must be clarified before Moses can consent.\n\nThe Jordan is both a real river and the immediate boundary of the land still to be occupied. Wanting an inheritance on its eastern side is not itself declared sinful in this chapter; Moses ultimately grants one. What threatens Israel is a separation of benefit from duty. A proposal may be reasonable in its material aim yet harmful in the way it leaves its obligations unspoken. The representatives will later promise to cross armed, remain until the other tribes receive their land, and only then return. That fuller statement changes the character of the request.\n\nThe request stands beside the earlier case of Zelophehad's daughters, whose inheritance was secured through an appeal to Moses. Both petitions seek a place within Israel's allotted future. In this case, however, the requested land lies outside the western boundary later described in chapter 34. That unusual location makes the obligation to the rest of Israel especially urgent. A favorable ruling must guard the interests of households who have not yet received their portion.\n\nMoses' immediate objection shows how costly an unexplained closing sentence can be. 'Bring us not over Jordan' might describe only the location of their eventual homes, yet it can also sound like refusal of the crossing itself. The rest of the chapter turns on making that distinction explicit and binding. Favor sought from a leader must become responsibility accepted before the Lord.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אֲחֻזָּה (achuzzah) — possession",
+          "explanation": "The noun designates a holding granted to a household or tribe. Its use here asks Moses to recognize the eastern district as an enduring inheritance, a request that will later be made conditional on service to the entire nation.",
+          "scriptureReferences": [
+            "Numbers 27:7",
+            "Numbers 32:22"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 32:6",
+      "bibleText": "And Moses said unto the children of Gad and to the children of Reuben, Shall your brethren go to war, and shall ye sit here?",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 1:3",
+        "Deuteronomy 3:18-20",
+        "Joshua 1:14"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses' first question exposes the cost hidden in the proposal as he has heard it. Shall the other tribes bear the fighting while Gad and Reuben sit in security? The sharp contrast between going to war and sitting here is a question of solidarity, not a rejection of livestock or family settlement. Israel had been numbered and ordered as a common people. A private advantage would become unjust if it released its beneficiaries from a common burden.\n\nMoses has reason to be alert. His generation's march stalled after a fearful report, and the present army is about to face fortified towns beyond a formidable river. If some tribes withdraw at the threshold, their brothers may wonder whether the promise remains worth pursuing. His challenge is severe because the stakes include more than military manpower. It asks whether one part of God's people may call its own future settled while the rest still waits. The later agreement answers with service: the eastern households will have homes, and their armed men will join the westward campaign.\n\nThe question is short because its moral force needs no elaborate argument. A congregation that moved together through the wilderness cannot divide at the very moment when one part finds comfort. Moses presses the petitioners to consider the view from the other tribes' tents. From there, their request may sound like a demand that some fight for everyone while others rest on already won ground.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "תֵּשְׁבוּ (teshevu) — shall ye sit",
+          "explanation": "The verb means to sit or dwell. In Moses' question it depicts remaining at ease while brothers undertake warfare, exposing the unequal burden he fears their request would create.",
+          "scriptureReferences": [
+            "Deuteronomy 3:18",
+            "Joshua 1:14"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 32:7",
+      "bibleText": "And wherefore discourage ye the heart of the children of Israel from going over into the land which the LORD hath given them?",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 13:31-33",
+        "Numbers 32:9",
+        "Deuteronomy 1:28"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses now turns from the burden of battle to the effect of example. A decision to stay east could 'discourage' the other Israelites from crossing into what the Lord has given them. The verb suggests turning or holding back a heart, not merely making someone feel sad. Confidence can spread through a camp, and so can hesitation. Moses has watched an earlier generation lose its courage together; he therefore judges a tribal choice by its likely influence on the whole people.\n\nThe land remains the Lord's gift even when entering it demands courage and labor. That tension matters. Faith in a promise is not passive, and the duty to act does not turn the inheritance into a human achievement. The two tribes have not yet explained that they intend to fight, so Moses speaks to the danger of their words as spoken. Later events will show that his feared outcome can be prevented: the petitioners can hold their eastern inheritance while strengthening their brothers' resolve through visible participation.\n\nNumbers has repeatedly shown how leaders' words shape the camp. Ten scouts brought back a report that overruled the witness of Caleb and Joshua in the people's hearing (13:26-33). Moses' concern is therefore grounded in a known social process. The effect of a choice can be larger than its makers intend, particularly when others are watching for signs that the journey is worth continuing.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "תְנִיאוּן (teni'un) — discourage ye",
+          "explanation": "This form concerns restraining or turning another's heart from an intended course. The same idea appears in Moses' account of the spies, making the warning about communal influence precise rather than a general rebuke of personal preference.",
+          "scriptureReferences": [
+            "Numbers 32:9",
+            "Deuteronomy 1:28"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 32:8",
+      "bibleText": "Thus did your fathers, when I sent them from Kadesh-barnea to see the land.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 13:26",
+        "Deuteronomy 1:19-20",
+        "Joshua 14:7"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "'Thus did your fathers' takes the hearers back to Kadesh-barnea. Moses is recalling the generation that sent representatives to inspect Canaan and then refused to advance after hearing the fearful majority. He is not claiming that these particular families alone were responsible. The earlier failure belonged to Israel as a whole and became part of the memory the new generation must carry. A new decision at another border could repeat the same pattern.\n\nThe comparison is pastoral as well as judicial. Moses names history before the consequences recur. God had preserved the children through the wilderness and brought them again to the edge of the land; they need not inherit their fathers' unbelief. The warning leaves room for the petitioners to clarify their intent, which they will do in verse 16. Remembering a past disaster is useful when it sharpens present faithfulness rather than imprisoning people in an accusation they have yet to earn.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "קָדֵשׁ בַּרְנֵעַ (Qadesh Barnea) — Kadesh-barnea",
+          "explanation": "This is the border setting associated with the reconnaissance of Canaan and the congregation's refusal to enter. Naming it recalls a specific national failure, so the present proposal must be heard against Israel's own history.",
+          "scriptureReferences": [
+            "Numbers 13:26",
+            "Deuteronomy 1:19"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 32:9",
+      "bibleText": "For when they went up unto the valley of Eshcol, and saw the land, they discouraged the heart of the children of Israel, that they should not go into the land which the LORD had given them.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 13:23-24",
+        "Numbers 13:31",
+        "Deuteronomy 1:25-28"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The scouts reached the valley of Eshcol and saw the fruit of the land, yet most of them returned with a report that turned the congregation away. The problem was not a lack of evidence that the land was good. Fear of its inhabitants displaced confidence in the God who had promised it. Moses uses their experience to explain why the current tribes' words matter: a report or proposal from representative leaders can redirect thousands of hearts.\n\nHis recollection keeps the divine gift in view. The land was 'the land which the LORD had given them' before Israel possessed it. The people were invited to trust the giver as they undertook the work before them. In the present scene, the two tribes have seen another fertile district and desire it; they must avoid making its immediate security a reason for others to retreat from God's further promise. Caleb and Joshua offer the contrasting memory: they saw the same obstacles and urged the people to go forward with the Lord.\n\nEshcol's fruit had been carried into the camp as visible testimony that the land was fruitful. Its presence did not settle the question, because the scouts' account of the inhabitants shaped how the people interpreted what they saw. Moses is warning the new generation against allowing a persuasive fear to dictate the meaning of God's gift.\n\nThe eastern tribes face a related test from the opposite direction. An attractive parcel already in hand could make the unpossessed land seem unnecessary. Their later promise to cross shows that receiving one good thing need not lessen confidence in the rest of what God has promised.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אֶשְׁכֹּל (Eshkol) — Eshcol",
+          "explanation": "The valley is remembered as the place from which the scouts brought abundant fruit. In Moses' argument it marks a decisive moment when evidence of the land's goodness was overshadowed by a fearful interpretation of its dangers.",
+          "scriptureReferences": [
+            "Numbers 13:23-24",
+            "Deuteronomy 1:25"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 32:10",
+      "bibleText": "And the LORD'S anger was kindled the same time, and he sware, saying,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 14:11-12",
+        "Numbers 14:20-23",
+        "Deuteronomy 1:34-36"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The Lord's anger followed the rebellion at Kadesh. Moses does not treat the people's refusal as a harmless change of travel plans. They rejected a promise already confirmed by deliverance from Egypt and by God's continued care in the wilderness. His oath made the consequences public and enduring: the unbelieving adult generation would not see the land. The recollection gives weight to Moses' present concern, since discouragement can lead to disobedience with consequences for an entire people.\n\nDivine anger here is not a rival to God's faithfulness. The same Lord who judged the rebels preserved their children and guided them to the border. His word of judgment was as reliable as his word of promise. Moses' speech invites the new generation to learn from both. When the tribes soon offer armed service, the path remains open for a different response to God's gift. The history is told to prevent another refusal, not to say that Israel must forever remain trapped by its fathers' decision.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיִּחַר אַף (vayyichar af) — anger was kindled",
+          "explanation": "The idiom pictures divine anger as burning against a covenant breach. In the Kadesh account it is attached to a solemn judgment after repeated unbelief, while God's continued guidance shows that judgment did not cancel his purpose for Israel's children.",
+          "scriptureReferences": [
+            "Numbers 14:11-12",
+            "Deuteronomy 1:34"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 32:11",
+      "bibleText": "Surely none of the men that came up out of Egypt, from twenty years old and upward, shall see the land which I sware unto Abraham, unto Isaac, and unto Jacob; because they have not wholly followed me:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 14:29-30",
+        "Joshua 14:8-9",
+        "Hebrews 3:12-19"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The oath specified the adult generation that came out of Egypt, from twenty years old and upward. These were the people numbered for military service and accountable for their refusal at Kadesh. The exclusion did not mean God had forgotten his oath to Abraham, Isaac, and Jacob. Rather, those who would not follow him were denied personal entrance, while the promise continued to their children. Judgment and covenant fidelity stand together in Moses' account.\n\nThe phrase 'have not wholly followed me' identifies the heart of the failure. Israel's leaders could examine Canaan and discuss its cities, but their response had to be governed by trust in the Lord who had carried them thus far. Partial allegiance that stopped when obedience became costly could not take the people into their inheritance. The two eastern tribes now face a smaller form of the same test: will they receive provision while remaining obedient to God's purpose for all Israel? The New Testament likewise warns against an unbelieving heart that draws back from the rest God promises, while directing believers to hold fast to Christ.\n\nThe age threshold recalls the census of those able to go to war (1:3). The generation commanded to enter had the capacity for corporate action and declined it. That link clarifies why Moses' present demand concerns the armed men of Gad and Reuben. They are answerable for the strength available to their households and for the decision to use it in support of Israel rather than withholding it.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מִלְאוּ אַחֲרָי (mille'u acharay) — wholly followed me",
+          "explanation": "The expression describes complete allegiance in the context of a concrete decision to enter the promised land. It does not claim that Caleb and Joshua were sinless; it contrasts their trusting obedience with the generation's refusal.",
+          "scriptureReferences": [
+            "Joshua 14:8-9",
+            "Numbers 14:29-30"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 32:12",
+      "bibleText": "Save Caleb the son of Jephunneh the Kenezite, and Joshua the son of Nun: for they have wholly followed the LORD.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 14:24",
+        "Joshua 14:6-14",
+        "Hebrews 3:16-19"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Caleb and Joshua are named as exceptions to the judgment. They saw the same land as the other scouts and lived through the same uncertainty, yet they urged Israel to trust the Lord and go forward. Moses' phrase 'wholly followed' is therefore grounded in their response at Kadesh, not in an abstract claim that they never sinned. Caleb's Kenizzite designation identifies his family line; his place in Judah and his faithful witness show that covenant loyalty, rather than inherited prominence alone, marks his role in the story.\n\nTheir survival supplies a living alternative to the pattern Moses fears. The children of Reuben and Gad can choose to stand with the congregation as Caleb and Joshua did. Joshua will soon be responsible for seeing this agreement through, a striking link between the remembered crisis and the coming campaign. God's promise does not remove the need for faithful leaders, but he preserves witnesses who urge trust when fear has a louder voice.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "כִּי מִלְאוּ אַחֲרֵי יְהוָה (ki mille'u acharei YHWH) — for they wholly followed the LORD",
+          "explanation": "This formula explains the exception granted to Caleb and Joshua. It points especially to their steadfast response when the majority urged retreat, and later land accounts repeat it when Caleb receives his inheritance.",
+          "scriptureReferences": [
+            "Numbers 14:24",
+            "Joshua 14:9"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 32:13",
+      "bibleText": "And the LORD'S anger was kindled against Israel, and he made them wander in the wilderness forty years, until all the generation, that had done evil in the sight of the LORD, was consumed.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 14:33-35",
+        "Deuteronomy 2:14-16",
+        "Psalm 95:10-11"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses compresses the long wilderness years into one solemn sentence. The Lord caused Israel to wander forty years until the generation that had done evil at Kadesh passed away. The period was neither a mere detour caused by poor navigation nor evidence that God could no longer lead them. It fulfilled the judgment announced when the congregation refused to enter, while their children continued to receive food, guidance, and the promise of a future home.\n\nThe length of the delay makes the stakes of a new discouragement clear. Whole households lived and died before Israel stood again near the river. Moses will not let an unclear request threaten another generation's entrance without challenge. The text does not ask later readers to identify every hardship as punishment for a single sin. It tells Israel why this particular wandering occurred and urges a different response at the renewed border. God's patience brought a new generation there; their trust must now take visible form in crossing together.\n\nThe wilderness years also distinguish the two generations now present in Moses' speech. The children who had once been promised entrance have grown into adults capable of standing at the new frontier. They cannot recover the years their parents lost, but they can receive the opportunity God has preserved for them. The warning gives urgency to that opportunity without denying the mercy that brought them to it.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיְנִעֵם (vayni'em) — he made them wander",
+          "explanation": "The verb describes the Lord's causing the people to move about during the years of judgment. It connects the long delay directly to the refusal at Kadesh, while the surrounding narrative also records God's care for the next generation.",
+          "scriptureReferences": [
+            "Numbers 14:33-35",
+            "Deuteronomy 2:14"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 32:14",
+      "bibleText": "And, behold, ye are risen up in your fathers' stead, an increase of sinful men, to augment yet the fierce anger of the LORD toward Israel.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 14:22-23",
+        "Deuteronomy 9:23",
+        "Joshua 1:14-15"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The rebuke reaches its harshest point. Moses sees the possibility that the children have risen in their fathers' place only to multiply the same sin. His words express alarm at a proposal whose last clause seemed to withdraw two tribes from the westward crossing. They are a warning about what the request could become, not the narrator's final verdict on every motive in the petitioners' hearts. Their immediate response will supply the fuller account Moses needs.\n\nThe generation at the Jordan has watched the cost of unbelief. If it now turns away, it cannot plead ignorance of Israel's history. Leadership carries responsibility for the fears it may stir in others. Moses' severity serves the community by bringing that danger into the open before the agreement is made. Yet the story will also show that a strong accusation can be answered by clear commitment. The tribes do not need to win a contest of words with Moses; they need to pledge and perform the service their brothers require.\n\nThe word translated 'increase' is rare, so the surrounding sentence carries the meaning. Moses fears that a new generation might add to the accumulated rebellion rather than break with it. His judgment is provisional in the flow of the narrative: a grave interpretation of the request calls forth a clarifying pledge. He will accept that pledge under conditions rather than insist that his first reading was the only possible one.\n\nThis exchange shows a leader's duty to speak plainly about communal danger while remaining able to hear a better explanation. Moses' anger is strong, but the conversation continues; the tribes approach him instead of dispersing. The resulting terms are more just and more stable than an unchecked assumption on either side. The accusation is thus serious enough to demand an answer, but it is not the last word in the conversation.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "תַּרְבּוּת (tarbut) — increase",
+          "explanation": "This unusual noun intensifies Moses' charge that the new generation might reproduce the old rebellion. Its force comes from the comparison with Kadesh; the next speech shows that the tribes can still answer the concern by accepting their shared duty.",
+          "scriptureReferences": [
+            "Numbers 14:22-23",
+            "Deuteronomy 9:23"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 32:15",
+      "bibleText": "For if ye turn away from after him, he will yet again leave them in the wilderness; and ye shall destroy all this people.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 14:3-4",
+        "Deuteronomy 1:26",
+        "Hebrews 3:12"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses states the danger as a condition: if the tribes turn away from following the Lord, he may again leave Israel in the wilderness. The warning follows the history of Kadesh and looks forward to the effect that renewed unbelief could have on the whole camp. His final words, 'ye shall destroy all this people,' assign responsibility to those whose action might lead their brothers astray. They do not suggest that Gad and Reuben possess power to overturn God's promise by themselves.\n\nThe phrase 'turn away from after him' shows that the issue reaches beyond geography. A home east of Jordan may be granted; abandonment of the Lord's call cannot. Moses therefore invites a response that can be tested in action. The tribes will soon explain that they intend to cross, fight, and remain until the rest have inherited. His warning is effective precisely because it opens the question before the community suffers the feared consequence. In Scripture, remembrance of judgment often serves this merciful purpose: it urges present hearers to receive the Lord's promise with obedient trust.\n\nThe prospect of 'again' being left in the wilderness matters because Israel is standing so close to the land. Nearness to a promise does not make obedience automatic. Hebrews later recalls the wilderness refusal when urging its hearers to respond to God's voice today (Hebrews 3:7-15). The comparison calls for perseverance in trust, while the historical details of Israel's land campaign remain its own. The offer of armed service will show whether their request springs from withdrawal or from a workable division of labor.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "תְּשׁוּבוּן מֵאַחֲרָיו (teshuvun me'acharav) — turn away from after him",
+          "explanation": "The expression means to withdraw from following the Lord. In this context Moses fears that refusing the common march could become renewed rebellion, like the refusal at Kadesh.",
+          "scriptureReferences": [
+            "Numbers 14:3-4",
+            "Hebrews 3:12"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 32:16",
+      "bibleText": "And they came near unto him, and said, We will build sheepfolds here for our cattle, and cities for our little ones:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 32:24",
+        "1 Samuel 24:3",
+        "John 10:1"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "After Moses' severe speech, the representatives draw near and describe a plan. They will prepare folds for their animals and cities for their children. Their answer does not argue over Moses' tone; it begins with practical provisions that make their proposal possible. The need for protected households is genuine in a recently conquered district. An eastern settlement would demand labor and care even while the fighting men were away.\n\nThe order of their words places folds before children, but their next sentence will clarify that the families' safety governs the plan. Moses later reverses the order, naming cities for the little ones first. Neither line licenses treating people as less valuable than property; together they show that both must be provided for. The walls and pens are preparatory, not substitutes for participation in Israel's campaign. By coming nearer and speaking plainly, the tribes turn a dangerous ambiguity into an offer that Moses can judge. Faithful negotiation here involves listening to the community's fear, stating one's duty clearly, and arranging the practical details needed to keep it.\n\nThe movement toward Moses is easily missed. Having heard themselves compared with the generation that died outside Canaan, the tribes do not retreat into injured silence. They bring a constructive answer to the leader whose concern they now understand. The scene gives room for correction without abandoning a legitimate request. It also shows why clarification should be welcomed when an initial proposal carries more than one possible meaning. A wise proposal must name both the people who will be sheltered and the people who will shoulder the larger task.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "גִּדְרֹת צֹאן (gidrot tson) — sheepfolds",
+          "explanation": "These are enclosures for flocks, likely formed with stone barriers. They would secure animals while many armed men were absent, making the settlement plan workable without replacing the tribes' obligation to cross the Jordan.",
+          "scriptureReferences": [
+            "Numbers 32:24",
+            "John 10:1"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 32:17",
+      "bibleText": "But we ourselves will go ready armed before the children of Israel, until we have brought them unto their place: and our little ones shall dwell in the fenced cities because of the inhabitants of the land.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 3:18",
+        "Joshua 4:12-13",
+        "Joshua 1:14"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The answer to Moses' charge is now explicit. The men offer to go armed before Israel until the others reach their places. Their request for eastern land will not free them from fighting beside the remaining tribes. Indeed, their words put them at the front of the movement. This visible participation is the opposite of sitting while brothers go to war. It gives Moses a concrete promise on which to frame his consent.\n\nThe little ones will remain in fortified towns because the country is still exposed to danger from its inhabitants. Military service and family responsibility are held together rather than played against one another. The account does not demand that every household member cross with the army; it asks the able men to uphold the shared campaign while making provision for those who stay. Joshua later records the armed eastern tribes crossing before Israel, so their pledge is more than a speech made under pressure. Their readiness becomes an enduring witness that a special allotment need not fracture the unity of God's people.\n\nThe phrase 'until we have brought them unto their place' gives the promise a destination measured by others' wellbeing. The eastern warriors are offering more than a fixed number of days or a single battle. Their service will continue toward the western tribes' settled inheritance. That endpoint is demanding, but it is precisely what makes the proposed east-bank homes compatible with remaining one people. Their readiness is measured by movement toward the river, not by confidence spoken safely beside their own folds.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "חֻשִׁים (chushim) — ready armed",
+          "explanation": "The word conveys readiness or haste in the context of military action. The tribes promise prompt, equipped participation, later reflected when their armed men cross before Israel under Joshua.",
+          "scriptureReferences": [
+            "Deuteronomy 3:18",
+            "Joshua 4:12-13"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 32:18",
+      "bibleText": "We will not return unto our houses, until the children of Israel have inherited every man his inheritance.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 3:20",
+        "Joshua 22:1-4",
+        "Galatians 6:2"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The pledge extends beyond one battle. The eastern men will not return to their houses until each Israelite has received his inheritance. This lengthens their obligation from a dramatic crossing to the sustained work of establishing the other tribes. They have asked to settle first, yet they promise not to enjoy settled life at home while their brothers remain without a secure place. Such patience directly answers Moses' fear of unequal sacrifice.\n\nThe word 'until' sets the finish line by the good of the whole community. It cannot be satisfied by appearing once at the river or fighting only while victory seems near. Later Joshua releases the eastern troops after the Lord gives rest to their brothers, indicating that the promised duty was fulfilled over time. The statement also guards against confusing an inheritance with isolation. God apportions different lands to Israel's families, but the people remain bound together by his promise and by mutual responsibility. The Christian community likewise bears one another's burdens while awaiting the lasting rest given through Christ; no household is called to secure its own peace by leaving others unaided.\n\nThe promise also places a restraint on the natural desire to return quickly to one's family. Their wives and children will wait east of the river, and the men will long to see them. Moses does not deny that pull; he requires them to remember that the other families also need homes. Shared inheritance sometimes asks those already secure to postpone their own comfort until their neighbors can rest.\n\nJoshua 22:3 later commends these men for not leaving their brothers during 'many days.' That retrospective praise confirms that the pledge was not fulfilled by a brief show of support. Their perseverance gave substance to words spoken at the plains of Moab. A long promise tests character more thoroughly than a moment of enthusiasm at the start.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "עַד (ad) — until",
+          "explanation": "The small word marks the duration of the promise. The men agree to remain with Israel's campaign until the other households have received their allotted land, a condition Joshua later recognizes as fulfilled.",
+          "scriptureReferences": [
+            "Deuteronomy 3:20",
+            "Joshua 22:1-4"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 32:19",
+      "bibleText": "For we will not inherit with them on yonder side Jordan, or forward; because our inheritance is fallen to us on this side Jordan eastward.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 3:12",
+        "Joshua 13:8",
+        "Joshua 22:7"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The petitioners explain how they understand the division of land. They will make no claim to a second inheritance west of the Jordan, for they regard the eastern tract as their portion. This clarification matters to the other tribes as well as to Moses. If Gad and Reuben both kept the eastern district and competed for western lots, their bargain would enlarge their benefit at their brothers' expense. By renouncing that possibility, they make their proposal more equitable.\n\nThe expressions 'yonder side' and 'this side' depend on where the speaker stands. At present Israel is east of the river, and the tribes speak from that position. The language should not be turned into a spiritual scale in which one bank is necessarily nearer God than the other. The chapter's moral test lies in whether the Lord's gift is received with fidelity to the covenant community. Their eastern inheritance will be permitted when its holders cross to assist the western tribes. Geography defines the arrangement; loyalty determines whether it can be accepted.\n\nThe renunciation of western land also restrains the possibility of unequal accumulation. A grant east of the Jordan is already a significant advantage in timing. The tribes could begin repairing towns while the rest still faced an uncertain campaign. By declaring that they seek no second lot, they narrow their claim to a share that can be publicly acknowledged rather than a double reward.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מֵעֵבֶר (me'ever) — on the other side",
+          "explanation": "The noun is related to crossing and can identify a region beyond a boundary from the speaker's standpoint. Here the tribes distinguish the western allotments from the eastern land they seek, without implying that the river divides faithful and faithless Israelites.",
+          "scriptureReferences": [
+            "Deuteronomy 3:12",
+            "Joshua 13:8"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 32:20",
+      "bibleText": "And Moses said unto them, If ye will do this thing, if ye will go armed before the LORD to war,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 32:21-22",
+        "Deuteronomy 3:18",
+        "Joshua 4:13"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses responds by restating the proposal as a condition: 'If ye will do this thing.' His agreement will rest on action, not merely on the sincerity of the speakers' present feeling. He also changes the frame. The tribes have offered to go before the children of Israel; Moses says they must go armed 'before the LORD.' Their brothers will see their service, but God is the one before whom the undertaking is made and to whom the land belongs.\n\nThe phrase does not make the military campaign a timeless model for religious violence. It describes Israel's particular covenant setting and the task then before it. Within that setting, faithfulness involves both courage and accountability. Moses neither dismisses the genuine needs of their families nor gives an unconditional grant. He accepts a practical arrangement whose moral center is a promise fulfilled before God. The same Lord who had given victory east of the river remains the Lord of the unfinished work west of it.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "לִפְנֵי יְהוָה (lifnei YHWH) — before the LORD",
+          "explanation": "The phrase locates the undertaking in God's presence and under his authority. Its repetition in this agreement makes the campaign and the eastern inheritance matters of covenant faithfulness, beyond a private bargain with Moses.",
+          "scriptureReferences": [
+            "Numbers 32:21-22",
+            "Joshua 4:13"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 32:21",
+      "bibleText": "And will go all of you armed over Jordan before the LORD, until he hath driven out his enemies from before him,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 3:18",
+        "Joshua 1:14",
+        "Joshua 4:12"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses requires 'all of you armed' to cross the Jordan. The wording addresses the fighting force that has pledged service, while the families and necessary protection remain in the eastern towns. No tribe may send a token delegation and call its promise complete. Their armed men must take their place in the campaign until the Lord drives out the enemies before Israel. The action of the army and the action of God appear together in the same sentence.\n\nThe crossing is therefore more than a ceremonial display of loyalty. It commits the tribes to a task whose end they cannot set for themselves. Moses' confidence rests on the Lord who goes before his people, yet trust in that Lord calls for actual movement across the river. Joshua later reminds the tribes of this obligation before the crossing, and their response affirms it. The chapter presents a disciplined relation between promise and participation: God grants the inheritance; the recipients act faithfully toward him and their brothers as they receive it.\n\nThe repeated 'before the LORD' prevents the armed crossing from being treated as a favor that could be withdrawn at will. These men are entering an obligation in the presence of the God who led Israel. His promised action against the enemies also means the tribes are not being asked to create the inheritance by strength alone. Their part is real and costly; the decisive victory remains his.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "חָלוּץ (chaluts) — armed",
+          "explanation": "The term identifies men equipped for battle. In Moses' condition it marks effective participation by the eastern tribes' warriors, not merely verbal support or an appearance at the river.",
+          "scriptureReferences": [
+            "Joshua 1:14",
+            "Joshua 4:12"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 32:22",
+      "bibleText": "And the land be subdued before the LORD: then afterward ye shall return, and be guiltless before the LORD, and before Israel; and this land shall be your possession before the LORD.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 24:41",
+        "Joshua 22:1-4",
+        "Romans 13:8"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The condition reaches its completion when the land is subdued before the Lord. Only afterward may the eastern men return. At that point they will be 'guiltless before the LORD, and before Israel': they will have discharged an obligation owed both to God and to their brothers. Their eastern possession can then be held openly before the Lord rather than retained through an unfinished bargain. Moses links a lawful home to a completed promise.\n\nThe wording keeps victory from becoming a claim of independent human power. The land is subdued before the Lord, whose prior gift and continuing presence govern Israel's action. It also protects the public side of righteousness. A person may speak sincerely of loyalty to God while leaving neighbors to carry a burden he promised to share. Moses refuses to separate the two obligations. For believers, service does not buy God's acceptance, but grace makes faithful speech and faithful action belong together. The eastern tribes will be free to rest at home when they have helped the whole people reach its allotted rest.\n\nThe two audiences of the promise remain distinct. God sees beyond public performance, while Israel can observe whether its brothers crossed and stayed. Moses names both because covenant life has inward and communal dimensions. A declaration of clean standing before God would ring hollow if the other tribes still faced the campaign without the pledged support. Conversely, public approval cannot excuse secret refusal of the Lord's purpose.\n\nWhen Joshua later dismisses the eastern men, his blessing gives a narrative answer to this condition. They have helped their brothers and may go to their tents. The release is a deserved end to a defined duty, while the land itself remains God's provision. Their release will be public because their duty was public from the moment Moses accepted the request.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "נְקִיִּים (neqiyyim) — guiltless",
+          "explanation": "The adjective describes being clear of liability or obligation. Here it concerns the promised military service; when that duty is completed, the tribes may return without a claim against them from the Lord or Israel.",
+          "scriptureReferences": [
+            "Genesis 24:41",
+            "Joshua 22:1-4"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 32:23",
+      "bibleText": "But if ye will not do so, behold, ye have sinned against the LORD: and be sure your sin will find you out.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 30:2",
+        "Joshua 1:12-18",
+        "Galatians 6:7"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses gives the opposite outcome equal clarity. Failure to cross and serve would be sin against the Lord, even though the immediate injury would fall on other Israelites. 'Be sure your sin will find you out' is often repeated as a general warning about hidden wrongdoing. In its setting it speaks first to a public undertaking: the tribes cannot promise solidarity before God and then quietly keep the benefit while abandoning the labor. Their own unfulfilled pledge will confront them.\n\nThe image of sin finding its author gives moral weight to the condition without specifying when or how every wrong becomes visible. God knows what people do with words spoken in his presence. The warning also gives the tribes a chance to keep faith before any breach occurs. It is not designed to leave repentant people without hope; it presses the promise makers to action. The later report of their service under Joshua shows that the sentence was a warning they could heed rather than a fate they had to suffer.\n\nCain was warned that sin lay near his door before he murdered Abel (Genesis 4:7). Moses' warning likewise comes before the possible breach. Its purpose is preventive: heed the danger, keep the promise, and avoid the guilt. The popular saying should retain that forward-looking edge rather than be reduced to a claim that every wrongdoing will receive immediate earthly exposure.\n\nThe gravity of this sentence also guards the community from treating an oath as a tactic for obtaining land. If words spoken before God can be discarded when they become inconvenient, trust between the tribes will collapse. Truthful commitments are part of the peace by which a divided geography can remain one people.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "חַטַּאתְכֶם (chatatchem) — your sin",
+          "explanation": "The possessive pronoun ties the wrongdoing to the promised duty in this conversation. Moses warns that withdrawing from the agreed campaign would be accountable before the Lord, whose presence has been invoked throughout the pledge.",
+          "scriptureReferences": [
+            "Numbers 30:2",
+            "Galatians 6:7"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 32:24",
+      "bibleText": "Build you cities for your little ones, and folds for your sheep; and do that which hath proceeded out of your mouth.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 30:2",
+        "Deuteronomy 23:23",
+        "Ecclesiastes 5:4"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses permits the practical work named by the tribes: build towns for the children and folds for the sheep. His order places the little ones first, directing attention to the households who will remain while the warriors are away. This permission shows that his rebuke was never aimed at family care or livestock management. Their eastern settlement can proceed within the terms he has stated.\n\nThe final command is decisive: do what has come from your mouth. The plan's credibility will be measured by the crossing, the campaign, and the delayed return. This line recalls the preceding instruction that vows must not be broken. Words spoken before God are not disposable after they have secured a desired grant. Moses joins preparation at home to responsibility abroad, allowing the tribes to tend real needs while refusing to let those needs swallow the larger promise. In Christian life, care for dependents and service to others also require wise ordering rather than rivalry; faithfulness is visible in keeping one's commitments when their cost becomes concrete.\n\nThere is a quiet balance in Moses' ruling. The families may begin making homes, but the men must do what they have said. Practical preparation is welcome because the obligation is long enough to require it. The order of work is therefore neither abandonment of home nor abandonment of brothers. The Lord's gifts call for thoughtful arrangements that make faithfulness possible under real conditions.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מִפִּיכֶם (mippichem) — from your mouth",
+          "explanation": "The expression points to the tribes' own spoken promise. Moses holds them to the terms they proposed, in keeping with the earlier law requiring a person to perform what he has vowed.",
+          "scriptureReferences": [
+            "Numbers 30:2",
+            "Deuteronomy 23:23"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 32:25",
+      "bibleText": "And the children of Gad and the children of Reuben spake unto Moses, saying, Thy servants will do as my lord commandeth.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 32:5",
+        "Numbers 32:27",
+        "Joshua 1:16"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Gad and Reuben answer together: they will do as Moses commands. Their reply accepts his restatement of their offer, including the condition that they serve before the Lord and Israel. The language of servants and lord is customary respect toward the leader through whom the land arrangement is being settled. It should not hide the greater authority already named in Moses' speech. Obedience to his ruling is an act undertaken before the Lord.\n\nThe verse is a hinge between negotiation and confirmation. Earlier the tribes spoke of what they wanted; now they speak of what they will do. Moses has neither denied their households a suitable home nor excused their fighting men from shared duty. The agreement remains vulnerable until action follows, but a clear answer lets the next steps proceed. The chapter's repeated statements of the pledge may sound formal; they protect a community in which several tribes must live with the consequences of a decision made at the border.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "עֲבָדֶיךָ (avadekha) — thy servants",
+          "explanation": "The form is a respectful self-designation in address to Moses. In this setting it accompanies acceptance of an obligation, and the repeated language of service prepares for the concrete military duty described in the next verse.",
+          "scriptureReferences": [
+            "Numbers 32:27",
+            "Joshua 1:16"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 32:26",
+      "bibleText": "Our little ones, our wives, our flocks, and all our cattle, shall be there in the cities of Gilead:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 32:17",
+        "Deuteronomy 3:19",
+        "Joshua 1:14"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The representatives name those who will stay behind: children, wives, flocks, and all their cattle. The list gives shape to the human and economic stakes of the agreement. War across the Jordan will be undertaken by the armed men, while the eastern towns must shelter the dependents and sustain the households. 'Gilead' can designate this eastern region broadly, not only the northern tract later associated with Manasseh.\n\nThe account offers no romantic picture of leaving families in a newly taken district. Fenced towns and a measure of defense are needed because danger remains. Moses allows that need to be addressed while insisting that the tribe's strength cannot all remain at home. The verse helps distinguish shared duty from reckless neglect. God's people are called to keep public commitments in ways that also make reasonable provision for those entrusted to their care. When the fighting men eventually return, they will come to households that have waited through the campaign and borne its own burdens.\n\nThese households also embody the reason the request arose. Their animals need pasture, and their children need safe places to grow. Moses' condition does not erase the initial economic reality; it places that reality within a larger covenant order. The land east of Jordan may support their livelihoods while their men support the other tribes. Neither side of the arrangement can be removed without changing its moral character.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "טַפֵּנוּ (tappenu) — our little ones",
+          "explanation": "The term refers to dependents, especially children. Its recurrence in the negotiation emphasizes the need for protected settlements and reminds the hearer that the military arrangement concerns whole households, not only armed men.",
+          "scriptureReferences": [
+            "Deuteronomy 3:19",
+            "Joshua 1:14"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 32:27",
+      "bibleText": "But thy servants will pass over, every man armed for war, before the LORD to battle, as my lord saith.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 1:3",
+        "Joshua 1:14-15",
+        "Joshua 4:12-13"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The tribes repeat the military promise in Moses' own terms. Their armed servants will cross 'before the LORD to battle.' The words now name the divine witness plainly, moving beyond the earlier offer to go before Israel. They accept that their service is part of the Lord's purpose for the whole people. A verbal change cannot replace action, but it shows that they have heard the reason for Moses' concern and will be held to the condition he set.\n\nThe phrase 'every man armed for war' is a commitment to send the eligible fighting force. It does not require the women, children, and all keepers of the eastern towns to leave. Later Joshua can summon these tribes to the crossing with the agreement already defined. The pledge stands as a public answer to an accusation of selfish withdrawal. Those who receive a special opportunity may rightly ask for it, provided they also name and undertake their responsibility to those whose work remains unfinished.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "לַצָּבָא (lattsava) — for war",
+          "explanation": "The word denotes organized military service. Here it defines the practical obligation attached to the eastern inheritance, which Joshua later calls upon the tribes to fulfill.",
+          "scriptureReferences": [
+            "Numbers 1:3",
+            "Joshua 4:12-13"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 32:28",
+      "bibleText": "So concerning them Moses commanded Eleazar the priest, and Joshua the son of Nun, and the chief fathers of the tribes of the children of Israel:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 27:18-23",
+        "Deuteronomy 3:21-22",
+        "Joshua 1:12-15"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses now passes the agreement to Eleazar, Joshua, and the tribal family heads. He knows that he will not lead Israel across the Jordan. A condition known only to him and the petitioners would be too fragile to govern the distribution of land after his death. The people who will administer the crossing and inheritance must hear exactly what has been promised and how the grant is to be made.\n\nEleazar represents priestly oversight, Joshua the coming leadership of Israel, and the family heads the tribes affected by the decision. Their presence converts an oral negotiation into a durable public charge. The arrangement also guards the eastern tribes against later suspicion: if they fulfill their duty, the leaders who witnessed the terms can recognize their right to return. Moses' careful transfer of responsibility is an act of faithfulness to both sides. Leadership serves God's people by making promises clear enough to survive a change of leaders and by ensuring that future judgments can be made on agreed terms.\n\nA successor might otherwise hear only that the eastern tribes already occupy Gilead and assume the question is settled. Moses prevents that confusion by transmitting the exact condition. Good administration here serves memory: it preserves what was promised, who is responsible, and when the obligation ends. The later summons in Joshua 1 shows why this forethought mattered at the threshold of the crossing.\n\nThere is a broader pattern in Moses' leadership. Near death, he does not keep essential decisions dependent on his personal presence. He entrusts them to those who will lead next, allowing Israel's common life to continue under the Lord's direction when the familiar mediator is gone.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיְצַו (vaytsav) — commanded",
+          "explanation": "The verb marks Moses' formal instruction to the leaders who will oversee the grant. His charge preserves the agreement beyond his own lifetime and gives those leaders authority to apply its conditions.",
+          "scriptureReferences": [
+            "Numbers 27:18-23",
+            "Joshua 1:12-15"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 32:29",
+      "bibleText": "And Moses said unto them, If the children of Gad and the children of Reuben will pass with you over Jordan, every man armed to battle, before the LORD, and the land shall be subdued before you; then ye shall give them the land of Gilead for a possession:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 3:18-20",
+        "Joshua 1:14-15",
+        "Joshua 22:4"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses gives the future leaders the positive condition. If the Gadite and Reubenite warriors cross armed with Israel and the land is subdued, Gilead is to be given to them as their possession. The wording turns the preceding conversation into an instruction that Eleazar, Joshua, and the tribal heads can carry out. No one will need to infer Moses' private intention after his death. The criterion is open to observation: the men must join the crossing and remain through the campaign.\n\nThe grant is made after the land's subduing, even though the households may settle eastern towns beforehand. This sequence protects the western tribes from being left alone once the others have secured their preferred district. It also protects the petitioners' right when they fulfill the condition. Joshua later calls upon them to march, and after their service he releases them to their eastern inheritance. The Lord's gift is thus received through a public arrangement whose justice can be witnessed by all Israel.\n\nThe phrase 'with you' is important. The eastern fighters must cross alongside the leaders who will receive Moses' charge, not conduct a disconnected campaign of their own. Their service can therefore be seen, coordinated, and recognized by the whole congregation. A special inheritance does not create a separate nation; its recipients remain partners in the task assigned to Israel.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וּנְתַתֶּם (unetatem) — then ye shall give",
+          "explanation": "The verb directs the leaders to grant Gilead after the stipulated service is performed. The land is not a private seizure; it becomes an acknowledged inheritance within Israel's ordered distribution.",
+          "scriptureReferences": [
+            "Joshua 1:14-15",
+            "Joshua 22:4"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 32:30",
+      "bibleText": "But if they will not pass over with you armed, they shall have possessions among you in the land of Canaan.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 34:2",
+        "Joshua 13:7-8",
+        "Numbers 32:22"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses also supplies the alternative. If the armed men do not cross with the rest, Gad and Reuben will receive possessions among their brothers in Canaan. They cannot retain the specially requested eastern allotment while refusing the service that makes it just. The consequence concerns where they inherit; the text does not describe banishment from Israel or a cancellation of every possible portion. The condition is firm without exceeding what Moses states.\n\nThis clause prevents an agreement from being reduced to a hopeful speech. The future leaders have a clear rule for both outcomes, and the petitioners know the cost of withdrawing. It also shows that Moses' central concern is not hatred of eastern land. If the tribes fight, they may have it; if they refuse, they will be allotted with the others according to the ordinary western arrangement. The community's unity is guarded by linking a special benefit to a shared burden. Such clarity can preserve trust where vague promises would invite resentment.\n\nMoses' alternative also restrains the future leaders. They are not authorized to invent a harsher penalty if the condition fails, nor to waive the condition out of convenience. The tribes' inheritance would be placed in Canaan with the rest. That measured consequence is enough to make the agreement fair, because it removes the benefit for which the distinctive promise was given. The men therefore cannot interpret Moses' conditional consent as ownership without accountability. Their brothers will know whether the promised aid has been supplied, and the appointed leaders will know which allotment to grant. A clear alternative makes the pledge consequential rather than ceremonial.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וְנֹאחֲזוּ (veno'achazu) — they shall have possessions",
+          "explanation": "The verb concerns receiving a territorial holding. Moses provides a lawful alternative west of the Jordan if the tribes do not fulfill the condition for an eastern grant.",
+          "scriptureReferences": [
+            "Numbers 34:2",
+            "Joshua 13:7-8"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 32:31",
+      "bibleText": "And the children of Gad and the children of Reuben answered, saying, As the LORD hath said unto thy servants, so will we do.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 32:25",
+        "Joshua 1:16-18",
+        "Joshua 22:2-3"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The representatives answer again, now before those who will oversee the agreement: 'As the LORD hath said unto thy servants, so will we do.' Their pledge has taken on more solemn language. The Lord's will, expressed through the condition Moses has set, stands above the tribes' preference for pasture. The repeated assent is necessary because this public charge will govern their inheritance when Moses is no longer present.\n\nIsrael's record will later test these words. Joshua calls the eastern men to cross, and they do so; after the land has rest, he sends them home with a blessing. That later obedience matters more than an eloquent reply in the plains of Moab. Here, however, the reply establishes a common understanding and leaves no room to claim that the condition was imposed without their consent. Speech becomes trustworthy when it binds the speaker to faithful action. The text lets the reader watch a disputed request mature into a covenantal obligation acknowledged before God and the congregation.\n\nTheir answer echoes the pattern of Israel's covenant speech, in which hearing must lead to doing. The chapter does not ask the reader to decide whether the tribes have perfect motives at this moment. It gives their words a public test in the coming crossing. Joshua's record will let later generations judge the promise by its fulfillment, the standard Moses has insisted on since his reply. It also protects the tribes from a distorted account of their intent. They affirm in front of future leaders that the eastern homes are tied to service in Canaan. Later misunderstanding may still arise, but this moment gives Israel a record of the original terms and the tribes' willing assent to them.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "כַּאֲשֶׁר דִּבֶּר יְהוָה (ka'asher dibber YHWH) — as the LORD hath said",
+          "explanation": "The tribes accept the condition as binding under divine authority. The expression strengthens their earlier respectful answer to Moses and makes their promise a matter of fidelity to the Lord.",
+          "scriptureReferences": [
+            "Joshua 1:16-18",
+            "Joshua 22:2-3"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 32:32",
+      "bibleText": "We will pass over armed before the LORD into the land of Canaan, that the possession of our inheritance on this side Jordan may be our's.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 13:8",
+        "Deuteronomy 3:12",
+        "Joshua 22:9"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The final summary holds both sides of the bargain together. The armed men will cross before the Lord into Canaan; their inheritance will remain east of the Jordan. The order matters. They speak first of the duty that answers Moses' concern and then of the possession they seek. Their eastward home need no longer signal withdrawal, because the crossing has become part of the arrangement by which that home is granted.\n\nThe phrase 'this side Jordan' reflects the speakers' location on the eastern bank. It is geographical language within the scene, not a judgment that their future homes stand outside God's care. Israel remains one covenant people across the river, though the physical division will later require care to preserve mutual recognition. Joshua 22 shows that even after the men fulfill their promise, misunderstanding between the banks can threaten peace; patient explanation will again be needed. For now, the tribes have stated the terms plainly enough for Moses to assign the land and for the next leaders to administer it.\n\nThe eastern grant is a significant exception to the coming division of Canaan, and the account takes care to state its limits. The petitioners will serve in the west without claiming its lots. They will return east only after the task there is complete. Such precision lowers the chance that a river boundary will become a dispute over entitlement between brothers. Their words thus answer both parts of the initial objection. They will not leave the western tribes without help, and they will not demand land in Canaan as an extra reward for that help. The chosen eastern bank remains an inheritance within the one people whom the Lord has brought to the river.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אֲחֻזַּת נַחֲלָתֵנוּ (achuzzat nachalatenu) — possession of our inheritance",
+          "explanation": "The paired nouns emphasize that the eastern territory is sought as an enduring tribal allotment. The wording is joined to the promise to cross armed, so possession and shared service remain inseparable in the agreement.",
+          "scriptureReferences": [
+            "Joshua 13:8",
+            "Joshua 22:9"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 32:33",
+      "bibleText": "And Moses gave unto them, even to the children of Gad, and to the children of Reuben, and unto half the tribe of Manasseh the son of Joseph, the kingdom of Sihon king of the Amorites, and the kingdom of Og king of Bashan, the land, with the cities thereof in the coasts, even the cities of the country round about.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 3:13-15",
+        "Joshua 13:29-31",
+        "Joshua 17:1-6"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses grants the former kingdoms of Sihon and Og to Gad, Reuben, and half the tribe of Manasseh. Manasseh appears here although it did not make the initial request. The following verses show Manassite families taking districts of Gilead, which helps explain their inclusion without inventing an unrecorded negotiation. The grant includes towns and surrounding territories, giving the eastern households an actual region in which to live and work.\n\nThese lands had been won in earlier encounters, yet Moses' allocation is the decisive step that orders them as Israelite inheritances. Their new occupants are still bound by the promise to assist the western tribes. Later accounts describe the eastern portion of Manasseh alongside Gad and Reuben as part of a people whose inheritance spans the river. That span creates both opportunity and strain. The chapter's final list keeps the material reality of God's gift in view: covenant promises involve families, fields, towns, and neighbors. A land grant becomes a blessing when its recipients remember the Lord who gave it and the brothers with whom they share his covenant.\n\nThe two defeated kings frame the extent of the grant. Sihon's realm lay in the central eastern district; Og's stretched north into Bashan. Naming both recalls the Lord's earlier victories and explains why the final section reaches farther than the towns first listed by Gad and Reuben. The Manassite presence in the north fits within that wider territory.\n\nMoses gives the land before the later text details every rebuilt or captured town. The grant provides an authorized framework, while the following verses record how clans occupy specific places within it. Neither the decree alone nor the work alone tells the entire story of receiving this inheritance.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "חֲצִי שֵׁבֶט מְנַשֶּׁה (chatsi shevet Menashsheh) — half the tribe of Manasseh",
+          "explanation": "The designation distinguishes the Manassite families settled east of the Jordan from their kin allotted land west of it. Their inclusion becomes clearer in the following account of Machir's and Jair's activity in Gilead.",
+          "scriptureReferences": [
+            "Deuteronomy 3:13-15",
+            "Joshua 17:1-6"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 32:34",
+      "bibleText": "And the children of Gad built Dibon, and Ataroth, and Aroer,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 21:30",
+        "Joshua 13:16-17",
+        "1 Kings 12:25"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The settlement record begins with Gad and three towns: Dibon, Ataroth, and Aroer. 'Built' in this context can include repairing and fortifying existing places after war. The names anchor Moses' grant in places families could inhabit, guard, and cultivate. Dibon and Ataroth were already among the sites named in the opening petition; Aroer stood near the Arnon, at the southern edge of Sihon's former domain. Their appearance shows the movement from desired land to occupied towns.\n\nThe brief list also reminds the reader that possession demanded work after the formal assignment. Walls, homes, and facilities for herds would not appear simply because Moses declared an allotment. The western campaign still lay ahead for Gad's armed men, while others made these settlements fit for those who remained. Later boundary lists sometimes associate a town with a different eastern tribe, reflecting the complexity of neighboring territories over time. The central point here is clear: the land granted under a shared obligation becomes a lived inheritance, one town at a time.\n\nThe location of Aroer near the Arnon also recalls the southern boundary of the Amorite territory Israel had taken. By naming it alongside Dibon and Ataroth, the record stretches Gad's work across more than one familiar point on a map. Settlement requires guarding routes and edges as well as occupying a central town.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיִּבְנוּ (vayyivnu) — built",
+          "explanation": "The verb may describe rebuilding or strengthening towns already present in the conquered district. In this list it records Gad's practical settlement of the land after the grant.",
+          "scriptureReferences": [
+            "Numbers 21:30",
+            "1 Kings 12:25"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 32:35",
+      "bibleText": "And Atroth, Shophan, and Jaazer, and Jogbehah,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 21:32",
+        "Numbers 32:1",
+        "Joshua 13:25"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Gad's list continues with Atroth-Shophan, Jazer, and Jogbehah. The opening request had already named Jazer, and its appearance here confirms that the area attractive to the livestock-rich tribes was actually being prepared for their households. Atroth and Shophan may be understood together as a compound place name; the text's main concern is the set of settlements rather than a modern identification of every site. Jogbehah broadens the picture of Gad's district beyond the better-known towns near the Arnon.\n\nA string of names can seem remote from the chapter's moral conflict, but it records the outcome of a negotiated promise. The families are not being awarded an idea of 'home'; they are being located in recognizable communities. Those places must also remain linked to the service promised across the river. By listing the towns after the conditional agreement, the narrative lets the reader see that material blessings and public obligations belong in the same account. The Lord's provision is received in ordinary work of settlement, protection, and fidelity to one's word.\n\nJazer had first been taken by Israel after the defeat of Sihon (21:32). Its return in this list connects an earlier victory, the tribes' observation of grazing country, and their present effort to dwell there. The name is a small thread running through the chapter's history. God's provision is encountered in places that already carry memories of his help. The sequence of place names also resists making this chapter only an argument between Moses and two groups of men. Children will know these towns as homes, herders will move between their fields, and elders will judge disputes within their gates. The justice of the agreement will be tested in that ordinary future as much as at the river crossing.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "יַעְזֵר (Ya'zer) — Jazer",
+          "explanation": "Jazer was already named as good grazing country and had been taken by Israel earlier. Its repetition in Gad's building list connects the initial observation to the concrete eastern allotment.",
+          "scriptureReferences": [
+            "Numbers 21:32",
+            "Numbers 32:1"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 32:36",
+      "bibleText": "And Beth-nimrah, and Beth-haran, fenced cities: and folds for sheep.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 13:28",
+        "Numbers 32:17",
+        "Joshua 13:27"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Beth-nimrah and Beth-haran complete the Gadite town list. The narrator now specifies that these are 'fenced cities' and that folds for sheep are built as well. This detail returns to the tribes' first explanation after Moses' rebuke. The plan to protect households and herds has moved from promise to construction. Fortified towns matter because the eastern country, though conquered, still contains threats while many warriors are serving across Jordan.\n\nBeth-nimrah recalls Nimrah in the opening list, showing continuity between request and grant. The folds are likewise practical structures for animals, not signs that livestock outranks the safety of people. The paired mention of cities and folds displays an ordered household economy within Israel's larger calling. Such preparations make it possible for the armed men to keep the national pledge without abandoning dependents to avoidable danger. The verse therefore supplies a concrete bridge between the land's pastoral suitability and the costly solidarity Moses required.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "עָרֵי מִבְצָר (arei mivtsar) — fenced cities",
+          "explanation": "The expression refers to fortified settlements. Here their defenses protect the households remaining east of the Jordan while the tribes' armed men help Israel receive Canaan.",
+          "scriptureReferences": [
+            "Numbers 32:17",
+            "Joshua 13:27"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 32:37",
+      "bibleText": "And the children of Reuben built Heshbon, and Elealeh, and Kirjathaim,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 21:26",
+        "Joshua 13:17",
+        "Isaiah 15:4"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The record turns from Gad to Reuben, naming Heshbon, Elealeh, and Kirjathaim. Heshbon had been Sihon's royal city, and the earlier request singled it out as part of the attractive eastern country. Reuben's work makes a former seat of Amorite power usable for Israelite households. Elealeh lies in its vicinity, while Kirjathaim belongs to the broader plateau district. The three towns indicate that Reuben receives more than scattered pasture; it has places of settled communal life.\n\nAs with Gad's cities, 'built' need not mean that no structures existed before. War could leave towns needing repair, walls needing strength, and homes needing occupants. The narrative records these changes without lingering over construction methods. Reuben's warriors still owe service west of the river; therefore the rebuilding does not close the story of their obligation. It is one part of receiving an inheritance under the Lord's rule. Later shifts in control over Heshbon remind us that the peace of a town is never secured by walls alone. Covenant fidelity and mutual help remain essential to the people who live in the land.\n\nHeshbon's history under Sihon gives Reuben's rebuilding a particular significance. A city that once controlled surrounding lands now serves a people who attribute victory to the Lord. Its use will change again in later centuries, so the present allotment should be read within Israel's immediate story rather than as a guarantee of permanent political control. Faithfulness cannot be reduced to holding a town indefinitely. This city had already appeared in Israel's song of victory over Sihon (21:27-30). Its inclusion now turns a remembered conquest into the practical labor of making room for families. The change from royal stronghold to tribal town is concrete evidence that the eastern grant has entered Israel's common life.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "חֶשְׁבּוֹן (Heshbon) — Heshbon",
+          "explanation": "Formerly Sihon's capital, Heshbon now appears among Reuben's towns. Its changing place in later territorial accounts reflects the contested history of the east-bank district.",
+          "scriptureReferences": [
+            "Numbers 21:26",
+            "Joshua 13:17"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 32:38",
+      "bibleText": "And Nebo, and Baal-meon, (their names being changed,) and Shibmah: and gave other names unto the cities which they builded.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 23:13",
+        "Joshua 13:17",
+        "Jeremiah 48:23"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The Reubenite list adds Nebo, Baal-meon, and Shibmah. The parenthetical note that names were changed draws attention to the religious associations of some inherited place names. Baal-meon preserves the name of Baal, and Nebo also recalls a foreign deity. Renaming could mark a break with the worship associated with those names, though the older forms persisted in later records. Israel may live in a conquered town without adopting its former gods.\n\nThe verse does not supply every replacement name, and later biblical passages sometimes continue to use familiar names for identification. Its concern is the direction of loyalty as Reuben settles. A grant from the Lord cannot be received as permission to blend covenant worship with the cults of the region. Shibmah, already present in the opening petition under a slightly different spelling, later becomes known for its vineyards. Together the towns show that the east-bank inheritance included varied settled places, not pasture alone. The outward work of naming and rebuilding raises an inward question: whose authority will shape the life established there?\n\nThe note about names stands close to the command in the next chapter to remove Canaanite images and high places (33:52). Israel's settlement involves more than repairing roofs and walls. Its households must also decide what forms of worship and memory will be carried into their new towns. Changing a name cannot alone purify a people, but it can mark refusal to honor a rival god in their common speech.\n\nThe continued use of old names elsewhere cautions against claiming more than the sentence says. The text signals a deliberate concern about religious identity; it does not provide a full account of how every inhabitant used each name thereafter. The lasting measure of the settlers' loyalty lies in worshiping the Lord who gave them the land.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "בַּעַל מְעוֹן (Ba'al Me'on) — Baal-meon",
+          "explanation": "This place name contains the title of Baal. The note about changed names indicates concern over religious associations, although familiar older names could remain in geographical usage afterward.",
+          "scriptureReferences": [
+            "Exodus 23:13",
+            "Joshua 13:17"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 32:39",
+      "bibleText": "And the children of Machir the son of Manasseh went to Gilead, and took it, and dispossessed the Amorite which was in it.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 26:29",
+        "Joshua 17:1",
+        "Deuteronomy 3:15"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The descendants of Machir, a Manassite clan, now move into Gilead, take it, and drive out the Amorites there. This action helps explain why half of Manasseh was included in Moses' eastern grant. The name Gilead can refer broadly to the country east of Jordan, but here it likely points more particularly to a northern tract that still required occupation. The land had been assigned in verse 33; its specific districts still had to be secured.\n\nThe record gives Manasseh a distinct role rather than treating it as a late addition to the story of Gad and Reuben. The Machirites participate in the work by which their territory becomes habitable. Their success does not cancel the Lord's gift; it shows how that gift is entered through the tasks set before the people. The displacement of Amorite inhabitants belongs to Israel's particular conquest setting and is not a command for later believers to take land by force. The enduring lesson here concerns faithful participation in what God has assigned, within the story's own historical covenant.\n\nThe clan name appears earlier in the census of Manasseh (26:29), so its presence here connects the numbered people with a particular inheritance. Israel's lists are moving toward homes. The Machirites do not remain only an entry in a census; they take and inhabit a district. Numbers repeatedly joins the ordering of a people to the places in which that people will serve God. That move from count to dwelling is one of the book's larger movements. Early chapters number Israel for service; later chapters place tribes and families in relation to the inheritance. The Machirites' action belongs to this transition, as a named clan begins to occupy a place within the Lord's promised future.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מָכִיר (Makhir) — Machir",
+          "explanation": "Machir names a branch of Manasseh's descendants, not necessarily a single man still living at this point. The clan's capture of Gilead explains its place in the eastern allotment.",
+          "scriptureReferences": [
+            "Numbers 26:29",
+            "Joshua 17:1"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 32:40",
+      "bibleText": "And Moses gave Gilead unto Machir the son of Manasseh; and he dwelt therein.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 3:15",
+        "Joshua 17:1",
+        "Numbers 32:39"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses gives Gilead to Machir after the account of the clan's conquest, and the text states that they dwell there. Grant, action, and residence are brought into one sentence. The wording does not require imagining that the entire east-bank region is assigned twice. Gilead is used with differing breadth in the chapter; here the reference fits the district taken by the Machirites in the preceding verse. Their occupation stands within Moses' wider allocation to eastern Manasseh.\n\nThe statement of dwelling marks a transition from campaign to settled life. Families can build continuity in a place only when land has been allocated and made secure. Yet this security remains part of Israel's common inheritance rather than a separate history. Manasseh will have kin on both sides of Jordan, making the tribe itself a reminder that the river need not divide the Lord's people. The verse's restraint is instructive: it records a particular grant and residence without turning the clan's achievement into a claim of independence from the God and community who gave the land meaning.\n\nThe sequence also guards against treating conquest as a private title deed. Machir takes the district, but Moses gives it within the wider tribal allocation. Their courage and labor matter, yet the land is received through Israel's common order under the Lord. That balance resembles the agreement with Gad and Reuben: human work is required, while the right to dwell is recognized as part of God's gift to his people. The statement is concise because the preceding verse already told how the district was won. Its new emphasis is authorization and residence. The clan may now call Gilead home without presenting its conquest as an independent claim outside Moses' distribution. Such order protects relations among neighboring Israelite families and gives the eastern Manassites a recognized place alongside the tribes settled across the river.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיֵּשֶׁב (vayyeshev) — and he dwelt",
+          "explanation": "The verb marks settled residence following conquest and allotment. In this context it describes a Manassite clan establishing a home in its granted Gilead district.",
+          "scriptureReferences": [
+            "Deuteronomy 3:15",
+            "Joshua 17:1"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 32:41",
+      "bibleText": "And Jair the son of Manasseh went and took the small towns thereof, and called them Havoth-jair.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 3:14",
+        "Joshua 13:30",
+        "1 Kings 4:13"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Jair, another figure associated with Manasseh, takes a group of small towns and calls them Havoth-jair, 'the villages of Jair.' The term points to a network of settlements rather than a single fortified city. Their appearance broadens the picture of Manasseh's eastern occupation beyond Machir's Gilead grant. Land inheritance reaches villages and households that a summary of former kingdoms could easily leave unseen.\n\nNaming the towns after Jair records the memory of the one who led their capture, but the narrative does not make his name the source of Israel's right to the land. The larger sequence remains the Lord's gift, Moses' allotment, and the work of occupation. Later passages remember the villages, though their number and extent are described in different settings. What matters here is that eastern Manasseh becomes a lived network of communities. The account of one man's action closes toward the everyday life of families who will inhabit those places, worship the Lord, and remain connected to Israel across the river.\n\nThese villages stand apart from the fortified towns listed for Gad. The range of settlement types shows that eastern Manasseh's territory was not a uniform expanse. Small communities required roads, pasture, and relationships with neighboring towns. The brief record preserves their place in Israel's story even though it gives no names of the families who would live in each village. Later memory preserves Jair's villages in more than one setting, but this verse concentrates on the first establishment of the group named for him. Small towns can be as important to an inheritance as famous capitals. They provide places where children are raised, harvests stored, and covenant worship practiced through ordinary weeks. The detail also widens the chapter's close: after the major tribes receive land, smaller family groups still enter the account. Israel's promised future is filled out through such particular communities, each dependent on the Lord's faithfulness and the people who keep their word.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "חַוֹּת יָאִיר (Chavvot Ya'ir) — Havoth-jair",
+          "explanation": "The expression means Jair's villages or settlements. It identifies a cluster of small towns associated with his conquest and later remembered in accounts of eastern Manasseh.",
+          "scriptureReferences": [
+            "Deuteronomy 3:14",
+            "Joshua 13:30"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 32:42",
+      "bibleText": "And Nobah went and took Kenath, and the villages thereof, and called it Nobah, after his own name.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Judges 8:11",
+        "1 Chronicles 2:23",
+        "Joshua 13:30"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Nobah takes Kenath and the surrounding villages, then gives the chief place his own name. The chapter closes with another specific act of occupation, not with a broad statement that the whole promise is complete. Kenath lay farther into the eastern region, and its villages show that the grant in verse 33 included more than the well-known towns of Gad and Reuben. Manassite families were establishing themselves across a varied landscape.\n\nA personal name at the end of the list should not eclipse the chapter's governing question. Moses has permitted an eastern inheritance because the tribes pledged to serve the rest of Israel before returning home. The towns of Nobah, Jair, Machir, Reuben, and Gad all stand within that shared covenant story. Their possession remains a gift from the Lord to a people whose members owe one another fidelity. Joshua's later account of the eastern troops returning after the western tribes gain rest supplies the narrative completion that this chapter anticipates. The final place name thus leaves the reader looking beyond settlement toward a promise kept.\n\nNobah's act of renaming resembles Jair's, though the two notices concern different settlements. The last line is spare: it tells of capture, neighboring villages, and a new name. It does not say that every danger beyond the Jordan has passed. Israel's future will still require faithfulness to the Lord and care for its bonds across the river, just as the negotiation at the beginning of the chapter required. The name Nobah honors the conqueror in the local record, yet it is set inside a chapter whose repeated phrase is 'before the LORD.' No leader's name can replace the source of Israel's inheritance. The last town may bear a human name, but the moral center of the story remains the Lord's gift and the obligation to share its cost with brothers across the Jordan.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "קְנָת (Qenath) — Kenath",
+          "explanation": "Kenath is the town taken by Nobah with neighboring villages. Its naming at the end of the chapter extends the settlement record into eastern Manasseh's territory.",
+          "scriptureReferences": [
+            "Judges 8:11",
+            "1 Chronicles 2:23"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    }
+  ],
+  "symbols": [],
+  "charts": [],
+  "images": [],
+  "crossReferences": [
+    "Numbers 14:20-35",
+    "Numbers 21:21-35",
+    "Deuteronomy 3:12-20",
+    "Joshua 1:12-18",
+    "Joshua 4:12-13",
+    "Joshua 22:1-9"
+  ],
+  "relatedConnections": [
+    {
+      "sourceText": "Numbers 32:6-15",
+      "relatedText": "Numbers 13:25-14:35",
+      "sources": []
+    },
+    {
+      "sourceText": "Numbers 32:20-23",
+      "relatedText": "Joshua 1:12-18",
+      "sources": []
+    },
+    {
+      "sourceText": "Numbers 32:27-32",
+      "relatedText": "Joshua 22:1-9",
+      "sources": []
+    }
+  ],
+  "teachingNotes": {
+    "openingQuestion": "When may a reasonable plan for one household place an unfair burden on the rest of God's people?",
+    "mainPoint": "A gift of land becomes a faithful inheritance only when the recipients keep their word before God and serve their brothers.",
+    "keyVerses": [
+      "Numbers 32:6",
+      "Numbers 32:18",
+      "Numbers 32:22-23",
+      "Numbers 32:31"
+    ],
+    "importantTerms": [
+      "Gilead",
+      "inheritance",
+      "discourage",
+      "before the LORD",
+      "guiltless",
+      "fenced cities"
+    ],
+    "discussionQuestions": [
+      "Why does Moses connect the new request to the failure at Kadesh?",
+      "What changes when the tribes promise to cross armed with Israel?",
+      "Why does Moses frame their obligation as one owed to both the Lord and Israel?",
+      "How do the later instructions to Eleazar and Joshua protect the agreement?",
+      "What does Joshua 22 show about the completion of their pledge?"
+    ],
+    "commonMisunderstandings": [
+      "The initial request does not by itself prove that Reuben and Gad intended to abandon Israel; their final sentence was dangerously unclear.",
+      "The warning that sin will find a person concerns this specific pledge and should not be treated as a promise that every hidden wrongdoing becomes publicly known at once.",
+      "The eastern tribes' settlement did not exempt them from the common work of receiving God's gift."
+    ],
+    "emphasis": "Follow the movement from Moses' justified fear, through the tribes' clarified commitment, to a public condition that joins possession with service.",
+    "closingAppeal": "Receive God's provision gratefully, keep the promises made before him, and help others reach the good he has promised them."
+  },
+  "evangelisticNotes": {
+    "mainDoctrinalTheme": "God gives an inheritance by grace and forms a people whose trust in him bears fruit in faithful, mutual service.",
+    "keyBibleTexts": [
+      "Numbers 32:20-23",
+      "Joshua 22:1-4",
+      "Ephesians 2:8-10",
+      "Hebrews 4:8-11"
+    ],
+    "flow": [
+      "God had given Israel victory and a promised destination.",
+      "Fear and self-interest could turn one group's opportunity into another group's burden.",
+      "The tribes pledged to stand with their brothers before the Lord.",
+      "God's gift called for faithful action, just as salvation in Christ forms people ready for good works.",
+      "Christ brings his people toward the lasting rest to which Israel's inheritance pointed."
+    ],
+    "simpleIllustrations": [
+      "A family that reaches shelter first still helps those crossing the difficult path behind them.",
+      "A signed promise becomes credible when its maker returns to carry out the work."
+    ],
+    "appealQuestion": "Will you trust Christ for the inheritance he promises and let that trust move you to serve his people?",
+    "cautions": [
+      "Do not make military conquest a model for coercion in Christian mission.",
+      "Do not treat east of the Jordan as proof that some believers are outside God's grace.",
+      "Do not confuse obedient service with earning the gift God first provides."
+    ],
+    "sources": []
+  },
+  "reflectionQuestions": [
+    "Where might my plans ask others to carry a cost that I should share?",
+    "Have I made a promise to God or people that still needs patient fulfillment?",
+    "How does fear from an earlier failure shape the way I hear a new proposal?",
+    "Whose progress toward God's good gift can I support this week?",
+    "Am I more eager to secure my own place than to see the whole community established?"
+  ],
+  "sources": []
+}

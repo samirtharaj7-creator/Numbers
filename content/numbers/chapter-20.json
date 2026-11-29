@@ -1,0 +1,1556 @@
+{
+  "chapterNumber": 20,
+  "title": "Water, Boundaries, and Farewell",
+  "summary": "At Kadesh, God gives water despite disobedience, Edom denies passage, and Aaron’s priesthood passes to Eleazar before his death.",
+  "historicalContext": "The congregation stands near the end of its long wilderness sojourn. Kadesh lies by the southern approaches to Canaan and near Edomite territory, a place associated with the earlier refusal to trust God after the spies returned. The “first month” is named without a year, while Aaron’s death later in the chapter is dated elsewhere to the fifth month of the fortieth year after the exodus (Numbers 33:38). Water for a large camp and its animals is an urgent need in this dry country. Edom, descended from Esau, occupies land Israel is forbidden to seize, so a request for transit must be made to its king. Miriam’s burial and Aaron’s death show the passing of the generation that led Israel out of Egypt, while Eleazar’s investiture ensures that sanctuary ministry continues.",
+  "literaryContext": "After the purification instructions of chapter 19, the narrative returns to the journey and compresses decades of wandering into a sequence of decisive events at the border. Miriam dies at the opening; Aaron dies at the close. Between them the water crisis exposes unbelief in both congregation and leaders. The earlier rock episode in Exodus 17 supplies a deliberate comparison, but here the Lord orders speech rather than a strike. The name Meribah recalls the dispute and the Lord’s public vindication of His holiness. The negotiation with Edom then shifts the test from an internal quarrel to restraint before an armed neighbor. Israel leaves Kadesh by a longer route, and the transfer of Aaron’s garments to Eleazar makes continuity of priestly service visible. Paul’s account of the wilderness Rock and Hebrews’ contrast between mortal priests and Christ’s enduring priesthood illuminate the chapter without replacing its historical movement.",
+  "themes": [
+    "God’s provision for a thirsty people",
+    "Faith expressed through exact obedience",
+    "The holiness of God before the congregation",
+    "Restraint at a neighbor’s border",
+    "The passing of wilderness leaders",
+    "Priestly service beyond one generation"
+  ],
+  "outline": [
+    {
+      "range": "20:1-6",
+      "title": "Loss and Thirst at Kadesh",
+      "summary": "Miriam dies, and a water shortage leads the congregation to accuse Moses and Aaron, who seek the Lord at the sanctuary."
+    },
+    {
+      "range": "20:7-13",
+      "title": "Water from the Rock and Judgment",
+      "summary": "God commands speech to the rock; Moses strikes it, water flows abundantly, and both leaders are barred from bringing Israel into Canaan."
+    },
+    {
+      "range": "20:14-21",
+      "title": "Edom Refuses the Highway",
+      "summary": "Moses appeals to kinship and promises peaceful transit, but Edom threatens force and Israel turns away."
+    },
+    {
+      "range": "20:22-29",
+      "title": "Aaron’s Death and Eleazar’s Succession",
+      "summary": "At Mount Hor, Aaron’s priestly garments pass to Eleazar before Aaron dies, and the congregation mourns him."
+    }
+  ],
+  "verses": [
+    {
+      "verse": "Numbers 20:1",
+      "bibleText": "Then came the children of Israel, even the whole congregation, into the desert of Zin in the first month: and the people abode in Kadesh; and Miriam died there, and was buried there.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 13:26",
+        "Numbers 33:38",
+        "Exodus 15:20-21",
+        "Micah 6:4"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The whole congregation arrives in the wilderness of Zin and stays at Kadesh, near the southern approach to Canaan. “The first month” gives a season without naming a year. Aaron's death later in this chapter is dated to the fortieth year elsewhere (Numbers 33:38), so the events belong near the close of the wandering. Kadesh had already been associated with Israel's refusal to enter the land. Returning there brings the story back to the place where fear once prevailed over God's promise.\n\nMiriam dies and is buried there. The record is strikingly brief for the woman who watched over the infant Moses, led Israel's song after the sea crossing, and later received correction for challenging his leadership. Her death is neither explained as punishment here nor surrounded by an invented account of her final words. It marks the passing of the generation that left Egypt. Even the most familiar leaders cannot carry the people all the way into the promise.\n\nThe placement of this notice before the water crisis adds human weight to what follows. Moses and Aaron face another public dispute soon after losing their sister. Grief does not excuse their later disobedience, yet the narrative lets readers see how weariness and loss can surround a moment of severe testing. The promise rests on the Lord who outlives His servants; His faithfulness does not end at a grave in Kadesh. The close of Miriam’s life is reported without a named successor, unlike Aaron’s death at the end of the chapter. Her earlier prophetic song remains in Israel’s memory, yet the story now follows the community she helped lead. God’s purpose is larger than any one voice. No monument or prolonged lament is recorded for Miriam here. The brevity gives the next crisis an abrupt beginning, as though ordinary camp needs press upon Israel before grief has fully settled.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "קָדֵשׁ (qadesh) — Kadesh",
+          "explanation": "The place name is associated with holiness, although its occurrence here is geographical. Israel had previously reached Kadesh before the failed response to the spies, and now approaches the land again from this region. The name should not be made into an allegory for Miriam’s death.",
+          "scriptureReferences": [
+            "Numbers 13:26",
+            "Deuteronomy 1:46"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 20:2",
+      "bibleText": "And there was no water for the congregation: and they gathered themselves together against Moses and against Aaron.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 17:1-3",
+        "Numbers 14:2",
+        "Psalm 95:8-9",
+        "1 Corinthians 10:10-11"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "A lack of water brings the congregation into immediate danger. People and livestock cannot survive indefinitely in the dry country around Kadesh. The text does not ridicule the need itself. It describes how the people respond: they gather “against Moses and against Aaron.” A practical crisis becomes organized opposition to the two leaders through whom God has guided them.\n\nThis scene recalls the earlier shortage at Rephidim, where Israel quarreled with Moses and questioned the Lord's presence (Exodus 17:1–7). Yet the two events are distinct. The first occurred near the beginning of the journey; this one comes close to its end. Memory of a previous deliverance should have furnished grounds for prayer and expectation. Instead, the old pattern of accusation survives the passing of years.\n\nThe Lord will give water even after the assembly speaks wrongly. His provision will answer a real need without endorsing the revolt. That distinction matters throughout the chapter: God's mercy to the thirsty does not cancel His concern for trust and obedience. Later Scripture treats the wilderness complaints as a warning against hardening the heart under pressure. A community may have a legitimate need and still bring that need to its leaders in a faithless way. The gathering is described as an action against both brothers, though the speech that follows singles out Moses. Aaron shares the strain of the confrontation and later shares responsibility for the failed response. The crisis is communal from its beginning; no private solution will suffice.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מַיִם (mayim) — water",
+          "explanation": "Water here is an ordinary necessity for the whole camp, including the animals. The earlier crisis at Rephidim also concerned drinking water, but God’s instructions to Moses will differ in this event. The concrete need should remain visible when assessing the people’s response.",
+          "scriptureReferences": [
+            "Exodus 17:1",
+            "Numbers 20:8"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 20:3",
+      "bibleText": "And the people chode with Moses, and spake, saying, Would God that we had died when our brethren died before the LORD!",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 16:32-35",
+        "Numbers 16:46-50",
+        "Exodus 17:2-3",
+        "1 Corinthians 10:10"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The people's quarrel now takes the form of a wish for death. “Would God that we had died when our brethren died before the LORD” points back to the judgments that followed rebellions in the wilderness, especially the disaster associated with Korah. Their words reveal how sharply thirst has narrowed their judgment. They imagine sudden death preferable to waiting for help, although Moses and Aaron had interceded when judgment threatened the congregation.\n\n“Chode” describes contention, stronger than a simple request for assistance. The people direct their distress toward Moses as though he were the cause of their plight. Earlier generations had voiced almost the same charge when water ran out. The repetition shows that a change of place or generation by itself does not heal unbelief.\n\nThe reference to deaths “before the LORD” is especially sobering. They remember that God acted in the camp, yet they turn that memory into a bitter complaint rather than an appeal to His mercy. The New Testament calls believers to learn from such examples, because pressure can make even a delivered people speak as though divine help were impossible. Their fear is understandable; their wish to have perished under judgment is a grave misreading of the mercy that has kept them alive.\n\nTheir wish also reveals a distorted comparison between two kinds of suffering. Those who died in rebellion had not found a better path; the survivors had been spared and still stood within reach of the promised land. A moment of thirst made the life they had been given seem worthless. Scripture refuses to romanticize the dead as fortunate simply because the living are afraid. The right response to a frightening need would have been to seek the Lord who had preserved them through previous dangers.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיָּרֶב (vayyarev) — and he strove",
+          "explanation": "The verb behind “chode” denotes a dispute or quarrel. Its use at the earlier water crisis helps link the episodes, while the locations and commands distinguish them. Here the grievance has turned into an accusatory confrontation with Moses.",
+          "scriptureReferences": [
+            "Exodus 17:2",
+            "Numbers 20:13"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 20:4",
+      "bibleText": "And why have ye brought up the congregation of the LORD into this wilderness, that we and our cattle should die there?",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 16:3",
+        "Exodus 17:3",
+        "Numbers 20:8",
+        "1 Peter 5:2-3"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The speakers call themselves “the congregation of the LORD,” a true covenant designation used here to support a false accusation. They claim Moses and Aaron have brought God's own assembly into the wilderness to die. Their cattle are included because the danger reaches the whole camp and its means of survival. The concern is concrete, yet the charge assigns destructive intent to leaders who have repeatedly pleaded for them.\n\nMoses did not invent the route. The journey from Egypt and the long discipline of the wilderness belong to God's dealings with Israel. By addressing the leaders alone, the people avoid the harder question of how to trust the Lord in a place He has allowed them to reach. At Rephidim their fathers had asked a similar question, even after seeing rescue at the sea and receiving manna.\n\nThe phrase “congregation of the LORD” also sharpens the responsibility of Moses and Aaron. They must serve these people as God's people, even when the people are combative. Their answer must disclose the Lord's character rather than their own frustration. The later failure at the rock becomes more serious because the audience belongs to Him. Christian leadership likewise cannot treat an exasperating congregation as personal property or answer need with a display of wounded authority. The accusation is especially painful because the leaders had previously stood between this same congregation and destruction. The people’s words reverse the facts of that intercession. Their naming of the Lord keeps the covenant language on their lips while suspicion governs their judgment. Later God will explicitly tell the two leaders to give water to this very congregation. The Lord accepts the duty of care embedded in the people’s title while rejecting the accusation that His servants led them out to die. The leaders must learn to make that divine care visible even when the people’s language is unfair.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "קְהַל יְהוָה (qehal YHWH) — congregation of the LORD",
+          "explanation": "The designation identifies the assembly as belonging to the Lord. In this complaint it is used to accuse Moses and Aaron, but it also anticipates God’s command that they provide water to the congregation. The people’s status does not make their accusation true.",
+          "scriptureReferences": [
+            "Numbers 16:3",
+            "Numbers 20:8"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 20:5",
+      "bibleText": "And wherefore have ye made us to come up out of Egypt, to bring us in unto this evil place? it is no place of seed, or of figs, or of vines, or of pomegranates; neither is there any water to drink.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 3:7-8",
+        "Numbers 13:23",
+        "Deuteronomy 8:2-4",
+        "John 4:10"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The complaint widens from the immediate water shortage to the whole exodus. Israel describes Egypt as the place from which Moses and Aaron “made us” come, as though deliverance from bondage had been a human mistake. The wilderness is called an “evil place” because it lacks seed, figs, vines, pomegranates, and drinking water. The list names the cultivated abundance they hope to find in Canaan, especially the fruits the spies had once brought back. They judge a stage of the journey by the conditions promised for its destination.\n\nNo one could grow those crops in the present camp, and the thirst was real. Yet their account omits slavery, God's acts of rescue, and His daily provision. Fear edits memory. The very gifts intended to draw them onward become grounds for blaming God because they have not arrived yet.\n\nThe contrast between the wilderness and the land is deliberate in the narrative. The Lord has promised a fruitful inheritance, but the route to it exposes whether His people will rely on Him when familiar resources are absent. Jesus later identifies Himself as the giver of living water. That connection does not turn the figs and vines into symbols; it locates lasting provision in the same faithful God who was able to sustain a thirsty camp on the way to a real land.\n\nThe listed fruits carry the memory of an earlier visit to Canaan. The spies had returned with evidence that the land could sustain them, but the people had then refused to enter it. Now the absence of those fruits at Kadesh becomes an indictment of Moses. The narrative does not erase their responsibility for the intervening years. Their language exposes a desire for the benefits of the promise without the trust required to receive it.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "זֶרַע (zera‘) — seed",
+          "explanation": "Here “seed” refers to grain or the possibility of cultivation, one item in the people’s list of absent agricultural goods. The word does not carry a messianic sense in this context. Their complaint measures the wilderness against the fertility promised for Canaan.",
+          "scriptureReferences": [
+            "Numbers 13:20",
+            "Deuteronomy 8:7-8"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 20:6",
+      "bibleText": "And Moses and Aaron went from the presence of the assembly unto the door of the tabernacle of the congregation, and they fell upon their faces: and the glory of the LORD appeared unto them.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 14:5",
+        "Numbers 16:22",
+        "Numbers 16:42",
+        "Psalm 99:6"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses and Aaron withdraw from the assembly to the entrance of the tent of meeting. They fall on their faces, the posture they have taken in earlier crises when the community faced grave danger. Their movement changes the direction of the dispute: the leaders seek God rather than attempting to overpower a threatening crowd. The sanctuary remains the place where Israel's future is decided.\n\nThe glory of the Lord appears. In previous confrontations that visible presence warned of judgment, yet here the divine response will be an instruction to supply water. Glory and mercy meet in the same scene. God has heard a quarrelsome congregation and has not ceased to care for its thirst. Moses and Aaron must now carry His word back to the people faithfully. Their kneeling is admirable, but it will not guarantee that their next actions are obedient. Scripture does not treat a spiritual posture as a substitute for hearing and following the command that follows. The contrast between verse 6 and verses 10–11 is therefore painful: the men who sought refuge before the Lord will soon speak with an anger that obscures Him. The scene prepares the reader to judge the event by God's revealed instruction, not by the apparent success of obtaining water.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "פֶּתַח אֹהֶל מוֹעֵד (petach ohel mo‘ed) — door of the tabernacle of the congregation",
+          "explanation": "The phrase names the entrance of the tent where God met His appointed servants. Moses and Aaron go there in response to the confrontation, and the Lord’s glory appears. The location emphasizes dependence on revelation at a moment when human authority is being challenged.",
+          "scriptureReferences": [
+            "Exodus 29:42-43",
+            "Numbers 16:42"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 20:7",
+      "bibleText": "And the LORD spake unto Moses, saying,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 20:6",
+        "Numbers 20:8",
+        "Exodus 17:5-6",
+        "1 Corinthians 10:4"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "From the glory that has appeared, the Lord speaks to Moses. The brief sentence marks the decisive turn of the episode. The question is no longer what the crowd demands or what its leaders feel; God's instruction will define the proper response. He neither asks Moses to punish the people nor leaves the water shortage unresolved.\n\nThe wording resembles the many introductions to divine speech throughout Numbers, but its position matters. It comes after the leaders have fallen before the sanctuary and before Moses takes the rod. The scene tests whether a servant who receives a command under pressure will transmit God's character in public. The command will be precise enough to make Moses' later deviation visible.\n\nThe Lord's willingness to speak amid contention is itself an act of covenant patience. Israel's survival has depended on guidance from Him at every stage. A Christian reading sees the same pattern of undeserved provision in Christ, the spiritual Rock from whom the people drank according to Paul. That later witness does not erase the historical event. It heightens the need to listen carefully to what God actually said at this particular rock.\n\nA short divine speech formula can be easy to pass over, but the story depends on it. The Lord’s command is not hidden in an omen to be interpreted later. It will be spoken plainly enough to compare with what Moses does. When the judgment comes, the reader already has the standard by which to understand it. God has taken the initiative to guide His servants through a crisis that could have been answered in anger. The instruction is also mercifully suited to the situation. It does not ask Moses to answer every accusation point by point or to prove himself before an angry crowd. One obedient act before the rock would have directed attention to God and supplied the needed drink. In this way the Lord opens a path through both the material shortage and the dispute over leadership.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיְדַבֵּר יְהוָה (vayedabber YHWH) — and the LORD spake",
+          "explanation": "The usual formula introduces divine instruction rather than Moses’ own judgment. Its importance here lies in the specific command that follows: the leaders are accountable for carrying out what the Lord says before the gathered assembly.",
+          "scriptureReferences": [
+            "Numbers 4:1",
+            "Numbers 20:8"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 20:8",
+      "bibleText": "Take the rod, and gather thou the assembly together, thou, and Aaron thy brother, and speak ye unto the rock before their eyes; and it shall give forth his water, and thou shalt bring forth to them water out of the rock: so thou shalt give the congregation and their beasts drink.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 17:5-6",
+        "Numbers 17:10",
+        "Psalm 78:15-16",
+        "1 Corinthians 10:4"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "God tells Moses to take the rod and gather the people with Aaron. Both leaders are to speak to the rock “before their eyes.” The act is public because the people need to recognize the Lord as the source of the water. The rod recalls divine authority and earlier wonders, but the present command is speech, not a blow. At Horeb Moses had been told to strike a rock. Similar circumstances do not authorize him to repeat an old instruction when God has given a new one.\n\nThe promised result is generous: the rock will yield water for the congregation and its beasts. God addresses the same practical need the people had described, including the livestock. Nothing in the command suggests that He is reluctant to help or that His provision must be forced from Him. The leaders' role is to trust His word in front of a skeptical assembly.\n\nPaul later says that Israel drank from a spiritual Rock and identifies that Rock with Christ. His reading locates the ultimate source of wilderness provision in the Lord who accompanied His people. It does not require every physical feature of this rock to carry a separate symbolic meaning. The immediate test remains simple and searching: will God's representatives let His word, rather than their anger or their staff, display His power and holiness? The command also includes Aaron by name. His later sentence cannot be dismissed on the ground that Moses alone held the staff. Together they were to stand before Israel and address the rock. Their shared office called for a shared public witness to the Lord’s sufficiency. The phrase “before their eyes” explains why manner matters. The congregation will see the leaders act and draw conclusions about the God they claim to serve. Moses is called to embody trust where the people have shown suspicion. The miracle is designed as a lesson in whose word can create abundance in a barren place.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וְדִבַּרְתֶּם (vedibbartem) — and speak ye",
+          "explanation": "The plural verb addresses Moses and Aaron together. Their appointed action is to address the rock in the people’s sight, while the Lord promises the resulting water. That difference from the earlier command to strike at Horeb is central to the judgment in verse 12.",
+          "scriptureReferences": [
+            "Exodus 17:6",
+            "Numbers 20:12"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 20:9",
+      "bibleText": "And Moses took the rod from before the LORD, as he commanded him.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 17:10",
+        "Exodus 4:20",
+        "Exodus 17:5-6",
+        "Numbers 20:11"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses takes the rod “from before the LORD” just as he was told. The phrase locates it in the sanctuary setting and associates it with divine authority. Numbers has already described Aaron's budding rod as kept before the testimony; the narrative here does not explicitly settle which staff Moses took. The next verse calls it “his rod.” The identity of the object is less important than its place in the sequence of obedience and disobedience.\n\nSo far Moses has followed the command. The verse is deliberately spare, allowing the reader to expect that the gathering and speaking will follow in the same manner. Its “as he commanded him” makes the later striking sharper: the failure does not arise from ignorance of the instruction. A faithful beginning can still be spoiled by an angry final act.\n\nThe rod had been associated with judgment in Egypt and provision at Horeb. Neither history gives it independent power. The Lord who commands its use remains free to command a different action on a later day. This matters beyond Moses' case. Familiar forms of service can become a refuge from present obedience when a servant assumes that yesterday's success establishes today's will of God. Here the narrative keeps the rod in Moses' hand while placing the decisive authority in the word he has just heard. The words “from before the LORD” connect the object with the sanctuary rather than with any private store of strength. Taking it was commanded, but wielding it as Moses later did was not. The narrative asks the reader to notice that distinction before the public assembly is gathered. That expectation is part of the verse’s force. A small act of compliance can place a servant at the edge of a greater test. The staff has been fetched; the harder task will be to let God’s spoken promise govern Moses’ words and hands before the crowd.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הַמַּטֶּה (hammatteh) — the rod",
+          "explanation": "The definite noun identifies a known staff, while “from before the LORD” points to its location in the sacred setting. The text does not require certainty about whether it is Moses’ staff or Aaron’s stored rod. In either case, it carries no power apart from the Lord’s command.",
+          "scriptureReferences": [
+            "Numbers 17:10",
+            "Exodus 4:20"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 20:10",
+      "bibleText": "And Moses and Aaron gathered the congregation together before the rock, and he said unto them, Hear now, ye rebels; must we fetch you water out of this rock?",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 20:8",
+        "Psalm 106:32-33",
+        "Numbers 27:14",
+        "James 3:1"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses and Aaron gather the assembly, fulfilling that part of the instruction. Then Moses addresses the people instead of the rock: “Hear now, ye rebels.” The charge is forceful, and the people have indeed quarreled. Yet his speech comes in anger at the very moment when God intended to show patient provision. Psalm 106 remembers that Moses spoke rashly with his lips.\n\n“Must we fetch you water out of this rock?” places Moses and Aaron in the foreground. The Lord had promised to make water come and had told the leaders how to act. Moses' question can suggest that the miracle depends on their power or their willingness. Even if he did not mean to claim divine power, the public wording directs attention away from God. Aaron stands with him and fails to carry out the command to speak to the rock. The point is more than poor temper. Leaders entrusted with God's message can misrepresent Him while rebuking an actual sin. Here righteous concern about rebellion becomes entangled with personal indignation. The holy God was about to give thirsty people water; Moses' tone makes Him sound as exasperated as the prophet. The New Testament's warning that teachers face stricter judgment belongs beside this scene, for public speech can either clarify or obscure the Lord whom a leader serves.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הַמֹּרִים (hammorim) — ye rebels",
+          "explanation": "Moses uses a form related to the verb later applied by God to Moses and Aaron in verse 24. The people have resisted, but the echo exposes how their leaders’ conduct will also become rebellion against a clear word.",
+          "scriptureReferences": [
+            "Numbers 20:24",
+            "Deuteronomy 32:51"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 20:11",
+      "bibleText": "And Moses lifted up his hand, and with his rod he smote the rock twice: and the water came out abundantly, and the congregation drank, and their beasts also.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 17:6",
+        "Numbers 20:8",
+        "Psalm 78:20",
+        "1 Corinthians 10:4"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses raises his hand and strikes the rock twice. God had told him and Aaron to speak to it. The double blow gives visible form to the impatience heard in his words. It also repeats the outward action that had been commanded decades earlier at Horeb, where the Lord did tell Moses to strike. In this event the old precedent cannot replace the present command.\n\nWater nevertheless comes out “abundantly,” enough for the congregation and their animals. The miracle belongs to God's generosity, not to the force of Moses' arm. The people drink because the Lord keeps His care for them even while their leaders fail. A successful visible result therefore cannot be used to prove that every action leading up to it pleased God. Verse 12 will interpret the episode by faith and holiness rather than by the quantity of water.\n\nThis abundance also preserves the mercy of the scene. God does not make a thirsty nation pay for Moses' breach by withholding the gift. Paul can later speak of the wilderness rock in relation to Christ because the Lord's sustaining presence runs through these journeys. The narrative's central irony remains: God supplies exactly what His people need, while those appointed to display His trustworthiness act as though the gift must be extracted by an angry blow.\n\nThe livestock drinking is a small detail with large force. The animals named in the accusation of verse 4 are preserved along with their owners. God’s gift is measured to the full need He had heard. The second strike is therefore especially unnecessary: abundance comes from the Lord’s promise, not from repeated human effort. The scene warns against reading visible success backward as a divine endorsement of the means used to obtain it.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיַּךְ (vayyakh) — and he smote",
+          "explanation": "The verb describes Moses’ physical strike, here repeated twice. Its significance comes from the contrast with the command to speak. In Exodus 17:6 a strike had been ordered; at Kadesh the same action constitutes disobedience.",
+          "scriptureReferences": [
+            "Exodus 17:6",
+            "Numbers 20:8"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 20:12",
+      "bibleText": "And the LORD spake unto Moses and Aaron, Because ye believed me not, to sanctify me in the eyes of the children of Israel, therefore ye shall not bring this congregation into the land which I have given them.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 27:12-14",
+        "Deuteronomy 32:51-52",
+        "Psalm 99:8",
+        "Hebrews 3:18-19"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The Lord addresses Moses and Aaron together and states the offense: “ye believed me not, to sanctify me in the eyes of the children of Israel.” Their failure is described as unbelief expressed in public disobedience. God had promised water through speech to the rock; they substituted an angry address to the people and blows with the rod. Their conduct prevented the assembly from seeing His holiness displayed in the way He had chosen.\n\nThe sentence follows: they will not bring this congregation into the land God has given. The land remains a gift; the promise to Israel is not revoked because its leaders fall. Yet those leaders may no longer complete their assigned task. The severity reflects their conspicuous position. Moses and Aaron stood before the nation as interpreters of God's will, so their misrepresentation of Him could not be treated as a private lapse. Aaron's silence also belongs to their shared responsibility.\n\nThis judgment does not say that a single failure placed Moses beyond God's mercy or prove that long years of faithful service were worthless. Later Scripture remembers him among the faithful, while the narrative insists that grace does not make obedience optional. God's servants are saved and sustained by His mercy, yet they must honor Him as holy before others. The distinction between entering the earthly land and receiving God's final life should not be collapsed. Here the immediate sentence concerns their leadership of Israel into Canaan. The announcement is made after everyone has drunk. Thus the Lord first relieves the physical danger and then names the spiritual wrong. His timing prevents the people’s survival from being confused with an endorsement of their leaders’ conduct. Mercy and correction are both visible. The Lord identifies the inner failure rather than leaving the audience to guess from the outward blow alone. Unbelief had a public shape. It kept the assembly from receiving the intended witness to His holiness.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "לְהַקְדִּישֵׁנִי (lehaqdisheni) — to sanctify me",
+          "explanation": "The verb means to treat or present the Lord as holy. In this setting it concerns a public act before Israel: trusting His command would have displayed His distinct authority and faithfulness. Moses and Aaron’s contrary action obscured that witness.",
+          "scriptureReferences": [
+            "Leviticus 10:3",
+            "Numbers 20:13"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 20:13",
+      "bibleText": "This is the water of Meribah; because the children of Israel strove with the LORD, and he was sanctified in them.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 17:7",
+        "Deuteronomy 32:51",
+        "Psalm 95:7-8",
+        "Hebrews 3:7-9"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The place receives the name Meribah, recalling the people's strife. They had argued with Moses, yet the account says they “strove with the LORD.” Resistance to His appointed guidance had become resistance to Him. The name preserves a warning in Israel's geography, much as the earlier water dispute at Rephidim had done. This is a second Meribah episode, distinguished by Kadesh and by God's command to speak to the rock.\n\nThe closing words say that the Lord “was sanctified in them.” Moses and Aaron had failed to sanctify Him before Israel; God nevertheless made His holiness known. He provided water by His own power and judged His leaders for obscuring that power. The people received mercy, while no office or long history of service placed the leaders above His word. Holiness here is neither mere severity nor mere display. It is seen in God's faithful provision and in His refusal to let human pride claim the gift.\n\nPsalm 95 later calls hearers not to harden their hearts as at Meribah. That use brings the wilderness event into the present life of faith: those who have heard God's voice are responsible to respond. The memory of strife can therefore become an invitation to trust the Lord whose holiness stands firm even when both the assembly and its leaders fail.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מְרִיבָה (merivah) — strife",
+          "explanation": "The place name grows from the language of quarreling used earlier in the account. Exodus 17:7 applies the same name to another water crisis, while Deuteronomy identifies this one as Meribah at Kadesh. The shared name marks a repeated spiritual pattern, not one identical event.",
+          "scriptureReferences": [
+            "Exodus 17:7",
+            "Deuteronomy 32:51"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 20:14",
+      "bibleText": "And Moses sent messengers from Kadesh unto the king of Edom, Thus saith thy brother Israel, Thou knowest all the travail that hath befallen us:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 25:23-26",
+        "Genesis 36:8-9",
+        "Deuteronomy 2:4-5",
+        "Judges 11:17"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "From Kadesh Moses sends envoys to Edom's king. The narrative moves from a crisis within the camp to a negotiation with a neighboring nation. Israel needs a route toward the promised land, and Edomite territory lies in the way. Moses begins with kinship: “thy brother Israel.” Edom descends from Esau, Jacob's brother. The appeal invokes a family relationship even though the two peoples now have separate lands and rulers.\n\nThe envoys mention the hardship that has befallen Israel. This is a diplomatic opening, asking Edom to hear the request with sympathy. It is also a striking change in tone after the quarrel at the rock. Moses, though sentenced not to bring the people into Canaan, continues to act for their good and seeks peaceful passage rather than forcing a way through. Personal disappointment has not ended his public duty.\n\nThe brother language does not entitle Israel to seize Edom's land. God had given Mount Seir to Esau's descendants, and Deuteronomy expressly forbids Israel to provoke them. Covenant election therefore carries an obligation to respect another people's allotted place. The path to God's promise will require patience and restraint as well as courage. This mission tests whether Israel can accept a boundary it did not choose. Kinship between Jacob and Esau had included conflict, reconciliation, and a later separation of their households. Moses invokes the bond without pretending that the two peoples are one nation. The words seek goodwill from a ruler who still has authority over his own territory.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אֲחִיךָ יִשְׂרָאֵל (achikha yisra’el) — thy brother Israel",
+          "explanation": "The phrase recalls the descent of Israel from Jacob and Edom from Esau. It functions as an appeal for consideration between related peoples, not as a claim that Edom has lost its own territory or right to answer the request.",
+          "scriptureReferences": [
+            "Genesis 25:25-26",
+            "Deuteronomy 2:4"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 20:15",
+      "bibleText": "How our fathers went down into Egypt, and we have dwelt in Egypt a long time; and the Egyptians vexed us, and our fathers:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 46:5-7",
+        "Exodus 1:11-14",
+        "Exodus 2:23-25",
+        "Deuteronomy 26:5-7"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses' message briefly recounts the descent into Egypt, the long residence there, and Egyptian oppression of both ancestors and descendants. The account is compressed because the king of Edom is being asked for passage, not given a full history lesson. Its point is to show a people shaped by suffering who now seeks a peaceful road home.\n\nThe wording reaches back to the beginnings of Israel's life in Egypt. Jacob's household went there during famine; later generations multiplied and endured harsh bondage. By speaking of “our fathers” and “we,” the envoys present continuity across the generations. Those at Kadesh inherit both the memory of affliction and the responsibility to walk faithfully after deliverance.\n\nEarlier in this chapter, the Israelites complained as though coming out of Egypt had been a mistake. Here Moses tells the same history differently. Egypt was a place of oppression from which the Lord rescued them. The contrast shows how memory can either distort present hardship or anchor trust in God's past mercy. The diplomatic account also refrains from threatening Edom with the power that defeated Egypt. Israel asks for a route, allowing the king to respond to kinship and need rather than to intimidation.\n\nThe brief history also locates Israel among the nations. Their ancestors were migrants into Egypt, and their descendants experienced oppression there. They now seek temporary movement through Edom rather than a new home within it. By presenting hardship in this restrained way, Moses asks the king to distinguish a people seeking passage from an invading power. The memory of being mistreated should shape Israel’s own treatment of others, including those who control a road it needs.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיָּרֵעוּ (vayyare‘u) — and they vexed",
+          "explanation": "The verb describes the Egyptians’ harmful treatment of Israel. In this message it supplies the reason for the people’s cry to the Lord in the next verse. The history of oppression is being offered as an appeal for sympathy, without erasing Edom’s separate political position.",
+          "scriptureReferences": [
+            "Exodus 1:13-14",
+            "Deuteronomy 26:6"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 20:16",
+      "bibleText": "And when we cried unto the LORD, he heard our voice, and sent an angel, and hath brought us forth out of Egypt: and, behold, we are in Kadesh, a city in the uttermost of thy border:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 2:23-25",
+        "Exodus 14:19",
+        "Exodus 23:20-23",
+        "Deuteronomy 2:5"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The envoys continue the story from oppression to rescue: Israel cried to the Lord, He heard, sent an angel, and brought them out. The sequence gives God the credit that the complaint in verse 5 had withheld. “Angel” means messenger; in the exodus account the angel of the Lord is closely associated with God's protecting presence. The wording here emphasizes divine initiative without requiring a detailed identification of the messenger from this verse alone.\n\nIsrael is now at Kadesh, near Edom's border. The geographical statement makes the request immediate. A large camp waiting close to another nation's frontier could appear threatening; Moses therefore explains who the people are and why they have come. The history of rescue is joined to a present request for peaceful access. God's hearing of Israel's cry also places the diplomatic appeal within a larger moral world. The Lord attended to an oppressed people when Egypt would not. Edom is being asked to treat those people with consideration rather than repeat a hard refusal. Yet Israel must not turn its experience of deliverance into license to cross an unwilling neighbor's land by force. The God who heard them in Egypt will remain their guide if the requested road is closed.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מַלְאָךְ (mal’akh) — angel",
+          "explanation": "The noun means a messenger and may refer to a heavenly envoy. In the exodus tradition the angel of God is associated with protection of the departing people. This brief diplomatic statement stresses that the Lord heard and acted; it does not spell out every aspect of the messenger’s identity.",
+          "scriptureReferences": [
+            "Exodus 14:19",
+            "Exodus 23:20"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 20:17",
+      "bibleText": "Let us pass, I pray thee, through thy country: we will not pass through the fields, or through the vineyards, neither will we drink of the water of the wells: we will go by the king's high way, we will not turn to the right hand nor to the left, until we have passed thy borders.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 2:4-6",
+        "Numbers 21:22",
+        "Genesis 26:20-22",
+        "Romans 12:18"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses' request is carefully limited. Israel asks to pass through Edom and promises to keep out of fields and vineyards, avoid drawing from wells, and remain on the king's highway without turning aside. Crops and water were precious in this region, and a moving population could damage them even without intending conquest. The detailed assurances address plausible fears rather than dismissing them.\n\nThe king's highway denotes an established route suitable for public travel and trade. To keep to it would make Israel's movement observable and bounded. The promise to turn neither right nor left concerns the route through Edom, not a moral claim that every subsequent decision will be flawless. Moses speaks as a neighbor who acknowledges that the land and its resources belong to someone else.\n\nThe request also shows that God's promise to Israel does not cancel ordinary justice toward other nations. The people could not claim an entitlement to trample vines or take water because their destination was divinely given. Deuteronomy later repeats that they were to buy what they needed from Esau's descendants. In an episode surrounded by anger and loss, this measured appeal offers a different way to exercise strength: seek a lawful road, name clear limits, and bear the cost of one's own journey.\n\nThe mention of wells is particularly significant after the shortage at Kadesh. Water has just been supplied to Israel, so the promise not to draw from Edom’s sources is credible as well as courteous. The messengers do not imply that an earlier miracle gives them unrestricted use of later resources. God’s gifts create room for fairness. A people sustained by grace can avoid becoming a burden to those through whose land they hope to pass.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "דֶּרֶךְ הַמֶּלֶךְ (derekh hammelekh) — the king’s high way",
+          "explanation": "The expression points to a recognized route under royal control. Moses offers to keep the traveling congregation on that road so that Edom’s fields, vineyards, and wells remain undisturbed. The phrase is geographical and diplomatic in this setting.",
+          "scriptureReferences": [
+            "Numbers 21:22",
+            "Deuteronomy 2:8"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 20:18",
+      "bibleText": "And Edom said unto him, Thou shalt not pass by me, lest I come out against thee with the sword.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 2:4-5",
+        "Numbers 20:20-21",
+        "Genesis 27:40",
+        "Romans 12:18-19"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Edom answers the request with an unequivocal refusal and threatens to meet Israel with the sword. The family appeal has not moved the king. He appears to regard the passage of a large people as a danger to his territory, whatever assurances their messengers give. The text reports his decision without claiming that Edom's fears justify the threat.\n\nIsrael has recently seen water flow from rock; it might be tempted to expect that divine power should open every border as well. Yet the Lord's direction concerning Edom is different. He has given Esau's descendants their land and forbids Israel to fight them for it. The threatened sword therefore cannot be answered by a campaign of conquest. The way forward will have to bend around a closed frontier.\n\nThe refusal illustrates a recurring feature of the pilgrimage: a real obstacle can follow a real miracle. God's care at Meribah did not make the next negotiation easy. Trust requires attention to the particular word God has given in each situation. Here restraint is faithfulness. A door closed by another ruler does not prove that the Lord has abandoned His purpose, and a difficult detour need not be treated as permission to violate a neighbor's boundary. The king’s warning also explains why the second appeal in the next verse offers payment. Israel tries to remove the possibility that resource loss lies behind Edom’s answer. The record does not reveal every motive of the king, so the account should not be made to say more than it does.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "חֶרֶב (cherev) — sword",
+          "explanation": "The sword is Edom’s threatened means of blocking passage. It turns a diplomatic refusal into the prospect of violence. Israel’s later decision to turn away is illuminated by the Lord’s command not to contend with Esau’s descendants for their land.",
+          "scriptureReferences": [
+            "Deuteronomy 2:5",
+            "Numbers 20:21"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 20:19",
+      "bibleText": "And the children of Israel said unto him, We will go by the high way: and if I and my cattle drink of thy water, then I will pay for it: I will only, without doing any thing else, go through on my feet.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 2:6",
+        "Numbers 20:17",
+        "Numbers 21:22",
+        "Proverbs 3:29"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Israel makes a second, narrower appeal. The messengers repeat that they will use the highway and now offer payment if people or cattle drink Edom's water. The first proposal promised not to use the wells; this one addresses a possible concern about supplies during transit. “I will only ... go through on my feet” presses the limited purpose: passage, not settlement or seizure.\n\nThe offer is an act of practical fairness. A thirsty camp knows the value of water after Meribah. It would be especially inconsistent to treat another people's wells as free for the taking. The promise to pay recognizes Edom's ownership and tries to remove an obstacle to consent. Moses is persistent, yet he is still negotiating rather than imposing.\n\nThe Lord's earlier provision and Israel's willingness to pay sit well together. Dependence on God does not excuse carelessness with a neighbor's property. Deuteronomy confirms that Israel was to purchase food and water from the descendants of Esau. Even when a request is reasonable and peaceably made, the other party may refuse. The question then becomes whether Israel will keep faith with God's boundaries when diplomacy does not secure the easiest route.\n\nThe singular and plural forms in the appeal serve the collective request: Israel speaks as one people while acknowledging both households and herds. Such detail matters because the issue is not an abstract right of way. A great moving camp would consume resources, leave tracks, and need oversight. The payment offer addresses a concrete cost that Edom might reasonably fear. It does not, however, give the king an obligation to accept the proposal.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מְסִלָּה (mesillah) — high way",
+          "explanation": "This noun denotes a prepared road or raised route. In the renewed proposal it expresses the same limited request made in verse 17, now paired with an offer to pay for any water used. The detail makes Israel’s intended transit more specific.",
+          "scriptureReferences": [
+            "Numbers 20:17",
+            "Numbers 21:22"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 20:20",
+      "bibleText": "And he said, Thou shalt not go through. And Edom came out against him with much people, and with a strong hand.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 20:18",
+        "Numbers 20:21",
+        "Deuteronomy 2:5",
+        "Psalm 37:7"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The second answer repeats the refusal: “Thou shalt not go through.” Edom then backs his words with a large force and a show of strength. The move raises the cost of ignoring the border and closes the space for further persuasion. The narrative does not describe a battle, because Israel does not answer the display with one.\n\nThis development exposes a difference between what Israel can do and what it is authorized to do. The people have a great assembly and have seen God's power. Nevertheless, the Lord has reserved Edom's territory for Esau's descendants. Force would cross a moral boundary as well as a geographical one. The armed response may be unjustly harsh, but it does not turn the land into Israel's inheritance. The contrast with the rock is instructive without making the two episodes identical. At Meribah Moses reached for the rod in anger when he was told to speak. Here the people have spoken twice and face a drawn sword, yet the obedient course is to turn away. Faithfulness sometimes looks less dramatic than a decisive blow. God can lead His people by a longer road while preserving His promise and restraining their use of power.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "יָד חֲזָקָה (yad chazaqah) — a strong hand",
+          "explanation": "The phrase describes Edom’s effective military force in this context. Elsewhere Scripture uses similar language for divine deliverance, but here it marks the king’s ability and resolve to block the border. The subject and setting determine the sense.",
+          "scriptureReferences": [
+            "Exodus 13:9",
+            "Numbers 20:21"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 20:21",
+      "bibleText": "Thus Edom refused to give Israel passage through his border: wherefore Israel turned away from him.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Deuteronomy 2:4-8",
+        "Numbers 21:4",
+        "Judges 11:17-18",
+        "Romans 12:17-18"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Edom has refused the passage Israel requested, so Israel turns away. The brief report contains no retaliation and no attempt to force the border. Their route must change. Chapter 21 will describe the movement around Edom, a frustrating detour that prolongs the journey toward Canaan. The refusal is real, and so is the restraint with which the people answer it.\n\nThe Lord had told Israel not to contend with the descendants of Esau, since He had given them Mount Seir. Turning away therefore respects a divine allotment, even though Edom's own conduct is hostile. The covenant people do not possess a general right to seize whatever lies between them and their inheritance. God's promise to them is precise, and obedience to it includes honoring what He has granted another nation.\n\nThis ending to the exchange also limits the power of disappointment. Moses' reasonable diplomacy did not achieve the desired road. Failure to obtain a favorable answer is not the same as failure to obey. The journey continues under divine guidance rather than ending at Edom's boundary. A longer route can still belong to the path of faith when the shorter one would require crossing a line God has set.\n\nThe narrative does not pause to celebrate restraint, yet the absence of battle is itself important. Later conflicts with Amorite kings will be told differently because the territorial commands differ. Israel must learn that the Lord’s promise cannot be used as a blanket warrant for every advance. The route around Edom will bring fatigue and another complaint in the next chapter, but the detour remains the right response at this boundary.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיֵּט יִשְׂרָאֵל (vayyet yisra’el) — Israel turned away",
+          "explanation": "The verb describes a change of direction after Edom’s refusal. The narrative records a route decision, not capitulation of the promise. Deuteronomy supplies the divine boundary behind Israel’s restraint toward Esau’s descendants.",
+          "scriptureReferences": [
+            "Deuteronomy 2:5",
+            "Numbers 21:4"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 20:22",
+      "bibleText": "And the children of Israel, even the whole congregation, journeyed from Kadesh, and came unto mount Hor.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 20:1",
+        "Numbers 33:37-38",
+        "Deuteronomy 10:6",
+        "Hebrews 7:23-24"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The whole congregation leaves Kadesh and comes to Mount Hor. The return of “the whole congregation” echoes the chapter's opening arrival at Kadesh, but much has changed between the two movements. Miriam has died; Moses and Aaron have been told they will not bring Israel into the land; Edom has closed the direct route. The people nonetheless remain a people on the move.\n\nMount Hor lies near Edom's border, though the exact mountain cannot be identified with certainty from the biblical descriptions. Its importance here is what will happen on it. The journey brings Aaron to the place of his death and Eleazar to the public transfer of priestly responsibility. Israel is about to lose another familiar leader before entering Canaan. The scene prevents the promised land from becoming a story centered on one generation's achievements. God guides the assembly through the deaths of those who served from Egypt onward. This continuity anticipates the later confession that mortal priests are succeeded by others, whereas Christ's priesthood endures. The comparison belongs to the office and its limits; Aaron's personal life and grief remain fully real. The Lord's covenant purpose advances even as His servants finish their appointed course.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הֹר הָהָר (hor hahar) — mount Hor",
+          "explanation": "The repeated name identifies the mountain where Aaron dies, near Edom’s boundary. Numbers 33:37 places it after Kadesh in the itinerary. Its precise modern location is uncertain, so the theological weight of the account rests on the events narrated there.",
+          "scriptureReferences": [
+            "Numbers 33:37",
+            "Numbers 20:28"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 20:23",
+      "bibleText": "And the LORD spake unto Moses and Aaron in mount Hor, by the coast of the land of Edom, saying,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 20:12",
+        "Numbers 20:22",
+        "Numbers 33:37",
+        "Exodus 28:1"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "At Mount Hor, on the edge of Edom's land, the Lord speaks to Moses and Aaron. The border matters: Israel has turned away from Edomite territory and is still outside Canaan. In that exposed place God directs the next event. Edom's military refusal does not determine the meaning of Aaron's death; the Lord's word does.\n\nBoth brothers hear the announcement. This pairing recalls the earlier address after the rock was struck, when both were held responsible for failing to honor the Lord. It also gives Aaron knowledge of what is coming. His final journey up the mountain will be undertaken under a command, not amid confusion or a sudden loss of office.\n\nThe divine speech stands between two passages about human refusal and mortality. Edom has closed a road; Aaron's earthly service is about to close as well. Yet God still provides direction for the congregation. The text directs attention from the threat at the border to the orderly transfer of priestly ministry. Israel's access to worship will not be left to chance when its first high priest dies. The Lord who appointed Aaron also governs the succession.\n\nThe wording “Moses and Aaron” keeps their shared history before us. They stood together before Pharaoh, received responsibilities for the sanctuary, faced rebellion, and recently heard judgment at Meribah. Now they listen together to the instruction that will end Aaron’s service. God does not leave the transfer to inference from age or illness. His word specifies the cause, the place, the people involved, and the visible sign of succession.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "גְּבוּל (gevul) — border",
+          "explanation": "The term marks the boundary of Edom’s land. Its mention after Edom’s refusal locates Israel outside the territory it was forbidden to seize. The Lord now speaks at that boundary about Aaron’s death and the continuation of priestly service.",
+          "scriptureReferences": [
+            "Numbers 20:16",
+            "Deuteronomy 2:5"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 20:24",
+      "bibleText": "Aaron shall be gathered unto his people: for he shall not enter into the land which I have given unto the children of Israel, because ye rebelled against my word at the water of Meribah.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 25:8",
+        "Numbers 20:12",
+        "Deuteronomy 32:50-51",
+        "1 Thessalonians 4:16"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The Lord announces that Aaron will be “gathered unto his people” and will not enter the land given to Israel. The expression is a dignified way of speaking of death, used also for the patriarchs. The verse itself ties it to Aaron's dying on the mountain in verse 26. It does not describe conscious activity after death. Scripture elsewhere presents the dead as awaiting God's future summons to life.\n\nGod states the reason plainly: “ye rebelled against my word at the water of Meribah.” The plural includes Moses. The man who had called the people rebels at the rock now hears that he and his brother resisted the Lord's command. Their long service is not erased, but neither does it remove responsibility for their public failure. The judgment concerns entrance into Canaan and the completion of their leadership task.\n\nThe land remains God's gift to the children of Israel. Aaron's exclusion is painful precisely because the promise continues without him. His ministry has protected the congregation through offerings and intercession, yet he too needs the mercy of the God he served. The New Testament locates the final hope of God's people in resurrection through Christ, not in an unbroken line of mortal priests. Aaron can be honored without treating death as harmless or the sentence at Meribah as meaningless.\n\nThe idiom of being gathered should be read alongside the concrete sequence that follows: garments are removed, Aaron dies, and the survivors descend. The passage says nothing about an immortal soul continuing an active ministry elsewhere. Its stated concern is the end of Aaron’s earthly service and the preservation of the high priestly office. Hope beyond the grave must be sought in the wider biblical promise that God will call the dead to life. The sentence also differs from the fate of those who perished in open revolt. Aaron is told where he will die, his son is appointed to succeed him, and the whole camp will mourn him. Judgment is real, yet God deals with His servant in an ordered and dignified way.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "יֵאָסֵף אֶל־עַמָּיו (ye’asef el-‘ammav) — gathered unto his people",
+          "explanation": "This idiom announces Aaron’s death in the company of the language used for earlier ancestors. It need not imply that he remains conscious after death; verse 26 explicitly says that he will die there. His hope, like that of God’s people, rests with the Lord who raises the dead.",
+          "scriptureReferences": [
+            "Genesis 25:8",
+            "Numbers 20:26"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 20:25",
+      "bibleText": "Take Aaron and Eleazar his son, and bring them up unto mount Hor:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 3:32",
+        "Numbers 4:16",
+        "Numbers 20:26-28",
+        "Exodus 29:29-30"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses is told to take Aaron and Aaron's son Eleazar up Mount Hor. The three named men carry different responsibilities: the outgoing priest, the son who will receive his office, and the brother commissioned to supervise the transfer. The command gives the approaching death an orderly public meaning. Israel will not discover after the fact that the priesthood has become vacant.\n\nEleazar has already served within the sanctuary order and borne significant oversight among the Levites. His selection is therefore rooted in a known priestly family and work, yet the office is transmitted by the Lord's direction rather than by mere family ambition. The mountain ascent brings father and son together at the end of one ministry and the beginning of another.\n\nMoses must obey a painful command involving his brother. Earlier in the chapter he had failed to follow the Lord's exact word at the rock; now the narrative will emphasize his obedience through each stage of the ascent and transfer. The scene holds grief and duty together. God's people need faithful service when a beloved leader's course ends, and the Lord makes provision for them before Aaron dies. Eleazar’s presence means the congregation will recognize a named successor, not face a scramble for priestly standing. His father’s impending death is disclosed before the ascent, making their final shared journey solemn and purposeful. Moses must lead both men up while knowing only one will return.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אֶלְעָזָר (el‘azar) — Eleazar",
+          "explanation": "Aaron’s son is named as the one who will succeed him. He already has duties in the sanctuary, so his presence on the mountain links an existing priestly servant to the transfer ordered by God. The name itself is not the argument for his appointment.",
+          "scriptureReferences": [
+            "Numbers 3:32",
+            "Numbers 4:16"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 20:26",
+      "bibleText": "And strip Aaron of his garments, and put them upon Eleazar his son: and Aaron shall be gathered unto his people, and shall die there.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Leviticus 8:7-9",
+        "Exodus 29:29-30",
+        "Numbers 20:28",
+        "Hebrews 7:23-25"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The Lord specifies how the priesthood will pass: Aaron's garments are to be removed and placed on Eleazar. The distinctive clothing marks an office given for service before God and on behalf of Israel. Moses had once clothed Aaron at the priestly consecration; now he must remove that attire and put it on the next priest. The transfer is visible and deliberate, leaving no uncertainty over who will serve.\n\nAaron will then die on the mountain. The order matters. Priesthood continues before the first high priest's death is announced to the camp. Aaron cannot hold the office indefinitely, and Eleazar does not inherit a personal power stored in the cloth. He receives a defined calling within God's sanctuary order. The garments signify that calling while their wearer remains mortal. Hebrews later sets the repeated succession of Israel's priests beside Christ's enduring priesthood. Because Jesus lives forever, He does not pass His ministry to a successor. That contrast honors the purpose of Aaron's office while exposing its limit. Israel's worship depended on God's continuing provision through generations; the Christian's confidence rests in the risen High Priest whose intercession does not end at a mountain grave.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "בְּגָדָיו (begadav) — his garments",
+          "explanation": "These are Aaron’s priestly garments, the visible dress of the high priestly office. Their transfer to Eleazar identifies a change in authorized service. The clothing has significance because God ordered the priesthood, not because fabric can confer life or holiness by itself.",
+          "scriptureReferences": [
+            "Exodus 28:2",
+            "Exodus 29:29"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 20:27",
+      "bibleText": "And Moses did as the LORD commanded: and they went up into mount Hor in the sight of all the congregation.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 16:3",
+        "Numbers 17:8-10",
+        "Numbers 20:12",
+        "Numbers 20:28"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses does as the Lord commanded, and the three men climb Mount Hor “in the sight of all the congregation.” The public ascent confirms that the coming change in priestly leadership is not secret or improvised. The people can see Aaron depart with Moses and Eleazar. Later they will see only two return, with Eleazar wearing the priestly garments.\n\nThe sentence “as the LORD commanded” is particularly weighty after Meribah. At the rock Moses had heard a clear word yet acted otherwise before the people. Here he obeys a difficult instruction in their sight. The account does not suggest that this obedience reverses the announced judgment. It shows that failure need not end faithful service. Moses continues to carry out the Lord's work even while sharing the grief of his brother's last ascent.\n\nThere is no spectacle of triumph on the mountain. The congregation's attention is drawn to a solemn act by which God preserves ministry through loss. Public accountability protects the succession from rivalry and rumor, a concern Israel has known since Korah challenged Aaron's calling. The same people who once disputed priestly authority now witness the Lord's orderly provision for its continuation. The people cannot hear what happens on the summit, but they can see the obedience that begins below. The Lord’s instructions are carried out without another public outburst. The contrast with the rock is quiet and exact: Moses does now what God has spoken, even when it costs him dearly.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "לְעֵינֵי כָּל־הָעֵדָה (le‘ene kol-ha‘edah) — in the sight of all the congregation",
+          "explanation": "The expression stresses that Aaron’s final ascent and the beginning of Eleazar’s succession were public. Israel need not infer a private struggle for office. The visible act answers earlier challenges to the priesthood by placing the transfer under God’s command.",
+          "scriptureReferences": [
+            "Numbers 16:3",
+            "Numbers 20:28"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 20:28",
+      "bibleText": "And Moses stripped Aaron of his garments, and put them upon Eleazar his son; and Aaron died there in the top of the mount: and Moses and Eleazar came down from the mount.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 33:38-39",
+        "Exodus 28:29",
+        "Hebrews 7:23-25",
+        "1 Corinthians 15:20-23"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "On the summit Moses removes Aaron's priestly garments and places them on Eleazar. Aaron then dies there. The sequence fulfills the Lord's direction exactly and makes the transfer of office inseparable from the death of its first holder. No words of Aaron's final conversation are supplied. The narrative allows the acts themselves to carry the weight of farewell, succession, and obedience.\n\nMoses and Eleazar descend without him. For the congregation below, the changed company and Eleazar's clothing will tell the story. Numbers elsewhere gives Aaron's age as 123 and dates his death to the fortieth year after the exodus. A man who stood beside Moses before Pharaoh, mediated at the sanctuary, and bore Israel's names before the Lord has finished his earthly ministry. The loss is real, though the office continues. Hebrews observes that many priests were needed because death prevented them from continuing. It then points to Jesus, whose risen life makes His priesthood abiding. Aaron's death should neither be softened into an account of immediate conscious life nor emptied of hope. The God who provided a successor for Israel's worship also promises resurrection through the High Priest who conquered death. On Mount Hor, faith must trust God's care for both the bereaved camp and the servant who can no longer walk with it.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיָּמָת (vayyamot) — and he died",
+          "explanation": "The verb states the plain fact of Aaron’s death after the garments pass to Eleazar. The narrative gives no report of his consciousness beyond death. The New Testament places the hope of those who die in Christ’s resurrection and the resurrection of His people.",
+          "scriptureReferences": [
+            "Numbers 33:39",
+            "1 Corinthians 15:22-23"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 20:29",
+      "bibleText": "And when all the congregation saw that Aaron was dead, they mourned for Aaron thirty days, even all the house of Israel.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 20:1",
+        "Deuteronomy 34:8",
+        "Hebrews 7:23-25",
+        "1 Thessalonians 4:13-16"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The congregation recognizes that Aaron has died and mourns for thirty days. The whole house of Israel participates. Earlier chapters recount complaints against Aaron and challenges to his priesthood, yet his death reveals the place he held in the people's life. Their grief is not denied by the fact that his sentence at Meribah was just.\n\nThirty days marks an extended communal mourning, later also observed for Moses. The time allows Israel to acknowledge a real loss before continuing its journey. Scripture gives no reason to treat tears as lack of faith. Aaron had served through decades of wilderness travel, offered sacrifices, blessed the people, and stood with Moses in intercession. The community's sorrow remembers more than his last failure.\n\nThe chapter began with Miriam's burial and closes with Aaron's mourning. Between those deaths, water was given, a leader was judged, and Edom refused a road. Israel's future cannot be secured by the continued life of its founding servants. Yet the Lord remains with the congregation and has already clothed Eleazar for service. The New Testament's hope goes beyond succession: Christ's priesthood is permanent, and His return will raise the dead. That promise permits honest mourning while directing confidence to the God whose faithfulness outlasts every generation.\n\nThe mourning also closes a circle of public perception. Israel saw Aaron climb the mountain; after Moses and Eleazar returned, the assembly understood what had happened. Their shared lament receives time and space in the story. No command tells them to hurry past death because the office has a successor. Continuity of ministry and the pain of bereavement are both true, and the narrative honors both without confusing them.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "שְׁלֹשִׁים יוֹם (sheloshim yom) — thirty days",
+          "explanation": "The duration identifies a public period of mourning for Aaron. Deuteronomy 34:8 records the same length for Moses. The grief of the whole assembly honors Aaron’s service while the new priest is already in place for the continuing life of the camp.",
+          "scriptureReferences": [
+            "Deuteronomy 34:8",
+            "Numbers 20:28"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    }
+  ],
+  "symbols": [],
+  "charts": [],
+  "images": [],
+  "crossReferences": [
+    "Exodus 17:1-7",
+    "Numbers 33:37-39",
+    "Deuteronomy 2:4-8",
+    "Psalm 106:32-33",
+    "1 Corinthians 10:4",
+    "Hebrews 7:23-25"
+  ],
+  "relatedConnections": [
+    {
+      "sourceText": "Numbers 20:8",
+      "relatedText": "Exodus 17:5-6",
+      "sources": []
+    },
+    {
+      "sourceText": "Numbers 20:11",
+      "relatedText": "1 Corinthians 10:4",
+      "sources": []
+    },
+    {
+      "sourceText": "Numbers 20:26",
+      "relatedText": "Hebrews 7:23-25",
+      "sources": []
+    }
+  ],
+  "teachingNotes": {
+    "openingQuestion": "How can God provide for His people while still holding their leaders accountable for the way they represent Him?",
+    "mainPoint": "The Lord supplies water to a quarrelsome congregation, judges Moses and Aaron for publicly disobeying His word, directs Israel around Edom, and preserves priestly service through Eleazar.",
+    "keyVerses": [
+      "Numbers 20:8",
+      "Numbers 20:11",
+      "Numbers 20:12",
+      "Numbers 20:28"
+    ],
+    "importantTerms": [
+      "Kadesh",
+      "rock",
+      "rod",
+      "Meribah",
+      "king’s high way",
+      "gathered unto his people"
+    ],
+    "discussionQuestions": [
+      "How is the water crisis at Kadesh similar to the earlier one at Rephidim, and where does God’s command differ?",
+      "Why does the Lord describe Moses and Aaron’s conduct as a failure to believe and sanctify Him?",
+      "What does Israel’s response to Edom’s refusal teach about obeying God at a border?",
+      "How do Aaron’s garments help the congregation understand the transfer to Eleazar?",
+      "What hope does Hebrews 7 offer beyond the succession of mortal priests?"
+    ],
+    "commonMisunderstandings": [
+      "The water flowing after Moses struck the rock does not mean that God approved the blow; the Lord gives the thirsty people water while judging the leaders’ disobedience.",
+      "The two water disputes called Meribah occur at different stages of the journey and involve different instructions to Moses.",
+      "Being gathered to one’s people announces death here; it does not establish conscious life after death.",
+      "Israel’s election does not authorize it to seize Edom’s land or force passage through it."
+    ],
+    "emphasis": "Keep God’s generous provision and His holiness together. His mercy toward the congregation does not make public disobedience harmless, and His judgment on leaders does not cancel His promise to the people.",
+    "closingAppeal": "Trust the Lord’s present word, honor Him in the way you serve others, and bring your grief and uncertainty to Christ, the High Priest who lives forever."
+  },
+  "evangelisticNotes": {
+    "mainDoctrinalTheme": "God gives life to undeserving people through His faithful provision, and Jesus Christ is the enduring High Priest who brings believers to the Father.",
+    "keyBibleTexts": [
+      "Numbers 20:8",
+      "Numbers 20:12",
+      "1 Corinthians 10:4",
+      "Hebrews 7:24-25"
+    ],
+    "flow": [
+      "Israel’s thirst was real, and their quarrel showed how need can expose unbelief.",
+      "The Lord promised abundant water from the rock and asked His servants to trust His word.",
+      "Moses and Aaron failed publicly, yet God still supplied the people and upheld His holiness.",
+      "Aaron’s death required a successor, showing the limit of every mortal priest.",
+      "Christ provides the life to which the wilderness provision points and ministers permanently for those who come to God through Him."
+    ],
+    "simpleIllustrations": [
+      "A traveler may receive water from a guide even after arguing with him; the gift answers thirst without approving the argument.",
+      "A relay runner passes a baton because his part of the course ends; Christ’s priestly life has no such ending."
+    ],
+    "appealQuestion": "Will you trust Christ for life and come to God through the High Priest whose help does not end?",
+    "cautions": [
+      "Do not treat every feature of the rock as a separate allegory; Paul identifies the spiritual source of Israel’s drink.",
+      "Do not present Moses’ exclusion from Canaan as proof that forgiveness was unavailable to him.",
+      "Do not use Aaron’s death to teach immediate conscious life after death; direct hope to Christ’s resurrection promise."
+    ],
+    "sources": []
+  },
+  "reflectionQuestions": [
+    "When I face a real need, do I bring it to God in trust or turn it into an accusation?",
+    "Where might my anger distort the Lord’s character before others?",
+    "Am I willing to take a longer road when the shorter one would violate another person’s rightful boundary?",
+    "How do I respond when a faithful servant’s work ends and God calls someone else to continue it?",
+    "Am I resting in Christ’s enduring priesthood as I face loss and death?"
+  ],
+  "sources": []
+}

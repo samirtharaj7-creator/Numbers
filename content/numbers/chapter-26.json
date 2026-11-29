@@ -1,0 +1,3332 @@
+{
+  "chapterNumber": 26,
+  "title": "The New Generation Counted for Canaan",
+  "summary": "After judgment at Peor, Israel is counted by clan for war and inheritance; the Levites are counted separately, and only Caleb and Joshua remain from Sinai.",
+  "historicalContext": "Israel stands on the plains of Moab east of the Jordan, across from Jericho, after nearly forty years of wandering. The first military census at Sinai counted the men who had left Egypt, but the rebellion at Kadesh barred that generation from entering Canaan. The recent plague at Baal Peor has taken twenty-four thousand more lives, making the renewed count especially solemn. Aaron has died; his son Eleazar now serves beside Moses. The tribes must be organized for conquest, and their family sizes will help determine portions of the land promised to Abraham, Isaac, and Jacob. The census preserves ancestral names even as it records stark changes in strength: Simeon has greatly diminished, while Manasseh has grown. Israel remains a people sustained by God’s promise, yet its history shows that disobedience has real consequences.",
+  "literaryContext": "The census opens the final major movement of Numbers. Chapter 1 counted a generation at Sinai for the march; chapter 26 counts its successors at Moab for the entry into Canaan. The long clan register follows the earlier tribal order, with Manasseh now preceding Ephraim, and it interrupts the numerical sequence for three memories of judgment and one family of daughters. These details turn the list into a moral and legal record, not a bare table. After the totals, verses 52–56 explain how population and lot will govern land allotment; verses 57–62 distinguish Levi’s sanctuary inheritance from the tribal territories. The closing comparison with Sinai confirms the Lord’s word at Kadesh. Zelophehad’s daughters in verse 33 lead directly to the inheritance ruling of chapter 27, while the census as a whole prepares the instructions for life in the land that follow.",
+  "themes": [
+    "God’s promise across generations",
+    "Judgment and mercy in Israel’s history",
+    "Clans remembered by name",
+    "Land granted as an inheritance",
+    "Fair provision under divine direction",
+    "Levites set apart for sanctuary service"
+  ],
+  "outline": [
+    {
+      "range": "26:1-4",
+      "title": "A Census Ordered at Moab",
+      "summary": "After the plague, the Lord commands Moses and Eleazar to count the new generation of men eligible for war."
+    },
+    {
+      "range": "26:5-22",
+      "title": "Families of Reuben Through Judah",
+      "summary": "The first tribal registers preserve families, recall rebellion and earlier deaths, and report widely differing totals."
+    },
+    {
+      "range": "26:23-37",
+      "title": "Issachar Through Joseph",
+      "summary": "The census traces growing tribes and the Josephite families, including Zelophehad’s five daughters."
+    },
+    {
+      "range": "26:38-51",
+      "title": "Benjamin Through Naphtali",
+      "summary": "The remaining tribal families are named, and Israel’s new military total is recorded."
+    },
+    {
+      "range": "26:52-62",
+      "title": "Land Allotment and Levi’s Count",
+      "summary": "Inheritance is proportioned by population and assigned by lot, while Levi is separately counted without tribal territory."
+    },
+    {
+      "range": "26:63-65",
+      "title": "The Old Generation Has Passed",
+      "summary": "The Moab census confirms that the generation counted at Sinai has died, except for Caleb and Joshua."
+    }
+  ],
+  "verses": [
+    {
+      "verse": "Numbers 26:1",
+      "bibleText": "And it came to pass after the plague, that the LORD spake unto Moses and unto Eleazar the son of Aaron the priest, saying,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 25:9",
+        "Numbers 20:28",
+        "Numbers 1:1-2",
+        "Hebrews 7:23-25"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The chapter opens “after the plague,” tying the new census to the devastation at Peor. Twenty-four thousand had died after Israel joined idolatrous worship and sexual immorality. The people who now stand on Moab’s plain have survived a recent judgment, and the count will show who remains to prepare for Canaan. God’s command is therefore an act of renewed direction amid grief. The nation has not forfeited the promise made to its fathers, though its losses are painfully real.\n\nEleazar stands with Moses in Aaron’s former place. Aaron died at Mount Hor, and the priestly office has passed to his son. Naming Eleazar at the outset shows continuity in worship as the leadership generation changes. The Lord still speaks, still orders His people, and still intends to bring them forward. A Christian reading may see here the contrast with Christ’s priesthood: human priests succeed one another because they die, while the risen High Priest continues forever. Yet the immediate scene concerns Israel’s need to count survivors and ready a new generation for its earthly inheritance.\n\nThe plague is the immediate crisis, but the command also reaches beyond it. Israel’s future cannot be secured by mourning alone. Counting the living is a practical first step in receiving the work God now sets before them. The new register begins with a divine initiative, not with a leader’s attempt to manufacture confidence after disaster.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אַחֲרֵי הַמַּגֵּפָה (acharei hammaggefah) — after the plague",
+          "explanation": "The phrase locates the census after the judgment at Peor. It makes the new beginning inseparable from the recent loss, while the Lord’s fresh command shows that His purpose for Israel continues.",
+          "scriptureReferences": [
+            "Numbers 25:9",
+            "Numbers 26:2"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 26:2",
+      "bibleText": "Take the sum of all the congregation of the children of Israel, from twenty years old and upward, throughout their fathers' house, all that are able to go to war in Israel.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 1:2-3",
+        "Numbers 14:31",
+        "Numbers 26:53-54",
+        "Joshua 14:1-2"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The census embraces “all the congregation,” yet its military criterion limits the actual register to men at least twenty years old who can go to war. This matches the first census at Sinai. The purpose is practical: Israel must know the strength of its fighting forces before crossing the Jordan. The count also supplies the basis for distributing land by tribal population later in the chapter. Women, children, older men, and Levites are not made unimportant by being absent from this particular military tally.\n\nThe command arranges the men “throughout their fathers’ house.” Inheritance and fighting strength are both reckoned through established family lines, so the coming land allocation can preserve the names of Israel’s clans. God deals with a people who have a history and specific households, not an anonymous crowd. The later appearance of Zelophehad’s daughters will expose a question that this father-based register alone cannot settle. For now, the new count announces that the children once feared lost to Canaan have grown into the generation asked to enter it.\n\nThe age threshold also recalls the sentence at Kadesh, which fell on those counted from twenty years upward. Reusing the same measure makes the final comparison between Sinai and Moab exact in its own terms. The people can see that the Lord’s word about that earlier army has been fulfilled. This repeated criterion makes the comparison precise.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "בֵּית אֲבֹתָם (bet avotam) — their fathers’ house",
+          "explanation": "This expression identifies a household through paternal descent for the census and coming inheritance. It describes Israel’s administrative structure; the following chapter will address a family with daughters and no sons.",
+          "scriptureReferences": [
+            "Numbers 1:2",
+            "Numbers 27:1-7"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 26:3",
+      "bibleText": "And Moses and Eleazar the priest spake with them in the plains of Moab by Jordan near Jericho, saying,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 22:1",
+        "Numbers 1:1",
+        "Joshua 3:1",
+        "Joshua 6:1"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Moses and Eleazar communicate the command in the plains of Moab, east of the Jordan and opposite Jericho. The precise location matters.\n\nIsrael is no longer at Sinai organizing for a march into the unknown; it is on the threshold of the land promised to the patriarchs. Jericho, named across the river, will be the first major city encountered in Joshua’s account. The geographical frame gives urgency to the count of warriors and to the later instructions for their inheritances.\n\nEleazar’s presence again underlines the transition from Aaron’s ministry to that of his son. The priest stands beside Moses as the people receive an order that concerns both warfare and the land of covenant promise. The first census was taken in the wilderness of Sinai; this one is taken at the border. The same Lord directs both, even though almost the whole earlier fighting generation is gone. God’s faithfulness is measured neither by one leader’s lifespan nor by one generation’s response. His word carries His people to a new place of decision.\n\nMoab’s plain is itself a place of mixed memory. Balaam’s attempts to curse Israel had failed, yet Israel had fallen at Peor through idolatry. The location therefore offers no guarantee of faithfulness merely because the promised land is close. Nearness to fulfillment sharpens the call to listen to the Lord. The river still lies between camp and city.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "עַרְבֹת מוֹאָב (arvot moav) — plains of Moab",
+          "explanation": "The phrase names the lowland setting east of the Jordan where Israel camps before crossing. Its repeated use later in Numbers marks the final stage of wilderness preparation.",
+          "scriptureReferences": [
+            "Numbers 22:1",
+            "Numbers 33:48"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 26:4",
+      "bibleText": "Take the sum of the people, from twenty years old and upward; as the LORD commanded Moses and the children of Israel, which went forth out of the land of Egypt.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 1:18-19",
+        "Numbers 14:29-31",
+        "Exodus 12:41",
+        "Deuteronomy 2:14"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The command is restated with the age threshold before the tribal list begins. In the Hebrew account the census instruction is partly understood from the previous verse; the KJV supplies “Take the sum of the people” to make the sense clear. The repetition links the new count to the one made when Israel came out of Egypt. That first numbered generation has almost vanished, yet the same covenant people now stand ready to be recorded again.\n\nThe phrase concerning those “which went forth out of the land of Egypt” places the younger generation within the exodus story. Many were born during the journey, but they belong to the nation God redeemed from slavery. This is more than a demographic replacement. It is the continuation of a people called to trust His promise and obey His word. Their parents’ unbelief at Kadesh delayed entry, and the chapter’s closing verses will prove the announced judgment was fulfilled. The new census therefore carries both inherited privilege and a warning: a place among God’s people calls for faithful response.\n\nIsrael’s identity as an exodus people is held by memory and covenant, not by every member having personally walked out of Egypt as an adult. The children have inherited a story of deliverance and must now decide whether to trust the God who delivered their parents. Their opportunity is real, and so is their responsibility.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "יֹצְאֵי מֵאֶרֶץ מִצְרָיִם (yotzeei me’erets mitsrayim) — those going out of Egypt",
+          "explanation": "This designation recalls the nation’s redemption and identity even when the census now concerns their descendants. The closing comparison with Sinai clarifies that most original adult registrants had died.",
+          "scriptureReferences": [
+            "Exodus 12:41",
+            "Numbers 26:64"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 26:5",
+      "bibleText": "Reuben, the eldest son of Israel: the children of Reuben; Hanoch, of whom cometh the family of the Hanochites: of Pallu, the family of the Palluites:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 46:8-9",
+        "Numbers 1:20-21",
+        "1 Chronicles 5:1-2",
+        "Numbers 26:9"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Reuben is named first because he was Jacob’s eldest son. Birth order determines his place at the head of the register, even though his tribe will not be the largest and his personal conduct had cost him firstborn privilege in other respects. The census traces Reuben through Hanoch and Pallu, two of four established family branches. Their names connect the people on Moab’s plain with the household that entered Egypt generations earlier.\n\nA family name is more than an item for a clerk. Each branch will share in the responsibilities of war and the later allocation of land. The repeated “family of” language gives the chapter its deliberate rhythm, showing that the promised inheritance is approaching actual households. Reuben’s first place also prepares for a painful interruption: the line of Pallu includes the rebels Dathan and Abiram. The record can honor ancestry without concealing sin within that ancestry. Israel is asked to remember both, because life in the land will require fidelity to the Lord above inherited rank.\n\nThe firstborn heading also anticipates the contrast with Judah’s later figure. Scripture does not treat birth order as an automatic measure of present capacity. Reuben keeps its rightful place in the genealogy, while actual numbers will help govern the amount of land its families receive. Memory and present justice both matter. Both truths will shape the tribal future.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "חֲנוֹךְ (Chanokh) — Hanoch",
+          "explanation": "Hanoch is listed among Reuben’s sons in the earlier family record. Here his name identifies a surviving clan, illustrating how the census follows inherited household lines.",
+          "scriptureReferences": [
+            "Genesis 46:9",
+            "Exodus 6:14"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 26:6",
+      "bibleText": "Of Hezron, the family of the Hezronites: of Carmi, the family of the Carmites.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 46:9",
+        "Exodus 6:14",
+        "Numbers 26:53",
+        "Joshua 13:15"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Hezron and Carmi complete the four Reubenite families named in this census. Their appearance alongside Hanoch and Pallu agrees with the older list of Reuben’s sons. Across generations of slavery, exodus, wandering, and loss, these family identities remain recognizable. The continuity matters for assigning inheritance, because the land is to be apportioned among the people who now bear these ancestral names.\n\nThis brief line contributes to a larger claim: God’s promise to Israel was made to real descendants who had to organize and live together. No dramatic act is attached to Hezron or Carmi here. The narrative grants their families a place simply by naming them, resisting the tendency to remember only leaders or rebels. Such ordinary continuity is part of the Lord’s preservation of His people. The household register also keeps the coming division of Canaan from becoming an arbitrary prize for powerful individuals. Every acknowledged clan stands within a covenant community and will receive its place under the Lord’s direction.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "הַחֶצְרֹנִי (hachetsroni) — the Hezronites",
+          "explanation": "The clan designation means the descendants identified with Hezron. In this context it serves the register of Reubenite households that will share in tribal responsibility and inheritance.",
+          "scriptureReferences": [
+            "Genesis 46:9",
+            "Numbers 26:7"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 26:7",
+      "bibleText": "These are the families of the Reubenites: and they that were numbered of them were forty and three thousand and seven hundred and thirty.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 1:21",
+        "Numbers 16:1",
+        "Numbers 32:1-5",
+        "Joshua 13:15"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Reuben’s total is 43,730 men eligible for war. At Sinai the tribe had 46,500, so its fighting population has fallen by 2,770. The text does not assign that entire difference to one cause. The rebellion involving Reubenites Dathan and Abiram may have contributed, and the wider wilderness years brought many losses. What the count establishes is the tribe’s present size as it faces conquest and later receives a land portion.\n\nThe closing formula, “These are the families,” gathers the four clans into a single tribal figure. It honors both their internal distinctions and their shared responsibility. Reuben’s firstborn status does not shield the tribe from decline, just as the nation’s chosen status did not shield the first generation from judgment. Yet Reuben remains in the register. God has preserved the line through the wilderness and will give it an inheritance east of the Jordan. The number is therefore sobering without being a sentence of extinction. It records a reduced people still included in the unfolding promise.\n\nReuben’s eventual eastern territory will still be part of Israel’s common story. Its men are required to help the western tribes possess their portions before returning home. Thus the census figure represents obligations extending beyond a tribe’s own fields and families.\n\nThe figure will not be enough by itself to settle Reuben’s future. The tribe must still act with its brothers when the land is taken. Its reduced strength makes cooperative faithfulness more urgent, and its named clans give that duty a concrete human face.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "פְּקוּדֵיהֶם (pequdehem) — those numbered of them",
+          "explanation": "The expression denotes those enrolled in the census, here the eligible Reubenite men. It identifies the current strength of the tribe for warfare and later proportionate allotment.",
+          "scriptureReferences": [
+            "Numbers 1:21",
+            "Numbers 26:54"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 26:8",
+      "bibleText": "And the sons of Pallu; Eliab.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 26:5",
+        "Numbers 26:9",
+        "Numbers 16:1",
+        "Exodus 6:14"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The brief line from Pallu to Eliab narrows the genealogy before the account recalls the rebellion. “Sons” appears in the conventional plural form even though only Eliab is named. Its function is to place the next generation within a known Reubenite household, not to claim that every child of Pallu is listed. The census is selective, naming lines relevant to the surviving clans and to Israel’s memory.\n\nThis link prevents the coming warning from floating free of ordinary family life. Dathan and Abiram were not strangers outside the camp; they belonged to a recognized line within Israel. Their ancestry gave them a place in the congregation, but it did not justify defying the Lord’s appointed leadership. The genealogical step is small, yet it shows how rebellion can arise from within a privileged community. Equally, the family line is not erased by the sins of particular descendants. God’s dealings distinguish persons and households rather than turning every ancestor’s name into a verdict upon all who bear it.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "בְּנֵי פַלּוּא (benei Pallu) — sons of Pallu",
+          "explanation": "The plural family formula introduces the descendants of Pallu, though this line names only Eliab. Such genealogical wording can introduce a represented line without listing every member.",
+          "scriptureReferences": [
+            "Numbers 26:5",
+            "Genesis 46:9"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 26:9",
+      "bibleText": "And the sons of Eliab; Nemuel, and Dathan, and Abiram. This is that Dathan and Abiram, which were famous in the congregation, who strove against Moses and against Aaron in the company of Korah, when they strove against the LORD:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 16:1-3",
+        "Numbers 16:12-14",
+        "Numbers 14:22-23",
+        "1 Corinthians 10:11"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Eliab’s descendants include Nemuel, Dathan, and Abiram. The latter two are singled out as well-known members of the congregation who joined Korah’s revolt against Moses and Aaron.\n\nTheir public standing made their defiance more consequential. The final clause identifies its true direction: to resist the leaders whom God appointed in this matter was to contend with the Lord whose command they served. That judgment comes from the narrative of Numbers 16, not from a general claim that leaders are beyond correction.\n\nThe census preserves the names of the rebels so a new generation can recognize the moral history of its own families. Dathan and Abiram had accused Moses of failing to bring Israel into a good land, while refusing to acknowledge the unbelief that had delayed entry. Now their descendants stand near Canaan, and the old accusation is exposed. The warning asks Israel to measure claims to authority and justice by the Lord’s revealed word. Prominence in the assembly cannot turn rebellion into faithfulness.\n\nThe description “famous in the congregation” shows how memory can preserve a person’s prominence without approving his action. A generation later, Israel still knows their names. The question is what lesson those names will teach: admiration for defiance or a sober understanding of where their challenge led.\n\nKorah’s priestly claim and the Reubenites’ complaint had different immediate forms, yet they joined in resisting the Lord’s order. The census joins their memory accordingly. Israel must learn that grievances can become destructive when they are turned into a refusal to hear God.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "קְרִיאֵי הָעֵדָה (qerie haedah) — noted men of the congregation",
+          "explanation": "The expression marks men known in the assembly. Their reputation heightened the seriousness of the revolt, but the phrase itself gives no approval to their conduct.",
+          "scriptureReferences": [
+            "Numbers 16:2",
+            "Numbers 26:10"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 26:10",
+      "bibleText": "And the earth opened her mouth, and swallowed them up together with Korah, when that company died, what time the fire devoured two hundred and fifty men: and they became a sign.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 16:31-35",
+        "Numbers 16:38-40",
+        "Jude 1:11",
+        "1 Corinthians 10:11"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The ground opened under the rebels, and fire consumed the two hundred and fifty men who had offered incense. The verse compresses events narrated more fully in chapter 16, gathering the earth’s opening and the fire into a single memorial of judgment. Its purpose is stated plainly: they became “a sign.” Their fate was to warn Israel against repeating a revolt that challenged God’s ordering of the congregation and the sanctuary.\n\nThe earth swallowing them describes a sudden death under divine judgment. It gives no basis for imagining their souls alive in an underground realm. The narrative’s concern is the public end of rebellion and the protection of the holy community. Even the censers of the dead were made into a visible reminder at the altar. This history remains relevant at Moab because Israel is again approaching a decisive moment, with conquest and inheritance ahead. The new generation must not confuse a large following or religious language with obedience to God. Judgment is real; so is the mercy of a warning given before others choose the same path.\n\nA sign works only if the living remember it and alter their course. The metal from the censers had already been turned into a covering for the altar, so Israel’s worship space carried a visible memorial of the event. The new census carries the warning in words for descendants who may never have seen the ground open.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "נֵס (nes) — sign",
+          "explanation": "Here the noun describes a conspicuous warning formed by the rebels’ fate. Elsewhere it can name a banner or signal raised for attention; the context supplies its warning force in this account.",
+          "scriptureReferences": [
+            "Numbers 16:38",
+            "Isaiah 11:12"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 26:11",
+      "bibleText": "Notwithstanding the children of Korah died not.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 6:24",
+        "1 Chronicles 9:19",
+        "Psalm 42:1",
+        "Ezekiel 18:20"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“Notwithstanding” introduces an unexpected qualification to the account of destruction: Korah’s children did not die. The text does not explain precisely where they stood during the revolt or how they escaped. It simply refuses to let the father’s judgment swallow the whole future of his line. Their survival is a concrete instance of God’s ability to preserve descendants amid a family’s disgrace.\n\nLater records include Korahite families among the Levites who served at the sanctuary, and psalm headings bear the name of the sons of Korah. Their continued place in worship makes the brief sentence more than a genealogical correction. It shows that judgment on a rebel need not define every child who follows. Scripture elsewhere states that a child is not condemned for a parent’s sin. The contrast between verses 10 and 11 therefore holds warning and mercy together without explaining away either. The new census can remember Korah’s rebellion and still count his surviving descendants in God’s service.\n\nThe statement does not say that Korah’s descendants were innocent because of their ancestry; it says they lived. Their later service required its own faithfulness. The distinction matters whenever a community is tempted to freeze people inside the failures of their forebears. God’s judgment can be precise, and His mercy can open a path beyond a family’s shame. Their survival opens a future the revolt could have closed.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "בְּנֵי קֹרַח (benei Qorach) — children of Korah",
+          "explanation": "The phrase identifies Korah’s descendants as a distinct surviving line. Later biblical records associate that line with sanctuary service and songs, while this verse states only that the children did not die in the revolt.",
+          "scriptureReferences": [
+            "Exodus 6:24",
+            "1 Chronicles 9:19"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 26:12",
+      "bibleText": "The sons of Simeon after their families: of Nemuel, the family of the Nemuelites: of Jamin, the family of the Jaminites: of Jachin, the family of the Jachinites:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 46:10",
+        "Numbers 1:22-23",
+        "Numbers 25:14",
+        "Joshua 19:1"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The register moves from Reuben to Simeon, Jacob’s second son. Nemuel, Jamin, and Jachin are named as ancestral lines within the tribe.\n\nEarlier genealogies use slightly different forms for some names; the census identifies living family groups at the Moab stage of Israel’s history. Such variation does not obscure the central point that these households still belong to the people destined for Canaan.\n\nSimeon’s place after the warning about Korah prepares for another severe numerical contrast. The tribe recently lost a prominent man in the Peor affair, and its total will prove far smaller than at Sinai. Yet this verse first names its clans, allowing them to be seen as families rather than reduced to a statistic or to the guilt of one public sinner. A careful reading leaves room for both realities: corporate consequences can be profound, while surviving households remain part of God’s covenant community. Their inheritance will later lie within Judah’s larger territory, a fitting reminder that the allotment follows actual size.\n\nSimeon’s family names are set down before the number that will surprise the reader. That order prevents the decline from becoming the tribe’s sole identity. The Lord still addresses these households as part of Israel and provides for them within the coming land, even though their reduced strength will affect the size of their portion.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "נְמוּאֵל (Nemuel) — Nemuel",
+          "explanation": "Nemuel heads one Simeonite clan in this census. The earlier list calls the corresponding son Jemuel; the different form does not change the family’s place in the tribal register.",
+          "scriptureReferences": [
+            "Genesis 46:10",
+            "1 Chronicles 4:24"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 26:13",
+      "bibleText": "Of Zerah, the family of the Zarhites: of Shaul, the family of the Shaulites.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 46:10",
+        "Exodus 6:15",
+        "Numbers 26:14",
+        "Joshua 19:9"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Zerah and Shaul complete the Simeonite lines named here. The earlier list of Jacob’s household records Shaul as the son of a Canaanite woman. His descendants nevertheless appear within Simeon’s census, showing that the family’s history is more complex than a simple catalogue of fathers. The shortened set of clan names compared with the older genealogy may reflect lines that did not continue as separate registered families.\n\nThe verse does not pause to explain those changes. Its task is to identify the households that remain at Moab and will receive a stake in Israel’s future. A census taken near Canaan reaches back to names from the journey into Egypt, but it records the living shape of the tribe rather than reproducing every earlier list mechanically. Shaul’s inclusion is also a reminder that Israel’s covenant identity is not captured by a spotless ancestry. God’s promise has carried these families through slavery and wilderness; they now face the call to live faithfully in the land.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "זֶרַח (Zerach) — Zerah",
+          "explanation": "Zerah is a Simeonite family head in this census. Earlier family lists have a related name form, Zohar; the present text is concerned with the surviving clan’s identity.",
+          "scriptureReferences": [
+            "Genesis 46:10",
+            "Exodus 6:15"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 26:14",
+      "bibleText": "These are the families of the Simeonites, twenty and two thousand and two hundred.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 1:23",
+        "Numbers 25:14",
+        "Joshua 19:1",
+        "Joshua 19:9"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Simeon numbers 22,200 fighting men. Its Sinai total was 59,300, a decline of 37,100 and the sharpest fall among the tribes in this chapter. The recent death of Zimri, a Simeonite leader involved at Peor, places this figure under a particularly sober shadow. Yet the text does not say exactly how many Simeonites died in that plague, so the whole difference should not be assigned to a single event.\n\nThe number shapes the tribe’s later place in Canaan. Simeon’s towns are allotted within the larger inheritance of Judah because Judah’s territory proved more than it needed. Thus the principle stated later—larger groups receive more, smaller groups less—takes visible form in the biblical narrative. The decline also cautions against treating firstborn proximity or an old family name as a guarantee of strength. Still, Simeon is counted and receives a portion. God’s fidelity to His promise persists even when a tribe’s own history bears painful losses.\n\nThe contrast with Simeon’s first census is too large to pass over lightly, yet the narrative avoids a neat calculation of causes. Israel’s wilderness history includes many judgments and many ordinary births and deaths. Responsible teaching should preserve that restraint while acknowledging the serious covenant warning carried by the decline.\n\nThe later location of Simeon inside Judah’s inheritance provides a tangible response to present need. The tribe is not excluded because it is small. Rather, its families receive towns within a larger brother tribe’s space, showing that proportion and belonging can coexist.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "שִׁמְעֹנִי (Shim’oni) — Simeonite",
+          "explanation": "The tribal designation gathers the named Simeonite clans into one total. In the land account their smaller population helps explain an inheritance within Judah’s larger portion.",
+          "scriptureReferences": [
+            "Numbers 1:23",
+            "Joshua 19:9"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 26:15",
+      "bibleText": "The children of Gad after their families: of Zephon, the family of the Zephonites: of Haggi, the family of the Haggites: of Shuni, the family of the Shunites:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 46:16",
+        "Numbers 1:24-25",
+        "Numbers 32:1-5",
+        "Joshua 13:24"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Gad follows Simeon in the tribal order, and the first three of its family lines are Zephon, Haggi, and Shuni. The names parallel an older record of Gad’s sons, though Zephon appears there in a slightly different form.\n\nThe census is interested in the clans now available for military organization and future inheritance. By naming them, it shows that Gad’s place in Israel is built from households with remembered origins.\n\nThe Gadites will soon ask to settle east of the Jordan, where their many cattle can find pasture. That later request should not be read backward as though this verse already grants permission or describes their whole destiny. At this moment they stand with the rest of Israel under one command to be counted. The approaching land brings practical decisions about where families will live and how they will help their brothers conquer. The register establishes that responsibility before any tribal preference is considered. Gad’s ancestral lines belong to one covenant people whose promise and obligations must remain shared.\n\nGad’s order in the list follows the first census rather than the precise birth order of Jacob’s sons. The arrangement is familiar to Israel as a military people. It allows the reader to compare the two registers tribe by tribe and see where the years have changed their strength. The parallel order aids comparison across generations.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "גָּד (Gad) — Gad",
+          "explanation": "Gad is the ancestral name of the tribe and the heading for its clans. The register counts these households with Israel before the later decision about their eastern territory.",
+          "scriptureReferences": [
+            "Genesis 30:11",
+            "Numbers 32:1"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 26:16",
+      "bibleText": "Of Ozni, the family of the Oznites: of Eri, the family of the Erites:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 46:16",
+        "Numbers 26:15",
+        "Numbers 26:18",
+        "Joshua 13:24"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Ozni and Eri add two more branches to Gad’s register. The earlier family list names a son whose form differs from Ozni, a reminder that names can vary between records separated by many years. The census does not explain the variation or invite speculation about an otherwise unknown event. It gives the living clan designations required for the present count.\n\nEach brief line helps prevent the tribal total from becoming detached from people. An army of Israel is made up of families who must supply men, face danger, and later establish homes. The Lord’s command to count them has a public purpose, yet the repeated family names preserve particular identities within the whole. The allocation of land will work in the same way, acknowledging tribal size without erasing smaller household lines. In a chapter framed by judgment, such ordinary names bear quiet witness that God has preserved communities through the wilderness and has room for them in the promised inheritance.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אָזְנִי (Ozni) — Ozni",
+          "explanation": "The name marks a distinct Gadite clan in the Moab census. Its form differs from a name in the older list of Gad’s sons, while both passages serve to trace the tribe’s family lines.",
+          "scriptureReferences": [
+            "Genesis 46:16",
+            "Numbers 26:18"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 26:17",
+      "bibleText": "Of Arod, the family of the Arodites: of Areli, the family of the Arelites.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 46:16",
+        "Numbers 32:16-18",
+        "Joshua 13:24-25",
+        "Numbers 26:18"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Arod and Areli complete the Gadite families. With the preceding five lines, the tribe is represented by seven named clans. The sequence follows the kind of genealogy already known from the family that entered Egypt, now used to organize a generation preparing for conquest. No episode is attached to either name. Their importance here lies in a continuing place within Israel.\n\nThe pattern of naming individual clans before the total teaches how a national promise reaches ordinary households. Gad’s future east of the Jordan will include pastureland, fortified towns, and an obligation to cross with the other tribes until the conquest is secured. The census does not separate those realities: family identity prepares for landholding, and landholding is bound to service for the whole congregation. The Lord’s gifts are received within a community whose members cannot simply pursue their own advantage. These last two names finish the clan framework on which Gad’s number rests.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אֲרֵאלִי (Areli) — Areli",
+          "explanation": "Areli is the final Gadite ancestral name recorded in this sequence. The corresponding family appears in the older genealogy, showing continuity between Jacob’s household and the later census.",
+          "scriptureReferences": [
+            "Genesis 46:16",
+            "Numbers 26:17"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 26:18",
+      "bibleText": "These are the families of the children of Gad according to those that were numbered of them, forty thousand and five hundred.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 1:25",
+        "Numbers 32:6-7",
+        "Numbers 32:20-22",
+        "Joshua 13:24"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The seven Gadite clans together count 40,500 men. At Sinai the tribe had 45,650, a reduction of 5,150.\n\nNumbers offers no direct cause for that precise change. It does show that the wilderness years and recent judgments have left uneven marks on Israel’s tribes. Gad remains a substantial fighting force, though smaller than at the earlier count.\n\nThe figure has practical weight because land is later assigned in relation to the number enrolled. Gad will receive territory east of the Jordan, but Moses will require its armed men to assist the western tribes before they settle fully into their own inheritance. The census therefore measures more than potential possession; it records capacity for shared duty. A diminished number does not remove Gad from that duty or from God’s covenant care. The tribe’s place is secure within the register, while the scale of its allotment must answer to its present size rather than an idealized memory of Sinai.\n\nThe earlier count and this one are both snapshots, not descriptions of Gad’s permanent worth. The next generation will face challenges the numbers cannot predict. What can be stated here is that God has preserved a defined tribe with men to serve and households needing a place to live.\n\nWhen Gad later seeks eastern pasture, Moses insists that its men take part in the westward campaign. That demand puts the census in perspective. These forty thousand are not counted merely to secure Gad’s own comfort; they belong to the strength available to all Israel.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אַרְבָּעִים אֶלֶף וַחֲמֵשׁ מֵאוֹת (arba’im elef vachamesh me’ot) — forty thousand and five hundred",
+          "explanation": "The number is Gad’s present military count. Its role in the chapter is administrative as well as historical, since tribal size later governs the scale of the inheritance.",
+          "scriptureReferences": [
+            "Numbers 1:25",
+            "Numbers 26:54"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 26:19",
+      "bibleText": "The sons of Judah were Er and Onan: and Er and Onan died in the land of Canaan.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 38:7-10",
+        "Genesis 38:27-30",
+        "1 Chronicles 2:3-4",
+        "Matthew 1:3"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Judah’s register begins with a reminder that Er and Onan died in Canaan before the family went down to Egypt. Genesis 38 tells of their evil conduct and the Lord’s judgment. Their inclusion here does not add them to the surviving clans; it explains why the family lines that follow do not descend through Judah’s first two sons. The census refuses to flatten the past into a tidy sequence of successful heirs.\n\nThe older story also leads to Tamar and the birth of Perez and Zerah, through whom Judah’s line continued. The narrative of Judah’s house contains failure, injustice, and a preserved future. That mixture matters because the tribe will become Israel’s largest at this count, and the royal line will later pass through Perez. The genealogy does not portray that future as the reward for a flawless ancestry. God works through a family whose sins are remembered openly, and His promise advances by mercy. Matthew’s genealogy of Jesus likewise names Judah, Tamar, and Perez, grounding the Messiah’s coming in this actual, troubled history.\n\nEr and Onan died before the exodus, unlike the rebels whose deaths were recalled in Reuben’s line. By placing these distinct judgments in the same census, the narrative shows that a family’s current place can carry very old memories. The Lord’s holiness is not confined to the recent wilderness crisis. The old loss belongs to Judah’s remembered past.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "עֵר וְאוֹנָן (Er ve’Onan) — Er and Onan",
+          "explanation": "These are Judah’s first two sons, remembered here because they died before founding the surviving clans listed next. Genesis supplies the moral setting of their deaths.",
+          "scriptureReferences": [
+            "Genesis 38:7-10",
+            "1 Chronicles 2:3"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 26:20",
+      "bibleText": "And the sons of Judah after their families were; of Shelah, the family of the Shelanites: of Pharez, the family of the Pharzites: of Zerah, the family of the Zarhites.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 38:5",
+        "Genesis 38:29-30",
+        "Ruth 4:18-22",
+        "Matthew 1:3"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Shelah, Perez, and Zerah form the principal surviving lines of Judah. Shelah was born to Judah’s Canaanite wife; Perez and Zerah were the twins born to Tamar. Their shared place in the census comes after the stark report of Er and Onan’s deaths. The family has endured, though the path to this moment was marked by Judah’s failures and Tamar’s struggle for justice.\n\nPerez will receive further subdivision in the next verse, showing why the census operates at both ancestral and clan levels. These are the names through which households can be identified for land allotment. The inclusion of Perez also looks ahead within Scripture: David’s ancestry and, eventually, Jesus’ earthly genealogy run through this branch. That later significance need not turn every census detail into a hidden symbol. The first meaning is Judah’s real family organization at Moab. Yet the New Testament’s use of the line confirms that God’s long promise took shape through the very people named here.\n\nThe double appearance of Zerah as a name elsewhere in the census should not merge unrelated clans. Judah’s Zerah descends from Tamar, while Simeon’s Zerah belongs to another tribal line.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "פֶּרֶץ (Perets) — Perez",
+          "explanation": "Perez is one of Tamar’s twin sons and a major family line in Judah. The name later appears in the genealogy leading to David and to Jesus.",
+          "scriptureReferences": [
+            "Genesis 38:29",
+            "Ruth 4:18"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 26:21",
+      "bibleText": "And the sons of Pharez were; of Hezron, the family of the Hezronites: of Hamul, the family of the Hamulites.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 46:12",
+        "1 Chronicles 2:5",
+        "Ruth 4:18-22",
+        "Matthew 1:3"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Within Perez’s line, Hezron and Hamul are identified as separate family heads. This additional level of detail matters because Judah is not just one large body to be assigned land without regard to its internal households.\n\nThe census recognizes branches within branches, preparing for an inheritance apportioned among actual kin groups. The older list of Jacob’s family already names both sons of Perez.\n\nHezron’s line later leads to David, while Hamul remains in the record without an attached royal narrative. The census gives each a place before later history gives one branch wider prominence. That order guards against measuring a family’s worth only by what becomes famous. God’s covenant care includes households that Scripture names once and then leaves mostly silent. The Hezron line also shows that the promises carried through Judah are anchored in ordinary descent. The Messiah’s genealogy emerges from this human history, marked by continuity, weakness, and the Lord’s patient faithfulness.\n\nHezron is likewise a name borne in more than one tribe. This Judahite Hezron belongs to Perez, while an earlier Reubenite clan bears the same name. The census’s nested structure prevents confusion and helps every line be recognized in its proper place.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "חֶצְרוֹן (Chetsron) — Hezron",
+          "explanation": "This Hezron is a son of Perez within Judah, distinct from the Reubenite Hezron already listed. His family line later appears in the ancestry of David.",
+          "scriptureReferences": [
+            "Genesis 46:12",
+            "Ruth 4:18"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 26:22",
+      "bibleText": "These are the families of Judah according to those that were numbered of them, threescore and sixteen thousand and five hundred.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 1:27",
+        "Numbers 2:3-4",
+        "Joshua 19:9",
+        "Revelation 5:5"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Judah has 76,500 men in the military count, the largest tribal total in this census. The number has risen from 74,600 at Sinai despite the deaths that opened its family section. This growth is not presented as proof that every Judahite was faithful, but it does show a strong tribe poised to take a prominent share in conquest and inheritance. Its leading place recalls the marching order at the front of Israel’s camp.\n\nThe record of Er and Onan prevents a simple triumphal reading of the figure. Judah’s history contains judgment, yet the Lord has preserved and enlarged the surviving families. The land later allotted to Judah will be extensive enough that Simeon’s towns can be assigned within it. Scripture also traces David and ultimately Christ through Judah. Those later developments rest on a promise unfolding through a real tribe, not on the notion that size itself makes a people holy. The census calls Judah to use its strength within God’s covenant purpose.\n\nJudah will later lead much of the conquest and receive a broad southern region. Those developments are still future at Moab. The count’s immediate message is that the tribe has available men and must use them in obedience to the Lord’s command, not in reliance on its own scale.\n\nThe tribe’s size will create room for another as well. Joshua later explains that Simeon’s inheritance was taken from Judah’s portion because Judah had more than it required. The distribution that follows this census can therefore adjust an initial allotment for fair use.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "יְהוּדָה (Yehudah) — Judah",
+          "explanation": "The tribal name gathers the surviving lines of Shelah, Perez, and Zerah into one military total. Later Scripture places Judah at the front of the camp and traces Israel’s royal line through it.",
+          "scriptureReferences": [
+            "Numbers 2:3",
+            "Ruth 4:18-22"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 26:23",
+      "bibleText": "Of the sons of Issachar after their families: of Tola, the family of the Tolaites: of Pua, the family of the Punites:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 46:13",
+        "Numbers 1:28-29",
+        "Joshua 19:17",
+        "1 Chronicles 7:1-2"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Issachar’s register begins with Tola and Pua. Both names appear in the earlier genealogy of Jacob’s family, linking this new count with the household that once entered Egypt. The census is no longer concerned with a small migrant family, however. Each name now marks a clan large enough to be recognized in a tribal military register and, in due course, in the division of land.\n\nThe verse offers no episode about these men. Its contribution is continuity: the Lord has brought identifiable families through generations of bondage, deliverance, and wilderness travel. Such continuity does not remove the obligation of the present generation to trust Him as it approaches Canaan. Nor does a quieter tribe become less valuable because the narrative gives it fewer dramatic scenes than Judah or Levi. Issachar’s men will join the whole congregation in the coming campaign, and its families will receive land according to the same just principle as the better-known tribes.\n\nThe clan of Tola later appears again in a record of Issachar’s descendants. Such echoes across Scripture give modest genealogical continuity, though they do not turn every repeated name into one individual.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "תּוֹלָע (Tola) — Tola",
+          "explanation": "Tola names one of Issachar’s ancestral lines and later a clan in the census. The same name appears in the earlier record of Jacob’s household.",
+          "scriptureReferences": [
+            "Genesis 46:13",
+            "1 Chronicles 7:1"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 26:24",
+      "bibleText": "Of Jashub, the family of the Jashubites: of Shimron, the family of the Shimronites.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 46:13",
+        "Numbers 26:25",
+        "Joshua 19:17-23",
+        "Deuteronomy 6:6-7"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Jashub and Shimron complete the four Issacharite lines. Genesis 46 gives a different form for one of these ancestral names, while Shimron remains recognizable. The census is recording clans as they are known at Moab, not reconstructing every stage of their naming history. Its task is to give the tribe a usable family register before land is assigned.\n\nThe repeated pattern of clan designation slows the reader down. Before the total arrives, the text asks us to notice that Issachar consists of several households, each with roots in the older covenant family. The land promised to Israel will be lived in by such households and passed on through them. That prospect gives the otherwise spare line a human scale. A name remembered in the register stands for people who will bear the risks of entry, cultivate an inheritance, and teach their children the Lord’s ways. Israel’s future depends on the faithfulness of these ordinary families as surely as on its leaders.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "שִׁמְרוֹן (Shimron) — Shimron",
+          "explanation": "Shimron is one of Issachar’s four recorded ancestral names. Its continuation in the census identifies a living clan with a share in the tribe’s future inheritance.",
+          "scriptureReferences": [
+            "Genesis 46:13",
+            "Numbers 26:24"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 26:25",
+      "bibleText": "These are the families of Issachar according to those that were numbered of them, threescore and four thousand and three hundred.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 1:29",
+        "Numbers 14:11",
+        "Numbers 26:54",
+        "Joshua 19:17-23"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Issachar numbers 64,300 men, an increase of 9,900 over its first census figure of 54,400. The tribe stands among the larger groups now preparing to cross the Jordan. The text gives no single explanation for its growth. It records the outcome after decades in which Israel as a whole experienced both preservation and judgment.\n\nA larger population will require a larger inheritance under the rule announced later in the chapter. The number thus links wilderness survival with future responsibilities in the land. Issachar’s clans will need space to live and work, while their warriors must serve alongside the other tribes. Growth can be received as a gift, yet the command to enter Canaan still calls for courage and obedience. The earlier generation had a substantial army too, but numbers could not replace faith at Kadesh. Issachar’s strength is therefore an opportunity to follow the Lord’s direction rather than a guarantee independent of Him.\n\nThe large increase illustrates why land could not be assigned solely by the sizes recorded at Sinai. The people who actually cross the Jordan differ from the earlier generation.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "שִׁשִּׁים וְאַרְבַּעַת אֲלָפִים (shishim ve’arba’at alafim) — sixty-four thousand",
+          "explanation": "The count reports Issachar’s eligible fighting men. Its size will later matter for proportional land distribution, while the chapter keeps the total within Israel’s wider covenant history.",
+          "scriptureReferences": [
+            "Numbers 1:29",
+            "Numbers 26:54"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 26:26",
+      "bibleText": "Of the sons of Zebulun after their families: of Sered, the family of the Sardites: of Elon, the family of the Elonites: of Jahleel, the family of the Jahleelites.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 46:14",
+        "Numbers 2:7-8",
+        "Numbers 1:30-31",
+        "Joshua 19:10"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Zebulun’s three clans descend through Sered, Elon, and Jahleel. The older account of those who went down to Egypt names the same three sons. Few tribal entries show the genealogical link so simply: the family heads of the migrant household remain the headings for clans at the edge of Canaan. The verse records that continuity without adding stories about the individual ancestors.\n\nZebulun belongs to the camp group led by Judah, and its men will share in the move from wilderness organization to settled inheritance. The concise list helps the reader see what the repeated clan formulas are doing. They preserve an ordered memory of Israel while making a practical register for the land ahead. A family cannot be treated as an indistinct fraction of the tribal total when its line is named. The Lord’s promise to the fathers is coming to a people with recognizable houses and obligations, even where the text grants only a few words to each household.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "זְבוּלֻן (Zevulun) — Zebulun",
+          "explanation": "Zebulun is the ancestral and tribal name under which three clans are listed. Their names match the earlier family record and prepare for territorial allotment.",
+          "scriptureReferences": [
+            "Genesis 46:14",
+            "Joshua 19:10"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 26:27",
+      "bibleText": "These are the families of the Zebulunites according to those that were numbered of them, threescore thousand and five hundred.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 1:31",
+        "Numbers 26:53-56",
+        "Joshua 19:10-16",
+        "Numbers 14:31"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Zebulun’s fighting men total 60,500, up from 57,400 at Sinai. The increase is modest beside some tribal changes, yet it confirms that the clan lines named just before this verse have continued and grown through the wilderness.\n\nThe number is one part of the new national register, which will soon be summed as a whole.\n\nZebulun’s eventual territory lies in northern Canaan. That future allotment will follow a process involving both population and the lot, not a direct claim by force of arms alone. The census gives the tribe a measurable place in that process. Its growth also reminds Israel that the Lord has sustained families amid the deaths of the older generation. Preservation did not erase the consequences of unbelief, but judgment did not cancel the promise of a people in the land. Zebulun’s count belongs to that sober, hopeful movement toward entry.\n\nJacob’s blessing of Zebulun is remembered elsewhere, but the census does not claim that the increase proves every detail of that blessing has arrived. The tribe is simply counted at this point in its history. Its present strength is one part of a longer story the Lord will continue to govern.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מִשְׁפְּחֹת הַזְּבוּלֹנִי (mishpechot hazevuloni) — families of Zebulun",
+          "explanation": "The phrase gathers the three listed Zebulunite clans into a tribal total. It keeps the military figure connected with the households that will live in the allotted territory.",
+          "scriptureReferences": [
+            "Numbers 26:26",
+            "Joshua 19:10"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 26:28",
+      "bibleText": "The sons of Joseph after their families were Manasseh and Ephraim.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 48:5-6",
+        "Genesis 50:25",
+        "Numbers 1:32-35",
+        "Joshua 14:4"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Joseph is represented by two tribal lines, Manasseh and Ephraim, rather than by a single tribe counted under his own name. Jacob had adopted Joseph’s two sons as his own for inheritance purposes, giving Joseph a double place among the tribes. The statement forms a hinge in the census: after the sons of Leah, the register turns to the descendants of Rachel’s first son.\n\nManasseh is named before Ephraim here, although the earlier census placed Ephraim first and Jacob’s blessing had emphasized the younger brother. The change allows Manasseh’s many clans and the daughters of Zelophehad to come into view immediately. Tribal order does not erase God’s earlier promise or predict spiritual superiority. It organizes a register suited to the present circumstances of land allotment. Joseph’s sons now stand on the threshold of the land their father trusted God would give. His request that his bones be carried from Egypt had expressed that hope long before this census was taken.\n\nJoseph’s double tribal representation also helps explain why a list of twelve territorial groups can coexist with Levi’s distinct place. Israel’s organization adapts to priestly service and land inheritance while still tracing every line back to Jacob’s household. The arrangement is covenantal and practical at once.\n\nJoseph had asked Israel to carry his bones from Egypt because he trusted that God would visit His people. The appearance of his two sons’ tribes near Canaan is an answer taking shape after generations. The register turns an old deathbed hope into a practical future for descendants.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מְנַשֶּׁה וְאֶפְרָיִם (Menasheh ve’Efrayim) — Manasseh and Ephraim",
+          "explanation": "These are Joseph’s two sons, each treated as a tribal ancestor in the census and land distribution. Their order here differs from that of the first military census.",
+          "scriptureReferences": [
+            "Genesis 48:5",
+            "Numbers 1:32-35"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 26:29",
+      "bibleText": "Of the sons of Manasseh: of Machir, the family of the Machirites: and Machir begat Gilead: of Gilead come the family of the Gileadites.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 50:23",
+        "Numbers 32:39-40",
+        "Joshua 17:1",
+        "Numbers 27:1"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Manasseh’s lines begin with Machir and his descendant Gilead. The genealogy traces more generations in this tribe than the simple headings used for some others, because the coming inheritance must be understood through its clans. Machir’s name is later associated with land east of the Jordan, and Gilead becomes both a family designation and the name of a region. The verse connects descendants to the geography they will inhabit without claiming that they already possess it at Moab.\n\nThe growth of Manasseh will become clear in its total. Here the emphasis is on continuity through generations: Joseph’s son, his line through Machir, and the Gileadite family. The promised land is not an abstract reward awaiting isolated individuals; it is a place for related households whose history reaches back through Egypt. Yet their future still depends on the Lord who grants the land and directs its division. The genealogical detail prepares the reader for the daughters of Zelophehad, whose claim will test how faithfully Israel applies the inheritance promise to every family.\n\nLater accounts distinguish Manassite settlements on both sides of the river. This genealogy supplies the family framework for those allotments but does not itself draw a border. Readers should let the later land narratives show how the promise becomes territorial reality.\n\nGilead is already a meaningful name in Israel’s eastward experience, and it will become the home of part of Manasseh. The genealogy links a family title with a region without collapsing the two into one meaning. The land story will give the name its geographic setting.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מָכִיר (Makhir) — Machir",
+          "explanation": "Machir names a major Manassite line associated later with Gilead. In this census his descendants are traced further so their family branches can be identified for inheritance.",
+          "scriptureReferences": [
+            "Genesis 50:23",
+            "Joshua 17:1"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 26:30",
+      "bibleText": "These are the sons of Gilead: of Jeezer, the family of the Jeezerites: of Helek, the family of the Helekites:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 26:29",
+        "Joshua 17:2",
+        "Numbers 26:53",
+        "Genesis 48:21"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Jeezer and Helek are the first of Gilead’s sons listed as clan heads. The record now moves from the broad Josephite division to the specific families through whom land rights will be organized. Jeezer appears in the later account of Manasseh’s allotment under a fuller name form. The census does not require us to resolve every naming detail before recognizing that these are living branches of the tribe.\n\nSuch names carry an important practical role. When Canaan is divided, “Manasseh” alone will be too broad a description for families seeking a place to live and pass to their children. Clan names make the inheritance concrete and accountable. They also remind the reader that Israel’s continuity after the wilderness is measured at household level. The Lord who promised a land to the fathers has preserved descendants whose names can still be called. Their future calls for a distribution shaped by both His gift and justice among the families.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "חֵלֶק (Cheleq) — Helek",
+          "explanation": "Helek is a Gileadite clan ancestor within Manasseh. The name’s significance here is its place in the family register that later underlies territorial allotment.",
+          "scriptureReferences": [
+            "Joshua 17:2",
+            "Numbers 26:30"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 26:31",
+      "bibleText": "And of Asriel, the family of the Asrielites: and of Shechem, the family of the Shechemites:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 17:2",
+        "Numbers 32:33",
+        "Numbers 26:53-54",
+        "Genesis 48:6"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Asriel and Shechem add two further branches of Gilead’s descendants. Shechem is also a place name elsewhere in Scripture, but this verse identifies a person and the clan that bears his name. The overlap should not be made into an elaborate claim about the city’s origin. The passage is concerned with identifying Manassite families for the forthcoming inheritance.\n\nThe number of named branches shows why Manasseh occupies more space in this census than many tribes. Its register is not simply longer for literary effect. The clan structure will matter when territory is divided on both sides of the Jordan and when claims arise within individual families. The text’s patient naming keeps inheritance tied to persons rather than treating land as an impersonal national asset. God’s gift to Israel must be administered faithfully among its members. This is a setting in which careful records can serve justice, and the two names here contribute to that necessary care.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "שְׁכֶם (Shekhem) — Shechem",
+          "explanation": "Shechem here names a Gileadite ancestor and his clan. Although the same form names a city, the census uses it to identify a family branch within Manasseh.",
+          "scriptureReferences": [
+            "Joshua 17:2",
+            "Numbers 26:31"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 26:32",
+      "bibleText": "And of Shemida, the family of the Shemidaites: and of Hepher, the family of the Hepherites.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Joshua 17:2-3",
+        "Numbers 27:1-4",
+        "Numbers 36:1-2",
+        "Numbers 26:53"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Shemida and Hepher complete the Gileadite branches named in this part of Manasseh’s register. Hepher immediately becomes important because his son Zelophehad had daughters but no sons. Placing Hepher in the genealogy gives those daughters a clear ancestral standing before their case is heard. The list is already preparing the legal question that follows in chapter 27.\n\nThe verse illustrates the social weight carried by a clan name. Land was to remain connected with ancestral households, so a family’s place in the register affected its future. Without attention to the Hepher line, the daughters’ appeal might appear to be an isolated request. In fact, it arises from the very purpose of this census: to distribute the promised inheritance among the families God has preserved. Naming Shemida and Hepher completes a framework in which a vulnerable household can make a claim grounded in its recognized identity. Faithful administration must attend to such particular cases.\n\nThe coming legal case will not ask the Lord to abandon the family structure. The daughters will appeal precisely because their father belongs to a named clan and should have a name in the land. The careful genealogy makes their request intelligible before they speak.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "חֵפֶר (Chefer) — Hepher",
+          "explanation": "Hepher is a Gileadite clan ancestor and Zelophehad’s father. His place in the register anchors the daughters’ later appeal to retain a share in their family’s inheritance.",
+          "scriptureReferences": [
+            "Numbers 27:1",
+            "Joshua 17:3"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 26:33",
+      "bibleText": "And Zelophehad the son of Hepher had no sons, but daughters: and the names of the daughters of Zelophehad were Mahlah, and Noah, Hoglah, Milcah, and Tirzah.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 27:1-7",
+        "Numbers 36:10-12",
+        "Joshua 17:3-6",
+        "Genesis 48:6"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The census names Mahlah, Noah, Hoglah, Milcah, and Tirzah because their father Zelophehad had no sons. A list organized through fathers and male fighting strength pauses to record five daughters individually.\n\nTheir inclusion is deliberate. It alerts the reader that the announced rules for land division must account for a family whose male line cannot carry its name into the allotment in the usual way.\n\nThe next chapter will show the women coming before Moses, Eleazar, the leaders, and the congregation. They ask why their father’s name should disappear from his clan and seek a possession among his brothers. God affirms their claim and gives a wider rule for inheritance where there is no son. Here, before that ruling, their names stand in the census itself. The text neither treats them as warriors nor erases them because they fall outside the military count. It preserves their identity so the promise of land can be applied justly. Their story teaches that faithful obedience may require recognizing a need an existing procedure has not yet addressed.\n\nTheir five names are repeated in later accounts, a rare amount of attention within this census. They do not receive a portion because the list happens to mention them; their request must still be heard and decided. Yet the record has already made it impossible to treat their family as invisible.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "בָּנוֹת (banot) — daughters",
+          "explanation": "The word draws attention to a household without sons in a male military register. Their named presence prepares the inheritance ruling that keeps their father’s portion within his family.",
+          "scriptureReferences": [
+            "Numbers 27:7",
+            "Joshua 17:4"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 26:34",
+      "bibleText": "These are the families of Manasseh, and those that were numbered of them, fifty and two thousand and seven hundred.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 1:35",
+        "Numbers 32:39-42",
+        "Joshua 17:1-6",
+        "Numbers 26:33"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Manasseh numbers 52,700 men, a striking increase from 32,200 at Sinai. Its extensive clan listing now concludes in a total that exceeds Ephraim’s forthcoming figure, reversing their relative sizes in the first census. The text does not assign the rise to one event or moral cause. It records a tribe that has grown while many others have declined.\n\nThe count has special significance for land distribution. Manasseh will receive holdings on both sides of the Jordan, with family claims worked out in detail. The daughters of Zelophehad, named immediately before the total, show that large tribal numbers cannot settle every question of justice within a tribe. Population matters for the broad allotment, but household circumstances still require attention. God’s promise is ample enough to include a growing Manasseh, and His law will make room for a family whose continuity depends on daughters. The census turns from numbers toward inheritance without losing sight of particular persons.\n\nThe size of Manasseh also creates practical demands. More households require more room, and the allotment must be adjusted accordingly. The chapter’s rule of proportion gives those needs a public standard rather than leaving them to the power of a rapidly growing tribe.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מְנַשֶּׁה (Menasheh) — Manasseh",
+          "explanation": "The tribal name designates Joseph’s first son and the large group counted here. Its clans will receive territory in both Transjordan and Canaan proper.",
+          "scriptureReferences": [
+            "Genesis 48:5",
+            "Joshua 17:1"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 26:35",
+      "bibleText": "These are the sons of Ephraim after their families: of Shuthelah, the family of the Shuthalhites: of Becher, the family of the Bachrites: of Tahan, the family of the Tahanites.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 48:13-20",
+        "Numbers 1:32-33",
+        "Numbers 2:18-20",
+        "Joshua 16:5"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Ephraim’s first three clan lines are Shuthelah, Becher, and Tahan. Jacob had given the younger son Ephraim precedence in his blessing, and the earlier camp arrangement placed his standard over the Josephite group. Yet this census lists Manasseh first. The change is an ordering of the present register, not a cancellation of the patriarchal blessing or a statement that Ephraim has ceased to belong.\n\nThe names give Ephraim a distinct family structure before its total is reported. They also remind the reader that covenant promise is handed across generations, while each generation’s circumstances differ. A tribe may hold an honored place in Israel’s memory and still face decrease in its military count. The Lord’s blessing should therefore not be reduced to a single numerical trend. Ephraim’s clans are counted for the same entry into Canaan as the others, and their future allotment will be decided under God’s direction rather than by remembered rank alone.\n\nThe order of the two Josephite tribes can also draw attention to the different kinds of emphasis in Scripture. Jacob’s blessing concerns the future of his grandsons; this register serves a military and territorial moment.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אֶפְרָיִם (Efrayim) — Ephraim",
+          "explanation": "Ephraim is Joseph’s younger son, elevated in Jacob’s blessing and counted here as a distinct tribe. His named clans remain part of Israel’s land-bound register.",
+          "scriptureReferences": [
+            "Genesis 48:19",
+            "Numbers 2:18"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 26:36",
+      "bibleText": "And these are the sons of Shuthelah: of Eran, the family of the Eranites.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 26:35",
+        "Joshua 16:5",
+        "Numbers 26:53",
+        "1 Chronicles 7:20"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Eran is named as a son of Shuthelah and the head of a further Ephraimite clan. This extra level of detail resembles the subdivisions already seen in Judah and Manasseh. It tells the reader that the census is not limited to immediate sons of tribal ancestors. It records the branches that have become recognizable family groups by the time Israel reaches Moab.\n\nSuch precision will matter when inheritance is worked out among households. A broad tribal label cannot by itself tell a family where it belongs or protect its share. The Eranite line shows how a smaller group can retain its name within the larger house of Ephraim. The verse is brief because it makes no claim about Eran’s deeds or character. Its force lies in inclusion: this branch has survived and is counted as the people prepare to inhabit the promise. God’s covenant purpose reaches these particular descendants even though their story is largely hidden from the reader.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "עֵרָן (Eran) — Eran",
+          "explanation": "Eran is identified as a descendant of Shuthelah whose line forms a separate Ephraimite clan. The designation adds a finer household division to the tribal record.",
+          "scriptureReferences": [
+            "Numbers 26:35-36",
+            "1 Chronicles 7:20"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 26:37",
+      "bibleText": "These are the families of the sons of Ephraim according to those that were numbered of them, thirty and two thousand and five hundred. These are the sons of Joseph after their families.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 1:33",
+        "Numbers 26:34",
+        "Genesis 48:19-20",
+        "Joshua 16:1"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Ephraim’s clans total 32,500 fighting men, down from 40,500 at Sinai. The decrease of 8,000 contrasts sharply with Manasseh’s increase in the preceding section. The text does not explain the causes. It simply records the present facts from which the land allocation and military organization must proceed. The closing line gathers both branches as “the sons of Joseph,” preserving their common ancestry despite differing fortunes.\n\nJacob’s blessing of Ephraim is not made void by a smaller military total at this moment. Biblical blessing extends through history in ways wider than one census can measure. The number cannot be ignored or explained away because it is uncomfortable. The new generation must work with the households actually before it, not with the strength of an earlier register. Joseph’s descendants remain a major part of Israel, and their unequal totals will be addressed in a land division that takes population seriously under God’s oversight.\n\nThe comparison should be made with care. Ephraim’s decrease is a measured fact, whereas a spiritual diagnosis for the entire tribe is not supplied here. The text gives the people the figure they need for the land decision and leaves many personal histories untold.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "בְּנֵי יוֹסֵף (benei Yosef) — sons of Joseph",
+          "explanation": "The phrase closes the two tribal registers of Manasseh and Ephraim under their shared ancestor. It preserves unity of origin while allowing each branch its own count and inheritance.",
+          "scriptureReferences": [
+            "Genesis 48:5",
+            "Joshua 14:4"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 26:38",
+      "bibleText": "The sons of Benjamin after their families: of Bela, the family of the Belaites: of Ashbel, the family of the Ashbelites: of Ahiram, the family of the Ahiramites:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 46:21",
+        "Numbers 1:36-37",
+        "Numbers 2:18-24",
+        "Joshua 18:11"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Benjamin’s census begins with Bela, Ashbel, and Ahiram. The older family record names more sons of Benjamin, while this register identifies the lines that continue as clans at Moab. Some names also appear in differing forms across genealogies. The chapter’s concern is the recognized structure of the tribe now, after centuries of change, rather than a complete biography of each ancestor.\n\nBenjamin, Joseph’s full brother, follows the Josephite tribes in the sequence. The arrangement recalls family ties even as it serves the practical work of counting. The tribe had marched under Ephraim’s standard, and its men are now being readied with the rest for conquest. The list has a quieter tone than the nearby notices of judgment and contested inheritance. That quietness is part of its meaning. God’s purpose advances through durable households whose daily faithfulness is largely unreported, and the promised land will be filled by such families as well as by famous leaders.\n\nBenjamin’s position in the camp under Ephraim’s standard had made the tribes neighbors during the march. The census now distinguishes Benjamin’s own clans and number. Shared marching order did not dissolve tribal identity or the need for a distinct inheritance.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "בִּנְיָמִן (Binyamin) — Benjamin",
+          "explanation": "Benjamin is the tribal ancestor named after the two Josephite lines. The census records surviving clans rather than reproducing every name in the earlier household genealogy.",
+          "scriptureReferences": [
+            "Genesis 46:21",
+            "Numbers 2:22"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 26:39",
+      "bibleText": "Of Shupham, the family of the Shuphamites: of Hupham, the family of the Huphamites.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 46:21",
+        "Numbers 26:40",
+        "1 Chronicles 7:12",
+        "Joshua 18:11"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Shupham and Hupham complete the primary Benjaminite lines listed at this stage. Their names resemble forms found in other family records, where spelling and the selection of particular descendants vary. Such differences are familiar in long genealogical traditions. The present text asks the reader to recognize these two as clans within the tribe counted on the plains of Moab.\n\nBenjamin’s register will next add two subdivisions through Bela. Thus the short line here is not the final shape of the tribe; it leads into further household detail. This is important for a chapter that will connect census names with land portions. The Lord’s gift is to be distributed among actual families, requiring an account finer than a single tribal total. Shupham and Hupham may be little known outside these lists, yet their descendants occupy a real place in Israel’s preparation. Scripture’s care with their names resists the idea that only the prominent matter when a community receives and stewards a promise.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "חוּפָם (Chufam) — Hupham",
+          "explanation": "Hupham identifies one of Benjamin’s surviving clan lines. Related spellings occur in older and later genealogies, but this is the form used for the Moab census.",
+          "scriptureReferences": [
+            "Genesis 46:21",
+            "Numbers 26:39"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 26:40",
+      "bibleText": "And the sons of Bela were Ard and Naaman: of Ard, the family of the Ardites: and of Naaman, the family of the Naamites.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 26:38",
+        "Genesis 46:21",
+        "1 Chronicles 8:1-3",
+        "Joshua 18:11"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Bela’s sons Ard and Naaman each head a separate family within Benjamin. The census has already named Bela as a primary line, so these two branches show a second level of clan organization. A grandson’s line can become large enough to be named alongside other families in the register. This detail matters because land distribution must follow the living structure of the tribe, beyond its first ancestral generation.\n\nThe nested record illustrates how genealogical lists can differ in scope. An older record may list sons of Benjamin where the present census emphasizes a line through Bela. The aim is not to satisfy every modern expectation of a family tree. It is to identify the households that will fight and inherit. Ard and Naaman’s inclusion means their descendants will not disappear within a broad label. The Lord’s promised land is administered among named groups whose claims can be recognized and whose obligations to the whole people can be counted.\n\nThe nested arrangement also explains why a reader should not simply count names and assume each is the same generational distance from Jacob. Some are sons, others grandsons or later clan heads. The register reflects surviving groups rather than a uniform diagram of one generation.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "בְּנֵי בֶלַע (benei Vela) — sons of Bela",
+          "explanation": "This phrase introduces two branches within a Benjaminite clan already named in verse 38. The further subdivision reflects the living family structure relevant to the census.",
+          "scriptureReferences": [
+            "Numbers 26:38",
+            "1 Chronicles 8:1-3"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 26:41",
+      "bibleText": "These are the sons of Benjamin after their families: and they that were numbered of them were forty and five thousand and six hundred.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 1:37",
+        "Joshua 18:11-20",
+        "Numbers 26:54",
+        "Numbers 2:22-23"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Benjamin totals 45,600 men, a gain of 10,200 over its Sinai figure of 35,400. The increase comes after a register that names several clan levels, giving a household setting to the statistic. Benjamin remains smaller than some tribes but has grown substantially during the wilderness years. No explanation for the precise increase is supplied.\n\nThe tribe’s eventual territory will lie between Judah and Ephraim, a location with importance in Israel’s later history. At Moab, however, the immediate concern is its present capacity for war and its future share of the land. The count helps govern both. The difference from the first census also shows why a new tally was necessary: old figures could not guide a just allotment to the people now living. God’s faithfulness to Israel does not leave its administration vague. His promise is carried forward through actual numbers, names, and decisions made at the right time.\n\nA growing Benjamin will still receive its location by lot. The increase matters for scale, but it does not authorize the tribe to select a favored place. The Lord’s command joins attention to need with a disciplined willingness to receive the assigned portion.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אַרְבָּעִים וַחֲמִשָּׁה אֶלֶף (arba’im vachamishah elef) — forty-five thousand",
+          "explanation": "The figure is Benjamin’s military count at Moab. It is larger than the first census total and will bear on the scale of the tribe’s inheritance.",
+          "scriptureReferences": [
+            "Numbers 1:37",
+            "Numbers 26:54"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 26:42",
+      "bibleText": "These are the sons of Dan after their families: of Shuham, the family of the Shuhamites. These are the families of Dan after their families.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 46:23",
+        "Numbers 1:38-39",
+        "Numbers 26:43",
+        "Joshua 19:40"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Dan’s entry is unusually compact: Shuham is the single named ancestral line, and the census identifies the tribe through the Shuhamite family. The older genealogy gives a different form of the name. The register does not multiply lines simply to match the detail found for other tribes. It records the clan structure relevant to Dan as the people now stand at Moab.\n\nThe repeated phrase “after their families” may sound expansive beside one name, yet it underscores the same organizing principle used throughout the chapter. Dan will be counted as a tribe of households even where the surviving family designation is singular. This guards against reading length of genealogy as a measure of divine favor or tribal importance. Dan’s total in the next verse will be among the largest. A brief ancestral entry can represent many living descendants. The Lord’s promise reaches them through the actual shape of their family history, without demanding that every tribe look alike.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "שׁוּחָם (Shucham) — Shuham",
+          "explanation": "Shuham is the named ancestral line for Dan in this census. The related name Hushim appears in the older list of Jacob’s household.",
+          "scriptureReferences": [
+            "Genesis 46:23",
+            "Numbers 26:43"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 26:43",
+      "bibleText": "All the families of the Shuhamites, according to those that were numbered of them, were threescore and four thousand and four hundred.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 1:39",
+        "Numbers 26:54",
+        "Joshua 19:40-48",
+        "Judges 18:1"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Dan’s Shuhamite families number 64,400 fighting men, slightly more than the 62,700 counted at Sinai. The large total follows the shortest clan list in the chapter. This pairing makes clear that a register’s length is not a direct measure of population: one principal family designation can encompass many descendants. Dan is therefore a substantial part of the force preparing to enter Canaan.\n\nIts later history includes an allotted region in the west and a subsequent migration by some Danites to the north. The present verse does not narrate those choices; it fixes the tribe’s strength at the threshold of the land. The number will inform the size of its inheritance under the principle stated later. Dan’s example also reminds us that God’s gifts are received in changing circumstances. The census provides order for the coming entry, while the tribe will still face decisions requiring faithfulness after land is assigned. A strong count does not make obedience automatic.\n\nDan’s later relocation illustrates that allocation and faithful possession are distinct questions. The census equips Israel for the first task of entry and division. It cannot substitute for the ongoing trust required when a tribe must inhabit and defend its allotted region.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "שׁוּחָמִי (Shuchami) — Shuhamite",
+          "explanation": "The clan designation carries Dan’s one named ancestral line into its military total. Its singular ancestry does not imply a small tribe; the count is among the larger figures.",
+          "scriptureReferences": [
+            "Numbers 26:42",
+            "Numbers 1:39"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 26:44",
+      "bibleText": "Of the children of Asher after their families: of Jimna, the family of the Jimnites: of Jesui, the family of the Jesuites: of Beriah, the family of the Beriites.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 46:17",
+        "Numbers 1:40-41",
+        "Joshua 19:24-31",
+        "Numbers 26:46"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Asher’s first three clan lines are Jimna, Jesui, and Beriah. The older list of Jacob’s descendants includes the same family pattern with some spelling variation. These names connect the men now counted near the Jordan with the household that had gone down to Egypt long before. The census records continuity while recognizing the tribe’s present family structure.\n\nAsher’s later land will lie along the northern coast. At this stage the names matter for the promised distribution, which must account for people rather than draw territory in the abstract. The register also prepares for an unusual personal notice: Sarah, Asher’s daughter, will be named after two more lines of descent. That detail reminds the reader that Israel’s family memory can preserve individuals outside the male military list. The chapter’s careful naming is part of its moral texture. God’s promise has been entrusted to clans with histories, not only to armies with totals.\n\nThe sequence from Jimna to Beriah also follows the naming pattern seen throughout the chapter: an ancestral person becomes the title of a clan. The men counted at Moab need not have known that ancestor personally for the family name to serve as a durable marker of belonging.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אָשֵׁר (Asher) — Asher",
+          "explanation": "Asher names the tribe and its ancestor. The three lines introduced here match the broad family pattern found in the older genealogy.",
+          "scriptureReferences": [
+            "Genesis 46:17",
+            "Numbers 26:47"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 26:45",
+      "bibleText": "Of the sons of Beriah: of Heber, the family of the Heberites: of Malchiel, the family of the Malchielites.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 46:17",
+        "Numbers 26:44",
+        "Numbers 26:53",
+        "Joshua 19:24"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Heber and Malchiel are listed as sons of Beriah, adding two more Asherite family branches beneath the principal lines named in the preceding verse. Their appearance shows how a census can follow a family tree to different depths where established clans require recognition.\n\nAsher’s total will be one figure, but the people within it belong to several named households.\n\nThat distinction matters for inheritance. A tribal allotment must ultimately sustain families whose claims and responsibilities are not identical in size. The names of Heber and Malchiel give the future distribution a more precise human setting. No story of their conduct accompanies the line, so the commentary should not assign them virtues or failures the text does not report. Their inclusion speaks sufficiently: the Lord has preserved their descendants through Israel’s long journey, and those descendants stand among the people called to enter the land. A stable register can help ensure that their place is neither lost nor absorbed by a stronger line.\n\nThese secondary lines warn against flattening the tribe into one household headed by the most visible ancestor. The Lord’s instructions about inheritance will have to reach the smaller divisions as well. Careful clan records are a way of taking that duty seriously.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "בְּנֵי בְרִיעָה (benei Veri’ah) — sons of Beriah",
+          "explanation": "The phrase introduces a subdivision of Asher’s line through Beriah. Both sons named here become clan designations within the larger tribe.",
+          "scriptureReferences": [
+            "Genesis 46:17",
+            "Numbers 26:45"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 26:46",
+      "bibleText": "And the name of the daughter of Asher was Sarah.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 46:17",
+        "1 Chronicles 7:30",
+        "Numbers 26:33",
+        "Numbers 27:1"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The name of Asher’s daughter Sarah appears alone between the clan list and the tribal total. She is not counted among men eligible for war, and the verse does not explain why her name is preserved. Genesis 46 also names her among Asher’s family, so the notice links the Moab census with an older household memory. Its brevity should restrain speculation about her age, role, or deeds.\n\nPlaced beside Zelophehad’s five daughters earlier in the chapter, Sarah’s name shows that women are visible in this genealogy even where the numerical census is male and military. The two notices serve different purposes: Zelophehad’s daughters lead into an inheritance case, while Sarah’s significance here is simply that she is remembered. The text permits both without making one woman’s worth depend on a legal dispute. God’s people are more than the men listed for battle. The family record can preserve a daughter’s name even when it offers no narrative about her.\n\nThe text offers no explanation for why Sarah alone among Asher’s daughters is named. Respecting that silence is part of reading well. Her appearance is valuable without an invented heroic episode; a remembered name can itself testify that the community’s story is wider than its military roll.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "שֶׂרַח (Serach) — Sarah",
+          "explanation": "The Hebrew name is commonly represented as Serah, while the KJV gives Sarah here. Its inclusion recalls the earlier family list and marks a daughter within Asher’s remembered household.",
+          "scriptureReferences": [
+            "Genesis 46:17",
+            "1 Chronicles 7:30"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 26:47",
+      "bibleText": "These are the families of the sons of Asher according to those that were numbered of them; who were fifty and three thousand and four hundred.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 1:41",
+        "Genesis 46:17",
+        "Numbers 26:54",
+        "Joshua 19:24-31"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Asher has 53,400 men in its military register, up from 41,500 at Sinai. The increase of 11,900 is one of the larger gains in the chapter. It follows a genealogy that has named both principal and secondary branches, as well as Sarah. The total gathers these households into a tribe now capable of contributing to conquest and receiving territory.\n\nThe promised inheritance will be apportioned according to present population, so the growth has administrative consequences. Yet Asher’s number is not offered as a complete assessment of its spiritual condition. The chapter records different tribal outcomes without explaining every cause. It invites gratitude for preservation and sober attention to responsibility, not a contest of worth based on totals. The Lord has carried Asher’s families from the small company that entered Egypt to a substantial tribe at Moab. Their future share of Canaan will be a gift to steward within the covenant community.\n\nAsher’s increase is especially notable beside Naphtali’s decline, which follows soon after. The chapter places these figures next to one another without turning them into rivals. Both tribes remain under the same promise and the same rules for allotment.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "פְּקוּדֵי בְנֵי אָשֵׁר (pequdei benei Asher) — those numbered of Asher",
+          "explanation": "The expression identifies Asher’s eligible men and closes its clan list with a military figure. The present count, rather than the older one, informs the coming allotment.",
+          "scriptureReferences": [
+            "Numbers 1:41",
+            "Numbers 26:54"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 26:48",
+      "bibleText": "Of the sons of Naphtali after their families: of Jahzeel, the family of the Jahzeelites: of Guni, the family of the Gunites:",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 46:24",
+        "Numbers 1:42-43",
+        "Joshua 19:32",
+        "Numbers 14:31"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Naphtali is the last tribe in the military census, as it was in the first register at Sinai. Jahzeel and Guni begin its four family lines.\n\nTheir names match the older list of Naphtali’s sons, giving a clear link between Jacob’s household and the descendants now preparing to enter Canaan. The placement at the end of the tribal sequence does not imply a lesser claim on the promised land.\n\nThe repeated return to ancestral names shows why this chapter includes genealogy as well as totals. A people whose first adult generation has died can still identify its households and receive an inheritance through them. Naphtali’s descendants have not lost their place because the wilderness journey was long. The register also asks the present men to answer the call before them. Their fathers’ names locate them within the promise; those names cannot substitute for trust when they must cross the Jordan and live under the Lord’s direction.\n\nThe eastern bank of the Jordan is a point of preparation, not the end of the journey. Naphtali’s clans, though last in the register, share the same unfinished task as the tribes listed first. Their place will be received only as Israel follows through on the Lord’s command to enter.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "נַפְתָּלִי (Naftali) — Naphtali",
+          "explanation": "Naphtali is the final tribal ancestor in this military register. His sons’ names persist as clan headings in the generation at Moab.",
+          "scriptureReferences": [
+            "Genesis 46:24",
+            "Numbers 26:50"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 26:49",
+      "bibleText": "Of Jezer, the family of the Jezerites: of Shillem, the family of the Shillemites.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 46:24",
+        "Numbers 26:50",
+        "Joshua 19:32-39",
+        "Hebrews 3:19"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Jezer and Shillem complete Naphtali’s four families. The older genealogy gives the same basic set of ancestral names. With this line, the long tribal list approaches its final total, having moved from Reuben through every counted tribe while treating Levi separately. The reader has heard many repeated formulas, yet each family name represents descendants whose future place in Canaan matters.\n\nThe absence of dramatic comment on Jezer and Shillem is appropriate. The chapter’s focus here is ordered remembrance and preparation for inheritance. These households will be part of a people whose promise survived the death of an entire fighting generation. Their names testify to continuity without erasing the responsibility of those now alive. The land ahead is not earned by reciting genealogy; it is granted by the Lord and must be entered in faith. Naphtali’s closing branches therefore contribute to both the administrative record and the theological movement from wilderness loss toward renewed opportunity.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "שִׁלֵּם (Shillem) — Shillem",
+          "explanation": "Shillem identifies the fourth Naphtalite ancestral line in the census. The older household record also preserves his name, linking the two stages of Israel’s history.",
+          "scriptureReferences": [
+            "Genesis 46:24",
+            "Numbers 26:49"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 26:50",
+      "bibleText": "These are the families of Naphtali according to their families: and they that were numbered of them were forty and five thousand and four hundred.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 1:43",
+        "Numbers 26:51",
+        "Joshua 19:32-39",
+        "Numbers 26:54"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Naphtali’s four clans total 45,400 men, compared with 53,400 at Sinai. The decrease of 8,000 equals Ephraim’s numerical loss, though the text gives no reason to treat the two histories as identical. With this figure the tribal enumeration is complete. The next verse will sum Israel’s military strength before the Lord explains how the land is to be divided.\n\nNaphtali’s place at the end of the list provides a quiet close to a survey full of gains, losses, preserved names, and remembered judgments. The tribe remains part of Israel despite its decline. Its future territory will be assigned in northern Canaan under the same divine direction that governs the larger tribes. The census asks the people to face the truth of their present condition: neither past size nor ancestral reputation can replace an accurate count of those now called to serve. Yet the enduring family names show that God’s promise has carried Naphtali through the wilderness and toward a real inheritance.\n\nNaphtali’s northern portion in Joshua’s account lies far from the Moab camp where its men are counted. The distance underscores that the census is made in hope of a future the people have not yet seen. God’s word about the land precedes their possession of it.\n\nThe losses in Naphtali’s count also keep the national total from being read as uniform prosperity. Israel has been preserved, yet preservation has not distributed every hardship evenly. The Lord’s rule for inheritance takes the present figures as they are, acknowledging differences rather than hiding them.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מִשְׁפְּחֹת נַפְתָּלִי (mishpechot Naftali) — families of Naphtali",
+          "explanation": "The closing formula joins Naphtali’s four clans into one tribal figure. Their decreased number affects the scale of the future allotment without removing them from the promise.",
+          "scriptureReferences": [
+            "Numbers 1:43",
+            "Joshua 19:32"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 26:51",
+      "bibleText": "These were the numbered of the children of Israel, six hundred thousand and a thousand seven hundred and thirty.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 1:46",
+        "Numbers 14:11",
+        "Numbers 25:9",
+        "Numbers 26:53",
+        "Hebrews 3:19"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The new military total is 601,730 men. At Sinai the count had been 603,550, only 1,820 more.\n\nThe near equality is remarkable after the death of the older fighting generation, decades of wandering, repeated acts of rebellion, and the recent plague. It does not mean that losses were imaginary. The individual tribal figures show great changes beneath the national total, including Simeon’s steep fall and Manasseh’s strong growth.\n\nThe Lord has preserved a people large enough to face the tasks ahead, but the census does not credit mere numerical strength with securing Canaan. Their parents had a comparable army and failed to enter because of unbelief. The present generation will need trust expressed in obedience as it crosses the Jordan. The total also becomes a bridge to the land instructions that follow. These counted men represent households for whom portions must be assigned, so a military register becomes the basis for a just inheritance. Israel is again on the threshold of promise, with a fresh opportunity to respond faithfully.\n\nThe total excludes the separately counted Levites, so it should not be treated as a complete population figure. Women, children, and men outside the military criteria also belong to Israel. The text gives a specific number for a specific purpose, and its theological force comes from the comparison it makes possible. The total also shows why renewal was needed.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "שֵׁשׁ מֵאוֹת אֶלֶף (shesh me’ot elef) — six hundred thousand",
+          "explanation": "The opening words of the total identify a vast military register in the KJV numbering. The comparison with the first census highlights preservation amid sharp changes among individual tribes.",
+          "scriptureReferences": [
+            "Numbers 1:46",
+            "Numbers 26:51"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 26:52",
+      "bibleText": "And the LORD spake unto Moses, saying,",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 26:2",
+        "Numbers 26:53-56",
+        "Genesis 15:18",
+        "Joshua 14:1-2"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "A fresh word from the Lord interrupts the census report after the national total. The first divine command ordered the people to be counted; this one explains what the count will govern. Israel is not being catalogued for curiosity or royal display. The names and numbers are to shape the distribution of Canaan. The shift from listing to instruction shows that God’s promise requires careful administration.\n\nThe voice that called the people out of Egypt now directs how they will settle in the land. Moses hears the command before crossing, because Israel’s future must be planned according to the Lord’s will rather than left to competition among tribes. The census has revealed unequal sizes, and the next verses will pair proportionate portions with assignment by lot. This combination protects the community from simply awarding land to the strongest or most politically prominent. The land remains God’s gift, entrusted to households He has preserved. His word turns a numerical report into a rule for shared life.\n\nThe transition from number to inheritance also keeps the promise from becoming vague encouragement. The Lord’s gift will need boundaries, household records, and decisions that can be examined. Covenant faith includes such ordinary acts of order and justice.\n\nA repeated divine-speech formula can sound routine after so many occurrences in the book. Here it marks a turning point: the Lord moves from counting the people who remain to directing where their descendants will live. The promise gains an administrative form. That instruction will govern many decisions still ahead.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "וַיְדַבֵּר יְהוָה (vayedabber YHWH) — and the LORD spake",
+          "explanation": "This familiar formula introduces a new divine instruction after the census total. What follows states how the numbered families are to receive their inheritance.",
+          "scriptureReferences": [
+            "Numbers 26:1",
+            "Numbers 26:53"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 26:53",
+      "bibleText": "Unto these the land shall be divided for an inheritance according to the number of names.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Genesis 15:18",
+        "Numbers 26:54",
+        "Leviticus 25:23",
+        "Joshua 14:1-2",
+        "1 Peter 1:3-4"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "“Unto these” points back to the families represented in the military register. The land is to be divided for an inheritance according to the number of names. Israel has not yet crossed the Jordan or subdued Canaan, yet the Lord speaks of the territory as a promised gift to be allotted. The command invites confidence in His earlier pledge to the fathers while preparing the people for concrete action.\n\nThe emphasis on names joins personal identity to territorial provision. The count concerns adult men eligible for war, but the inheritances will sustain their wider households and future descendants. The Levites, counted separately later, do not receive a tribal portion in the same way. For the other tribes, the census gives a just basis for measuring how much land is needed. Scripture presents the earth as the Lord’s, and Israel’s allotments as a trust held under His covenant. Christian hope later speaks of an imperishable inheritance through the risen Christ. That larger hope should illuminate, rather than erase, the real land promise addressed here.\n\nThe land remains ahead of them when the instruction is given. Faith therefore works with a promised future before it is visible in possession. Israel is asked to plan responsibly because the Lord has spoken, not because every obstacle has already been removed.\n\nThe command assumes that land will pass through families over time. This makes the allotment more than a reward for one campaign. It provides a setting for children to live under the covenant, remember deliverance, and practice justice in the place the Lord grants.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "נַחֲלָה (nachalah) — inheritance",
+          "explanation": "The word denotes a portion received and held within a family or tribe. Here it refers first to land in Canaan, distributed to the counted Israelite groups.",
+          "scriptureReferences": [
+            "Numbers 26:55",
+            "Joshua 14:2"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 26:54",
+      "bibleText": "To many thou shalt give the more inheritance, and to few thou shalt give the less inheritance: to every one shall his inheritance be given according to those that were numbered of him.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 1:21",
+        "Numbers 26:7",
+        "Numbers 33:54",
+        "Joshua 19:9"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "A larger group is to receive more land and a smaller group less. This is the principle of proportional allotment stated without ambiguity.\n\nThe census therefore has a second purpose alongside military organization: it tells Israel how much territory each tribe needs. A fixed equal area for every tribe would ignore the people who must live from it. The Lord’s command considers actual households rather than a merely symmetrical map.\n\nThis rule guards against using rank or influence as the measure of inheritance. Reuben’s firstborn title does not entitle its reduced tribe to the largest portion, and Judah’s large number must be reflected in its allotment. The method is an expression of justice within a gift. Israel did not create the land or purchase God’s promise, yet receiving the gift rightly requires fair provision among its members. Later adjustments, such as Simeon’s towns within Judah’s territory, show that this principle was meant to be applied in real geographical conditions. God’s generosity and careful human administration belong together.\n\nProportion does not imply that every parcel of Canaan is identical in fertility or ease of cultivation. Later allotment narratives show adjustments within the terrain available. The command supplies a governing measure, while leaders will need wisdom to apply it fairly on the ground.\n\nThe rule also checks tribal pride. A firstborn line cannot demand more simply because it stands first in the genealogy; a rapidly growing line cannot ignore the needs of smaller neighbors. The Lord gives a measure that all tribes can hear before any portion is drawn.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "לָרַב תַּרְבֶּה (larav tarbeh) — to the many give more",
+          "explanation": "The Hebrew wording stresses an increase proportionate to a larger group. The command concerns the size of land portions, using the census to account for differing populations.",
+          "scriptureReferences": [
+            "Numbers 26:53",
+            "Numbers 33:54"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 26:55",
+      "bibleText": "Notwithstanding the land shall be divided by lot: according to the names of the tribes of their fathers they shall inherit.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 33:54",
+        "Joshua 18:10",
+        "Joshua 19:51",
+        "Proverbs 16:33"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The land must also be divided “by lot,” according to the ancestral tribal names. Proportional size and the lot are complementary instructions: population governs the scale of a portion, while the lot determines its assigned place under the Lord’s oversight. The text does not spell out every step by which these principles were combined. Joshua later casts lots before the Lord, showing that the procedure was treated as a solemn decision rather than a game of chance.\n\nThe ancestral names prevent the land from becoming a prize detached from Israel’s covenant history. Each tribe receives as a recognized branch of the people to whom the promise was made. The lot also restrains rivalry over desirable districts, because no tribe can simply seize its preferred location by status or strength. Proverbs observes that the lot is cast into the lap while its decision belongs to the Lord. Such language should not turn every modern random choice into a revelation; here the practice is commanded for a particular covenant allotment. The Lord provides both a rule of fairness and a way to receive place as gift.\n\nThe process is public and covenantal. Lots are cast in connection with the sanctuary in Joshua’s account, and the resulting territory is recorded for the tribes. That setting gives the practice an accountability absent from private claims of divine preference.\n\nThe lot’s role does not relieve leaders from measuring need. The preceding verse remains in force, and the next repeats that the many and few are both involved. Israel is asked to receive location under God’s direction while still administering adequate portions for families.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "גּוֹרָל (goral) — lot",
+          "explanation": "The lot is the appointed means of assigning tribal territory. In this setting it works alongside population size and is cast before the Lord during the later allotment.",
+          "scriptureReferences": [
+            "Joshua 18:10",
+            "Proverbs 16:33"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 26:56",
+      "bibleText": "According to the lot shall the possession thereof be divided between many and few.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 26:54-55",
+        "Numbers 33:54",
+        "Joshua 14:2",
+        "Joshua 18:10"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The instruction repeats that possession is to be divided by lot “between many and few.” The repetition matters because neither of the preceding principles may be abandoned. The large and small groups alike must receive a place, and the Lord’s appointed method must govern its location. Territorial distribution is thus shaped by both measured need and trust in divine direction.\n\nA numerical census could have invited the strongest tribes to claim the best districts. The lot checks that impulse, while the rule of proportion prevents a smaller tribe from being assigned an area simply equal in size to a much larger one. The verse does not supply a complete land-survey manual; it states the governing commitments that later leaders must implement. The promised land is a gift held under the Lord’s authority, not property to be grasped by the powerful. Israel’s preparation for Canaan already includes learning to receive and share fairly. That discipline will matter once victory makes the territory available.\n\nThe repetition closes the land instruction before Levi’s different status is introduced. It makes the contrast clearer: the numbered tribes receive territorial portions under these rules, while Levi’s provision will be explained through its separate calling and count.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "עַל פִּי הַגּוֹרָל (al pi haggoral) — according to the lot",
+          "explanation": "This phrase makes the lot decisive in assigning portions. Its repetition reinforces that both large and small tribes are subject to the same commanded process.",
+          "scriptureReferences": [
+            "Numbers 26:55",
+            "Joshua 19:51"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 26:57",
+      "bibleText": "And these are they that were numbered of the Levites after their families: of Gershon, the family of the Gershonites: of Kohath, the family of the Kohathites: of Merari, the family of the Merarites.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 3:17",
+        "Numbers 4:1-3",
+        "Numbers 18:20-24",
+        "Joshua 21:1-3"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The census now turns to Levi, counted apart from the tribes that will receive territorial inheritances. Gershon, Kohath, and Merari are the three principal Levitical family lines, already known from the organization of sanctuary service in earlier chapters.\n\nTheir separate listing does not make them outside Israel; it marks a different calling within the same covenant people. They will serve the worship life of the nation rather than be enrolled in the ordinary military register.\n\nThe placement after the land-allotment rule clarifies why Levi needs its own count. The preceding totals guide distribution of broad tribal territories, while the Levites will be supported through another arrangement. Their service around the sanctuary helps Israel live with the holy Lord at its center. Later, Levitical cities will be assigned among the tribes, so having no tribal land does not mean having no place to dwell. The chapter gives both warriors and sanctuary servants a recognized role as the nation prepares for life in Canaan.\n\nGershon, Kohath, and Merari had carried different parts of the tabernacle during the journey. As Israel nears settled life, their names remain because sanctuary service will continue in a new setting. The Lord’s presence among His people is not a temporary feature of the wilderness.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "לְוִיִּם (Leviyyim) — Levites",
+          "explanation": "The name identifies the tribe set apart for sanctuary duties and counted by a different rule. Their separate register reflects service and inheritance arrangements distinct from the other tribes.",
+          "scriptureReferences": [
+            "Numbers 1:47-49",
+            "Numbers 18:20"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 26:58",
+      "bibleText": "These are the families of the Levites: the family of the Libnites, the family of the Hebronites, the family of the Mahlites, the family of the Mushites, the family of the Korathites. And Kohath begat Amram.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 26:11",
+        "Exodus 6:18-20",
+        "Numbers 3:17-20",
+        "1 Chronicles 9:19"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Five further Levitical families are named: Libnites, Hebronites, Mahlites, Mushites, and Korathites. These branches fit within the larger lines of Gershon, Kohath, and Merari. The Korathites are especially striking after the earlier reminder that Korah’s sons survived. The same chapter that records the rebel’s death now includes his descendants among those who will serve Israel’s worship.\n\nThe line then reaches Kohath and Amram, preparing for the family of Moses, Aaron, and Miriam in the next verse. The genealogy is selective, aimed at showing the priestly and Levitical lines relevant to this census. It is neither a claim that every Levite shared the priests’ duties nor a denial of the value of less visible service. Each named family belongs to the support of the sanctuary, where God dwells among His people. The survival of the Korahite line also shows that a father’s rebellion need not bar descendants from a faithful calling. Mercy leaves room for a different future.\n\nAmram’s name at the end shifts attention from clan groups to a particular household. The next verses will remember both the leaders born there and the priestly sons whose deaths warned Israel about holiness. Levi’s register is thus a history of service and accountability, not a bare occupational roster.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "קָרְחִי (Qorchi) — Korathite",
+          "explanation": "The clan name identifies descendants of Korah among the Levites. Its presence here confirms that the surviving family retained a place in sanctuary service.",
+          "scriptureReferences": [
+            "Numbers 26:11",
+            "1 Chronicles 9:19"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 26:59",
+      "bibleText": "And the name of Amram's wife was Jochebed, the daughter of Levi, whom her mother bare to Levi in Egypt: and she bare unto Amram Aaron and Moses, and Miriam their sister.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 6:20",
+        "Exodus 2:1-10",
+        "Numbers 12:1-15",
+        "Micah 6:4"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Amram’s wife Jochebed is named, and the verse identifies their children: Aaron, Moses, and Miriam. The census briefly gathers the family through whom Israel received priestly leadership, prophetic leadership, and the central human leadership of the exodus. Jochebed’s presence is notable within a largely male genealogical register. Her name anchors these public figures in a household formed before Israel left Egypt.\n\nThe verse does not turn the family into an untroubled ideal. Moses will die before entering the land, Aaron has already died, and Miriam’s story included both faithful service and a serious challenge to Moses. Their importance lies in the Lord’s work through them, not in an ancestry free of weakness. The mention also places the priesthood within Levi’s broader family structure: Aaron and his sons serve as priests, while other Levites have different assignments. God’s provision for Israel has been carried through named people who needed His mercy and direction as much as the rest of the congregation.\n\nMiriam is named as sister, not folded invisibly into the brothers’ roles. The exodus story remembers her leading women in praise after the sea crossing. Her inclusion here helps the Levite genealogy retain the breadth of the family through whom God served Israel.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "יוֹכֶבֶד (Yokheved) — Jochebed",
+          "explanation": "Jochebed is named as Amram’s wife and mother of Miriam, Aaron, and Moses. The genealogy recalls the family through which the Lord led Israel out of Egypt.",
+          "scriptureReferences": [
+            "Exodus 6:20",
+            "Numbers 26:59"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 26:60",
+      "bibleText": "And unto Aaron was born Nadab, and Abihu, Eleazar, and Ithamar.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Exodus 6:23",
+        "Numbers 4:28",
+        "Numbers 26:1",
+        "Hebrews 7:23-25"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Aaron’s four sons are listed in birth order: Nadab, Abihu, Eleazar, and Ithamar. Two are already dead, a fact the next verse will recall.\n\nNaming all four preserves the history of the priestly house rather than presenting Eleazar’s current office as though it appeared without a past. The priesthood has continued through loss, judgment, and succession.\n\nEleazar stands beside Moses at the opening of the chapter, showing that the surviving line now bears public responsibility. Ithamar also had significant oversight of Levitical work during the wilderness journey. The list thus connects the second census to the sanctuary service that organized Israel’s life at Sinai. Priestly privilege did not remove the requirement to honor the Lord as holy, as the deaths of the eldest sons will demonstrate. The Christian reader later sees a greater High Priest in Jesus, whose ministry does not pass to a successor through death. Within this verse, however, the emphasis remains the real, fragile human family entrusted with Israel’s priestly service.\n\nThe transition from Aaron to Eleazar is especially important at this moment because the people are preparing for a land Aaron himself never entered. Priestly service must continue beyond one man’s life. The register traces the line by which that continuity is maintained.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "בְּנֵי אַהֲרֹן (benei Aharon) — sons of Aaron",
+          "explanation": "The phrase introduces the priestly household within Levi. Naming all four sons keeps the history of succession and loss visible in the census.",
+          "scriptureReferences": [
+            "Exodus 6:23",
+            "Numbers 3:4"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 26:61",
+      "bibleText": "And Nadab and Abihu died, when they offered strange fire before the LORD.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Leviticus 10:1-3",
+        "Numbers 3:4",
+        "Numbers 26:60",
+        "Hebrews 9:7"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "Nadab and Abihu died when they offered unauthorized fire before the Lord. Their deaths, first narrated in Leviticus 10, are recalled here within the priestly genealogy. The reminder explains why Eleazar and Ithamar are the surviving sons who carry on Aaron’s line. It also warns that proximity to the sanctuary and membership in a priestly family do not make disregard for God’s command harmless.\n\nThe passage does not supply every detail of the brothers’ motive, so a careful reading stays with the recorded offense: they brought fire the Lord had not commanded. Israel’s worship is centered on a holy God who graciously provides a way to approach Him, and the priests bear special responsibility to honor that way. The census has already recalled judgment on rebels outside the priestly house; this notice shows that the priestly family is not exempt. Yet the line continues through Eleazar, who stands with Moses in the new count. God’s holiness and His preservation of Israel’s worship remain together in the record.\n\nThis reminder is placed beside Korah’s earlier fate in the same chapter. Levite and priestly privilege carries accountability rather than immunity. Both memories point Israel back to the Lord’s own instructions for approaching Him in worship.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "אֵשׁ זָרָה (esh zarah) — strange fire",
+          "explanation": "The phrase describes fire brought in worship without the Lord’s authorization. Its use here recalls the earlier judgment and explains the loss within Aaron’s family.",
+          "scriptureReferences": [
+            "Leviticus 10:1",
+            "Numbers 3:4"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 26:62",
+      "bibleText": "And those that were numbered of them were twenty and three thousand, all males from a month old and upward: for they were not numbered among the children of Israel, because there was no inheritance given them among the children of Israel.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 3:39",
+        "Numbers 18:20-24",
+        "Deuteronomy 18:1-2",
+        "Joshua 21:1-3"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The Levites number 23,000 males from one month old and upward. Their age threshold differs from the twenty-year military standard used for the other tribes, because this count serves another purpose. The earlier Levite census reported 22,000, so the tribe has increased by 1,000. These figures should not be merged into Israel’s military total; the text expressly keeps the registers separate.\n\nThe reason given is that Levi receives no inheritance among the other tribes. The Lord had assigned the Levites to sanctuary service and provided for them through Israel’s offerings and later through cities and pasturelands. Their lack of a broad tribal territory is therefore a distinctive form of dependence and calling, not abandonment. The Lord Himself is described as their portion. As Israel prepares for land, this separate count keeps worship at the center of national life. The people must sustain those who serve the sanctuary, while the Levites must honor the charge entrusted to them. God provides for different vocations within one covenant community.\n\nThe Levites’ one-month threshold is a counting rule, not a statement that infants performed sanctuary labor. Earlier chapters distinguish the age of enrollment from the age for active work. Keeping those purposes separate prevents confusion when comparing tribal numbers.\n\nThe absence of a land portion could seem precarious for a tribe charged with ongoing worship. The law therefore provides material support through offerings and assigned towns. Their dependence is structured by God’s command and shared responsibility, rather than left to chance or private charity.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "מִבֶּן חֹדֶשׁ וָמַעְלָה (mibben chodesh vama’lah) — from a month old and upward",
+          "explanation": "The Levite census begins with male infants rather than military age. This different threshold reflects their distinct place in Israel’s sanctuary arrangements.",
+          "scriptureReferences": [
+            "Numbers 3:15",
+            "Numbers 26:2"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 26:63",
+      "bibleText": "These are they that were numbered by Moses and Eleazar the priest, who numbered the children of Israel in the plains of Moab by Jordan near Jericho.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 26:1-3",
+        "Numbers 1:1-3",
+        "Numbers 22:1",
+        "Joshua 3:1"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The census closes by naming Moses and Eleazar again and returning to the plains of Moab beside the Jordan near Jericho. This echoes the opening location and leadership, enclosing the long list within a specific act of obedience.\n\nThe figures are not imagined from a distant past; they are the recorded outcome of the Lord’s command at the border of Canaan.\n\nThe geographic reminder also prepares the final comparison with Sinai. Israel has traveled from the mountain where the first count was taken to the river facing Jericho. The people are still organized by ancestral houses, yet the adults in the new military register are almost entirely different. Moses remains to hear and convey the Lord’s word, while Eleazar has taken Aaron’s priestly place. The scene is one of transition under divine continuity. God’s promise has carried the nation to the threshold, and His judgment has shaped who now stands there. The closing verses will state that contrast openly.\n\nThe final location also anticipates later commands issued on these same plains. Israel is about to receive instructions for worship, boundaries, cities, and leadership succession. The census gives those directions a concrete community to address.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "עַל יַרְדֵּן יְרֵחוֹ (al Yarden Yerecho) — by Jordan near Jericho",
+          "explanation": "The location marks Israel’s camp east of the Jordan opposite Jericho. Its repetition closes the census frame and emphasizes how near the people are to Canaan.",
+          "scriptureReferences": [
+            "Numbers 26:3",
+            "Numbers 33:48"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 26:64",
+      "bibleText": "But among these there was not a man of them whom Moses and Aaron the priest numbered, when they numbered the children of Israel in the wilderness of Sinai.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 1:45-46",
+        "Numbers 14:29-31",
+        "Deuteronomy 2:14-16",
+        "Hebrews 3:17-19"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "No man in the new military census had been among those counted by Moses and Aaron at Sinai. The statement measures the full consequence of Israel’s refusal to enter Canaan at Kadesh. The older fighting generation had been told it would die in the wilderness, and the second register now confirms that the sentence has run its course. The contrast between Aaron and Eleazar as priestly partners also makes the change visible in leadership.\n\nThe claim concerns those enrolled under the military criteria of the two censuses. It should not be stretched to say that no older Israelite of any kind survived; Moses, Eleazar, and the Levites require their own careful place in the narrative. The point is that the men who once formed the army at Sinai are absent from this new army, apart from the exceptions named next. The Lord’s warning proved as dependable as His promise to give the land to their children. Hebrews later uses the wilderness failure to warn believers against hardened unbelief. The new generation must hear both the caution and the open promise.\n\nThe statement is a remarkable way to end a long list of names. The list has been looking forward to inheritance, but it also proves a word spoken decades earlier. Every name in the new count stands against an absence from the old one, making memory part of preparation.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "לֹא הָיָה אִישׁ (lo hayah ish) — there was not a man",
+          "explanation": "The phrase states the absence of the former military registrants from the new count. Its scope follows the census criteria rather than every individual who had lived at Sinai.",
+          "scriptureReferences": [
+            "Numbers 14:29",
+            "Numbers 26:65"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    },
+    {
+      "verse": "Numbers 26:65",
+      "bibleText": "For the LORD had said of them, They shall surely die in the wilderness. And there was not left a man of them, save Caleb the son of Jephunneh, and Joshua the son of Nun.",
+      "explanation": "",
+      "historicalBackground": "",
+      "literaryContext": "",
+      "theologicalInsight": "",
+      "structuralNotes": "",
+      "relatedConnection": "",
+      "crossReferences": [
+        "Numbers 14:24",
+        "Numbers 14:30-31",
+        "Deuteronomy 2:14-16",
+        "Joshua 14:6-9",
+        "Hebrews 3:18-19"
+      ],
+      "application": "",
+      "sources": [],
+      "commentary": {
+        "detailedExplanation": "The final verse explains why the old military generation is absent: the Lord had said they would die in the wilderness. Their unbelief at Kadesh had rejected His promise of Canaan, and the years since have fulfilled His word. Caleb and Joshua alone remain from those counted men because they trusted the Lord and urged Israel to enter. Their names close the census as living witnesses that faithful confidence in God was possible even when the majority refused.\n\nThe ending holds judgment and mercy in one view. A whole generation lost its chance to enter, yet the children it feared would become prey now stand ready to inherit. God did not abandon His covenant purpose, nor did He treat rebellion as inconsequential. Caleb and Joshua are not celebrated as self-made heroes; they followed the Lord when His promise seemed harder to believe than the dangers ahead. The new generation faces its own call to trust and obey. Hebrews draws on this wilderness history to urge perseverance rather than hardened unbelief. The land ahead remains a gift, and its threshold asks for faith that acts on God’s word.\n\nCaleb and Joshua do not make the loss of their contemporaries small. Their survival shows instead that the Lord could preserve those who trusted Him through the same years that confirmed His judgment on unbelief. The chapter ends with both men at the border and with the people they had once urged to enter.",
+        "exegesis": "",
+        "historicalBackground": "",
+        "technicalNotes": "",
+        "theologicalInsight": "",
+        "structuralNotes": "",
+        "otherCommentaryInsights": "",
+        "application": "",
+        "reviewFlags": []
+      },
+      "wordNotes": [
+        {
+          "term": "יָמוּתוּ בַּמִּדְבָּר (yamutu bammidbar) — they shall die in the wilderness",
+          "explanation": "The phrase recalls the Lord’s sentence after the rebellion at Kadesh. Caleb and Joshua form the stated exceptions among the former military generation.",
+          "scriptureReferences": [
+            "Numbers 14:29-30",
+            "Numbers 26:64"
+          ]
+        }
+      ],
+      "sourceAudit": {
+        "exegesis": [],
+        "historicalBackground": [],
+        "technicalNotes": [],
+        "theologicalInsight": [],
+        "structuralNotes": [],
+        "otherCommentaryInsights": [],
+        "application": []
+      },
+      "reviewStatus": "verified-seed"
+    }
+  ],
+  "symbols": [],
+  "charts": [],
+  "images": [],
+  "crossReferences": [
+    "Genesis 15:18",
+    "Numbers 1:45-46",
+    "Numbers 14:29-30",
+    "Numbers 25:9",
+    "Numbers 27:1-11",
+    "Joshua 14:1-2",
+    "Hebrews 3:17-19"
+  ],
+  "relatedConnections": [
+    {
+      "sourceText": "Numbers 26:1-4",
+      "relatedText": "Numbers 1:1-3",
+      "sources": []
+    },
+    {
+      "sourceText": "Numbers 26:33",
+      "relatedText": "Numbers 27:1-11",
+      "sources": []
+    },
+    {
+      "sourceText": "Numbers 26:64-65",
+      "relatedText": "Hebrews 3:17-19",
+      "sources": []
+    }
+  ],
+  "teachingNotes": {
+    "openingQuestion": "What can a census reveal about both the faithfulness of God and the choices of a people?",
+    "mainPoint": "God preserves His covenant people and prepares their inheritance while the new census confirms that His warnings and promises are both sure.",
+    "keyVerses": [
+      "Numbers 26:11",
+      "Numbers 26:33",
+      "Numbers 26:53-55",
+      "Numbers 26:64-65"
+    ],
+    "importantTerms": [
+      "census",
+      "clan",
+      "inheritance",
+      "lot",
+      "Levites"
+    ],
+    "discussionQuestions": [
+      "Why is the second census placed immediately after the plague?",
+      "What do the notices about Korah’s sons and Zelophehad’s daughters add to the tribal lists?",
+      "How do proportional portions and the lot work together in land distribution?",
+      "What does the contrast between the Sinai and Moab counts teach about faith and obedience?",
+      "How might a community remember past failures without denying God’s mercy?"
+    ],
+    "commonMisunderstandings": [
+      "The numbers describe men eligible for war, not the entire population.",
+      "The death of the older generation does not mean God abandoned His covenant promise.",
+      "The lot did not replace care for the actual size of each tribe."
+    ],
+    "emphasis": "Keep the setting at Moab in view: these are real families preparing for land, warfare, worship, and a new chapter of covenant life.",
+    "closingAppeal": "Trust the Lord’s promise enough to follow Him in the opportunities and responsibilities He places before this generation."
+  },
+  "evangelisticNotes": {
+    "mainDoctrinalTheme": "God keeps His promise through judgment and offers His people an inheritance received by trusting obedience.",
+    "keyBibleTexts": [
+      "Numbers 14:30-31",
+      "Numbers 26:53-55",
+      "Hebrews 3:18-19",
+      "1 Peter 1:3-4"
+    ],
+    "flow": [
+      "Recall the first census and the unbelief that kept its adult generation from Canaan.",
+      "Show how the second census proves that God preserved their children despite wilderness losses.",
+      "Explain that the land was God’s gift, apportioned with justice and assigned under His direction.",
+      "Point to Christ, through whom believers receive a living hope and an enduring inheritance.",
+      "Invite a response of faith that follows God rather than repeating the unbelief of the past."
+    ],
+    "simpleIllustrations": [
+      "A new register after a long journey shows who is ready to enter the promised home.",
+      "A family inheritance combines an undeserved gift with a real responsibility to receive and steward it."
+    ],
+    "appealQuestion": "Will you trust God’s promise in Christ and walk in the obedience that faith produces?",
+    "cautions": [
+      "Do not turn the tribal figures into a formula for measuring individual holiness.",
+      "Do not treat Canaan’s territorial allotments as direct guarantees of earthly wealth for Christians.",
+      "Explain the wilderness judgment in its covenant setting while holding together God’s mercy and justice."
+    ],
+    "sources": []
+  },
+  "reflectionQuestions": [
+    "Where do I see God’s faithfulness across changes in my family or community?",
+    "What warning from Israel’s past do I need to heed today?",
+    "How can I make room for those whose needs are easy to overlook in a list or system?",
+    "Am I receiving God’s promised inheritance with trust and obedience?",
+    "What responsibility has God entrusted to my generation?"
+  ],
+  "sources": []
+}
