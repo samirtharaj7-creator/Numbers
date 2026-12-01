@@ -222,7 +222,7 @@
       },
       "wordNotes": [
         {
-          "term": "יֹצְאֵי מֵאֶרֶץ מִצְרָיִם (yotzeei me’erets mitsrayim) — those going out of Egypt",
+          "term": "הַיֹּצְאִים מֵאֶרֶץ מִצְרָיִם (hayyotze’im me’erets mitsrayim) — which went forth out of the land of Egypt",
           "explanation": "This designation recalls the nation’s redemption and identity even when the census now concerns their descendants. The closing comparison with Sinai clarifies that most original adult registrants had died.",
           "scriptureReferences": [
             "Exodus 12:41",
@@ -859,7 +859,7 @@
       },
       "wordNotes": [
         {
-          "term": "אֲרֵאלִי (Areli) — Areli",
+          "term": "אַרְאֵלִי (Areli) — Areli",
           "explanation": "Areli is the final Gadite ancestral name recorded in this sequence. The corresponding family appears in the older genealogy, showing continuity between Jacob’s household and the later census.",
           "scriptureReferences": [
             "Genesis 46:16",
@@ -1251,7 +1251,7 @@
       },
       "wordNotes": [
         {
-          "term": "שִׁשִּׁים וְאַרְבַּעַת אֲלָפִים (shishim ve’arba’at alafim) — sixty-four thousand",
+          "term": "אַרְבָּעָה וְשִׁשִּׁים אֶלֶף (arba’ah veshishim elef) — sixty-four thousand",
           "explanation": "The count reports Issachar’s eligible fighting men. Its size will later matter for proportional land distribution, while the chapter keeps the total within Israel’s wider covenant history.",
           "scriptureReferences": [
             "Numbers 1:29",
@@ -1545,8 +1545,8 @@
       },
       "wordNotes": [
         {
-          "term": "שְׁכֶם (Shekhem) — Shechem",
-          "explanation": "Shechem here names a Gileadite ancestor and his clan. Although the same form names a city, the census uses it to identify a family branch within Manasseh.",
+          "term": "שֶׁכֶם (Shekhem) — Shechem",
+          "explanation": "Shechem here names a Gileadite ancestor and his clan. Although a city’s name has the same consonants, the census uses this name to identify a family branch within Manasseh.",
           "scriptureReferences": [
             "Joshua 17:2",
             "Numbers 26:31"
@@ -2035,7 +2035,7 @@
       },
       "wordNotes": [
         {
-          "term": "אַרְבָּעִים וַחֲמִשָּׁה אֶלֶף (arba’im vachamishah elef) — forty-five thousand",
+          "term": "חֲמִשָּׁה וְאַרְבָּעִים אֶלֶף (chamishah ve’arba’im elef) — forty-five thousand",
           "explanation": "The figure is Benjamin’s military count at Moab. It is larger than the first census total and will bear on the scale of the tribe’s inheritance.",
           "scriptureReferences": [
             "Numbers 1:37",
@@ -2329,7 +2329,7 @@
       },
       "wordNotes": [
         {
-          "term": "פְּקוּדֵי בְנֵי אָשֵׁר (pequdei benei Asher) — those numbered of Asher",
+          "term": "בְּנֵי־אָשֵׁר לִפְקֻדֵיהֶם (benei-Asher lifqudehem) — the sons of Asher according to those that were numbered",
           "explanation": "The expression identifies Asher’s eligible men and closes its clan list with a military figure. The present count, rather than the older one, informs the coming allotment.",
           "scriptureReferences": [
             "Numbers 1:41",
@@ -2821,7 +2821,7 @@
       },
       "wordNotes": [
         {
-          "term": "לְוִיִּם (Leviyyim) — Levites",
+          "term": "הַלֵּוִי (haLevi) — the Levites",
           "explanation": "The name identifies the tribe set apart for sanctuary duties and counted by a different rule. Their separate register reflects service and inheritance arrangements distinct from the other tribes.",
           "scriptureReferences": [
             "Numbers 1:47-49",
@@ -2968,7 +2968,7 @@
       },
       "wordNotes": [
         {
-          "term": "בְּנֵי אַהֲרֹן (benei Aharon) — sons of Aaron",
+          "term": "וַיִּוָּלֵד לְאַהֲרֹן (vayyivvaled le’Aharon) — and unto Aaron was born",
           "explanation": "The phrase introduces the priestly household within Levi. Naming all four sons keeps the history of succession and loss visible in the census.",
           "scriptureReferences": [
             "Exodus 6:23",
